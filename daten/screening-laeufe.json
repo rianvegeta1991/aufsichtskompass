@@ -1,6 +1,146 @@
 {
   "laeufe": [
     {
+      "start": "2026-12-03T05:24:57Z",
+      "dauer_s": 174.4,
+      "ausloeser": "schedule",
+      "quellen": [
+        {
+          "quelle": "bafin-rundschreiben",
+          "name": "BaFin – Rundschreiben",
+          "status": "Fehler",
+          "gefunden": 0,
+          "uebernommen": 0,
+          "fehler": "Abruf https://www.bafin.de/DE/service/rss/_function/RSS_Rundschreiben.xml: error sending request for url (https://www.bafin.de/DE/service/rss/_function/RSS_Rundschreiben.xml)"
+        },
+        {
+          "quelle": "bafin-aufsicht",
+          "name": "BaFin – Aufsicht",
+          "status": "Fehler",
+          "gefunden": 0,
+          "uebernommen": 0,
+          "fehler": "Abruf https://www.bafin.de/DE/service/rss/_function/RSS_Aufsicht.xml: error sending request for url (https://www.bafin.de/DE/service/rss/_function/RSS_Aufsicht.xml)"
+        },
+        {
+          "quelle": "bafin-presse",
+          "name": "BaFin – Presse und Fachartikel",
+          "status": "Fehler",
+          "gefunden": 0,
+          "uebernommen": 0,
+          "fehler": "Abruf https://www.bafin.de/DE/service/rss/_function/RSS_Presse.xml: error sending request for url (https://www.bafin.de/DE/service/rss/_function/RSS_Presse.xml)"
+        },
+        {
+          "quelle": "bafin-massnahmen",
+          "name": "BaFin – Massnahmen",
+          "status": "Fehler",
+          "gefunden": 0,
+          "uebernommen": 0,
+          "fehler": "Abruf https://www.bafin.de/DE/service/rss/_function/RSS_Massnahmen.xml: error sending request for url (https://www.bafin.de/DE/service/rss/_function/RSS_Massnahmen.xml)"
+        },
+        {
+          "quelle": "bsi-csw",
+          "name": "BSI – Cyber-Sicherheitswarnungen",
+          "status": "ok",
+          "gefunden": 50,
+          "uebernommen": 0
+        },
+        {
+          "quelle": "bsi-presse",
+          "name": "BSI – Presse und Veranstaltungen",
+          "status": "ok",
+          "gefunden": 40,
+          "uebernommen": 18
+        },
+        {
+          "quelle": "cert-bund",
+          "name": "CERT-Bund – Sicherheitshinweise",
+          "status": "ok",
+          "gefunden": 250,
+          "uebernommen": 2
+        },
+        {
+          "quelle": "eba",
+          "name": "EBA – News",
+          "status": "ok",
+          "gefunden": 10,
+          "uebernommen": 1
+        },
+        {
+          "quelle": "esma",
+          "name": "ESMA – News",
+          "status": "ok",
+          "gefunden": 10,
+          "uebernommen": 4
+        },
+        {
+          "quelle": "ek-finanz",
+          "name": "Europäische Kommission – Finanzdienstleistungen",
+          "status": "ok",
+          "gefunden": 30,
+          "uebernommen": 0
+        },
+        {
+          "quelle": "cert-eu",
+          "name": "CERT-EU – Security Advisories",
+          "status": "ok",
+          "gefunden": 10,
+          "uebernommen": 6
+        },
+        {
+          "quelle": "gdv-fach",
+          "name": "GDV – Fachbeiträge",
+          "status": "ok",
+          "gefunden": 50,
+          "uebernommen": 4
+        },
+        {
+          "quelle": "gdv-presse",
+          "name": "GDV – Presse",
+          "status": "ok",
+          "gefunden": 50,
+          "uebernommen": 6
+        },
+        {
+          "quelle": "csa-blog",
+          "name": "Cloud Security Alliance – Blog",
+          "status": "ok",
+          "gefunden": 20,
+          "uebernommen": 5
+        },
+        {
+          "quelle": "eiopa-publikationen",
+          "name": "EIOPA – Publikationen",
+          "status": "ok",
+          "gefunden": 1,
+          "uebernommen": 1
+        },
+        {
+          "quelle": "enisa-publikationen",
+          "name": "ENISA – Publikationen",
+          "status": "ok",
+          "gefunden": 1,
+          "uebernommen": 1
+        },
+        {
+          "quelle": "bafin-dora-faq",
+          "name": "BaFin: FAQs zu DORA",
+          "status": "Fehler",
+          "gefunden": 0,
+          "uebernommen": 0,
+          "fehler": "Abruf https://www.bafin.de/SharedDocs/Fragen-antworten/DE/faq-dora/faq-dora_node.html: error sending request for url (https://www.bafin.de/SharedDocs/Fragen-antworten/DE/faq-dora/faq-dora_node.html)"
+        },
+        {
+          "quelle": "eurlex-folgeakte",
+          "name": "EUR-Lex: Rechtsakte auf Grundlage der DORA",
+          "status": "ok",
+          "gefunden": 12,
+          "uebernommen": 0
+        }
+      ],
+      "neu": 33,
+      "geprueft": 534
+    },
+    {
       "start": "2026-09-30T17:21:54Z",
       "dauer_s": 13.7,
       "ausloeser": "workflow_dispatch",

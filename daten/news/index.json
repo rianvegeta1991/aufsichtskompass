@@ -1,6 +1,18 @@
 {
-  "gebaut": "2026-09-30T17:22:08Z",
+  "gebaut": "2026-12-03T05:27:52Z",
   "monate": [
+    {
+      "monat": "2026-12",
+      "meldungen": 13
+    },
+    {
+      "monat": "2026-11",
+      "meldungen": 12
+    },
+    {
+      "monat": "2026-10",
+      "meldungen": 8
+    },
     {
       "monat": "2026-09",
       "meldungen": 53
