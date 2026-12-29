@@ -415,7 +415,7 @@ auslesen. Die Kontrastprüfung läuft über die gerenderten Elemente – Verhäl
 `getComputedStyle(color)` und der ersten deckenden Hintergrundfarbe gegen 4.5:1 (bzw. 3:1 für große
 Schrift), in **beiden** Erscheinungsbildern.
 
-Für das Werkzeug: `cargo test` (75 Tests: Einheitstests je Modul plus zehn
+Für das Werkzeug: `cargo test` (81 Tests: Einheitstests je Modul plus zehn
 Ablauftests in `werkzeug/tests/ablauf.rs`, die das fertige Programm gegen einen
 Datenordner im Temp-Verzeichnis laufen lassen), `cargo clippy --all-targets -- -D warnings`
 und `kompass pruefen` (Katalogfelder, Konnektorbezüge, Zuordnungen, Beziehungen,

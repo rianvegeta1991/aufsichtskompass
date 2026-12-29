@@ -42,7 +42,7 @@ amtlich veröffentlichte Fassung.
   Grundlage der Änderungserkennung.
 - Hell und dunkel, WCAG 2.2 AA, offlinefähig als PWA.
 - **Gehärtet**: Content-Security-Policy ohne Drittinhalte, Allowlist für alle Abrufe
-  des Werkzeugs (Schutz vor SSRF), Export und Löschung der eigenen Daten, 75 Tests
+  des Werkzeugs (Schutz vor SSRF), Export und Löschung der eigenen Daten, 81 Tests
   (Kernlogik zu 90 % abgedeckt). Einzelheiten in [SICHERHEIT.md](SICHERHEIT.md)
   und [BETRIEB.md](BETRIEB.md).
 - **Auf dem Smartphone** ein eigenes Format: untere Navigationsleiste, Viewer mit den

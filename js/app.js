@@ -18,7 +18,7 @@ import * as analyse from './analyse.js';
 import * as news from './news.js';
 import * as lernen from './lernen.js';
 
-export const APP_VERSION = '1.13';
+export const APP_VERSION = '1.14';
 
 const seite = document.getElementById('seite');
 
@@ -253,7 +253,7 @@ async function start(wurzel) {
       phasenzeile('5', 'Tägliches Screening: 14 Feeds, Seitenüberwachung, neue Rechtsakte über SPARQL, Newsfeed, Digest, Protokoll', 'fertig'),
       phasenzeile('6', 'Change Detection, Archiv, Diff-Ansicht, Benachrichtigung', 'Grundlage steht (Hashes, Änderungslog)'),
       phasenzeile('7', 'Lernbereich: Lektionen, sechs Quiz-Arten, Fallstudie mit Entscheidungsbaum, Karteikarten, Cheat Sheets, Bestätigung', 'fertig'),
-      phasenzeile('8', 'Härtung: ASVS-L2-Prüfung, CSP, SSRF-Leine, Löschfunktion, 75 Tests (Kernlogik 90 %), Betriebsdoku', 'fertig (cargo audit offen)'),
+      phasenzeile('8', 'Härtung: ASVS-L2-Prüfung, CSP, SSRF-Leine, Löschfunktion, 81 Tests (Kernlogik 90 %), Betriebsdoku', 'fertig (cargo audit offen)'),
     ])));
 }
 
