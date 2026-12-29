@@ -410,15 +410,21 @@ fn screening_ohne_quellen_fuehrt_protokoll_und_ruft_nichts_ab() {
 }
 
 #[test]
-fn zeitfenster_haelt_den_taeglichen_lauf_zurueck() {
+fn tageslauf_arbeitet_nur_einmal_je_berliner_tag() {
     let w = Werkstatt::neu("zeitfenster");
-    // Drei Stunden entfernt: der Lauf darf nicht starten. Der Cron feuert zweimal
-    // (Sommer- und Winterzeit), deshalb entscheidet das Werkzeug selbst.
-    let jetzt = chrono::Utc::now().with_timezone(&chrono_tz::Europe::Berlin);
-    let spaeter = jetzt + chrono::Duration::hours(3);
-    let aus = w.muss(&["screening", "--nur-um", &spaeter.format("%H:%M").to_string()]);
-    assert!(aus.contains("Ausserhalb des Zeitfensters"), "{aus}");
-    assert!(!w.pfad("screening-laeufe.json").exists(), "kein Lauf protokolliert");
+    // Heute ist schon ein Lauf protokolliert: der Cron feuert mehrfach (Sommer-/Winterzeit
+    // und Nachholer), aber nur der erste arbeitet. Der Start steht mitten am Berliner Tag
+    // (12:00 UTC), damit der Test zu jeder Uhrzeit gilt.
+    let heute = chrono::Utc::now().with_timezone(&chrono_tz::Europe::Berlin).date_naive();
+    let start = format!("{heute}T00:30:00Z");
+    w.schreib(
+        "screening-laeufe.json",
+        &format!(r#"{{"laeufe":[{{"start":"{start}","dauer_s":1.0,"ausloeser":"schedule","quellen":[],"neu":0,"geprueft":0}}]}}"#),
+    );
+    let aus = w.muss(&["screening", "--nur-um", "00:00"]);
+    assert!(aus.contains("Heute nicht faellig"), "{aus}");
+    let laeufe = json(&w.pfad("screening-laeufe.json"));
+    assert_eq!(laeufe["laeufe"].as_array().unwrap().len(), 1, "kein zweiter Lauf protokolliert");
 }
 
 #[test]

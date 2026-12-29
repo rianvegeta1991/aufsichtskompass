@@ -852,10 +852,10 @@ fn bezuege_cheatsheets(d: &serde_json::Value) -> Vec<(String, String, String)> {
 /// Täglicher Lauf: Feeds, Seitenüberwachung und neue Level-2-Rechtsakte.
 fn screening(daten: &Path, nur_um: Option<&str>, ausloeser: &str) -> Result<()> {
     if let Some(zeit) = nur_um
-        && !zeitfenster(zeit)? {
+        && !faellig(zeit, daten)? {
             let jetzt = Utc::now().with_timezone(&chrono_tz::Europe::Berlin);
             println!(
-                "Ausserhalb des Zeitfensters ({zeit} Europe/Berlin, jetzt {}). Nichts zu tun.",
+                "Heute nicht faellig (ab {zeit} Europe/Berlin, einmal je Tag; jetzt {}). Nichts zu tun.",
                 jetzt.format("%H:%M")
             );
             return Ok(());
@@ -1140,16 +1140,47 @@ fn screening(daten: &Path, nur_um: Option<&str>, ausloeser: &str) -> Result<()> 
     Ok(())
 }
 
-/// Ist es gerade das gewünschte Zeitfenster in Europe/Berlin (± 30 Minuten)?
-/// Der GitHub-Cron läuft in UTC; die Sommerzeit muss deshalb hier geprüft werden.
-fn zeitfenster(zeit: &str) -> Result<bool> {
+/// Ist der tägliche Lauf fällig? Ja, wenn es in Europe/Berlin mindestens `zeit` ist und
+/// für den heutigen Berliner Tag noch kein Lauf protokolliert wurde.
+///
+/// Das früher gültige Fenster „06:30 ± 30 Minuten" hat den Dienst im Dezember 2026 für
+/// 25 Tage lahmgelegt: GitHub startet geplante Läufe bei hoher Last Stunden zu spät, sie
+/// trafen das Fenster nie mehr, und jeder Lauf endete grün mit „Nichts zu tun". Jetzt wird
+/// **nachgeholt** – wer zu spät kommt, arbeitet trotzdem, aber nur einmal am Tag.
+fn faellig(zeit: &str, daten: &Path) -> Result<bool> {
+    let soll = minuten_des_tages(zeit)?;
+    let jetzt = Utc::now().with_timezone(&chrono_tz::Europe::Berlin);
+    let letzter = letzter_lauf(&daten.join("screening-laeufe.json"));
+    Ok(lauf_faellig(soll, jetzt, letzter))
+}
+
+fn minuten_des_tages(zeit: &str) -> Result<i64> {
     let (h, m) = zeit
         .split_once(':')
         .context("--nur-um erwartet die Form HH:MM")?;
-    let soll: i64 = h.trim().parse::<i64>()? * 60 + m.trim().parse::<i64>()?;
-    let jetzt = Utc::now().with_timezone(&chrono_tz::Europe::Berlin);
+    Ok(h.trim().parse::<i64>()? * 60 + m.trim().parse::<i64>()?)
+}
+
+/// Beginn des zuletzt protokollierten Laufs (die Liste steht neueste zuerst).
+fn letzter_lauf(pfad: &Path) -> Option<DateTime<Utc>> {
+    let d: serde_json::Value = lies_json(pfad).ok()?;
+    let start = d["laeufe"].as_array()?.first()?["start"].as_str()?;
+    DateTime::parse_from_rfc3339(start).ok().map(|t| t.with_timezone(&Utc))
+}
+
+fn lauf_faellig(
+    soll_minuten: i64,
+    jetzt: DateTime<chrono_tz::Tz>,
+    letzter: Option<DateTime<Utc>>,
+) -> bool {
     let ist = jetzt.hour() as i64 * 60 + jetzt.minute() as i64;
-    Ok((ist - soll).abs() <= 30)
+    if ist < soll_minuten {
+        return false;
+    }
+    match letzter {
+        None => true,
+        Some(l) => l.with_timezone(&jetzt.timezone()).date_naive() < jetzt.date_naive(),
+    }
 }
 
 /// Rechtsakte, die auf einem Rechtsakt beruhen - über den SPARQL-Dienst des
@@ -1777,4 +1808,60 @@ fn schreib_json<T: serde::Serialize>(p: &Path, wert: &T, schoen: bool) -> Result
     s.push('\n');
     std::fs::write(p, s).with_context(|| format!("{} schreiben", p.display()))?;
     Ok(())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use chrono::TimeZone;
+
+    fn berlin(j: i32, m: u32, t: u32, h: u32, min: u32) -> DateTime<chrono_tz::Tz> {
+        chrono_tz::Europe::Berlin.with_ymd_and_hms(j, m, t, h, min, 0).unwrap()
+    }
+
+    fn utc(j: i32, m: u32, t: u32, h: u32, min: u32) -> DateTime<Utc> {
+        Utc.with_ymd_and_hms(j, m, t, h, min, 0).unwrap()
+    }
+
+    const SOLL: i64 = 6 * 60 + 30;
+
+    #[test]
+    fn vor_der_zeit_ist_der_lauf_nicht_faellig() {
+        assert!(!lauf_faellig(SOLL, berlin(2026, 12, 29, 6, 29), None));
+        assert!(!lauf_faellig(SOLL, berlin(2026, 12, 29, 4, 0), Some(utc(2026, 12, 28, 5, 30))));
+    }
+
+    #[test]
+    fn ein_verspaeteter_lauf_holt_nach() {
+        // Der Fall vom Dezember 2026: GitHub startet den Cron um 13:58 Berliner Zeit statt um 06:30.
+        assert!(lauf_faellig(SOLL, berlin(2026, 12, 29, 13, 58), Some(utc(2026, 12, 4, 5, 30))));
+        assert!(lauf_faellig(SOLL, berlin(2026, 12, 29, 23, 59), Some(utc(2026, 12, 28, 5, 30))));
+    }
+
+    #[test]
+    fn nur_ein_lauf_je_berliner_tag() {
+        // 05:30 UTC ist 06:30 Berlin: heute schon gelaufen, der zweite Cron arbeitet nicht.
+        assert!(!lauf_faellig(SOLL, berlin(2026, 12, 29, 6, 31), Some(utc(2026, 12, 29, 5, 30))));
+        assert!(!lauf_faellig(SOLL, berlin(2026, 12, 29, 13, 58), Some(utc(2026, 12, 29, 5, 30))));
+    }
+
+    #[test]
+    fn der_tag_zaehlt_in_berliner_zeit_nicht_in_utc() {
+        // 23:30 UTC am 28.12. ist 00:30 am 29.12. in Berlin - also schon „heute".
+        assert!(!lauf_faellig(SOLL, berlin(2026, 12, 29, 9, 0), Some(utc(2026, 12, 28, 23, 30))));
+        // 22:30 UTC am 28.12. ist noch 23:30 am 28.12. in Berlin - „gestern".
+        assert!(lauf_faellig(SOLL, berlin(2026, 12, 29, 9, 0), Some(utc(2026, 12, 28, 22, 30))));
+    }
+
+    #[test]
+    fn ohne_protokoll_ist_der_lauf_faellig() {
+        assert!(lauf_faellig(SOLL, berlin(2026, 7, 1, 7, 0), None));
+        assert!(letzter_lauf(Path::new("gibt-es-nicht.json")).is_none());
+    }
+
+    #[test]
+    fn zeitangabe_wird_gelesen() {
+        assert_eq!(minuten_des_tages("06:30").unwrap(), 390);
+        assert!(minuten_des_tages("halbsieben").is_err());
+    }
 }

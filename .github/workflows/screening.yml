@@ -1,9 +1,14 @@
 # Taeglicher Screening-Lauf.
 #
 # GitHub-Cron laeuft in UTC, 06:30 Berliner Zeit ist deshalb je nach Jahreszeit
-# 04:30 oder 05:30 UTC. Der Auftrag feuert darum zweimal; welcher der beiden Laeufe
-# tatsaechlich arbeitet, entscheidet das Werkzeug selbst ueber `--nur-um 06:30`
-# (Zeitzone Europe/Berlin). So bleibt es bei genau einem Lauf pro Tag.
+# 04:30 oder 05:30 UTC. Dazu kommt: GitHub startet geplante Laeufe bei hoher Last
+# Stunden zu spaet (Dezember 2026: 11 bis 22 Uhr UTC statt 05:30). Ein enges Zeitfenster
+# traf deshalb 25 Tage lang nie, und jeder Lauf endete gruen mit "Nichts zu tun".
+#
+# Darum feuert der Auftrag mehrfach am Tag, und das Werkzeug entscheidet ueber
+# `--nur-um 06:30` (Europe/Berlin): Arbeiten tut der erste Lauf ab 06:30, der fuer den
+# heutigen Berliner Tag noch keinen Lauf im Protokoll findet. Alle weiteren Starts
+# desselben Tages enden sofort, schon vor dem Bauen (Schritt "Heute schon gelaufen?").
 #
 # Von Hand geht es jederzeit ueber "Run workflow" - dann ohne Zeitfenster.
 name: Screening
@@ -12,6 +17,10 @@ on:
   schedule:
     - cron: "30 4 * * *"   # 06:30 Berlin waehrend der Sommerzeit
     - cron: "30 5 * * *"   # 06:30 Berlin waehrend der Winterzeit
+    # Nachholer fuer verspaetete oder ausgefallene Laeufe:
+    - cron: "30 8 * * *"
+    - cron: "30 12 * * *"
+    - cron: "30 17 * * *"
   workflow_dispatch:
 
 permissions:
@@ -28,7 +37,24 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # Nur eine Abkuerzung, um das Bauen zu sparen. Massgeblich bleibt `lauf_faellig`
+      # im Werkzeug; hier wird nur dann uebersprungen, wenn der heutige Lauf feststeht.
+      - name: Heute schon gelaufen?
+        id: faellig
+        run: |
+          arbeiten=ja
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            letzter=$(jq -r '.laeufe[0].start // empty' daten/screening-laeufe.json)
+            heute=$(TZ=Europe/Berlin date +%F)
+            if [ -n "$letzter" ] && [ "$(TZ=Europe/Berlin date -d "$letzter" +%F)" = "$heute" ]; then
+              arbeiten=nein
+              echo "Heute ($heute) ist schon ein Lauf protokolliert ($letzter) - nichts zu tun."
+            fi
+          fi
+          echo "arbeiten=$arbeiten" >> "$GITHUB_OUTPUT"
+
       - name: Rust-Abhaengigkeiten aus dem Zwischenspeicher
+        if: steps.faellig.outputs.arbeiten == 'ja'
         uses: actions/cache@v4
         with:
           path: |
@@ -39,9 +65,11 @@ jobs:
           restore-keys: kompass-${{ runner.os }}-
 
       - name: Werkzeug bauen
+        if: steps.faellig.outputs.arbeiten == 'ja'
         run: cargo build --release --manifest-path werkzeug/Cargo.toml
 
       - name: Screening ausfuehren
+        if: steps.faellig.outputs.arbeiten == 'ja'
         run: |
           if [ "${{ github.event_name }}" = "schedule" ]; then
             ZEIT="--nur-um 06:30"
@@ -52,6 +80,7 @@ jobs:
             --ausloeser "${{ github.event_name }}" $ZEIT
 
       - name: Ergebnis uebernehmen
+        if: steps.faellig.outputs.arbeiten == 'ja'
         run: |
           if [ -z "$(git status --porcelain daten)" ]; then
             echo "Keine Aenderung - nichts zu uebernehmen."
