@@ -1,5 +1,5 @@
 {
-  "gebaut": "2026-10-08T20:31:55Z",
+  "gebaut": "2026-12-29T17:26:48Z",
   "bestand": {
     "ai-act": {
       "fassung": {
@@ -21,17 +21,37 @@
       ],
       "fassungen": 1
     },
+    "ai-omnibus": {
+      "fassung": {
+        "id": "2026-07-24",
+        "stand": "Fri, 24 Jul 2026 01:25:07 GMT",
+        "abgerufen": "2026-12-29T17:26:03Z",
+        "quelle": {
+          "name": "EUR-Lex / CELLAR (Amt für Veröffentlichungen der EU)",
+          "url": "https://publications.europa.eu/resource/celex/32026R1744",
+          "celex": "32026R1744",
+          "hinweis": "Rechtsverbindlich ist nur die amtlich veröffentlichte Fassung."
+        },
+        "etag": "\"Con-20260724032507000\"",
+        "hash": "664245c9c0cb7b6b2cb8993a8bf7463d68bea0ab327e86d31f136530a5b7598e",
+        "fundstellen": 58
+      },
+      "sprachen": [
+        "de"
+      ],
+      "fassungen": 1
+    },
     "ao": {
       "fassung": {
         "id": "2026-08-31",
         "stand": "Mon, 31 Aug 2026 19:55:08 GMT",
-        "abgerufen": "2026-09-29T21:26:31Z",
+        "abgerufen": "2026-12-29T17:24:48Z",
         "quelle": {
           "name": "gesetze-im-internet.de (AO 1977)",
           "url": "https://www.gesetze-im-internet.de/ao_1977/",
           "hinweis": "Auszug: nur die IT-relevanten Vorschriften (§§ 146, 146a, 146b, 147, 147a, 147b). Amtliches Werk (§ 5 UrhG). Rechtsverbindlich ist nur die amtlich veröffentlichte Fassung."
         },
-        "etag": "\"3329a-65a5d2de457af\"",
+        "etag": "\"3390a-663b7e39cb53a\"",
         "hash": "0933c39989c08de371f127a730ab0157475db21949e7e44191d70597f8c216b7",
         "fundstellen": 26
       },
@@ -60,21 +80,21 @@
     },
     "bafin-dora-faq": {
       "fassung": {
-        "id": "2026-10-02",
-        "stand": "Fri, 02 Oct 2026 05:35:10 GMT",
-        "abgerufen": "2026-10-02T05:35:10Z",
+        "id": "2026-09-19",
+        "stand": "2026-09-19T00:00:00Z",
+        "abgerufen": "2026-12-29T17:24:50Z",
         "quelle": {
           "name": "Hinweis zur Verwendung von Cookies",
           "url": "https://www.bafin.de/SharedDocs/Fragen-antworten/DE/faq-dora/faq-dora_node.html",
           "hinweis": "© Bundesanstalt für Finanzdienstleistungsaufsicht / www.bafin.de – Wiedergabe unverändert und mit Quellenangabe, wie es die Nutzungsbedingungen der BaFin vorsehen. Rechtsverbindlich ist allein die von der BaFin veröffentlichte Fassung."
         },
-        "hash": "dfe4116d22a46d03ab1bf99657401e8042214df91622cbd8f3731c1f1b28e35c",
-        "fundstellen": 44
+        "hash": "cd0cb89f5d4268c5ff1ae8028937da02934503008b19ea51fe7a6befd04bb3f4",
+        "fundstellen": 45
       },
       "sprachen": [
         "de"
       ],
-      "fassungen": 1
+      "fassungen": 2
     },
     "bafin-dora-mitteilung": {
       "fassung": {
@@ -96,28 +116,28 @@
     },
     "bdsg": {
       "fassung": {
-        "id": "2026-07-13",
-        "stand": "Mon, 13 Jul 2026 19:55:13 GMT",
-        "abgerufen": "2026-09-29T21:26:30Z",
+        "id": "2026-12-16",
+        "stand": "Wed, 16 Dec 2026 20:55:11 GMT",
+        "abgerufen": "2026-12-29T17:24:47Z",
         "quelle": {
           "name": "gesetze-im-internet.de (BDSG 2018)",
           "url": "https://www.gesetze-im-internet.de/bdsg_2018/",
           "hinweis": "Amtliches Werk (§ 5 UrhG). Rechtsverbindlich ist nur die amtlich veröffentlichte Fassung."
         },
-        "etag": "\"b177-6568377ee3c5a\"",
-        "hash": "771b14cb725bccfdbf46f6db3ad014023451868b3d2d92e0a745d8692d0260bf",
-        "fundstellen": 289
+        "etag": "\"b61a-662c67dae768b\"",
+        "hash": "3079d2b7608f6df42b56f5a3bb1c8c868446c1b900dda9fe6433408fbb92666f",
+        "fundstellen": 299
       },
       "sprachen": [
         "de"
       ],
-      "fassungen": 1
+      "fassungen": 2
     },
     "bsi-c5": {
       "fassung": {
         "id": "2026-10-01",
         "stand": "2026-10-01T00:00:00Z",
-        "abgerufen": "2026-10-08T20:20:58Z",
+        "abgerufen": "2026-12-29T17:26:47Z",
         "quelle": {
           "name": "Eigene Zusammenfassung (KI-erstellt, ungeprüft) – Bezugsfassung: Cloud Computing Compliance Criteria Catalogue (C5) des BSI, Fassung 2020",
           "url": "https://www.bsi.bund.de/",
@@ -133,22 +153,22 @@
     },
     "bsig": {
       "fassung": {
-        "id": "2026-07-28",
-        "stand": "Tue, 28 Jul 2026 19:55:37 GMT",
-        "abgerufen": "2026-09-29T21:26:30Z",
+        "id": "2026-12-28",
+        "stand": "Mon, 28 Dec 2026 20:55:38 GMT",
+        "abgerufen": "2026-12-29T17:24:45Z",
         "quelle": {
           "name": "gesetze-im-internet.de (BSIG 2025)",
           "url": "https://www.gesetze-im-internet.de/bsig_2025/",
           "hinweis": "Amtliches Werk (§ 5 UrhG). Rechtsverbindlich ist nur die amtlich veröffentlichte Fassung."
         },
-        "etag": "\"cede-657b138fa6953\"",
-        "hash": "3a03379e6ff7596c002e033c7130d8e5ed78913625159a300b160ed0bce08ac8",
-        "fundstellen": 277
+        "etag": "\"d742-663b7e55ef9d6\"",
+        "hash": "ade6b55eb8e26b1cfb3173960a9a0b6de75914d2487e3ee235cc1b172bed6901",
+        "fundstellen": 293
       },
       "sprachen": [
         "de"
       ],
-      "fassungen": 1
+      "fassungen": 2
     },
     "cobit2019": {
       "fassung": {
@@ -601,13 +621,13 @@
       "fassung": {
         "id": "2026-07-09",
         "stand": "Thu, 09 Jul 2026 19:55:15 GMT",
-        "abgerufen": "2026-09-29T21:26:30Z",
+        "abgerufen": "2026-12-29T17:24:48Z",
         "quelle": {
           "name": "gesetze-im-internet.de (HGB)",
           "url": "https://www.gesetze-im-internet.de/hgb/",
           "hinweis": "Auszug: nur die IT-relevanten Vorschriften (§§ 238, 239, 257). Amtliches Werk (§ 5 UrhG). Rechtsverbindlich ist nur die amtlich veröffentlichte Fassung."
         },
-        "etag": "\"35751-6563300b392bf\"",
+        "etag": "\"357b1-6633f31242eb8\"",
         "hash": "257029941b930016514cd88c5a0f88f15c4638da1469be6b9b5798ec28922522",
         "fundstellen": 11
       },
@@ -818,7 +838,7 @@
       "fassung": {
         "id": "2025-07-14",
         "stand": "2025-07-14T00:00:00Z",
-        "abgerufen": "2026-10-02T05:35:09Z",
+        "abgerufen": "2026-12-29T17:24:49Z",
         "quelle": {
           "name": "Hinweis zur Verwendung von Cookies",
           "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Rundschreiben/2025/rs_rundschreiben_09_25_va.html",
@@ -872,22 +892,22 @@
     },
     "nist-800-53": {
       "fassung": {
-        "id": "2026-05-11",
-        "stand": "2026-05-11T16:01:09Z",
-        "abgerufen": "2026-10-08T20:31:53Z",
+        "id": "2026-10-22",
+        "stand": "2026-10-22T11:30:00Z",
+        "abgerufen": "2026-12-29T17:24:51Z",
         "quelle": {
           "name": "OSCAL-Katalog, Version 5.2.0",
           "url": "https://raw.githubusercontent.com/usnistgov/oscal-content/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json",
           "hinweis": "NIST Special Publication 800-53 Revision 5 (OSCAL-Fassung, Quelle: usnistgov/oscal-content). Werk der US-Bundesregierung, gemeinfrei; englischer Originaltext ohne die Bewertungsverfahren aus SP 800-53A. Dient hier als Referenzkatalog für Mappings, nicht als Rechtsvorschrift."
         },
-        "etag": "W/\"b6f656d846cc5be77e60730864f964e3e92d105342e8b012f4a55c1399c8757c\"",
-        "hash": "aeb58ea234450ea7dee660820691aac4f3489aaf7b9d652c7f058d26bfe74b72",
+        "etag": "W/\"bd33826ab3175ac398bede4e352e3169b9faa0f4848b05c45ffc1378c2c867ca\"",
+        "hash": "1bbb0522ffdfbd242a0991add963db7aaac09f28b4648575ec1227b48651fa60",
         "fundstellen": 1196
       },
       "sprachen": [
         "en"
       ],
-      "fassungen": 1
+      "fassungen": 2
     },
     "nist-csf2": {
       "fassung": {
@@ -921,6 +941,46 @@
         "etag": "\"Con-20250613090640000\"",
         "hash": "558102017774518c806f609b23127b95e87baf9f771178559bef29fca32806ad",
         "fundstellen": 1273
+      },
+      "sprachen": [
+        "de"
+      ],
+      "fassungen": 1
+    },
+    "sii-dvo-2026-269": {
+      "fassung": {
+        "id": "2026-02-18",
+        "stand": "Wed, 18 Feb 2026 07:44:16 GMT",
+        "abgerufen": "2026-12-29T17:26:07Z",
+        "quelle": {
+          "name": "EUR-Lex / CELLAR (Amt für Veröffentlichungen der EU)",
+          "url": "https://publications.europa.eu/resource/celex/32026R0269",
+          "celex": "32026R0269",
+          "hinweis": "Rechtsverbindlich ist nur die amtlich veröffentlichte Fassung."
+        },
+        "etag": "\"Con-20260218084416000\"",
+        "hash": "cb73a03291a3cc659a7b121231b5b0578962ad6e9e34e0eba5666cd96ede18bb",
+        "fundstellen": 80
+      },
+      "sprachen": [
+        "de"
+      ],
+      "fassungen": 1
+    },
+    "sii-review-rl": {
+      "fassung": {
+        "id": "2025-01-08",
+        "stand": "Wed, 08 Jan 2025 01:56:41 GMT",
+        "abgerufen": "2026-12-29T17:26:05Z",
+        "quelle": {
+          "name": "EUR-Lex / CELLAR (Amt für Veröffentlichungen der EU)",
+          "url": "https://publications.europa.eu/resource/celex/32025L0002",
+          "celex": "32025L0002",
+          "hinweis": "Rechtsverbindlich ist nur die amtlich veröffentlichte Fassung."
+        },
+        "etag": "\"Con-20250108025641000\"",
+        "hash": "253064c0861f25d9f656b82326358b1483291ea8306ce046e0d39f87f73a3a7c",
+        "fundstellen": 119
       },
       "sprachen": [
         "de"
@@ -969,13 +1029,13 @@
       "fassung": {
         "id": "2026-07-02",
         "stand": "Thu, 02 Jul 2026 19:55:20 GMT",
-        "abgerufen": "2026-09-29T21:26:29Z",
+        "abgerufen": "2026-12-29T17:24:45Z",
         "quelle": {
           "name": "gesetze-im-internet.de (VAG 2016)",
           "url": "https://www.gesetze-im-internet.de/vag_2016/",
           "hinweis": "Amtliches Werk (§ 5 UrhG). Rechtsverbindlich ist nur die amtlich veröffentlichte Fassung."
         },
-        "etag": "\"36b79-655a630186dc4\"",
+        "etag": "\"37049-66134287f877f\"",
         "hash": "9ee767d26071a477e232aa12c25678007a48b7b0c7fd86f16ee54f291da149a5",
         "fundstellen": 1280
       },

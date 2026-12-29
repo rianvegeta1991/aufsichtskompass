@@ -12,6 +12,20 @@
       },
       "etag": "W/\"b6f656d846cc5be77e60730864f964e3e92d105342e8b012f4a55c1399c8757c\"",
       "hash": "aeb58ea234450ea7dee660820691aac4f3489aaf7b9d652c7f058d26bfe74b72",
+      "gueltig_bis": "2026-10-22T11:30:00Z",
+      "fundstellen": 1196
+    },
+    {
+      "id": "2026-10-22",
+      "stand": "2026-10-22T11:30:00Z",
+      "abgerufen": "2026-12-29T17:24:51Z",
+      "quelle": {
+        "name": "OSCAL-Katalog, Version 5.2.0",
+        "url": "https://raw.githubusercontent.com/usnistgov/oscal-content/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json",
+        "hinweis": "NIST Special Publication 800-53 Revision 5 (OSCAL-Fassung, Quelle: usnistgov/oscal-content). Werk der US-Bundesregierung, gemeinfrei; englischer Originaltext ohne die Bewertungsverfahren aus SP 800-53A. Dient hier als Referenzkatalog für Mappings, nicht als Rechtsvorschrift."
+      },
+      "etag": "W/\"bd33826ab3175ac398bede4e352e3169b9faa0f4848b05c45ffc1378c2c867ca\"",
+      "hash": "1bbb0522ffdfbd242a0991add963db7aaac09f28b4648575ec1227b48651fa60",
       "fundstellen": 1196
     }
   ]

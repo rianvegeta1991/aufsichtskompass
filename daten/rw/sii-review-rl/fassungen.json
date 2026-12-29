@@ -1,0 +1,19 @@
+{
+  "regelwerk": "sii-review-rl",
+  "fassungen": [
+    {
+      "id": "2025-01-08",
+      "stand": "Wed, 08 Jan 2025 01:56:41 GMT",
+      "abgerufen": "2026-12-29T17:26:05Z",
+      "quelle": {
+        "name": "EUR-Lex / CELLAR (Amt für Veröffentlichungen der EU)",
+        "url": "https://publications.europa.eu/resource/celex/32025L0002",
+        "celex": "32025L0002",
+        "hinweis": "Rechtsverbindlich ist nur die amtlich veröffentlichte Fassung."
+      },
+      "etag": "\"Con-20250108025641000\"",
+      "hash": "253064c0861f25d9f656b82326358b1483291ea8306ce046e0d39f87f73a3a7c",
+      "fundstellen": 119
+    }
+  ]
+}

@@ -2507,6 +2507,13 @@
       "themen": [
         "resilienztests"
       ]
+    },
+    {
+      "rw": "ai-omnibus",
+      "pfad": "art/1",
+      "themen": [
+        "ki-governance"
+      ]
     }
   ]
 }

@@ -1,0 +1,604 @@
+{
+  "regelwerk": "sii-dvo-2026-269",
+  "fassung": "2026-02-18",
+  "abgerufen": "2026-12-29T17:26:07Z",
+  "quelle": {
+    "name": "EUR-Lex / CELLAR (Amt für Veröffentlichungen der EU)",
+    "url": "https://publications.europa.eu/resource/celex/32026R0269",
+    "celex": "32026R0269",
+    "hinweis": "Rechtsverbindlich ist nur die amtlich veröffentlichte Fassung."
+  },
+  "sprachen": [
+    "de"
+  ],
+  "knoten": [
+    {
+      "id": "bezug",
+      "art": "praeambel",
+      "titel": {
+        "de": "Bezugsvermerke",
+        "en": "Citations"
+      },
+      "pfad": "bezug",
+      "kinder": [
+        {
+          "id": "cit_1",
+          "art": "bezugsvermerk",
+          "nummer": "1",
+          "pfad": "bezug/1",
+          "text": true
+        },
+        {
+          "id": "cit_2",
+          "art": "bezugsvermerk",
+          "nummer": "2",
+          "pfad": "bezug/2",
+          "text": true
+        }
+      ]
+    },
+    {
+      "id": "eg",
+      "art": "praeambel",
+      "titel": {
+        "de": "Erwägungsgründe",
+        "en": "Recitals"
+      },
+      "pfad": "eg",
+      "kinder": [
+        {
+          "id": "rct_1",
+          "art": "erwaegungsgrund",
+          "nummer": "1",
+          "pfad": "eg/1",
+          "text": true
+        },
+        {
+          "id": "rct_2",
+          "art": "erwaegungsgrund",
+          "nummer": "2",
+          "pfad": "eg/2",
+          "text": true
+        },
+        {
+          "id": "rct_3",
+          "art": "erwaegungsgrund",
+          "nummer": "3",
+          "pfad": "eg/3",
+          "text": true
+        },
+        {
+          "id": "rct_4",
+          "art": "erwaegungsgrund",
+          "nummer": "4",
+          "pfad": "eg/4",
+          "text": true
+        },
+        {
+          "id": "rct_5",
+          "art": "erwaegungsgrund",
+          "nummer": "5",
+          "pfad": "eg/5",
+          "text": true
+        },
+        {
+          "id": "rct_6",
+          "art": "erwaegungsgrund",
+          "nummer": "6",
+          "pfad": "eg/6",
+          "text": true
+        },
+        {
+          "id": "rct_7",
+          "art": "erwaegungsgrund",
+          "nummer": "7",
+          "pfad": "eg/7",
+          "text": true
+        },
+        {
+          "id": "rct_8",
+          "art": "erwaegungsgrund",
+          "nummer": "8",
+          "pfad": "eg/8",
+          "text": true
+        },
+        {
+          "id": "rct_9",
+          "art": "erwaegungsgrund",
+          "nummer": "9",
+          "pfad": "eg/9",
+          "text": true
+        },
+        {
+          "id": "rct_10",
+          "art": "erwaegungsgrund",
+          "nummer": "10",
+          "pfad": "eg/10",
+          "text": true
+        },
+        {
+          "id": "rct_11",
+          "art": "erwaegungsgrund",
+          "nummer": "11",
+          "pfad": "eg/11",
+          "text": true
+        },
+        {
+          "id": "rct_12",
+          "art": "erwaegungsgrund",
+          "nummer": "12",
+          "pfad": "eg/12",
+          "text": true
+        },
+        {
+          "id": "rct_13",
+          "art": "erwaegungsgrund",
+          "nummer": "13",
+          "pfad": "eg/13",
+          "text": true
+        },
+        {
+          "id": "rct_14",
+          "art": "erwaegungsgrund",
+          "nummer": "14",
+          "pfad": "eg/14",
+          "text": true
+        },
+        {
+          "id": "rct_15",
+          "art": "erwaegungsgrund",
+          "nummer": "15",
+          "pfad": "eg/15",
+          "text": true
+        },
+        {
+          "id": "rct_16",
+          "art": "erwaegungsgrund",
+          "nummer": "16",
+          "pfad": "eg/16",
+          "text": true
+        },
+        {
+          "id": "rct_17",
+          "art": "erwaegungsgrund",
+          "nummer": "17",
+          "pfad": "eg/17",
+          "text": true
+        },
+        {
+          "id": "rct_18",
+          "art": "erwaegungsgrund",
+          "nummer": "18",
+          "pfad": "eg/18",
+          "text": true
+        },
+        {
+          "id": "rct_19",
+          "art": "erwaegungsgrund",
+          "nummer": "19",
+          "pfad": "eg/19",
+          "text": true
+        },
+        {
+          "id": "rct_20",
+          "art": "erwaegungsgrund",
+          "nummer": "20",
+          "pfad": "eg/20",
+          "text": true
+        },
+        {
+          "id": "rct_21",
+          "art": "erwaegungsgrund",
+          "nummer": "21",
+          "pfad": "eg/21",
+          "text": true
+        },
+        {
+          "id": "rct_22",
+          "art": "erwaegungsgrund",
+          "nummer": "22",
+          "pfad": "eg/22",
+          "text": true
+        },
+        {
+          "id": "rct_23",
+          "art": "erwaegungsgrund",
+          "nummer": "23",
+          "pfad": "eg/23",
+          "text": true
+        },
+        {
+          "id": "rct_24",
+          "art": "erwaegungsgrund",
+          "nummer": "24",
+          "pfad": "eg/24",
+          "text": true
+        },
+        {
+          "id": "rct_25",
+          "art": "erwaegungsgrund",
+          "nummer": "25",
+          "pfad": "eg/25",
+          "text": true
+        },
+        {
+          "id": "rct_26",
+          "art": "erwaegungsgrund",
+          "nummer": "26",
+          "pfad": "eg/26",
+          "text": true
+        },
+        {
+          "id": "rct_27",
+          "art": "erwaegungsgrund",
+          "nummer": "27",
+          "pfad": "eg/27",
+          "text": true
+        },
+        {
+          "id": "rct_28",
+          "art": "erwaegungsgrund",
+          "nummer": "28",
+          "pfad": "eg/28",
+          "text": true
+        },
+        {
+          "id": "rct_29",
+          "art": "erwaegungsgrund",
+          "nummer": "29",
+          "pfad": "eg/29",
+          "text": true
+        },
+        {
+          "id": "rct_30",
+          "art": "erwaegungsgrund",
+          "nummer": "30",
+          "pfad": "eg/30",
+          "text": true
+        },
+        {
+          "id": "rct_31",
+          "art": "erwaegungsgrund",
+          "nummer": "31",
+          "pfad": "eg/31",
+          "text": true
+        },
+        {
+          "id": "rct_32",
+          "art": "erwaegungsgrund",
+          "nummer": "32",
+          "pfad": "eg/32",
+          "text": true
+        },
+        {
+          "id": "rct_33",
+          "art": "erwaegungsgrund",
+          "nummer": "33",
+          "pfad": "eg/33",
+          "text": true
+        },
+        {
+          "id": "rct_34",
+          "art": "erwaegungsgrund",
+          "nummer": "34",
+          "pfad": "eg/34",
+          "text": true
+        },
+        {
+          "id": "rct_35",
+          "art": "erwaegungsgrund",
+          "nummer": "35",
+          "pfad": "eg/35",
+          "text": true
+        },
+        {
+          "id": "rct_36",
+          "art": "erwaegungsgrund",
+          "nummer": "36",
+          "pfad": "eg/36",
+          "text": true
+        },
+        {
+          "id": "rct_37",
+          "art": "erwaegungsgrund",
+          "nummer": "37",
+          "pfad": "eg/37",
+          "text": true
+        },
+        {
+          "id": "rct_38",
+          "art": "erwaegungsgrund",
+          "nummer": "38",
+          "pfad": "eg/38",
+          "text": true
+        },
+        {
+          "id": "rct_39",
+          "art": "erwaegungsgrund",
+          "nummer": "39",
+          "pfad": "eg/39",
+          "text": true
+        },
+        {
+          "id": "rct_40",
+          "art": "erwaegungsgrund",
+          "nummer": "40",
+          "pfad": "eg/40",
+          "text": true
+        },
+        {
+          "id": "rct_41",
+          "art": "erwaegungsgrund",
+          "nummer": "41",
+          "pfad": "eg/41",
+          "text": true
+        },
+        {
+          "id": "rct_42",
+          "art": "erwaegungsgrund",
+          "nummer": "42",
+          "pfad": "eg/42",
+          "text": true
+        },
+        {
+          "id": "rct_43",
+          "art": "erwaegungsgrund",
+          "nummer": "43",
+          "pfad": "eg/43",
+          "text": true
+        },
+        {
+          "id": "rct_44",
+          "art": "erwaegungsgrund",
+          "nummer": "44",
+          "pfad": "eg/44",
+          "text": true
+        },
+        {
+          "id": "rct_45",
+          "art": "erwaegungsgrund",
+          "nummer": "45",
+          "pfad": "eg/45",
+          "text": true
+        },
+        {
+          "id": "rct_46",
+          "art": "erwaegungsgrund",
+          "nummer": "46",
+          "pfad": "eg/46",
+          "text": true
+        },
+        {
+          "id": "rct_47",
+          "art": "erwaegungsgrund",
+          "nummer": "47",
+          "pfad": "eg/47",
+          "text": true
+        },
+        {
+          "id": "rct_48",
+          "art": "erwaegungsgrund",
+          "nummer": "48",
+          "pfad": "eg/48",
+          "text": true
+        },
+        {
+          "id": "rct_49",
+          "art": "erwaegungsgrund",
+          "nummer": "49",
+          "pfad": "eg/49",
+          "text": true
+        },
+        {
+          "id": "rct_50",
+          "art": "erwaegungsgrund",
+          "nummer": "50",
+          "pfad": "eg/50",
+          "text": true
+        },
+        {
+          "id": "rct_51",
+          "art": "erwaegungsgrund",
+          "nummer": "51",
+          "pfad": "eg/51",
+          "text": true
+        },
+        {
+          "id": "rct_52",
+          "art": "erwaegungsgrund",
+          "nummer": "52",
+          "pfad": "eg/52",
+          "text": true
+        },
+        {
+          "id": "rct_53",
+          "art": "erwaegungsgrund",
+          "nummer": "53",
+          "pfad": "eg/53",
+          "text": true
+        },
+        {
+          "id": "rct_54",
+          "art": "erwaegungsgrund",
+          "nummer": "54",
+          "pfad": "eg/54",
+          "text": true
+        },
+        {
+          "id": "rct_55",
+          "art": "erwaegungsgrund",
+          "nummer": "55",
+          "pfad": "eg/55",
+          "text": true
+        },
+        {
+          "id": "rct_56",
+          "art": "erwaegungsgrund",
+          "nummer": "56",
+          "pfad": "eg/56",
+          "text": true
+        },
+        {
+          "id": "rct_57",
+          "art": "erwaegungsgrund",
+          "nummer": "57",
+          "pfad": "eg/57",
+          "text": true
+        },
+        {
+          "id": "rct_58",
+          "art": "erwaegungsgrund",
+          "nummer": "58",
+          "pfad": "eg/58",
+          "text": true
+        }
+      ]
+    },
+    {
+      "id": "art_1",
+      "art": "artikel",
+      "nummer": "1",
+      "titel": {
+        "de": "Änderung der Delegierten Verordnung (EU) 2015/35"
+      },
+      "pfad": "art/1",
+      "text": true
+    },
+    {
+      "id": "art_2",
+      "art": "artikel",
+      "nummer": "2",
+      "titel": {
+        "de": "Inkrafttreten und Geltungsbereich"
+      },
+      "pfad": "art/2",
+      "text": true
+    },
+    {
+      "id": "anx_I",
+      "art": "anhang",
+      "nummer": "I",
+      "pfad": "anh/I",
+      "text": true
+    },
+    {
+      "id": "anx_II",
+      "art": "anhang",
+      "nummer": "II",
+      "pfad": "anh/II",
+      "text": true
+    },
+    {
+      "id": "anx_III",
+      "art": "anhang",
+      "nummer": "III",
+      "pfad": "anh/III",
+      "text": true
+    },
+    {
+      "id": "anx_IV",
+      "art": "anhang",
+      "nummer": "IV",
+      "pfad": "anh/IV",
+      "text": true
+    },
+    {
+      "id": "anx_V",
+      "art": "anhang",
+      "nummer": "V",
+      "pfad": "anh/V",
+      "text": true
+    },
+    {
+      "id": "anx_VI",
+      "art": "anhang",
+      "nummer": "VI",
+      "pfad": "anh/VI",
+      "text": true
+    },
+    {
+      "id": "anx_VII",
+      "art": "anhang",
+      "nummer": "VII",
+      "pfad": "anh/VII",
+      "text": true
+    },
+    {
+      "id": "anx_VIII",
+      "art": "anhang",
+      "nummer": "VIII",
+      "pfad": "anh/VIII",
+      "text": true
+    },
+    {
+      "id": "anx_IX",
+      "art": "anhang",
+      "nummer": "IX",
+      "pfad": "anh/IX",
+      "text": true
+    },
+    {
+      "id": "anx_X",
+      "art": "anhang",
+      "nummer": "X",
+      "pfad": "anh/X",
+      "text": true
+    },
+    {
+      "id": "anx_XI",
+      "art": "anhang",
+      "nummer": "XI",
+      "pfad": "anh/XI",
+      "text": true
+    },
+    {
+      "id": "anx_XII",
+      "art": "anhang",
+      "nummer": "XII",
+      "pfad": "anh/XII",
+      "text": true
+    },
+    {
+      "id": "anx_XIII",
+      "art": "anhang",
+      "nummer": "XIII",
+      "pfad": "anh/XIII",
+      "text": true
+    },
+    {
+      "id": "anx_XIV",
+      "art": "anhang",
+      "nummer": "XIV",
+      "pfad": "anh/XIV",
+      "text": true
+    },
+    {
+      "id": "anx_XV",
+      "art": "anhang",
+      "nummer": "XV",
+      "pfad": "anh/XV",
+      "text": true
+    },
+    {
+      "id": "anx_XVI",
+      "art": "anhang",
+      "nummer": "XVI",
+      "pfad": "anh/XVI",
+      "text": true
+    },
+    {
+      "id": "anx_XVII",
+      "art": "anhang",
+      "nummer": "XVII",
+      "pfad": "anh/XVII",
+      "text": true
+    },
+    {
+      "id": "anx_XVIII",
+      "art": "anhang",
+      "nummer": "XVIII",
+      "pfad": "anh/XVIII",
+      "text": true
+    }
+  ]
+}

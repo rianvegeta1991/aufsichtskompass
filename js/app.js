@@ -18,7 +18,7 @@ import * as analyse from './analyse.js';
 import * as news from './news.js';
 import * as lernen from './lernen.js';
 
-export const APP_VERSION = '1.12';
+export const APP_VERSION = '1.13';
 
 const seite = document.getElementById('seite');
 
@@ -245,7 +245,7 @@ async function start(wurzel) {
     el('h2', 'Ausbaustand'),
     tabelle(['Phase', 'Inhalt', 'Stand'], [
       phasenzeile('1', 'Fundament: Datenmodell, Design-Tokens hell/dunkel, Gerüst, Werkzeugkette', 'fertig'),
-      phasenzeile('2', 'Bibliothek und Viewer: CELLAR-Konnektor, DORA (DE/EN) und Level-2-Rechtsakte, Solvency II (Richtlinie und DVO), AI Act, CRA, Data Act, Anhänge, Deep-Links, Suche, NIST SP 800-53 (1.196 Controls im Originaltext)', 'fertig (Solvency II in der Ursprungsfassung, noch ohne Konsolidierung)'),
+      phasenzeile('2', 'Bibliothek und Viewer: CELLAR-Konnektor, DORA (DE/EN) und Level-2-Rechtsakte, Solvency II (Richtlinie und DVO), AI Act, CRA, Data Act, Anhänge, Deep-Links, Suche, NIST SP 800-53 (1.196 Controls im Originaltext), KI-Omnibus und die beiden Solvency-II-Änderungsakte als eigene Einträge', 'fertig (Solvency II und AI Act in der Ursprungsfassung, die Änderungen daneben, noch ohne Konsolidierung)'),
       phasenzeile('2b', 'Konnektor für gesetze-im-internet.de: VAG, BSIG, BDSG vollständig, HGB und AO als Auszug', 'fertig'),
       phasenzeile('2c', 'BaFin: MaGo für SII-VU im Volltext (256 Randziffern) und DORA-FAQ (44 Fragen) – Nutzungsbedingungen geprüft und dokumentiert', 'fertig (PDF-Werke wie MaRisk bleiben Zusammenfassung; MaGo für kleine VU nicht auffindbar)'),
       phasenzeile('3', 'Eigene Zusammenfassungen zu 24 Werken ohne zulässigen Volltext: ISO-Normen (27001, 27002, 27005, 27017, 27018, 22301), COBIT 2019, ITIL 4, BSI C5, CSA CCM, NIST CSF 2.0, MaRisk, BaFin-Aufsichtsmitteilungen, EIOPA-Leitlinien, TIBER-DE, GoBD, COSO, IDW, ISAE 3402', 'fertig, aber ungeprüft: Kennungen und viele Inhalte stammen aus dem Gedächtnis'),

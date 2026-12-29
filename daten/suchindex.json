@@ -1,5 +1,5 @@
 {
-  "gebaut": "2026-10-08T20:31:55Z",
+  "gebaut": "2026-12-29T17:26:48Z",
   "indizes": [
     {
       "regelwerk": "ai-act",
@@ -7,6 +7,13 @@
       "fassung": "2024-10-17",
       "datei": "rw/ai-act/2024-10-17/index-de.json",
       "dokumente": 719
+    },
+    {
+      "regelwerk": "ai-omnibus",
+      "sprache": "de",
+      "fassung": "2026-07-24",
+      "datei": "rw/ai-omnibus/2026-07-24/index-de.json",
+      "dokumente": 58
     },
     {
       "regelwerk": "ao",
@@ -25,9 +32,9 @@
     {
       "regelwerk": "bafin-dora-faq",
       "sprache": "de",
-      "fassung": "2026-10-02",
-      "datei": "rw/bafin-dora-faq/2026-10-02/index-de.json",
-      "dokumente": 44
+      "fassung": "2026-09-19",
+      "datei": "rw/bafin-dora-faq/2026-09-19/index-de.json",
+      "dokumente": 45
     },
     {
       "regelwerk": "bafin-dora-mitteilung",
@@ -39,9 +46,9 @@
     {
       "regelwerk": "bdsg",
       "sprache": "de",
-      "fassung": "2026-07-13",
-      "datei": "rw/bdsg/2026-07-13/index-de.json",
-      "dokumente": 289
+      "fassung": "2026-12-16",
+      "datei": "rw/bdsg/2026-12-16/index-de.json",
+      "dokumente": 299
     },
     {
       "regelwerk": "bsi-c5",
@@ -53,9 +60,9 @@
     {
       "regelwerk": "bsig",
       "sprache": "de",
-      "fassung": "2026-07-28",
-      "datei": "rw/bsig/2026-07-28/index-de.json",
-      "dokumente": 277
+      "fassung": "2026-12-28",
+      "datei": "rw/bsig/2026-12-28/index-de.json",
+      "dokumente": 293
     },
     {
       "regelwerk": "cobit2019",
@@ -333,8 +340,8 @@
     {
       "regelwerk": "nist-800-53",
       "sprache": "en",
-      "fassung": "2026-05-11",
-      "datei": "rw/nist-800-53/2026-05-11/index-en.json",
+      "fassung": "2026-10-22",
+      "datei": "rw/nist-800-53/2026-10-22/index-en.json",
       "dokumente": 1196
     },
     {
@@ -350,6 +357,20 @@
       "fassung": "2025-06-13",
       "datei": "rw/sii-dvo/2025-06-13/index-de.json",
       "dokumente": 1273
+    },
+    {
+      "regelwerk": "sii-dvo-2026-269",
+      "sprache": "de",
+      "fassung": "2026-02-18",
+      "datei": "rw/sii-dvo-2026-269/2026-02-18/index-de.json",
+      "dokumente": 80
+    },
+    {
+      "regelwerk": "sii-review-rl",
+      "sprache": "de",
+      "fassung": "2025-01-08",
+      "datei": "rw/sii-review-rl/2025-01-08/index-de.json",
+      "dokumente": 119
     },
     {
       "regelwerk": "sii-rl",

@@ -10,17 +10,17 @@ amtlich veröffentlichte Fassung.
 
 ## Was drin ist
 
-- **Regelwerks-Bibliothek** mit 53 Katalogeinträgen – Gesetze, Verordnungen, Rundschreiben,
+- **Regelwerks-Bibliothek** mit 56 Katalogeinträgen – Gesetze, Verordnungen, Rundschreiben,
   Leitlinien, Normen und Frameworks, jeweils mit Typ, Herausgeber, Verbindlichkeit, Status,
   Darstellungsmodus, Tiefe und Prüfstatus.
-- **Originaltext-Viewer** für 28 Regelwerke: DORA (deutsch und englisch), die zwölf
+- **Originaltext-Viewer** für 31 Regelwerke: DORA (deutsch und englisch), die zwölf
   Level-2-Rechtsakte (RTS/ITS), NIS2, DSGVO, Solvency II (Richtlinie und Delegierte
   Verordnung), AI Act, Cyber Resilience Act, Data Act, dazu VAG, BSIG, BDSG vollständig
   und HGB und AO als IT-relevanter Auszug – und von der BaFin die **MaGo für SII-VU**
   (Rundschreiben 09/2025 (VA), adressierbar je Randziffer: `rz/31`) sowie die
-  **FAQs zu DORA** (44 Fragen) und **NIST SP 800-53 Rev. 5** (1.196 Controls, englisch).
+  **FAQs zu DORA** (44 Fragen) und **NIST SP 800-53 Rev. 5** (1.196 Controls, englisch) sowie die Änderungsakte zum AI Act (KI-Omnibus 2026/1744) und zu Solvency II (Richtlinie 2025/2, Delegierte Verordnung 2026/269).
   Dazu 24 Werke als eigene Zusammenfassung –
-  zusammen **52 Regelwerke mit 9.460 Fundstellen**.
+  zusammen **55 Regelwerke mit 9.744 Fundstellen**.
   Gliederungsbaum, Deep-Link auf jeden Absatz bzw. Paragrafen, Glossar aus den
   Begriffsbestimmungen, Zitat-Export mit Quellenangabe, Lesezeichen und Notizen.
 - **Volltextsuche** über alle Fundstellen (BM25, deutsche Stammbildung), clientseitig.
@@ -30,7 +30,7 @@ amtlich veröffentlichte Fassung.
   Texte selbst gewonnen hat, jeder mit seiner Belegstelle.
 - **Themenseiten** zu 22 Themen mit Zielbild, Fundstellen über alle Regelwerke hinweg,
   Prüfungsschwerpunkten und typischen Nachweisen.
-- **Tägliches Screening** um 06:30 Uhr: 14 geprüfte Feeds von BaFin, BSI, CERT-Bund,
+- **Tägliches Screening** (der erste Lauf ab 06:30 Uhr, verspätete Läufe werden nachgeholt): 14 geprüfte Feeds von BaFin, BSI, CERT-Bund,
   EBA, ESMA, Kommission, GDV und anderen, Seitenüberwachung für EIOPA und ENISA,
   neue DORA-Rechtsakte über den SPARQL-Dienst. Jede Meldung nennt die Begriffe, die
   ihre Relevanz begründen; dazu Newsfeed, Tages-Digest und ein Protokoll jedes Laufs.

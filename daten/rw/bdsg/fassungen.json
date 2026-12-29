@@ -12,7 +12,21 @@
       },
       "etag": "\"b177-6568377ee3c5a\"",
       "hash": "771b14cb725bccfdbf46f6db3ad014023451868b3d2d92e0a745d8692d0260bf",
+      "gueltig_bis": "Wed, 16 Dec 2026 20:55:11 GMT",
       "fundstellen": 289
+    },
+    {
+      "id": "2026-12-16",
+      "stand": "Wed, 16 Dec 2026 20:55:11 GMT",
+      "abgerufen": "2026-12-29T17:24:47Z",
+      "quelle": {
+        "name": "gesetze-im-internet.de (BDSG 2018)",
+        "url": "https://www.gesetze-im-internet.de/bdsg_2018/",
+        "hinweis": "Amtliches Werk (§ 5 UrhG). Rechtsverbindlich ist nur die amtlich veröffentlichte Fassung."
+      },
+      "etag": "\"b61a-662c67dae768b\"",
+      "hash": "3079d2b7608f6df42b56f5a3bb1c8c868446c1b900dda9fe6433408fbb92666f",
+      "fundstellen": 299
     }
   ]
 }

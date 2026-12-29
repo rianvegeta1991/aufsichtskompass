@@ -12,7 +12,21 @@
       },
       "etag": "\"cede-657b138fa6953\"",
       "hash": "3a03379e6ff7596c002e033c7130d8e5ed78913625159a300b160ed0bce08ac8",
+      "gueltig_bis": "Mon, 28 Dec 2026 20:55:38 GMT",
       "fundstellen": 277
+    },
+    {
+      "id": "2026-12-28",
+      "stand": "Mon, 28 Dec 2026 20:55:38 GMT",
+      "abgerufen": "2026-12-29T17:24:45Z",
+      "quelle": {
+        "name": "gesetze-im-internet.de (BSIG 2025)",
+        "url": "https://www.gesetze-im-internet.de/bsig_2025/",
+        "hinweis": "Amtliches Werk (§ 5 UrhG). Rechtsverbindlich ist nur die amtlich veröffentlichte Fassung."
+      },
+      "etag": "\"d742-663b7e55ef9d6\"",
+      "hash": "ade6b55eb8e26b1cfb3173960a9a0b6de75914d2487e3ee235cc1b172bed6901",
+      "fundstellen": 293
     }
   ]
 }

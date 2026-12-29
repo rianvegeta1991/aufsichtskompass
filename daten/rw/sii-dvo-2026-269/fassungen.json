@@ -1,0 +1,19 @@
+{
+  "regelwerk": "sii-dvo-2026-269",
+  "fassungen": [
+    {
+      "id": "2026-02-18",
+      "stand": "Wed, 18 Feb 2026 07:44:16 GMT",
+      "abgerufen": "2026-12-29T17:26:07Z",
+      "quelle": {
+        "name": "EUR-Lex / CELLAR (Amt für Veröffentlichungen der EU)",
+        "url": "https://publications.europa.eu/resource/celex/32026R0269",
+        "celex": "32026R0269",
+        "hinweis": "Rechtsverbindlich ist nur die amtlich veröffentlichte Fassung."
+      },
+      "etag": "\"Con-20260218084416000\"",
+      "hash": "cb73a03291a3cc659a7b121231b5b0578962ad6e9e34e0eba5666cd96ede18bb",
+      "fundstellen": 80
+    }
+  ]
+}

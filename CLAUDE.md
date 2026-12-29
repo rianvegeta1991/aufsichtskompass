@@ -49,7 +49,7 @@ Text und Fundstellen, ob eine neue Fassung übernommen wird.
 
 | Datei | Inhalt |
 |---|---|
-| `regelwerke.json` | Redaktioneller Katalog: 53 Einträge mit Typ, Herausgeber, Verbindlichkeit, Status, Darstellungsmodus, Tiefe, Relevanz, Themen, `geprueft`-Flag |
+| `regelwerke.json` | Redaktioneller Katalog: 56 Einträge mit Typ, Herausgeber, Verbindlichkeit, Status, Darstellungsmodus, Tiefe, Relevanz, Themen, `geprueft`-Flag |
 | `quellen.json` | Konnektoren je Regelwerk samt **dokumentierter Nutzungsbedingung** und Kosten |
 | `themen.json` | 22 Themen (IKS, IKT-Risikomanagement, Change Management …) |
 | `fussnoten.json` | KAMaRisk-Hinweise **und** die Liste der bewusst nicht aufgenommenen Regelwerke (VAIT, BAIT) |
@@ -209,9 +209,14 @@ stößt `pages.yml` deshalb am Ende selbst an (`gh workflow run pages.yml`, Bere
 `actions: write`). Ohne diesen Schritt lägen die täglichen Daten im Repo, aber nicht
 auf der Seite – genau so war es beim ersten Lauf.
 
-**Zeitsteuerung:** GitHub-Cron läuft in UTC. Der Auftrag feuert deshalb um 04:30 und
-05:30 UTC; `--nur-um 06:30` prüft die Berliner Zeit und lässt nur den passenden Lauf
-arbeiten. So bleibt es sommers wie winters bei einem Lauf pro Tag.
+**Zeitsteuerung (seit v1.13 nachholend):** GitHub-Cron läuft in UTC **und startet bei Last Stunden zu spät** –
+im Dezember 2026 kamen die Läufe zwischen 11 und 22 Uhr UTC statt um 05:30. Das alte Fenster „06:30 ± 30 Minuten“
+traf dann nie mehr, jeder Lauf endete grün mit „Nichts zu tun“, und 25 Tage lang kam keine Meldung (aufgefallen
+erst bei der Durchsicht). Jetzt gilt: `--nur-um 06:30` arbeitet, wenn es in Berlin mindestens 06:30 ist **und**
+für den heutigen Berliner Tag noch kein Lauf in `screening-laeufe.json` steht (`lauf_faellig`, mit Unit-Tests).
+Der Auftrag feuert deshalb fünfmal am Tag (04:30, 05:30, 08:30, 12:30, 17:30 UTC); ein Vorab-Schritt spart
+bei erledigtem Tag das Bauen. **Ein grüner Lauf heißt nicht, dass etwas passiert ist** – auf die Daten schauen
+(`git log` auf „Screening:“-Commits, `screening-laeufe.json`).
 
 ## Lernbereich (Phase 7)
 
@@ -427,8 +432,8 @@ Auftrag „Pruefung".
 Änderungserkennung – Diff-Ansicht steht noch aus), 7 (Lernbereich), 8 (Härtung nach
 ASVS L2, siehe `SICHERHEIT.md`).
 
-Zusammen **52 von 53 Katalogeinträgen mit Text und 9.460 adressierbaren Fundstellen**,
-davon **28 im Volltext** (8.970 Fundstellen): DORA (DE/EN), die zwölf Level-2-Rechtsakte,
+Zusammen **55 von 56 Katalogeinträgen mit Text und 9.744 adressierbaren Fundstellen**,
+davon **31 im Volltext** (9.254 Fundstellen): DORA (DE/EN), die zwölf Level-2-Rechtsakte,
 NIS2, DSGVO, Solvency II (Richtlinie und DVO, Ursprungsfassung), AI Act, CRA, Data Act,
 VAG, BSIG und BDSG vollständig, HGB und AO als IT-relevanter Auszug, von der BaFin die
 MaGo für SII-VU (256 Randziffern) und die FAQs zu DORA (44 Fragen) sowie NIST SP 800-53
@@ -442,7 +447,7 @@ Glossar aus den Begriffsbestimmungen, Zitat-Export, Lesezeichen und Notizen, BM2
 beiden Erscheinungsbildern.
 
 Dazu 22 Themenseiten mit Zielbild, Fundstellentabelle, Prüfungsschwerpunkten und
-Nachweisen; **341 Themenzuordnungen** und **111 fachliche Beziehungen** mit Begründung,
+Nachweisen; **342 Themenzuordnungen** und **114 fachliche Beziehungen** mit Begründung,
 Konfidenz und Prüfstatus; rund 2.700 belegte Verweise aus dem Wortlaut; sechs
 Matrix-Ansichten mit CSV-Export; Beziehungen im Kontext-Panel des Viewers.
 

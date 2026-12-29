@@ -11,9 +11,15 @@ Stand: 01.10.2026 (v1.8). Sicherheitsfragen stehen in `SICHERHEIT.md`.
 | bei jedem Push auf `main` | Veröffentlichung der Seite (ca. 20 Sekunden) | `.github/workflows/pages.yml` |
 | bei jedem Push und jedem Pull Request | Lints, 75 Tests, `kompass pruefen` über den ganzen Datenbestand | `.github/workflows/pruefung.yml` |
 
-Der Cron von GitHub läuft in UTC; der Auftrag feuert deshalb zweimal (04:30 und
-05:30 UTC) und das Werkzeug entscheidet mit `--nur-um 06:30` selbst, welcher Lauf
-arbeitet. So bleibt es sommers wie winters bei einem Lauf pro Tag.
+Der Cron von GitHub läuft in UTC **und kommt bei Last oft Stunden zu spät** (Dezember 2026:
+11 bis 22 Uhr UTC statt 05:30). Der Auftrag feuert deshalb fünfmal am Tag (04:30, 05:30,
+08:30, 12:30, 17:30 UTC); das Werkzeug arbeitet mit `--nur-um 06:30` nur, wenn es in Berlin
+mindestens 06:30 ist und für den heutigen Tag noch kein Lauf protokolliert ist. So bleibt es
+bei einem Lauf pro Tag, und ein verspäteter Lauf wird nachgeholt.
+
+**Gesundheitsprüfung:** Ein grüner Lauf heißt nicht, dass gearbeitet wurde. Die letzten
+Läufe stehen in `daten/screening-laeufe.json`; liegt der neueste Start mehr als zwei Tage
+zurück, stimmt etwas nicht. (Das Alter des Protokolls zeigt die App noch nicht an.)
 
 **Wichtig:** Ein Commit mit dem Standard-Token löst keine weiteren Aufträge aus
 (GitHub verhindert so Endlosschleifen). Darum stößt `screening.yml` die

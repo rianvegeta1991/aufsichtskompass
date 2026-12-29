@@ -11,7 +11,20 @@
         "hinweis": "© Bundesanstalt für Finanzdienstleistungsaufsicht / www.bafin.de – Wiedergabe unverändert und mit Quellenangabe, wie es die Nutzungsbedingungen der BaFin vorsehen. Rechtsverbindlich ist allein die von der BaFin veröffentlichte Fassung."
       },
       "hash": "dfe4116d22a46d03ab1bf99657401e8042214df91622cbd8f3731c1f1b28e35c",
+      "gueltig_bis": "2026-09-19T00:00:00Z",
       "fundstellen": 44
+    },
+    {
+      "id": "2026-09-19",
+      "stand": "2026-09-19T00:00:00Z",
+      "abgerufen": "2026-12-29T17:24:50Z",
+      "quelle": {
+        "name": "Hinweis zur Verwendung von Cookies",
+        "url": "https://www.bafin.de/SharedDocs/Fragen-antworten/DE/faq-dora/faq-dora_node.html",
+        "hinweis": "© Bundesanstalt für Finanzdienstleistungsaufsicht / www.bafin.de – Wiedergabe unverändert und mit Quellenangabe, wie es die Nutzungsbedingungen der BaFin vorsehen. Rechtsverbindlich ist allein die von der BaFin veröffentlichte Fassung."
+      },
+      "hash": "cd0cb89f5d4268c5ff1ae8028937da02934503008b19ea51fe7a6befd04bb3f4",
+      "fundstellen": 45
     }
   ]
 }

@@ -363,6 +363,151 @@
       "fassung": "2026-05-11",
       "art": "Erstaufnahme",
       "quelle": "https://raw.githubusercontent.com/usnistgov/oscal-content/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json"
+    },
+    {
+      "zeitpunkt": "2026-12-29T17:24:45Z",
+      "regelwerk": "bsig",
+      "fassung": "2026-12-28",
+      "vorherige": "2026-07-28",
+      "art": "neue Fassung",
+      "neu": [
+        "par_15.6",
+        "par_16.6",
+        "par_16.7",
+        "par_16a.1",
+        "par_16a.2",
+        "par_16a.3",
+        "par_17.1",
+        "par_17.2",
+        "par_31.3",
+        "par_31.4",
+        "par_31.5",
+        "par_31.6",
+        "par_66.1",
+        "par_66.2",
+        "par_66.3",
+        "par_66.4",
+        "par_66.5"
+      ],
+      "geaendert": [
+        "anl_1",
+        "par_11.1",
+        "par_11.3",
+        "par_16.1",
+        "par_16.3",
+        "par_16.5",
+        "par_3.1",
+        "par_31.2",
+        "par_39.1",
+        "par_4.2",
+        "par_5.3",
+        "par_50.1",
+        "par_57",
+        "par_60.3",
+        "par_60.5",
+        "par_8.2",
+        "par_8.3",
+        "par_8.6",
+        "par_8.7"
+      ],
+      "entfallen": [
+        "par_17"
+      ],
+      "quelle": "https://www.gesetze-im-internet.de/bsig_2025/"
+    },
+    {
+      "zeitpunkt": "2026-12-29T17:24:47Z",
+      "regelwerk": "bdsg",
+      "fassung": "2026-12-16",
+      "vorherige": "2026-07-13",
+      "art": "neue Fassung",
+      "neu": [
+        "par_30.3",
+        "par_30.4",
+        "par_30.5",
+        "par_30.6",
+        "par_30.7",
+        "par_30.8",
+        "par_30.9",
+        "par_37a.1",
+        "par_37a.2",
+        "par_37a.3",
+        "par_37a.4",
+        "par_37a.5"
+      ],
+      "geaendert": [
+        "par_30.2",
+        "par_43.1"
+      ],
+      "entfallen": [
+        "par_31.1",
+        "par_31.2"
+      ],
+      "quelle": "https://www.gesetze-im-internet.de/bdsg_2018/"
+    },
+    {
+      "zeitpunkt": "2026-12-29T17:24:50Z",
+      "regelwerk": "bafin-dora-faq",
+      "fassung": "2026-09-19",
+      "vorherige": "2026-10-02",
+      "art": "neue Fassung",
+      "neu": [
+        "frage_45"
+      ],
+      "geaendert": [
+        "frage_22",
+        "frage_23",
+        "frage_28",
+        "frage_29",
+        "frage_30",
+        "frage_31",
+        "frage_32",
+        "frage_33",
+        "frage_34",
+        "frage_35",
+        "frage_36",
+        "frage_37",
+        "frage_38",
+        "frage_39",
+        "frage_40",
+        "frage_41",
+        "frage_42",
+        "frage_43",
+        "frage_44"
+      ],
+      "quelle": "https://www.bafin.de/SharedDocs/Fragen-antworten/DE/faq-dora/faq-dora_node.html"
+    },
+    {
+      "zeitpunkt": "2026-12-29T17:24:51Z",
+      "regelwerk": "nist-800-53",
+      "fassung": "2026-10-22",
+      "vorherige": "2026-05-11",
+      "art": "neue Fassung",
+      "geaendert": [
+        "sa-15.13"
+      ],
+      "quelle": "https://raw.githubusercontent.com/usnistgov/oscal-content/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json"
+    },
+    {
+      "zeitpunkt": "2026-12-29T17:26:03Z",
+      "regelwerk": "ai-omnibus",
+      "fassung": "2026-07-24",
+      "art": "Erstaufnahme",
+      "quelle": "https://publications.europa.eu/resource/celex/32026R1744"
+    },
+    {
+      "zeitpunkt": "2026-12-29T17:26:05Z",
+      "regelwerk": "sii-review-rl",
+      "fassung": "2025-01-08",
+      "art": "Erstaufnahme",
+      "quelle": "https://publications.europa.eu/resource/celex/32025L0002"
+    },
+    {
+      "zeitpunkt": "2026-12-29T17:26:07Z",
+      "regelwerk": "sii-dvo-2026-269",
+      "fassung": "2026-02-18",
+      "art": "Erstaufnahme",
+      "quelle": "https://publications.europa.eu/resource/celex/32026R0269"
     }
   ]
 }

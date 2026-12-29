@@ -219,6 +219,36 @@
       "aktiv": true
     },
     {
+      "regelwerk": "sii-dvo-2026-269",
+      "typ": "cellar",
+      "celex": "32026R0269",
+      "sprachen": [
+        "deu"
+      ],
+      "nutzung": "eu",
+      "aktiv": true
+    },
+    {
+      "regelwerk": "sii-review-rl",
+      "typ": "cellar",
+      "celex": "32025L0002",
+      "sprachen": [
+        "deu"
+      ],
+      "nutzung": "eu",
+      "aktiv": true
+    },
+    {
+      "regelwerk": "ai-omnibus",
+      "typ": "cellar",
+      "celex": "32026R1744",
+      "sprachen": [
+        "deu"
+      ],
+      "nutzung": "eu",
+      "aktiv": true
+    },
+    {
       "regelwerk": "cra",
       "typ": "cellar",
       "celex": "32024R2847",
