@@ -1,62 +1,61 @@
 {
   "quellen": {
     "bafin-aufsicht": {
-      "zuletzt": "2026-12-29T17:23:06Z"
+      "zuletzt": "2026-12-30T12:11:04Z"
     },
     "bafin-dora-faq": {
       "hash": "38c61b1c0057ecbe886dc6f2822d4197",
-      "zuletzt": "2026-12-29T17:23:06Z"
+      "zuletzt": "2026-12-30T12:11:04Z"
     },
     "bafin-massnahmen": {
-      "stand": "Tue, 29 Dec 2026 17:23:09 GMT",
-      "zuletzt": "2026-12-29T17:23:06Z"
+      "zuletzt": "2026-12-30T12:11:04Z"
     },
     "bafin-presse": {
-      "zuletzt": "2026-12-29T17:23:06Z"
+      "zuletzt": "2026-12-30T12:11:04Z"
     },
     "bafin-rundschreiben": {
-      "zuletzt": "2026-12-29T17:23:06Z"
+      "zuletzt": "2026-12-30T12:11:04Z"
     },
     "bsi-csw": {
-      "zuletzt": "2026-12-29T17:23:06Z"
+      "zuletzt": "2026-12-30T12:11:04Z"
     },
     "bsi-presse": {
-      "zuletzt": "2026-12-29T17:23:06Z"
+      "zuletzt": "2026-12-30T12:11:04Z"
     },
     "cert-bund": {
-      "zuletzt": "2026-12-29T17:23:06Z"
+      "zuletzt": "2026-12-30T12:11:04Z"
     },
     "cert-eu": {
-      "zuletzt": "2026-12-29T17:23:06Z"
+      "zuletzt": "2026-12-30T12:11:04Z"
     },
     "csa-blog": {
       "etag": "W/\"a7acd7773fa5f03d18030026eb116dc5\"",
       "zuletzt": "2026-12-29T17:23:06Z"
     },
     "eba": {
-      "zuletzt": "2026-12-29T17:23:06Z"
+      "zuletzt": "2026-12-30T12:11:04Z"
     },
     "eiopa-publikationen": {
       "hash": "e4aa04c64adeb669056dd192db435e43",
-      "zuletzt": "2026-12-29T17:23:06Z"
+      "zuletzt": "2026-12-30T12:11:04Z"
     },
     "ek-finanz": {
-      "zuletzt": "2026-12-29T17:23:06Z"
+      "zuletzt": "2026-12-30T12:11:04Z"
     },
     "enisa-publikationen": {
       "hash": "7052d0b707c93519c99e273dbf15cc7b",
-      "zuletzt": "2026-12-29T17:23:06Z"
+      "zuletzt": "2026-12-30T12:11:04Z"
     },
     "esma": {
-      "etag": "\"1798560161-gzip\"",
-      "stand": "Tue, 29 Dec 2026 16:02:41 GMT",
-      "zuletzt": "2026-12-29T17:23:06Z"
+      "etag": "\"1798628582-gzip\"",
+      "stand": "Wed, 30 Dec 2026 11:03:02 GMT",
+      "zuletzt": "2026-12-30T12:11:04Z"
     },
     "gdv-fach": {
-      "zuletzt": "2026-12-29T17:23:06Z"
+      "zuletzt": "2026-12-30T12:11:04Z"
     },
     "gdv-presse": {
-      "zuletzt": "2026-12-29T17:23:06Z"
+      "zuletzt": "2026-12-30T12:11:04Z"
     }
   }
 }
