@@ -1,6 +1,141 @@
 {
   "laeufe": [
     {
+      "start": "2026-12-31T12:39:59Z",
+      "dauer_s": 11.2,
+      "ausloeser": "schedule",
+      "quellen": [
+        {
+          "quelle": "bafin-rundschreiben",
+          "name": "BaFin – Rundschreiben",
+          "status": "ok",
+          "gefunden": 20,
+          "uebernommen": 19
+        },
+        {
+          "quelle": "bafin-aufsicht",
+          "name": "BaFin – Aufsicht",
+          "status": "ok",
+          "gefunden": 20,
+          "uebernommen": 19
+        },
+        {
+          "quelle": "bafin-presse",
+          "name": "BaFin – Presse und Fachartikel",
+          "status": "ok",
+          "gefunden": 20,
+          "uebernommen": 14
+        },
+        {
+          "quelle": "bafin-massnahmen",
+          "name": "BaFin – Massnahmen",
+          "status": "ok",
+          "gefunden": 20,
+          "uebernommen": 18
+        },
+        {
+          "quelle": "bsi-csw",
+          "name": "BSI – Cyber-Sicherheitswarnungen",
+          "status": "ok",
+          "gefunden": 50,
+          "uebernommen": 0
+        },
+        {
+          "quelle": "bsi-presse",
+          "name": "BSI – Presse und Veranstaltungen",
+          "status": "ok",
+          "gefunden": 40,
+          "uebernommen": 20
+        },
+        {
+          "quelle": "cert-bund",
+          "name": "CERT-Bund – Sicherheitshinweise",
+          "status": "ok",
+          "gefunden": 250,
+          "uebernommen": 1
+        },
+        {
+          "quelle": "eba",
+          "name": "EBA – News",
+          "status": "ok",
+          "gefunden": 10,
+          "uebernommen": 2
+        },
+        {
+          "quelle": "esma",
+          "name": "ESMA – News",
+          "status": "ok",
+          "gefunden": 10,
+          "uebernommen": 6
+        },
+        {
+          "quelle": "ek-finanz",
+          "name": "Europäische Kommission – Finanzdienstleistungen",
+          "status": "ok",
+          "gefunden": 30,
+          "uebernommen": 0
+        },
+        {
+          "quelle": "cert-eu",
+          "name": "CERT-EU – Security Advisories",
+          "status": "ok",
+          "gefunden": 10,
+          "uebernommen": 6
+        },
+        {
+          "quelle": "gdv-fach",
+          "name": "GDV – Fachbeiträge",
+          "status": "ok",
+          "gefunden": 50,
+          "uebernommen": 2
+        },
+        {
+          "quelle": "gdv-presse",
+          "name": "GDV – Presse",
+          "status": "ok",
+          "gefunden": 50,
+          "uebernommen": 10
+        },
+        {
+          "quelle": "csa-blog",
+          "name": "Cloud Security Alliance – Blog",
+          "status": "unveraendert",
+          "gefunden": 0,
+          "uebernommen": 0
+        },
+        {
+          "quelle": "eiopa-publikationen",
+          "name": "EIOPA – Publikationen",
+          "status": "unveraendert",
+          "gefunden": 1,
+          "uebernommen": 0
+        },
+        {
+          "quelle": "enisa-publikationen",
+          "name": "ENISA – Publikationen",
+          "status": "unveraendert",
+          "gefunden": 1,
+          "uebernommen": 0
+        },
+        {
+          "quelle": "bafin-dora-faq",
+          "name": "BaFin: FAQs zu DORA",
+          "status": "unveraendert",
+          "gefunden": 1,
+          "uebernommen": 0
+        },
+        {
+          "quelle": "eurlex-folgeakte",
+          "name": "EUR-Lex: Rechtsakte auf Grundlage der DORA",
+          "status": "ok",
+          "gefunden": 12,
+          "uebernommen": 0
+        }
+      ],
+      "neu": 1,
+      "geprueft": 595
+    },
+    {
       "start": "2026-12-30T12:11:04Z",
       "dauer_s": 13.9,
       "ausloeser": "schedule",
