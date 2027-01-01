@@ -1,62 +1,62 @@
 {
   "quellen": {
     "bafin-aufsicht": {
-      "zuletzt": "2026-12-31T12:39:59Z"
+      "stand": "Fri, 01 Jan 2027 13:06:58 GMT",
+      "zuletzt": "2027-01-01T13:06:55Z"
     },
     "bafin-dora-faq": {
       "hash": "38c61b1c0057ecbe886dc6f2822d4197",
-      "zuletzt": "2026-12-31T12:39:59Z"
+      "zuletzt": "2027-01-01T13:06:55Z"
     },
     "bafin-massnahmen": {
-      "stand": "Thu, 31 Dec 2026 12:40:00 GMT",
-      "zuletzt": "2026-12-31T12:39:59Z"
+      "zuletzt": "2027-01-01T13:06:55Z"
     },
     "bafin-presse": {
-      "zuletzt": "2026-12-31T12:39:59Z"
+      "zuletzt": "2027-01-01T13:06:55Z"
     },
     "bafin-rundschreiben": {
-      "zuletzt": "2026-12-31T12:39:59Z"
+      "zuletzt": "2027-01-01T13:06:55Z"
     },
     "bsi-csw": {
-      "zuletzt": "2026-12-31T12:39:59Z"
+      "zuletzt": "2027-01-01T13:06:55Z"
     },
     "bsi-presse": {
-      "zuletzt": "2026-12-31T12:39:59Z"
+      "zuletzt": "2027-01-01T13:06:55Z"
     },
     "cert-bund": {
-      "zuletzt": "2026-12-31T12:39:59Z"
+      "zuletzt": "2027-01-01T13:06:55Z"
     },
     "cert-eu": {
-      "zuletzt": "2026-12-31T12:39:59Z"
+      "zuletzt": "2027-01-01T13:06:55Z"
     },
     "csa-blog": {
       "etag": "W/\"a7acd7773fa5f03d18030026eb116dc5\"",
       "zuletzt": "2026-12-29T17:23:06Z"
     },
     "eba": {
-      "zuletzt": "2026-12-31T12:39:59Z"
+      "zuletzt": "2027-01-01T13:06:55Z"
     },
     "eiopa-publikationen": {
       "hash": "e4aa04c64adeb669056dd192db435e43",
-      "zuletzt": "2026-12-31T12:39:59Z"
+      "zuletzt": "2027-01-01T13:06:55Z"
     },
     "ek-finanz": {
-      "zuletzt": "2026-12-31T12:39:59Z"
+      "zuletzt": "2027-01-01T13:06:55Z"
     },
     "enisa-publikationen": {
       "hash": "7052d0b707c93519c99e273dbf15cc7b",
-      "zuletzt": "2026-12-31T12:39:59Z"
+      "zuletzt": "2027-01-01T13:06:55Z"
     },
     "esma": {
-      "etag": "\"1798720084-gzip\"",
-      "stand": "Thu, 31 Dec 2026 12:28:04 GMT",
-      "zuletzt": "2026-12-31T12:39:59Z"
+      "etag": "\"1798805014-gzip\"",
+      "stand": "Fri, 01 Jan 2027 12:03:34 GMT",
+      "zuletzt": "2027-01-01T13:06:55Z"
     },
     "gdv-fach": {
-      "zuletzt": "2026-12-31T12:39:59Z"
+      "zuletzt": "2027-01-01T13:06:55Z"
     },
     "gdv-presse": {
-      "zuletzt": "2026-12-31T12:39:59Z"
+      "zuletzt": "2027-01-01T13:06:55Z"
     }
   }
 }
