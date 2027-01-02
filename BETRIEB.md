@@ -8,8 +8,9 @@ Stand: 01.10.2026 (v1.8). Sicherheitsfragen stehen in `SICHERHEIT.md`.
 | Wann | Was | Wo |
 |---|---|---|
 | täglich 06:30 Europe/Berlin | Screening: 14 Feeds, 2 überwachte Seiten, neue Level-2-Rechtsakte über den SPARQL-Dienst; committet die Daten und stößt die Veröffentlichung an | `.github/workflows/screening.yml` |
+| einmal je Kalenderwoche (Start montags, Nachholer mittwochs und freitags) | Abruf aller Regelwerkstexte, neue Fassungen übernehmen, Ableitungen neu bauen, Bestand prüfen; committet und stößt die Veröffentlichung an | `.github/workflows/abruf.yml` |
 | bei jedem Push auf `main` | Veröffentlichung der Seite (ca. 20 Sekunden) | `.github/workflows/pages.yml` |
-| bei jedem Push und jedem Pull Request | Lints, 81 Tests, `kompass pruefen` über den ganzen Datenbestand | `.github/workflows/pruefung.yml` |
+| bei jedem Push und jedem Pull Request | Lints, 107 Tests, `kompass pruefen` über den ganzen Datenbestand | `.github/workflows/pruefung.yml` |
 
 Der Cron von GitHub läuft in UTC **und kommt bei Last oft Stunden zu spät** (Dezember 2026:
 11 bis 22 Uhr UTC statt 05:30). Der Auftrag feuert deshalb fünfmal am Tag (04:30, 05:30,
@@ -22,9 +23,95 @@ Läufe stehen in `daten/screening-laeufe.json`; liegt der neueste Start mehr als
 zurück, stimmt etwas nicht. (Das Alter des Protokolls zeigt die App noch nicht an.)
 
 **Wichtig:** Ein Commit mit dem Standard-Token löst keine weiteren Aufträge aus
-(GitHub verhindert so Endlosschleifen). Darum stößt `screening.yml` die
-Veröffentlichung selbst an (`gh workflow run pages.yml`). Ohne diesen Schritt
+(GitHub verhindert so Endlosschleifen). Darum stoßen `screening.yml` und `abruf.yml`
+die Veröffentlichung selbst an (`gh workflow run pages.yml`). Ohne diesen Schritt
 lägen die Daten im Repository, wären aber nicht online.
+
+Beide Aufträge teilen sich die Gruppe `daten-schreiben` und laufen nie gleichzeitig, weil
+beide nach `daten/` schreiben und auf `main` pushen.
+
+## Der wöchentliche Abruf
+
+`abruf.yml` ruft `kompass abruf --wenn-faellig` auf. Gearbeitet wird, solange in der
+laufenden Kalenderwoche (Montag bis Sonntag, Berliner Zeit) kein vollständiger Lauf ohne
+Fehler in `daten/abruf-laeufe.json` steht. Ein Zeitfenster gibt es nicht. War eine Quelle
+gestört, versucht es der nächste Start derselben Woche erneut.
+
+**Hat er gearbeitet?** Jeder wirkliche Lauf hinterlässt einen Eintrag im Protokoll und einen
+Commit „Abruf …“, auch wenn sich nichts geändert hat. Ein Start ohne Arbeit schreibt
+„Nicht gearbeitet“ in die Zusammenfassung des Laufs und committet nichts. Liegt der neueste
+Eintrag mehr als neun Tage zurück, stimmt etwas nicht.
+
+**Plausibilitätsbremse.** Ein Parserfehler soll nicht von selbst live gehen. Eine neue
+Fassung wird **nicht** übernommen, sondern als „zu pruefen“ gemeldet, wenn gegenüber der
+Vorfassung in einer Sprache
+
+- mehr als 5 % der Fundstellen entfallen (und mindestens drei),
+- der Text um mehr als 5 % schrumpft,
+- die Sprachfassung ganz fehlt oder
+- eine entfallene Fundstelle noch in Themenzuordnung, Beziehungen, Meldepflichten oder
+  Rollen gebraucht wird.
+
+Zum Vergleich: Die Novellen von BSIG und BDSG im Dezember 2026 strichen 0,4 % und 0,7 % der
+Fundstellen, und der Text wuchs. Die Bremse gilt auch für `--erzwingen` und für die eigenen
+Zusammenfassungen.
+
+### Wenn der Lauf rot ist
+
+Die Zusammenfassung des Laufs nennt jedes betroffene Regelwerk mit Grund. Alles andere ist
+trotzdem übernommen.
+
+| Meldung | Was zu tun ist |
+|---|---|
+| **Fehler** (Quelle nicht erreichbar) | Abwarten, der nächste Start holt nach. Bleibt es dabei, die Adresse in `quellen.json` prüfen. |
+| **zu pruefen**: Fundstellen entfallen, Text schrumpft | Quelle im Browser ansehen. Ist die Kürzung echt: Auftrag „Abruf“ von Hand starten, mit der Id des Regelwerks und dem Haken „Angehaltene Fassung übernehmen“ – oder lokal `kompass abruf --rw <id> --trotz-bremse`. Ist es der Parser: erst ihn korrigieren. |
+| **zu pruefen**: Fundstelle wird redaktionell noch gebraucht | Nur lokal lösbar, weil die redaktionelle Datei mit geändert werden muss: `kompass abruf --rw <id> --trotz-bremse`, Zuordnungen anpassen, `kompass pruefen`, pushen. |
+| **Lauf verworfen** | `kompass pruefen` ist durchgefallen; übernommen wurde nur das Protokoll. Der Befund steht im Schritt „Ableiten und pruefen“. Beheben, dann den Auftrag von Hand starten. |
+
+`--trotz-bremse` verlangt immer ein benanntes Regelwerk.
+
+Hat sich ein **Parser** geändert, danach `kompass abruf --rw <id> --erzwingen` laufen lassen
+und den Bestand mit einchecken. Sonst hält der nächste Lauf den anders zerlegten Text für
+eine neue Fassung, die es bei der Quelle nie gab.
+
+### Aufbau von `daten/abruf-laeufe.json`
+
+```json
+{
+  "regelwerke": {
+    "vag":  { "status": "unveraendert", "bestaetigt": "2027-01-11T02:10:05Z" },
+    "bdsg": { "status": "zu pruefen", "bestaetigt": "2027-01-04T02:10:05Z", "grund": "30 von 329 Fundstellen entfallen …" }
+  },
+  "laeufe": [
+    {
+      "start": "2027-01-11T02:10:05Z", "ende": "2027-01-11T02:10:21Z",
+      "ausloeser": "schedule", "umfang": "alle", "ergebnis": "zu pruefen",
+      "geprueft": 31, "geaendert": 1, "zu_pruefen": 1, "fehler": 0,
+      "regelwerke": [
+        { "regelwerk": "vag", "status": "unveraendert" },
+        { "regelwerk": "bsig", "status": "geaendert", "fassung": "2027-01-08", "geaendert": 2 },
+        { "regelwerk": "bdsg", "status": "zu pruefen", "grund": "30 von 329 Fundstellen entfallen …" }
+      ]
+    }
+  ]
+}
+```
+
+- `laeufe`: neuester zuerst, höchstens 30. `umfang` ist `alle` oder die Id bei `--rw`;
+  `ausloeser` ist `schedule`, `workflow_dispatch` oder `von Hand`.
+- `ergebnis`: `ok`, `zu pruefen` oder `Fehler` (der schlechteste Status gewinnt).
+  `verworfen` (Text) steht nur da, wenn die Schlussprüfung den Lauf verworfen hat.
+- `geprueft` zählt erreichte Quellen, also alle außer `Fehler`.
+- `status` je Regelwerk: `unveraendert`, `geaendert` (auch Erstaufnahme), `neu erzeugt`
+  (`--erzwingen`), `zu pruefen`, `Fehler`. `neu`/`geaendert`/`entfallen` zählen Fundstellen
+  und fehlen bei null; `grund` steht nur bei `zu pruefen` und `Fehler`.
+- `regelwerke.<id>.bestaetigt` ist der letzte Zeitpunkt, zu dem der Bestand nachweislich der
+  Quelle entsprach. Bei Ausfall und Bremse bleibt er stehen – **das ist das Feld für eine
+  Altersanzeige**. Fehlt es, gab es noch keinen gelungenen Abruf seit Einführung des Protokolls.
+
+Das Feld `abgerufen` in `fassungen.json` bleibt dagegen der Zeitpunkt, zu dem die Fassung in
+den Bestand kam. Wiederholte Läufe schreiben weder dort noch in `bestand.json`,
+`suchindex.json`, `verweise.json` oder `pruefstand.json` bloß neue Uhrzeiten.
 
 ## Von Hand arbeiten
 
@@ -35,6 +122,8 @@ cargo build --release
 ./target/release/kompass abruf                # alle Quellen abrufen
 ./target/release/kompass abruf --rw vag       # nur ein Regelwerk
 ./target/release/kompass abruf --rw vag --erzwingen   # vorhandene Fassung neu erzeugen
+./target/release/kompass abruf --rw vag --trotz-bremse   # angehaltene Fassung nach Durchsicht übernehmen
+./target/release/kompass abruf-bericht        # letzten Abruf aus dem Protokoll zeigen
 ./target/release/kompass zusammenfassungen    # eigene Zusammenfassungen übernehmen
 ./target/release/kompass index                # Suchindizes und Verweise neu bauen
 ./target/release/kompass screening            # Screening sofort, ohne Zeitfenster
@@ -72,8 +161,8 @@ Repository die Sicherung – mit Verlauf, nicht nur mit Stand:
 - `daten/rw/<id>/fassungen.json` – Versionsregister mit Hash, ETag, Abrufzeit.
 - `daten/aenderungen.json` – Protokoll, welche Fundstellen neu, geändert oder
   entfallen sind.
-- `daten/news/<jahr>-<monat>.json`, `daten/screening-laeufe.json` – Meldungen und
-  Laufprotokolle.
+- `daten/news/<jahr>-<monat>.json`, `daten/screening-laeufe.json`,
+  `daten/abruf-laeufe.json` – Meldungen und Laufprotokolle.
 - `daten/screening-stand.json` – ETags und Hashes der Quellen. Darf verlorengehen:
   der nächste Lauf holt dann einmal alles neu.
 

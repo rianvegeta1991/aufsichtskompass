@@ -1,0 +1,179 @@
+# Woechentlicher Abruf der Regelwerkstexte.
+#
+# Takt: Gesetze und Verordnungen aendern sich einige Male im Jahr, nicht taeglich. Eine
+# Woche Verzug ist fuer eine Lernanwendung vertretbar, und 31 Abrufe je Woche belasten die
+# Quellen kaum (die meisten antworten mit 304). Was taeglich zaehlt, meldet das Screening.
+#
+# Kein Zeitfenster (Lehre aus dem Screening, das 25 Tage lang gruen nichts tat): GitHub
+# startet geplante Laeufe Stunden zu spaet oder laesst sie aus. Der Auftrag feuert deshalb
+# montags, mittwochs und freitags, und das Werkzeug entscheidet mit `--wenn-faellig`:
+# Gearbeitet wird, solange in dieser Kalenderwoche (Europe/Berlin) kein vollstaendiger Lauf
+# ohne Fehler in daten/abruf-laeufe.json steht. Mittwoch und Freitag holen also einen
+# ausgefallenen Montag nach und versuchen es bei einer gestoerten Quelle erneut.
+#
+# Ob gearbeitet wurde, steht im Protokoll und in der Zusammenfassung des Laufs: Jeder
+# wirkliche Lauf hinterlaesst einen Commit "Abruf ...", auch wenn sich nichts geaendert hat.
+#
+# Rot endet der Lauf, wenn eine Quelle ausfiel, die Bremse eine Fassung angehalten hat oder
+# die Schlusspruefung durchfiel. Was in Ordnung war, ist dann trotzdem uebernommen.
+# Was bei Rot zu tun ist, steht in BETRIEB.md.
+name: Abruf
+
+on:
+  schedule:
+    - cron: "43 1 * * 1,3,5"
+  workflow_dispatch:
+    inputs:
+      rw:
+        description: "Nur dieses Regelwerk (Id, z. B. vag); leer = alle"
+        type: string
+        default: ""
+      trotz_bremse:
+        description: "Angehaltene Fassung nach Durchsicht uebernehmen (nur mit Regelwerk)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: write   # um den Veroeffentlichungs-Auftrag anzustossen
+
+# Gemeinsame Gruppe mit dem Screening: Beide schreiben nach daten/ und pushen auf main,
+# sie duerfen nicht gleichzeitig laufen. Wartet schon ein Lauf, ersetzt GitHub ihn durch den
+# naechsten - das ist unkritisch, weil beide Auftraege mehrfach feuern und nachholen.
+concurrency:
+  group: daten-schreiben
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+env:
+  KOMPASS: ./werkzeug/target/release/kompass
+
+jobs:
+  lauf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Ausdruecklich der Zweig: Ein Lauf, der in der Warteschlange stand, bekaeme sonst
+          # den Stand vom Zeitpunkt des Ausloesens, also ohne den Commit seines Vorgaengers.
+          ref: main
+          # Das Token gehoert nur in den Schritt, der pusht - nicht in Bau und Abruf.
+          persist-credentials: false
+
+      - name: Rust-Abhaengigkeiten aus dem Zwischenspeicher
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            werkzeug/target
+          key: kompass-${{ runner.os }}-${{ hashFiles('werkzeug/Cargo.lock') }}
+          restore-keys: kompass-${{ runner.os }}-
+
+      - name: Werkzeug bauen
+        run: cargo build --release --manifest-path werkzeug/Cargo.toml
+
+      # Der Exit-Code wird gemerkt statt sofort abzubrechen: Faellt eine Quelle aus, sollen
+      # die uebrigen trotzdem ankommen. Rot wird der Lauf im letzten Schritt.
+      - name: Quellen abrufen
+        id: abruf
+        env:
+          AUSLOESER: ${{ github.event_name }}
+          RW: ${{ inputs.rw }}
+          TROTZ_BREMSE: ${{ inputs.trotz_bremse }}
+        run: |
+          args=(abruf --daten daten --ausloeser "$AUSLOESER")
+          if [ "$AUSLOESER" = "schedule" ]; then args+=(--wenn-faellig); fi
+          if [ -n "$RW" ]; then args+=(--rw "$RW"); fi
+          if [ "$TROTZ_BREMSE" = "true" ]; then args+=(--trotz-bremse); fi
+          code=0
+          "$KOMPASS" "${args[@]}" || code=$?
+          # Gearbeitet hat der Lauf genau dann, wenn ein neuer Eintrag im Protokoll steht.
+          if [ -n "$(git status --porcelain -- daten/abruf-laeufe.json)" ]; then
+            gearbeitet=ja
+          else
+            gearbeitet=nein
+          fi
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          echo "gearbeitet=$gearbeitet" >> "$GITHUB_OUTPUT"
+
+      # `index` baut auch die Verweise neu (`kompass verweise` ist darin enthalten).
+      # `zusammenfassungen` uebergeht alles, was schon wortgleich im Bestand steht.
+      # Faellt die Schlusspruefung durch, geht nichts davon live - nur das Protokoll.
+      - name: Ableiten und pruefen
+        id: ableiten
+        if: steps.abruf.outputs.gearbeitet == 'ja'
+        run: |
+          fehler=""
+          "$KOMPASS" zusammenfassungen --daten daten \
+            || fehler="Zusammenfassungen nicht vollstaendig uebernommen"
+          if ! { "$KOMPASS" index --daten daten \
+              && "$KOMPASS" lernstand --daten daten \
+              && "$KOMPASS" pruefen --daten daten; }; then
+            fehler="Schlusspruefung des Bestands fehlgeschlagen, Aenderungen dieses Laufs verworfen"
+            cp daten/abruf-laeufe.json "$RUNNER_TEMP/abruf-laeufe.json"
+            git checkout -- daten
+            git clean -fdq -- daten
+            cp "$RUNNER_TEMP/abruf-laeufe.json" daten/abruf-laeufe.json
+            "$KOMPASS" abruf-verwerfen --daten daten --grund "$fehler"
+          fi
+          echo "fehler=$fehler" >> "$GITHUB_OUTPUT"
+
+      # Das Screening kann nicht dazwischenkommen (gemeinsame Gruppe), ein Push von Hand
+      # schon - deshalb rebase vor jedem Versuch. Ein Konflikt beendet den Schritt rot; das
+      # Protokoll ist dann nicht gepusht, und der naechste Start holt den Lauf nach.
+      - name: Ergebnis uebernehmen
+        id: push
+        if: steps.abruf.outputs.gearbeitet == 'ja'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "Aufsichtskompass"
+          git config user.email "noreply@github.com"
+          git add daten
+          git commit --quiet -m "Abruf $("$KOMPASS" abruf-bericht --kurz --daten daten)"
+          ziel="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          for versuch in 1 2 3; do
+            git fetch --quiet origin main
+            git rebase --quiet FETCH_HEAD
+            if git push --quiet "$ziel" HEAD:main; then
+              echo "gepusht=ja" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            echo "Push abgewiesen (Versuch $versuch)"
+            sleep 5
+          done
+          exit 1
+
+      # Ein Commit mit dem Standard-Token loest keine weiteren Auftraege aus (siehe
+      # screening.yml) - ohne diesen Schritt laegen die Daten im Repo, aber nicht online.
+      - name: Seite neu veroeffentlichen
+        if: steps.push.outputs.gepusht == 'ja'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --repo "$GITHUB_REPOSITORY" --ref main
+
+      - name: Ergebnis melden
+        if: ${{ !cancelled() && steps.abruf.outcome == 'success' }}
+        env:
+          CODE: ${{ steps.abruf.outputs.code }}
+          GEARBEITET: ${{ steps.abruf.outputs.gearbeitet }}
+          FEHLER: ${{ steps.ableiten.outputs.fehler }}
+        run: |
+          if [ "$GEARBEITET" = "ja" ]; then
+            "$KOMPASS" abruf-bericht --daten daten >> "$GITHUB_STEP_SUMMARY"
+          elif [ "$CODE" = "0" ]; then
+            text="Nicht gearbeitet: Der Lauf dieser Kalenderwoche ist schon protokolliert."
+            echo "$text" >> "$GITHUB_STEP_SUMMARY"
+            echo "::notice::$text"
+          else
+            echo "Nicht gearbeitet: Der Abruf brach ab, bevor er etwas protokolliert hat." >> "$GITHUB_STEP_SUMMARY"
+          fi
+          if [ "$CODE" != "0" ] || [ -n "$FEHLER" ]; then
+            echo "::error::Abruf braucht Aufmerksamkeit: ${FEHLER:-Einzelheiten stehen in der Zusammenfassung} (was zu tun ist: BETRIEB.md)."
+            exit 1
+          fi

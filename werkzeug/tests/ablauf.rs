@@ -362,6 +362,13 @@ fn lernstand_markiert_geaenderte_fundstellen_zur_pruefung() {
         .expect("die Lektion steht im Pruefstand");
     assert_eq!(eintrag["status"], "zu pruefen");
 
+    // Der geplante Abruf ruft `lernstand` jede Woche auf: Die Markierung muss stehen
+    // bleiben, bis jemand bestaetigt, und darf die Datei nicht neu schreiben.
+    let vorher = w.lies("lernen/pruefstand.json");
+    let aus = w.muss(&["lernstand"]);
+    assert!(aus.contains("1 geaendert -> zu pruefen"), "zweiter Lauf: {aus}");
+    assert_eq!(w.lies("lernen/pruefstand.json"), vorher);
+
     // Nach der Bestaetigung ist der neue Stand der maßgebliche.
     w.muss(&["lernstand", "--bestaetigen"]);
     let stand = json(&w.pfad("lernen/pruefstand.json"));
@@ -431,7 +438,10 @@ fn tageslauf_arbeitet_nur_einmal_je_berliner_tag() {
 fn hilfe_nennt_alle_befehle() {
     let w = Werkstatt::neu("hilfe");
     let aus = w.muss(&[]);
-    for befehl in ["abruf", "index", "verweise", "screening", "lernstand", "zusammenfassungen", "pruefen"] {
+    for befehl in [
+        "abruf", "abruf-bericht", "abruf-verwerfen", "index", "verweise", "screening", "lernstand",
+        "zusammenfassungen", "pruefen",
+    ] {
         assert!(aus.contains(befehl), "Befehl {befehl} fehlt in der Hilfe");
     }
     // Unbekanntes zeigt ebenfalls die Hilfe, statt stumm zu bleiben.
@@ -466,4 +476,147 @@ fn index_und_verweise_werden_abgeleitet() {
     // Genau das ist die Regel: nur belegte Ziele werden uebernommen.
     let v = json(&w.pfad("verweise.json"));
     assert_eq!(v["verweise"].as_array().unwrap().len(), 0);
+}
+
+/// Zwei Quellen, deren Hosts nicht auf der Leine stehen: Der Abruf scheitert, ohne dass
+/// eine Anfrage das Haus verlaesst.
+const QUELLEN_OHNE_ERLAUBNIS: &str = r#"{
+  "stand": "2026-10-01",
+  "erlaubte_hosts": ["beispiel.test"],
+  "konnektoren": [
+    { "regelwerk": "probe", "typ": "bafin", "bauart": "faq", "url": "https://woanders.test/faq", "nutzung": "test" },
+    { "regelwerk": "aus", "typ": "bafin", "url": "https://woanders.test/aus", "nutzung": "test", "aktiv": false },
+    { "regelwerk": "zweite", "typ": "oscal", "url": "https://woanders.test/katalog", "nutzung": "test" }
+  ]
+}"#;
+
+#[test]
+fn abruf_protokolliert_ausfaelle_und_endet_mit_fehler() {
+    let w = Werkstatt::neu("abruf");
+    w.schreib("quellen.json", QUELLEN_OHNE_ERLAUBNIS);
+
+    let aus = w.kompass(&["abruf", "--ausloeser", "schedule"]);
+    assert!(!aus.status.success(), "ein Ausfall darf nicht gruen enden");
+
+    let buch = json(&w.pfad("abruf-laeufe.json"));
+    let lauf = &buch["laeufe"][0];
+    assert_eq!(lauf["ausloeser"], "schedule");
+    assert_eq!(lauf["umfang"], "alle");
+    assert_eq!(lauf["ergebnis"], "Fehler");
+    assert_eq!(lauf["geprueft"], 0, "nichts erreicht heisst auch: nichts geprueft");
+    assert_eq!(lauf["fehler"], 2);
+    assert!(lauf["start"].as_str().unwrap() <= lauf["ende"].as_str().unwrap());
+    // Die erste Quelle faellt aus, die zweite ist trotzdem dran; die abgeschaltete fehlt.
+    let zeilen = lauf["regelwerke"].as_array().unwrap();
+    let ids: Vec<&str> = zeilen.iter().map(|z| z["regelwerk"].as_str().unwrap()).collect();
+    assert_eq!(ids, ["probe", "zweite"]);
+    for z in zeilen {
+        assert_eq!(z["status"], "Fehler");
+        assert!(z["grund"].as_str().unwrap().contains("erlaubte_hosts"), "{z}");
+    }
+    assert_eq!(buch["regelwerke"]["probe"]["status"], "Fehler");
+    assert!(buch["regelwerke"]["probe"]["bestaetigt"].is_null(), "nie bestaetigt");
+
+    let bericht = w.muss(&["abruf-bericht"]);
+    assert!(bericht.contains("- `zweite`: **Fehler**"), "{bericht}");
+    let kurz = w.muss(&["abruf-bericht", "--kurz"]);
+    assert_eq!(kurz.trim().lines().count(), 1, "eine Zeile fuer die Commit-Nachricht");
+    assert!(kurz.contains("2 Fehler (probe, zweite)"), "{kurz}");
+}
+
+#[test]
+fn abruf_ohne_arbeit_ist_kein_erfolg() {
+    let w = Werkstatt::neu("abruf-leer");
+    // Kein Konnektor, Tippfehler im Namen, abgeschaltete Quelle.
+    assert!(!w.kompass(&["abruf"]).status.success());
+    w.schreib("quellen.json", QUELLEN_OHNE_ERLAUBNIS);
+    assert!(!w.kompass(&["abruf", "--rw", "prboe"]).status.success());
+    assert!(!w.kompass(&["abruf", "--rw", "aus"]).status.success());
+    assert!(!w.kompass(&["abruf", "--trotz-bremse"]).status.success());
+    assert!(!w.pfad("abruf-laeufe.json").exists(), "kein Lauf, kein Protokoll");
+    assert!(!w.kompass(&["abruf-bericht"]).status.success());
+}
+
+#[test]
+fn wochenlauf_arbeitet_einmal_und_holt_ausfaelle_nach() {
+    let w = Werkstatt::neu("abruf-woche");
+    w.schreib("quellen.json", QUELLEN_OHNE_ERLAUBNIS);
+    let buch = |fehler: usize| {
+        let start = chrono::Utc::now().format("%Y-%m-%dT%H:%M:%SZ");
+        format!(
+            r#"{{"regelwerke":{{}},"laeufe":[{{"start":"{start}","ende":"{start}","ausloeser":"schedule",
+                "umfang":"alle","ergebnis":"ok","geprueft":2,"geaendert":0,"zu_pruefen":0,
+                "fehler":{fehler},"regelwerke":[]}}]}}"#
+        )
+    };
+    // Diese Woche schon gelaufen: gruen, aber ohne Eintrag - daran erkennt der Auftrag,
+    // dass nicht gearbeitet wurde.
+    w.schreib("abruf-laeufe.json", &buch(0));
+    let vorher = w.lies("abruf-laeufe.json");
+    assert!(w.muss(&["abruf", "--wenn-faellig"]).contains("Nicht faellig"));
+    assert_eq!(w.lies("abruf-laeufe.json"), vorher);
+
+    // Diese Woche ist eine Quelle ausgefallen: der naechste Start versucht es erneut.
+    w.schreib("abruf-laeufe.json", &buch(1));
+    w.kompass(&["abruf", "--wenn-faellig"]);
+    assert_eq!(json(&w.pfad("abruf-laeufe.json"))["laeufe"].as_array().unwrap().len(), 2);
+}
+
+#[test]
+fn verwerfen_steht_im_protokoll() {
+    let w = Werkstatt::neu("abruf-verwerfen");
+    w.schreib("quellen.json", QUELLEN_OHNE_ERLAUBNIS);
+    assert!(!w.kompass(&["abruf-verwerfen", "--grund", "x"]).status.success(), "ohne Lauf");
+    w.kompass(&["abruf"]);
+    w.muss(&["abruf-verwerfen", "--grund", "Bestandspruefung fehlgeschlagen"]);
+    let lauf = json(&w.pfad("abruf-laeufe.json"))["laeufe"][0].clone();
+    assert_eq!(lauf["verworfen"], "Bestandspruefung fehlgeschlagen");
+    assert!(w.muss(&["abruf-bericht", "--kurz"]).contains("VERWORFEN"));
+}
+
+#[test]
+fn bremse_haelt_geschrumpfte_fassung_an_und_laesst_sich_von_hand_loesen() {
+    let w = Werkstatt::neu("bremse");
+    let lang = "Ein ausfuehrlicher Zweck, der den groessten Teil des Textes dieser Probe ausmacht.";
+    w.schreib("zusammenfassungen/probe.json", &zusammenfassung("2026-01-01", lang, ""));
+    w.muss(&["zusammenfassungen"]);
+    let register = w.lies("rw/probe/fassungen.json");
+
+    w.schreib("zusammenfassungen/probe.json", &zusammenfassung("2026-02-01", "Kurz.", ""));
+    let aus = w.kompass(&["zusammenfassungen"]);
+    assert!(!aus.status.success());
+    let meldung = String::from_utf8_lossy(&aus.stderr).to_string();
+    assert!(meldung.contains("Text schrumpft"), "{meldung}");
+    assert!(meldung.contains("--rw probe --trotz-bremse"), "nennt den Ausweg: {meldung}");
+    assert_eq!(w.lies("rw/probe/fassungen.json"), register);
+    assert!(!w.pfad("rw/probe/2026-02-01").exists());
+
+    w.muss(&["zusammenfassungen", "--rw", "probe", "--trotz-bremse"]);
+    let register = json(&w.pfad("rw/probe/fassungen.json"));
+    assert_eq!(register["fassungen"][1]["id"], "2026-02-01");
+}
+
+#[test]
+fn wiederholte_laeufe_schreiben_keine_neuen_uhrzeiten() {
+    let w = Werkstatt::neu("uhrzeiten");
+    w.schreib("zusammenfassungen/probe.json", &zusammenfassung("2026-01-01", "Erster Zweck.", ""));
+    w.muss(&["zusammenfassungen"]);
+    let dateien = [
+        "bestand.json",
+        "suchindex.json",
+        "verweise.json",
+        "rw/probe/fassungen.json",
+        "rw/probe/2026-01-01/struktur.json",
+        "rw/probe/2026-01-01/index-de.json",
+    ];
+    let vorher: Vec<String> = dateien.iter().map(|d| w.lies(d)).collect();
+    // Die Zeitstempel sind sekundengenau - sonst bewiese der Test nichts.
+    std::thread::sleep(std::time::Duration::from_millis(1100));
+    let aus = w.muss(&["zusammenfassungen"]);
+    assert!(aus.contains("stehen schon so im Bestand"), "{aus}");
+    w.muss(&["index"]);
+    w.muss(&["verweise"]);
+    for (d, v) in dateien.iter().zip(vorher) {
+        assert_eq!(w.lies(d), v, "{d} wurde ohne Anlass neu geschrieben");
+    }
 }
