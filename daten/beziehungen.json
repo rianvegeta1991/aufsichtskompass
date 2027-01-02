@@ -1,5 +1,5 @@
 {
-  "stand": "2026-10-08",
+  "stand": "2027-01-02",
   "hinweis": "Fachliche Beziehungen zwischen Fundstellen. Was sich aus dem Wortlaut ergibt (Verweise), steht dagegen in verweise.json und wird vom Werkzeug erzeugt. Jede Beziehung hier nennt Quelle der Zuordnung, Begründung, Konfidenz und Prüfstatus; 'geprueft: false' heißt: noch nicht fachlich abgenommen.",
   "typen": {
     "entspricht": "Gleiche Anforderung in anderem Regelwerk",
@@ -2216,6 +2216,162 @@
       "begruendung": "Die Delegierte Verordnung (EU) 2026/269 ändert die Delegierte Verordnung (EU) 2015/35 (versicherungstechnische Rückstellungen, langfristige Garantien, Eigenmittel, Aktienrisiko u. a.). Sie gilt zusammen mit der Überarbeitung der Richtlinie ab dem 30.01.2027. Der Text der Delegierten Verordnung 2015/35 im Bestand ist die Ursprungsfassung. Die Änderungen betreffen überwiegend die Kapitalseite, nicht die IKT-Governance; die Vorschriften zur Auslagerung und Geschäftsorganisation sind nach dem Titel der Verordnung nicht ihr Gegenstand (am Einzeltext noch nicht geprüft).",
       "quelle": "Delegierte Verordnung (EU) 2026/269",
       "konfidenz": "mittel",
+      "geprueft": false
+    },
+    {
+      "id": "mago-kl-3-vag-211",
+      "von": {
+        "rw": "mago-kleine-vu",
+        "pfad": "rz/3"
+      },
+      "nach": {
+        "rw": "vag",
+        "pfad": "par/211"
+      },
+      "typ": "konkretisiert",
+      "themen": [
+        "it-governance"
+      ],
+      "begruendung": "Randziffer 3 bestimmt den Anwendungsbereich über § 211 VAG: erfasst sind alle von der BaFin beaufsichtigten Erstversicherungsunternehmen, die dessen Voraussetzungen erfüllen. Welche Vorschriften zur Geschäftsorganisation für sie nicht oder nur mit Maßgaben gelten, regelt § 212 VAG.",
+      "quelle": "Wortlaut der Vorschrift",
+      "konfidenz": "hoch",
+      "geprueft": false
+    },
+    {
+      "id": "mago-kl-14-vag-23",
+      "von": {
+        "rw": "mago-kleine-vu",
+        "pfad": "rz/14"
+      },
+      "nach": {
+        "rw": "vag",
+        "pfad": "par/23"
+      },
+      "typ": "konkretisiert",
+      "themen": [
+        "it-governance",
+        "leitungsorgan"
+      ],
+      "begruendung": "Das Rundschreiben legt die Vorschriften des VAG über die Geschäftsorganisation für die BaFin verbindlich aus (Randziffer 1). Randziffer 14 füllt § 23 VAG mit der nicht delegierbaren Gesamtverantwortung der Geschäftsleitung aus.",
+      "quelle": "Wortlaut der Vorschrift",
+      "konfidenz": "hoch",
+      "geprueft": false
+    },
+    {
+      "id": "mago-kl-78-vag-29",
+      "von": {
+        "rw": "mago-kleine-vu",
+        "pfad": "rz/78"
+      },
+      "nach": {
+        "rw": "vag",
+        "pfad": "par/29"
+      },
+      "typ": "konkretisiert",
+      "themen": [
+        "iks"
+      ],
+      "begruendung": "Randziffer 78 beschreibt, was das interne Kontrollsystem nach § 29 VAG leisten muss. Eine Compliance-Funktion müssen kleine Unternehmen nach § 212 Absatz 3 Nummer 9 VAG nicht vorhalten.",
+      "quelle": "Wortlaut der Vorschrift",
+      "konfidenz": "hoch",
+      "geprueft": false
+    },
+    {
+      "id": "mago-kl-95-vag-32",
+      "von": {
+        "rw": "mago-kleine-vu",
+        "pfad": "rz/95"
+      },
+      "nach": {
+        "rw": "vag",
+        "pfad": "par/32"
+      },
+      "typ": "konkretisiert",
+      "themen": [
+        "drittparteien-auslagerung",
+        "leitungsorgan"
+      ],
+      "begruendung": "§ 32 VAG belässt die Verantwortung beim ausgliedernden Unternehmen. Randziffer 95 zieht daraus die Grenze: Die Letztverantwortung bleibt auch bei Sub-Delegationen bei der gesamten Geschäftsleitung, originäre Leitungsaufgaben sind nicht ausgliederbar.",
+      "quelle": "Wortlaut der Vorschrift",
+      "konfidenz": "hoch",
+      "geprueft": false
+    },
+    {
+      "id": "mago-kl-14-mago-15",
+      "von": {
+        "rw": "mago-kleine-vu",
+        "pfad": "rz/14"
+      },
+      "nach": {
+        "rw": "mago-va",
+        "pfad": "rz/15"
+      },
+      "typ": "entspricht",
+      "themen": [
+        "leitungsorgan",
+        "it-governance"
+      ],
+      "begruendung": "Gleiche Anforderung für verschiedene Adressaten: Randziffer 14 gilt für kleine Unternehmen nach § 211 VAG, Randziffer 15 der MaGo für SII-VU für Unternehmen unter Solvabilität II. Die beiden Rundschreiben schließen sich im Anwendungsbereich gegenseitig aus.",
+      "quelle": "Wortlaut der Vorschrift",
+      "konfidenz": "hoch",
+      "geprueft": false
+    },
+    {
+      "id": "mago-35-mago-kl-26",
+      "von": {
+        "rw": "mago-va",
+        "pfad": "rz/35"
+      },
+      "nach": {
+        "rw": "mago-kleine-vu",
+        "pfad": "rz/26"
+      },
+      "typ": "geht-weiter",
+      "themen": [
+        "funktionstrennung"
+      ],
+      "begruendung": "Unter Solvabilität II ist eine Abweichung von der Funktionstrennung nur im Einzelfall möglich (Randziffer 35). Für kleine Unternehmen unterstellt Randziffer 26, dass die Zuständigkeiten in der Regel angemessen getrennt sind, solange Interessenkonflikten begegnet wird und Aufgaben objektiv und unabhängig wahrgenommen werden.",
+      "quelle": "Wortlaut der Vorschrift",
+      "konfidenz": "hoch",
+      "geprueft": false
+    },
+    {
+      "id": "mago-kl-66-mago-168",
+      "von": {
+        "rw": "mago-kleine-vu",
+        "pfad": "rz/66"
+      },
+      "nach": {
+        "rw": "mago-va",
+        "pfad": "rz/168"
+      },
+      "typ": "entspricht",
+      "themen": [
+        "ikt-risikomanagement",
+        "iks"
+      ],
+      "begruendung": "Beide Randziffern zählen IT-Risiken wortgleich zu den operationellen Risiken. Der Unterschied liegt daneben: Für Unternehmen unter Solvabilität II kommt DORA hinzu, für Versicherer im Sinne von Artikel 4 der Solvabilität-II-Richtlinie nach Artikel 2 Absatz 3 Buchstabe b DORA nicht.",
+      "quelle": "Wortlaut der Vorschrift",
+      "konfidenz": "hoch",
+      "geprueft": false
+    },
+    {
+      "id": "mago-kl-125-mago-251",
+      "von": {
+        "rw": "mago-kleine-vu",
+        "pfad": "rz/125"
+      },
+      "nach": {
+        "rw": "mago-va",
+        "pfad": "rz/251"
+      },
+      "typ": "entspricht",
+      "themen": [
+        "bcm-backup"
+      ],
+      "begruendung": "Beide Rundschreiben beschreiben das Notfallmanagement mit demselben Ziel: Verfügbarkeit wesentlicher Daten und Funktionen und Fortführung der Geschäftstätigkeit in Krisen.",
+      "quelle": "Wortlaut der Vorschrift",
+      "konfidenz": "hoch",
       "geprueft": false
     }
   ]

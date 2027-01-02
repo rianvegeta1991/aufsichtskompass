@@ -1,5 +1,5 @@
 {
-  "gebaut": "2026-12-29T17:26:48Z",
+  "gebaut": "2027-01-02T13:31:48Z",
   "bestand": {
     "ai-act": {
       "fassung": {
@@ -828,6 +828,24 @@
         },
         "hash": "79dc4a2efb56f36d0cf52c491e979dc0dbf336a00426c104ae99708e8a5cd75b",
         "fundstellen": 34
+      },
+      "sprachen": [
+        "de"
+      ],
+      "fassungen": 1
+    },
+    "mago-kleine-vu": {
+      "fassung": {
+        "id": "2020-03-06",
+        "stand": "2020-03-06T00:00:00Z",
+        "abgerufen": "2027-01-02T13:30:35Z",
+        "quelle": {
+          "name": "Rundschreiben 01/2020 (VA) Aufsichtsrechtliche Mindestanforderungen an die Geschäftsorganisation von kleinen Versicherungsunternehmen nach § 211 VAG (MaGo für kleine VU)",
+          "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Rundschreiben/2020/rs_2020_01_mindestanforderungen_geschaeftsorganisation_vu_va.html",
+          "hinweis": "© Bundesanstalt für Finanzdienstleistungsaufsicht / www.bafin.de – Wiedergabe unverändert und mit Quellenangabe, wie es die Nutzungsbedingungen der BaFin vorsehen. Rechtsverbindlich ist allein die von der BaFin veröffentlichte Fassung."
+        },
+        "hash": "3b7db66a4e55b8b82f304a2ffe9497f20ce7b31ab32600952de0786fdf1d6c91",
+        "fundstellen": 130
       },
       "sprachen": [
         "de"

@@ -342,6 +342,14 @@
       "aktiv": true
     },
     {
+      "regelwerk": "mago-kleine-vu",
+      "typ": "bafin",
+      "bauart": "rundschreiben",
+      "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Rundschreiben/2020/rs_2020_01_mindestanforderungen_geschaeftsorganisation_vu_va.html",
+      "nutzung": "bafin",
+      "aktiv": true
+    },
+    {
       "regelwerk": "marisk",
       "typ": "bafin-pdf",
       "sprachen": [

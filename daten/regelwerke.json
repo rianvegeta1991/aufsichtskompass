@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-29",
+  "stand": "2027-01-02",
   "hinweis": "Redaktioneller Katalog. Jeder Eintrag traegt 'geprueft': solange false, ist die Angabe noch nicht gegen die amtliche Quelle abgeglichen. Die zwoelf DORA-Level-2-Rechtsakte stammen aus einer SPARQL-Abfrage des CELLAR-Dienstes (Rechtsgrundlage CELEX 32022R2554) und sind mit amtlichem Titel uebernommen. VAIT und BAIT sind bewusst nicht enthalten.",
   "verbindlichkeit": {
     "bindend": "unmittelbar rechtsverbindlich",
@@ -387,27 +387,32 @@
     {
       "id": "mago-kleine-vu",
       "kurzname": "MaGo für kleine VU",
-      "langtitel": "Mindestanforderungen an die Geschäftsorganisation kleiner Versicherungsunternehmen",
+      "langtitel": "Aufsichtsrechtliche Mindestanforderungen an die Geschäftsorganisation von kleinen Versicherungsunternehmen nach § 211 VAG (MaGo für kleine VU), Rundschreiben 01/2020 (VA)",
       "typ": "BaFin-Rundschreiben",
       "herausgeber": "BaFin",
       "verbindlichkeit": "auslegung",
-      "status": "zu prüfen",
-      "gueltigAb": null,
+      "status": "in Kraft",
+      "gueltigAb": "2020-04-01",
       "gueltigBis": null,
       "quelle": {
-        "url": "https://www.bafin.de/",
-        "suchbegriff": "MaGo kleine Versicherungsunternehmen"
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Rundschreiben/2020/rs_2020_01_mindestanforderungen_geschaeftsorganisation_vu_va.html",
+        "suchbegriff": "MaGo für kleine VU Rundschreiben 01/2020 (VA)"
       },
-      "modus": "zusammenfassung",
-      "tiefe": "grob",
+      "modus": "original",
+      "tiefe": "voll",
       "relevanz": "referenz",
       "gruppe": "aufsicht-de",
       "themen": [
         "it-governance",
-        "iks"
+        "iks",
+        "ikt-risikomanagement",
+        "drittparteien-auslagerung",
+        "bcm-backup",
+        "leitungsorgan",
+        "funktionstrennung"
       ],
-      "geprueft": false,
-      "hinweis": "Stand 01.10.2026 in der Rundschreiben-Übersicht der BaFin nicht mehr unter „MaGo\" geführt; auffindbar ist nur noch ein Begleittext von 2020. Fortgeltung vor einer Verwendung klären. Kleine Unternehmen unterhalb von Solvabilität II fallen zudem nicht unter DORA."
+      "geprueft": true,
+      "hinweis": "Rundschreiben 01/2020 (VA) vom 06.03.2020, in Kraft seit 01.04.2020 (Rz. 8), Volltext über bafin.de (abgerufen am 02.01.2027, ohne Aufhebungsvermerk). Gilt für Erstversicherungsunternehmen unter Aufsicht der BaFin, die die Voraussetzungen des § 211 VAG erfüllen (Rz. 3). Die Neufassung der MaGo für SII-VU hebt nur das Rundschreiben 02/2017 (VA) auf und nimmt kleine Unternehmen ausdrücklich aus (dort Rz. 2). DORA gilt nach Artikel 2 Absatz 3 Buchstabe b nicht für Versicherer im Sinne von Artikel 4 der Solvabilität-II-Richtlinie, also im Regelfall nicht für Unternehmen nach § 211 VAG – anders, wenn ein Unternehmen auf Antrag nicht als kleines behandelt wird (§ 211 Absatz 4 VAG). Ab 30.01.2027 hebt die Richtlinie (EU) 2025/2 die Schwellen des Artikels 4 an, der Kreis der Ausgenommenen wird also größer. Achtung: Rz. 7 und 58 verweisen noch auf die VAIT, die mit Ablauf des 16.01.2025 aufgehoben sind. Nach dem BaFin-Schreiben vom 19.12.2024 müssen auch Unternehmen außerhalb von DORA IKT- und Cyberrisiken im Rahmen der ordnungsgemäßen Geschäftsorganisation angemessen behandeln."
     },
     {
       "id": "bafin-dora-mitteilung",
