@@ -162,6 +162,18 @@
       ],
       "beleg": "C5:2026 Version 1.1.1, Abschnitt 3.5 (BSI)",
       "geprueft": true
+    },
+    {
+      "datum": "2027-12-31",
+      "titel": "COBIT 2019 läuft aus",
+      "folge": "COBIT 7 ist am 19.11.2026 erschienen. Wer Kontrollen auf COBIT 2019 bezieht, sollte die Umstellung bis dahin planen.",
+      "rw": "cobit2019",
+      "pfad": "",
+      "themen": [
+        "it-governance"
+      ],
+      "beleg": "Ankündigung der ISACA, Abgleich durch KI am 02.01.2027",
+      "geprueft": false
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
   "regelwerk": "isae3402",
-  "bezugsfassung": "ISAE 3402 – Assurance Reports on Controls at a Service Organization (IAASB)",
-  "stand": "2026-10-08",
-  "herkunft": "KI-erstellt aus dem Gedächtnis, nicht gegen das Original abgeglichen",
-  "geprueft": false,
-  "hinweis": "ISAE 3402 ist ein internationaler Standard des International Auditing and Assurance Standards Board (IAASB); er ist urheberrechtlich geschützt und wird nur grob in eigenen Worten zusammengefasst. Die Beschreibung stammt aus dem Gedächtnis; die Ausgabe ist gegen die aktuelle Fassung abzugleichen. Das US-amerikanische Gegenstück ist SOC 1 nach AICPA (SSAE 18); die Berichte sind vergleichbar, aber nicht identisch.",
+  "bezugsfassung": "ISAE 3402 – Assurance Reports on Controls at a Service Organization (IAASB), Fassung im Handbuch 2021",
+  "stand": "2027-01-02",
+  "herkunft": "KI-erstellt, am 02.01.2027 am Standardtext im IAASB-Handbuch 2021 abgeglichen",
+  "geprueft": true,
+  "hinweis": "Eigene Zusammenfassung in eigenen Worten; Textziffern (Tz.) als Fundstelle. Alle vier Einträge wurden am 02.01.2027 am Text im frei abrufbaren IAASB-Handbuch 2021, Band 2 geprüft; spätere Folgeänderungen durch andere Standards sind nicht verfolgt. „Nachweise“ und „Bezüge“ sind eigene Angaben. Das US-amerikanische Gegenstück ist SOC 1.",
   "quelle": {
-    "name": "IAASB, ISAE 3402",
-    "url": "https://www.iaasb.org/"
+    "name": "IAASB, Handbook 2021, Volume 2 (ISAE 3402)",
+    "url": "https://www.ifac.org/system/files/publications/files/IAASB-2021-Handbook-Volume-2.pdf"
   },
   "gruppen": [
     {
@@ -21,10 +21,11 @@
       "titel": "Zweck und Anwendungsfall",
       "gruppe": "S",
       "pfad": "i/zweck",
-      "zweck": "Ein Dienstleistungsunternehmen (Service Organization) lässt die Kontrollen, die für das interne Kontrollsystem seiner Kunden bedeutsam sind, von einem Prüfer beurteilen. Der Bericht ersetzt viele Einzelprüfungen durch die Kunden.",
+      "zweck": "Ein Prüfer beurteilt beim Dienstleister diejenigen Kontrollen, die für das rechnungslegungsbezogene interne Kontrollsystem der Kunden bedeutsam sind. Der Bericht richtet sich an die Kunden und deren Abschlussprüfer. Der Standard ergänzt ISAE 3000 und gilt für Berichtszeiträume, die am oder nach dem 15. Juni 2011 enden.",
       "anforderungen": [
-        "Das Dienstleistungsunternehmen beschreibt sein System und erklärt, dass die Beschreibung zutrifft und die Kontrollen angemessen aufgebaut sind (und wirken)",
-        "Ein unabhängiger Prüfer erteilt darüber ein Urteil mit hinreichender Sicherheit"
+        "Der Dienstleister beschreibt sein System und erklärt schriftlich, dass die Beschreibung zutrifft und die Kontrollen angemessen ausgestaltet sind, bei Typ 2 auch wirksam",
+        "Ein unabhängiger Prüfer urteilt darüber mit hinreichender Sicherheit",
+        "Kontrollen ohne Bezug zur Rechnungslegung der Kunden, etwa reine Datenschutz- oder Verfügbarkeitsthemen, fallen nicht darunter; dafür kommt ISAE 3000 in Betracht"
       ],
       "nachweise": [
         "Bericht des Prüfers mit Systembeschreibung und Erklärung der Leitung"
@@ -38,10 +39,11 @@
       "titel": "Typ 1 und Typ 2",
       "gruppe": "S",
       "pfad": "i/typen",
-      "zweck": "Typ 1 beurteilt Beschreibung und Angemessenheit des Aufbaus der Kontrollen zu einem bestimmten Stichtag. Typ 2 beurteilt zusätzlich die Wirksamkeit der Kontrollen über einen Zeitraum, der üblicherweise sechs Monate oder länger beträgt (die Norm selbst schreibt nach meiner Kenntnis keine feste Mindestdauer vor).",
+      "zweck": "Typ 1 beurteilt Beschreibung und Ausgestaltung der Kontrollen zu einem Stichtag. Typ 2 beurteilt beides über einen Zeitraum und zusätzlich die Wirksamkeit. Üblich sind mindestens sechs Monate; eine starre Mindestdauer gibt es nicht, bei kürzeren Zeiträumen kann der Prüfer die Gründe im Bericht nennen (Tz. A30).",
       "anforderungen": [
-        "Typ 1: Stichtag, Aufbau",
-        "Typ 2: Zeitraum, Aufbau und Wirksamkeit mit Testergebnissen"
+        "Typ 1: Stichtag, Beschreibung und Ausgestaltung",
+        "Typ 2: Zeitraum, zusätzlich Wirksamkeit, mit Beschreibung der Tests und ihrer Ergebnisse",
+        "Typ 2 nennt auch festgestellte Abweichungen, selbst wenn das Kontrollziel insgesamt erreicht ist (Tz. 54)"
       ],
       "nachweise": [
         "Berichtstyp und Zeitraum prüfen"
@@ -55,10 +57,12 @@
       "titel": "Ergänzende Kontrollen der Kunden und Unterdienstleister",
       "gruppe": "S",
       "pfad": "i/kunden",
-      "zweck": "Der Bericht benennt Kontrollen, die der Kunde selbst umsetzen muss, damit die Ziele erreicht werden (complementary user entity controls), und behandelt Unterdienstleister entweder im Bericht (inklusive Methode) oder ausgeschlossen (Carve-out-Methode).",
+      "zweck": "Manche Kontrollziele sind nur erreichbar, wenn auch der Kunde Kontrollen umsetzt; die Beschreibung nennt sie, der Prüfer beurteilt sie nicht. Unterdienstleister sind entweder einbezogen (Inclusive-Methode) oder ausgenommen (Carve-out-Methode).",
       "anforderungen": [
-        "Ergänzende Kundenkontrollen identifizieren und umsetzen",
-        "Bei Carve-out Berichte der Unterdienstleister gesondert beschaffen"
+        "Ergänzende Kundenkontrollen aus dem Bericht übernehmen und umsetzen",
+        "Carve-out: Ziele und Kontrollen des Unterdienstleisters fehlen; enthalten sind nur die Kontrollen, mit denen der Dienstleister ihn überwacht",
+        "Inclusive: Ziele und Kontrollen des Unterdienstleisters sind beschrieben und mitgeprüft",
+        "Bei Carve-out Berichte der Unterdienstleister gesondert beschaffen (eigene Empfehlung)"
       ],
       "nachweise": [
         "Liste der ergänzenden Kundenkontrollen"
@@ -72,16 +76,17 @@
       "titel": "Nutzung der Berichte durch Auslagerer und Aufsicht",
       "gruppe": "S",
       "pfad": "i/nutzung",
-      "zweck": "Das auslagernde Unternehmen und dessen Prüfer werten den Bericht aus: Eignung der Kontrollziele, Abdeckung der relevanten Systeme, Ausnahmen, Zeitraum und Lücken.",
+      "zweck": "Der Bericht ist nur für Kunden und deren Prüfer bestimmt, die ihn zusammen mit ihren eigenen Kontrollen einordnen können (Tz. 53). Für die Auswertung im Versicherungsunternehmen empfiehlt sich ein fester Ablauf; die folgenden Punkte sind eigene Empfehlungen, keine Vorgaben des Standards.",
       "anforderungen": [
-        "Abdeckung gegen die eigenen Anforderungen prüfen",
-        "Ausnahmen und Feststellungen nachverfolgen"
+        "Prüfen, ob Leistungen, Systeme und Zeitraum die eigenen Anforderungen abdecken",
+        "Art des Urteils lesen: uneingeschränkt, eingeschränkt, versagt oder nicht erteilt",
+        "Abweichungen, ausgenommene Unterdienstleister und Lücken bis zum eigenen Stichtag nachverfolgen"
       ],
       "nachweise": [
         "Auswertung des Berichts"
       ],
       "bezuege": [
-        "Die Aufsicht kann zusätzliche Prüf- und Zugangsrechte verlangen (Artikel 30 Absatz 3 DORA); ein Bericht ersetzt diese nicht."
+        "Zugangs-, Inspektions- und Auditrechte nach Artikel 30 Absatz 3 Buchstabe e DORA (kritische oder wichtige Funktionen) ersetzt ein Bericht nicht."
       ]
     }
   ]

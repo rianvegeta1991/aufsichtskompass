@@ -11,6 +11,19 @@
         "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein ISO/IEC 27001 (ISO/IEC 27001:2022)."
       },
       "hash": "ffc9810a01897458914132866c9701eb700520fbf1513d12a9dfa57a25d81d43",
+      "gueltig_bis": "2027-01-02T00:00:00Z",
+      "fundstellen": 100
+    },
+    {
+      "id": "2027-01-02",
+      "stand": "2027-01-02T00:00:00Z",
+      "abgerufen": "2027-01-02T13:45:09Z",
+      "quelle": {
+        "name": "Eigene Zusammenfassung (KI-erstellt; Klauseln 4–10, Kennungen und Titel am 02.01.2027 an Normvorschau und DIN-Inhaltsverzeichnis abgeglichen, Inhalte nicht, ungeprüft) – Bezugsfassung: ISO/IEC 27001:2022 mit Änderung 1:2024",
+        "url": "https://www.iso.org/standard/27001",
+        "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein ISO/IEC 27001 (ISO/IEC 27001:2022 mit Änderung 1:2024)."
+      },
+      "hash": "647ef4f1b70dc568bba2f3f371fe174f02ba22bf87e619a70e35e33ed09ec02b",
       "fundstellen": 100
     }
   ]

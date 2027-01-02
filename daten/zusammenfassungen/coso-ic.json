@@ -1,13 +1,13 @@
 {
   "regelwerk": "coso-ic",
-  "bezugsfassung": "COSO, Internal Control – Integrated Framework (2013): fünf Komponenten, siebzehn Prinzipien",
-  "stand": "2026-10-08",
-  "herkunft": "KI-erstellt aus dem Gedächtnis, nicht gegen das Original abgeglichen",
+  "bezugsfassung": "COSO, Internal Control – Integrated Framework (Mai 2013): fünf Komponenten, siebzehn Prinzipien",
+  "stand": "2027-01-02",
+  "herkunft": "KI-erstellt; Komponenten und Prinzipien am 02.01.2027 an der COSO Executive Summary abgeglichen, Umsetzungsbeispiele nicht",
   "geprueft": false,
-  "hinweis": "Kein zulässiger Volltext: Das COSO-Rahmenwerk ist urheberrechtlich geschützt. Hier stehen die fünf Komponenten und die siebzehn Prinzipien, wie sie allgemein bekannt sind, jeweils in eigenen Worten und mit stichwortartigen Merkmalen – die „Points of Focus“ des Originals sind nicht wiedergegeben. Das Rahmenwerk dient als Referenz für das interne Kontrollsystem; es ist keine Rechtsvorschrift. Titel und Zählung der Prinzipien stammen aus dem Gedächtnis; sie sind allgemein bekannt, aber gegen das Original abzugleichen.",
+  "hinweis": "Kein zulässiger Volltext: Das Rahmenwerk ist urheberrechtlich geschützt und kostenpflichtig. Geprüft am 02.01.2027 an der öffentlichen Executive Summary: Zahl, Zählung, Zuordnung und Kernaussage der fünf Komponenten und siebzehn Prinzipien. Nicht geprüft: die stichwortartigen Umsetzungspunkte; sie sind eigene Beispiele und nicht die „Points of Focus“ des Originals. Keine Rechtsvorschrift.",
   "quelle": {
-    "name": "COSO Internal Control – Integrated Framework",
-    "url": "https://www.coso.org/"
+    "name": "COSO, Internal Control – Integrated Framework, Executive Summary",
+    "url": "https://www.coso.org/_files/ugd/3059fc_1df7d5dd38074006bce8fdf621a942cf.pdf"
   },
   "gruppen": [
     {
@@ -237,7 +237,7 @@
         "Nachweise zur Umsetzung dieses Prinzips"
       ],
       "bezuege": [
-        "Allgemeine IT-Kontrollen entsprechen den Anforderungen des Kapitels II DORA; prüfungsrelevant nach IDW PS 330."
+        "Allgemeine IT-Kontrollen entsprechen den Anforderungen des Kapitels II DORA; in der Abschlussprüfung relevant nach ISA [DE] 315 (Revised 2019)."
       ]
     },
     {
@@ -269,7 +269,7 @@
         "Dokumentation der Kontrollen und der Beurteilungen"
       ],
       "bezuege": [
-        "Berichtswesen nach Artikel 13 DORA."
+        "Berichtswesen nach Artikel 13 Absatz 5 DORA."
       ]
     },
     {

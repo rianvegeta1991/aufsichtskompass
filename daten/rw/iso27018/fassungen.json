@@ -11,6 +11,19 @@
         "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein ISO/IEC 27018 (ISO/IEC 27018:2019 – Leitfaden zum Schutz personenbezogener Daten (PII) in öffentlichen Clouds, in denen der Anbieter als Auftragsverarbeiter handelt)."
       },
       "hash": "6de5cc6764984810c043d1b4e2261a889d55fa9bee85d7fbe4245bf4d706f864",
+      "gueltig_bis": "2027-01-02T00:00:00Z",
+      "fundstellen": 10
+    },
+    {
+      "id": "2027-01-02",
+      "stand": "2027-01-02T00:00:00Z",
+      "abgerufen": "2027-01-02T13:45:13Z",
+      "quelle": {
+        "name": "Eigene Zusammenfassung (KI-erstellt; Ausgabe und Aufbau am 02.01.2027 an der Normvorschau abgeglichen, Inhalte nicht, ungeprüft) – Bezugsfassung: ISO/IEC 27018:2025 (3. Ausgabe, August 2025); Inhalte auf Grundlage der Ausgabe 2019",
+        "url": "https://webstore.iec.ch/en/publication/109374",
+        "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein ISO/IEC 27018:2025 (IEC Webstore) (ISO/IEC 27018:2025 (3. Ausgabe, August 2025); Inhalte auf Grundlage der Ausgabe 2019)."
+      },
+      "hash": "ccf1a9f08d1438efdbeca869b8755fb8cb207bf619c1afd1948e164f2840c55d",
       "fundstellen": 10
     }
   ]

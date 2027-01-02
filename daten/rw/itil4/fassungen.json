@@ -11,6 +11,19 @@
         "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein ITIL 4 (PeopleCert / AXELOS) (ITIL 4 (Service Value System, 34 Practices))."
       },
       "hash": "79dc4a2efb56f36d0cf52c491e979dc0dbf336a00426c104ae99708e8a5cd75b",
+      "gueltig_bis": "2027-01-02T00:00:00Z",
+      "fundstellen": 34
+    },
+    {
+      "id": "2027-01-02",
+      "stand": "2027-01-02T00:00:00Z",
+      "abgerufen": "2027-01-02T13:45:18Z",
+      "quelle": {
+        "name": "Eigene Zusammenfassung (KI-erstellt; Zahl, Gruppen und Namen der 34 Practices am 02.01.2027 an öffentlichen Übersichten abgeglichen, Inhalte nicht, ungeprüft) – Bezugsfassung: ITIL 4 (Service Value System, 34 Practices)",
+        "url": "https://www.peoplecert.org/help-and-support/faq-itil",
+        "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein PeopleCert, ITIL – häufige Fragen (ITIL 4 (Service Value System, 34 Practices))."
+      },
+      "hash": "3f6a004e21bac0d0da8eaf3439dc8a79934866d2daa3b02606e58576be86e6ca",
       "fundstellen": 34
     }
   ]

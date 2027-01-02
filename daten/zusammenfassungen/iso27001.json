@@ -1,10 +1,10 @@
 {
   "regelwerk": "iso27001",
-  "bezugsfassung": "ISO/IEC 27001:2022",
-  "stand": "2026-10-01",
-  "herkunft": "KI-erstellt",
+  "bezugsfassung": "ISO/IEC 27001:2022 mit Änderung 1:2024",
+  "stand": "2027-01-02",
+  "herkunft": "KI-erstellt; Klauseln 4–10, Kennungen und Titel am 02.01.2027 an Normvorschau und DIN-Inhaltsverzeichnis abgeglichen, Inhalte nicht",
   "geprueft": false,
-  "hinweis": "Eigene Zusammenfassung in eigenen Worten. Der Normtext ist kostenpflichtig und darf hier nicht stehen; wiedergegeben werden Kennung und Titel sowie eine selbst verfasste Darstellung von Zweck, Kernanforderungen, typischen Nachweisen und Bezuegen. Kennungen und Titel sind gegen die Norm abzugleichen - solange 'geprueft: false' steht, ist das nicht geschehen.",
+  "hinweis": "Eigene Zusammenfassung in eigenen Worten; der Normtext ist kostenpflichtig und steht hier nicht. Geprüft am 02.01.2027: Ausgabe (3. Ausgabe von Oktober 2022 mit Änderung 1:2024 zum Klimawandel), Gliederung der Klauseln 4 bis 10 an der Normvorschau, Kennungen und deutsche Titel der 93 Controls am Inhaltsverzeichnis der DIN EN ISO/IEC 27002:2024-01. Nicht geprüft: Zweck, Anforderungen und Nachweise, weil sie nur im kostenpflichtigen Original stehen. Die Bezüge zu DORA sind am Verordnungstext geprüft.",
   "quelle": {
     "name": "ISO/IEC 27001",
     "url": "https://www.iso.org/standard/27001"
@@ -42,7 +42,8 @@
         "Interne und externe Themen bestimmen, die auf die Informationssicherheit wirken",
         "Interessierte Parteien und ihre Anforderungen erfassen, einschließlich rechtlicher und aufsichtlicher Vorgaben",
         "Den Anwendungsbereich des Managementsystems festlegen und begründen, auch die Ausschlüsse",
-        "Das Managementsystem einrichten, betreiben und fortlaufend verbessern"
+        "Das Managementsystem einrichten, betreiben und fortlaufend verbessern",
+        "Prüfen, ob der Klimawandel für die Informationssicherheit ein relevantes Thema ist (Änderung 1:2024)"
       ],
       "nachweise": [
         "Kontextanalyse",
@@ -183,7 +184,7 @@
     },
     {
       "kennung": "A.5.1",
-      "titel": "Informationssicherheitsrichtlinien",
+      "titel": "Informationssicherheitspolitik und -richtlinien",
       "gruppe": "A.5",
       "pfad": "a/5.1",
       "zweck": "Eine von der Leitung verabschiedete Leitlinie und darauf aufbauende themenspezifische Richtlinien geben die Richtung vor und machen Erwartungen verbindlich.",
@@ -203,7 +204,7 @@
     },
     {
       "kennung": "A.5.2",
-      "titel": "Rollen und Verantwortlichkeiten der Informationssicherheit",
+      "titel": "Informationssicherheitsrollen und -verantwortlichkeiten",
       "gruppe": "A.5",
       "pfad": "a/5.2",
       "zweck": "Sicherheit braucht Zuständige. Rollen sind zu benennen, abzugrenzen und mit Befugnissen auszustatten – sonst bleibt Verantwortung diffus.",
@@ -243,7 +244,7 @@
     },
     {
       "kennung": "A.5.4",
-      "titel": "Verantwortung der Leitung",
+      "titel": "Verantwortlichkeiten der Leitung",
       "gruppe": "A.5",
       "pfad": "a/5.4",
       "zweck": "Die Leitung fordert die Einhaltung der Vorgaben aktiv ein – durch Vorgabe, Nachfrage und Konsequenz.",
@@ -303,7 +304,7 @@
     },
     {
       "kennung": "A.5.7",
-      "titel": "Bedrohungsinformationen",
+      "titel": "Informationen über die Bedrohungslage",
       "gruppe": "A.5",
       "pfad": "a/5.7",
       "zweck": "Informationen über Bedrohungen werden gesammelt, bewertet und in Maßnahmen übersetzt – strategisch, taktisch und operativ.",
@@ -338,12 +339,12 @@
         "Abnahmeprotokolle"
       ],
       "bezuege": [
-        "Vergleichbar mit den Anforderungen an die Anwendungsentwicklung nach Artikel 9 DORA."
+        "Artikel 15 des RTS zum IKT-Risikomanagementrahmen regelt das IKT-Projektmanagement."
       ]
     },
     {
       "kennung": "A.5.9",
-      "titel": "Verzeichnis der Informationen und zugehörigen Werte",
+      "titel": "Inventar der Informationen und anderer damit verbundener Werte",
       "gruppe": "A.5",
       "pfad": "a/5.9",
       "zweck": "Wer seine Werte nicht kennt, kann sie nicht schützen. Informationen und zugehörige Assets sind zu erfassen, einem Verantwortlichen zuzuordnen und aktuell zu halten.",
@@ -364,7 +365,7 @@
     },
     {
       "kennung": "A.5.10",
-      "titel": "Zulässiger Gebrauch von Informationen und Werten",
+      "titel": "Zulässiger Gebrauch von Informationen und anderen damit verbundenen Werten",
       "gruppe": "A.5",
       "pfad": "a/5.10",
       "zweck": "Regeln für den Umgang mit Informationen und Geräten machen deutlich, was erlaubt ist – und was nicht.",
@@ -437,7 +438,7 @@
     },
     {
       "kennung": "A.5.14",
-      "titel": "Informationsübertragung",
+      "titel": "Informationsübermittlung",
       "gruppe": "A.5",
       "pfad": "a/5.14",
       "zweck": "Für jede Art der Übermittlung – elektronisch, physisch, mündlich – sind Regeln und Schutzmaßnahmen festzulegen.",
@@ -475,7 +476,7 @@
     },
     {
       "kennung": "A.5.16",
-      "titel": "Identitätsverwaltung",
+      "titel": "Identitätsmanagement",
       "gruppe": "A.5",
       "pfad": "a/5.16",
       "zweck": "Identitäten werden über ihren gesamten Lebenszyklus verwaltet – vom Anlegen bis zum Löschen, eindeutig und nachvollziehbar.",
@@ -493,7 +494,7 @@
     },
     {
       "kennung": "A.5.17",
-      "titel": "Authentisierungsinformation",
+      "titel": "Authentisierungsinformationen",
       "gruppe": "A.5",
       "pfad": "a/5.17",
       "zweck": "Passwörter und andere Authentisierungsmittel werden sicher vergeben, übermittelt, gespeichert und gewechselt.",
@@ -550,7 +551,7 @@
     },
     {
       "kennung": "A.5.20",
-      "titel": "Sicherheit in Lieferantenvereinbarungen",
+      "titel": "Behandlung von Informationssicherheit in Lieferantenvereinbarungen",
       "gruppe": "A.5",
       "pfad": "a/5.20",
       "zweck": "Was gelten soll, gehört in den Vertrag: Sicherheitsanforderungen sind mit dem Lieferanten zu vereinbaren und durchsetzbar zu machen.",
@@ -570,7 +571,7 @@
     },
     {
       "kennung": "A.5.21",
-      "titel": "Sicherheit in der IKT-Lieferkette",
+      "titel": "Umgang mit der Informationssicherheit in der IKT-Lieferkette",
       "gruppe": "A.5",
       "pfad": "a/5.21",
       "zweck": "Die Kette endet nicht beim unmittelbaren Lieferanten. Auch Unterauftragnehmer und Vorprodukte sind zu betrachten.",
@@ -589,7 +590,7 @@
     },
     {
       "kennung": "A.5.22",
-      "titel": "Überwachung und Änderung von Lieferantenleistungen",
+      "titel": "Überwachung, Überprüfung und Änderungsmanagement von Lieferantendienstleistungen",
       "gruppe": "A.5",
       "pfad": "a/5.22",
       "zweck": "Die Zusammenarbeit wird laufend überwacht; Änderungen an Leistungen werden bewertet, bevor sie wirksam werden.",
@@ -610,7 +611,7 @@
     },
     {
       "kennung": "A.5.23",
-      "titel": "Informationssicherheit bei Cloud-Diensten",
+      "titel": "Informationssicherheit für die Nutzung von Cloud-Diensten",
       "gruppe": "A.5",
       "pfad": "a/5.23",
       "zweck": "Für Cloud-Dienste gelten eigene Festlegungen: Auswahl, Nutzung, Steuerung und Ausstieg sind zu regeln.",
@@ -631,7 +632,7 @@
     },
     {
       "kennung": "A.5.24",
-      "titel": "Planung und Vorbereitung des Vorfallmanagements",
+      "titel": "Planung und Vorbereitung der Handhabung von Informationssicherheitsvorfällen",
       "gruppe": "A.5",
       "pfad": "a/5.24",
       "zweck": "Vor dem ersten Vorfall müssen Prozess, Rollen und Meldewege stehen – improvisieren kostet Zeit, die man nicht hat.",
@@ -652,7 +653,7 @@
     },
     {
       "kennung": "A.5.25",
-      "titel": "Beurteilung und Entscheidung über Sicherheitsereignisse",
+      "titel": "Beurteilung und Entscheidung über Informationssicherheitsereignisse",
       "gruppe": "A.5",
       "pfad": "a/5.25",
       "zweck": "Nicht jedes Ereignis ist ein Vorfall. Es braucht klare Kriterien, wer nach welchem Maßstab einstuft.",
@@ -671,7 +672,7 @@
     },
     {
       "kennung": "A.5.26",
-      "titel": "Reaktion auf Sicherheitsvorfälle",
+      "titel": "Reaktion auf Informationssicherheitsvorfälle",
       "gruppe": "A.5",
       "pfad": "a/5.26",
       "zweck": "Die Reaktion folgt dem vorbereiteten Verfahren: eindämmen, beheben, dokumentieren, kommunizieren.",
@@ -692,7 +693,7 @@
     },
     {
       "kennung": "A.5.27",
-      "titel": "Lernen aus Sicherheitsvorfällen",
+      "titel": "Erkenntnisse aus Informationssicherheitsvorfällen",
       "gruppe": "A.5",
       "pfad": "a/5.27",
       "zweck": "Jeder Vorfall ist eine Erkenntnisquelle: Ursachen, Wirksamkeit der Maßnahmen und Lücken sind auszuwerten.",
@@ -711,7 +712,7 @@
     },
     {
       "kennung": "A.5.28",
-      "titel": "Sammlung von Beweismaterial",
+      "titel": "Sammeln von Beweismaterial",
       "gruppe": "A.5",
       "pfad": "a/5.28",
       "zweck": "Beweise sind so zu sichern, dass sie später verwertbar bleiben – gerichtsfest, nachvollziehbar, unverändert.",
@@ -747,7 +748,7 @@
     },
     {
       "kennung": "A.5.30",
-      "titel": "IKT-Bereitschaft für die Geschäftsfortführung",
+      "titel": "IKT-Bereitschaft für Business-Continuity",
       "gruppe": "A.5",
       "pfad": "a/5.30",
       "zweck": "Die IKT muss die Wiederanlaufziele des Geschäfts tragen können – geplant, umgesetzt und getestet.",
@@ -767,7 +768,7 @@
     },
     {
       "kennung": "A.5.31",
-      "titel": "Rechtliche, gesetzliche, regulatorische und vertragliche Anforderungen",
+      "titel": "Juristische, gesetzliche, regulatorische und vertragliche Anforderungen",
       "gruppe": "A.5",
       "pfad": "a/5.31",
       "zweck": "Alle einschlägigen Anforderungen sind zu ermitteln, zu dokumentieren und aktuell zu halten – und ihre Einhaltung ist nachzuweisen.",
@@ -786,7 +787,7 @@
     },
     {
       "kennung": "A.5.32",
-      "titel": "Geistiges Eigentum",
+      "titel": "Geistige Eigentumsrechte",
       "gruppe": "A.5",
       "pfad": "a/5.32",
       "zweck": "Lizenzen und Urheberrechte sind einzuhalten – auch bei Software, Bibliotheken und Inhalten Dritter.",
@@ -823,7 +824,7 @@
     },
     {
       "kennung": "A.5.34",
-      "titel": "Privatsphäre und Schutz personenbezogener Daten",
+      "titel": "Datenschutz und Schutz personenbezogener Daten (pbD)",
       "gruppe": "A.5",
       "pfad": "a/5.34",
       "zweck": "Der Schutz personenbezogener Daten ist als eigener Anforderungsstrang zu führen und mit der Informationssicherheit zu verzahnen.",
@@ -863,7 +864,7 @@
     },
     {
       "kennung": "A.5.36",
-      "titel": "Einhaltung von Richtlinien und Standards",
+      "titel": "Einhaltung von Richtlinien, Vorschriften und Normen für die Informationssicherheit",
       "gruppe": "A.5",
       "pfad": "a/5.36",
       "zweck": "Die Einhaltung der eigenen Vorgaben wird regelmäßig überprüft – nicht nur angenommen.",
@@ -917,7 +918,7 @@
     },
     {
       "kennung": "A.6.2",
-      "titel": "Arbeitsvertragliche Regelungen",
+      "titel": "Beschäftigungs- und Vertragsbedingungen",
       "gruppe": "A.6",
       "pfad": "a/6.2",
       "zweck": "Sicherheitspflichten gehören in den Arbeitsvertrag – damit sie durchsetzbar sind.",
@@ -934,7 +935,7 @@
     },
     {
       "kennung": "A.6.3",
-      "titel": "Sensibilisierung, Ausbildung und Schulung",
+      "titel": "Informationssicherheitsbewusstsein, -ausbildung und -schulung",
       "gruppe": "A.6",
       "pfad": "a/6.3",
       "zweck": "Alle Beschäftigten werden regelmäßig und rollengerecht geschult; die Wirksamkeit wird gemessen, nicht nur die Teilnahme gezählt.",
@@ -955,7 +956,7 @@
     },
     {
       "kennung": "A.6.4",
-      "titel": "Disziplinarverfahren",
+      "titel": "Maßregelungsprozess",
       "gruppe": "A.6",
       "pfad": "a/6.4",
       "zweck": "Für Verstöße gibt es ein festgelegtes, angemessenes und bekannt gemachtes Verfahren.",
@@ -972,7 +973,7 @@
     },
     {
       "kennung": "A.6.5",
-      "titel": "Pflichten nach Beendigung oder Wechsel",
+      "titel": "Verantwortlichkeiten bei Beendigung oder Änderung der Beschäftigung",
       "gruppe": "A.6",
       "pfad": "a/6.5",
       "zweck": "Bestimmte Pflichten – Vertraulichkeit vor allem – gelten über das Arbeitsverhältnis hinaus und sind deshalb ausdrücklich zu regeln.",
@@ -989,7 +990,7 @@
     },
     {
       "kennung": "A.6.6",
-      "titel": "Vertraulichkeitsvereinbarungen",
+      "titel": "Vertraulichkeits- oder Geheimhaltungsvereinbarungen",
       "gruppe": "A.6",
       "pfad": "a/6.6",
       "zweck": "Mit Beschäftigten und Dritten werden Vertraulichkeitsvereinbarungen geschlossen und regelmäßig überprüft.",
@@ -1006,7 +1007,7 @@
     },
     {
       "kennung": "A.6.7",
-      "titel": "Arbeiten aus der Ferne",
+      "titel": "Remote-Arbeit",
       "gruppe": "A.6",
       "pfad": "a/6.7",
       "zweck": "Für Telearbeit und mobiles Arbeiten gelten eigene Schutzmaßnahmen – technisch wie organisatorisch.",
@@ -1023,7 +1024,7 @@
     },
     {
       "kennung": "A.6.8",
-      "titel": "Meldung von Sicherheitsereignissen",
+      "titel": "Meldung von Informationssicherheitsereignissen",
       "gruppe": "A.6",
       "pfad": "a/6.8",
       "zweck": "Jeder muss wissen, wie und wohin er ein Ereignis meldet – niedrigschwellig und ohne Angst vor Nachteilen.",
@@ -1042,7 +1043,7 @@
     },
     {
       "kennung": "A.7.1",
-      "titel": "Sicherheitszonen",
+      "titel": "Physische Sicherheitsperimeter",
       "gruppe": "A.7",
       "pfad": "a/7.1",
       "zweck": "Bereiche mit schutzbedürftigen Werten werden durch definierte Sicherheitszonen abgegrenzt.",
@@ -1078,7 +1079,7 @@
     },
     {
       "kennung": "A.7.3",
-      "titel": "Sicherung von Büros, Räumen und Einrichtungen",
+      "titel": "Sichern von Büros, Räumen und Einrichtungen",
       "gruppe": "A.7",
       "pfad": "a/7.3",
       "zweck": "Räume mit schutzbedürftigen Werten werden baulich und organisatorisch gesichert.",
@@ -1147,7 +1148,7 @@
     },
     {
       "kennung": "A.7.7",
-      "titel": "Aufgeräumter Arbeitsplatz und Bildschirmsperre",
+      "titel": "Aufgeräumte Arbeitsumgebung und Bildschirmsperren",
       "gruppe": "A.7",
       "pfad": "a/7.7",
       "zweck": "Unterlagen und Bildschirme dürfen keine schutzbedürftigen Informationen preisgeben, wenn der Platz verlassen wird.",
@@ -1165,7 +1166,7 @@
     },
     {
       "kennung": "A.7.8",
-      "titel": "Aufstellung und Schutz von Geräten",
+      "titel": "Platzierung und Schutz von Geräten und Betriebsmitteln",
       "gruppe": "A.7",
       "pfad": "a/7.8",
       "zweck": "Geräte werden so aufgestellt und geschützt, dass Risiken und unbefugte Einsicht minimiert werden.",
@@ -1251,7 +1252,7 @@
     },
     {
       "kennung": "A.7.13",
-      "titel": "Instandhaltung von Geräten",
+      "titel": "Instandhaltung von Geräten und Betriebsmitteln",
       "gruppe": "A.7",
       "pfad": "a/7.13",
       "zweck": "Geräte werden nach Vorgabe gewartet, damit Verfügbarkeit und Integrität erhalten bleiben.",
@@ -1268,7 +1269,7 @@
     },
     {
       "kennung": "A.7.14",
-      "titel": "Sichere Entsorgung oder Wiederverwendung",
+      "titel": "Sichere Entsorgung oder Wiederverwendung von Geräten und Betriebsmitteln",
       "gruppe": "A.7",
       "pfad": "a/7.14",
       "zweck": "Vor Entsorgung oder Weitergabe werden Daten nachweislich und unwiederbringlich entfernt.",
@@ -1285,7 +1286,7 @@
     },
     {
       "kennung": "A.8.1",
-      "titel": "Endgeräte der Benutzer",
+      "titel": "Endpunktgeräte des Benutzers",
       "gruppe": "A.8",
       "pfad": "a/8.1",
       "zweck": "Arbeitsplatzrechner, Notebooks und mobile Geräte sind besonders exponiert und deshalb gesondert abzusichern.",
@@ -1304,7 +1305,7 @@
     },
     {
       "kennung": "A.8.2",
-      "titel": "Privilegierte Zugriffsrechte",
+      "titel": "Privilegierte Zugangsrechte",
       "gruppe": "A.8",
       "pfad": "a/8.2",
       "zweck": "Administrative Rechte sind der Generalschlüssel: Sie werden restriktiv vergeben, gesondert abgesichert und überwacht.",
@@ -1325,7 +1326,7 @@
     },
     {
       "kennung": "A.8.3",
-      "titel": "Einschränkung des Informationszugriffs",
+      "titel": "Informationszugangsbeschränkung",
       "gruppe": "A.8",
       "pfad": "a/8.3",
       "zweck": "Der Zugriff auf Informationen wird technisch auf das Notwendige begrenzt.",
@@ -1342,7 +1343,7 @@
     },
     {
       "kennung": "A.8.4",
-      "titel": "Zugriff auf Quellcode",
+      "titel": "Zugriff auf den Quellcode",
       "gruppe": "A.8",
       "pfad": "a/8.4",
       "zweck": "Quellcode und zugehörige Werkzeuge werden vor unbefugtem Zugriff und unkontrollierter Änderung geschützt.",
@@ -1395,7 +1396,7 @@
     },
     {
       "kennung": "A.8.7",
-      "titel": "Schutz vor Schadsoftware",
+      "titel": "Schutz gegen Schadsoftware",
       "gruppe": "A.8",
       "pfad": "a/8.7",
       "zweck": "Technische Schutzmaßnahmen gegen Schadsoftware werden durch Regeln und Sensibilisierung ergänzt.",
@@ -1414,7 +1415,7 @@
     },
     {
       "kennung": "A.8.8",
-      "titel": "Umgang mit technischen Schwachstellen",
+      "titel": "Handhabung von technischen Schwachstellen",
       "gruppe": "A.8",
       "pfad": "a/8.8",
       "zweck": "Schwachstellen werden systematisch erkannt, bewertet und fristgerecht behoben.",
@@ -1491,7 +1492,7 @@
     },
     {
       "kennung": "A.8.12",
-      "titel": "Verhinderung von Datenabfluss",
+      "titel": "Verhinderung von Datenlecks",
       "gruppe": "A.8",
       "pfad": "a/8.12",
       "zweck": "Der unkontrollierte Abfluss schutzbedürftiger Informationen wird durch Maßnahmen an den Übergängen begrenzt.",
@@ -1566,7 +1567,7 @@
     },
     {
       "kennung": "A.8.16",
-      "titel": "Überwachungsaktivitäten",
+      "titel": "Überwachung von Aktivitäten",
       "gruppe": "A.8",
       "pfad": "a/8.16",
       "zweck": "Netze, Systeme und Anwendungen werden auf ungewöhnliches Verhalten überwacht; Auffälligkeiten lösen eine definierte Reaktion aus.",
@@ -1604,7 +1605,7 @@
     },
     {
       "kennung": "A.8.18",
-      "titel": "Gebrauch privilegierter Hilfsprogramme",
+      "titel": "Gebrauch von Hilfsprogrammen mit privilegierten Rechten",
       "gruppe": "A.8",
       "pfad": "a/8.18",
       "zweck": "Werkzeuge, die Schutzmaßnahmen umgehen können, werden streng begrenzt und überwacht.",
@@ -1621,7 +1622,7 @@
     },
     {
       "kennung": "A.8.19",
-      "titel": "Installation von Software auf Produktivsystemen",
+      "titel": "Installation von Software auf Systemen in Betrieb",
       "gruppe": "A.8",
       "pfad": "a/8.19",
       "zweck": "Software gelangt nur geordnet und freigegeben auf Produktivsysteme.",
@@ -1691,7 +1692,7 @@
     },
     {
       "kennung": "A.8.23",
-      "titel": "Web-Filterung",
+      "titel": "Webfilterung",
       "gruppe": "A.8",
       "pfad": "a/8.23",
       "zweck": "Der Zugriff auf Webinhalte wird gesteuert, um Schadsoftware und Abfluss zu begrenzen.",
@@ -1708,7 +1709,7 @@
     },
     {
       "kennung": "A.8.24",
-      "titel": "Einsatz von Kryptografie",
+      "titel": "Verwendung von Kryptographie",
       "gruppe": "A.8",
       "pfad": "a/8.24",
       "zweck": "Kryptografie wird nach einer festgelegten Richtlinie eingesetzt; die Schlüsselverwaltung ist über den Lebenszyklus geregelt.",
@@ -1724,12 +1725,12 @@
         "Prüfberichte"
       ],
       "bezuege": [
-        "Artikel 9 DORA verlangt Verschlüsselung ruhender, übertragener und – soweit möglich – verarbeiteter Daten."
+        "Artikel 6 und 7 des RTS zum IKT-Risikomanagementrahmen verlangen Regeln zur Verschlüsselung gespeicherter, übertragener und – soweit erforderlich – gerade verwendeter Daten sowie zur Schlüsselverwaltung; Grundlage ist Artikel 9 Absatz 4 Buchstabe d DORA."
       ]
     },
     {
       "kennung": "A.8.25",
-      "titel": "Sicherer Entwicklungslebenszyklus",
+      "titel": "Lebenszyklus einer sicheren Entwicklung",
       "gruppe": "A.8",
       "pfad": "a/8.25",
       "zweck": "Sicherheit ist Teil des Entwicklungsprozesses – von der Anforderung bis zur Auslieferung.",
@@ -1746,7 +1747,7 @@
     },
     {
       "kennung": "A.8.26",
-      "titel": "Sicherheitsanforderungen an Anwendungen",
+      "titel": "Anforderungen an die Anwendungssicherheit",
       "gruppe": "A.8",
       "pfad": "a/8.26",
       "zweck": "Für jede Anwendung werden Sicherheitsanforderungen erhoben, dokumentiert und geprüft.",
@@ -1763,7 +1764,7 @@
     },
     {
       "kennung": "A.8.27",
-      "titel": "Grundsätze für sichere Systemarchitektur",
+      "titel": "Sichere Systemarchitektur und Entwicklungsgrundsätze",
       "gruppe": "A.8",
       "pfad": "a/8.27",
       "zweck": "Architekturgrundsätze halten Sicherheit dauerhaft im Entwurf – statt sie im Einzelfall neu zu erfinden.",
@@ -1781,7 +1782,7 @@
     },
     {
       "kennung": "A.8.28",
-      "titel": "Sichere Programmierung",
+      "titel": "Sichere Codierung",
       "gruppe": "A.8",
       "pfad": "a/8.28",
       "zweck": "Für die Programmierung gelten Vorgaben, die typische Schwachstellen von vornherein vermeiden.",
@@ -1799,7 +1800,7 @@
     },
     {
       "kennung": "A.8.29",
-      "titel": "Sicherheitsprüfungen in Entwicklung und Abnahme",
+      "titel": "Sicherheitsprüfung bei Entwicklung und Abnahme",
       "gruppe": "A.8",
       "pfad": "a/8.29",
       "zweck": "Sicherheitsprüfungen sind fester Bestandteil von Entwicklung und Abnahme.",
@@ -1819,7 +1820,7 @@
     },
     {
       "kennung": "A.8.30",
-      "titel": "Ausgelagerte Entwicklung",
+      "titel": "Ausgegliederte Entwicklung",
       "gruppe": "A.8",
       "pfad": "a/8.30",
       "zweck": "Wird Entwicklung vergeben, gelten dieselben Anforderungen – vertraglich abgesichert und überwacht.",
@@ -1855,7 +1856,7 @@
     },
     {
       "kennung": "A.8.32",
-      "titel": "Änderungsmanagement",
+      "titel": "Änderungssteuerung",
       "gruppe": "A.8",
       "pfad": "a/8.32",
       "zweck": "Änderungen an Systemen und Anwendungen werden beantragt, bewertet, getestet, freigegeben und dokumentiert – auch die eiligen.",
@@ -1871,7 +1872,7 @@
         "Auswertung der Notfall-Changes"
       ],
       "bezuege": [
-        "Artikel 9 DORA verlangt Verfahren für das Änderungsmanagement einschließlich Notfalländerungen."
+        "Artikel 9 Absatz 4 Buchstabe e DORA und Artikel 17 des RTS zum IKT-Risikomanagementrahmen, der auch Notfalländerungen regelt."
       ]
     },
     {
@@ -1893,7 +1894,7 @@
     },
     {
       "kennung": "A.8.34",
-      "titel": "Schutz von Systemen bei Audit-Tests",
+      "titel": "Schutz der Informationssysteme während Tests im Rahmen von Audits",
       "gruppe": "A.8",
       "pfad": "a/8.34",
       "zweck": "Prüfungen an Produktivsystemen werden geplant und begleitet, damit sie den Betrieb nicht stören.",

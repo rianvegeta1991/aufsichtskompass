@@ -1,5 +1,5 @@
 {
-  "gebaut": "2027-01-02T13:39:22Z",
+  "gebaut": "2027-01-02T13:51:04Z",
   "bestand": {
     "ai-act": {
       "fassung": {
@@ -172,39 +172,39 @@
     },
     "cobit2019": {
       "fassung": {
-        "id": "2026-10-01",
-        "stand": "2026-10-01T00:00:00Z",
-        "abgerufen": "2026-10-08T20:20:59Z",
+        "id": "2027-01-02",
+        "stand": "2027-01-02T00:00:00Z",
+        "abgerufen": "2027-01-02T13:45:16Z",
         "quelle": {
-          "name": "Eigene Zusammenfassung (KI-erstellt, ungeprüft) – Bezugsfassung: COBIT 2019 (Framework: Governance and Management Objectives)",
+          "name": "Eigene Zusammenfassung (KI-erstellt; Zahl, Domänen und ein Teil der Titel am 02.01.2027 an ISACA-Seiten abgeglichen, Inhalte nicht, ungeprüft) – Bezugsfassung: COBIT 2019 (Framework: Governance and Management Objectives)",
           "url": "https://www.isaca.org/resources/cobit",
-          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein COBIT 2019 (ISACA) (COBIT 2019 (Framework: Governance and Management Objectives))."
+          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein COBIT (ISACA) (COBIT 2019 (Framework: Governance and Management Objectives))."
         },
-        "hash": "8ad0e35cb3a71dbb80075044a82b47f275f8a6d19e56c840c753e4efe748c0cd",
+        "hash": "de21660779e85e684d218883cf30a775eb7360d0ba9047d3e59243bbe84f9f8a",
         "fundstellen": 40
       },
       "sprachen": [
         "de"
       ],
-      "fassungen": 1
+      "fassungen": 2
     },
     "coso-ic": {
       "fassung": {
-        "id": "2026-10-08",
-        "stand": "2026-10-08T00:00:00Z",
-        "abgerufen": "2026-10-08T20:21:00Z",
+        "id": "2027-01-02",
+        "stand": "2027-01-02T00:00:00Z",
+        "abgerufen": "2027-01-02T13:45:04Z",
         "quelle": {
-          "name": "Eigene Zusammenfassung (KI-erstellt aus dem Gedächtnis, nicht gegen das Original abgeglichen, ungeprüft) – Bezugsfassung: COSO, Internal Control – Integrated Framework (2013): fünf Komponenten, siebzehn Prinzipien",
-          "url": "https://www.coso.org/",
-          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein COSO Internal Control – Integrated Framework (COSO, Internal Control – Integrated Framework (2013): fünf Komponenten, siebzehn Prinzipien)."
+          "name": "Eigene Zusammenfassung (KI-erstellt; Komponenten und Prinzipien am 02.01.2027 an der COSO Executive Summary abgeglichen, Umsetzungsbeispiele nicht, ungeprüft) – Bezugsfassung: COSO, Internal Control – Integrated Framework (Mai 2013): fünf Komponenten, siebzehn Prinzipien",
+          "url": "https://www.coso.org/_files/ugd/3059fc_1df7d5dd38074006bce8fdf621a942cf.pdf",
+          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein COSO, Internal Control – Integrated Framework, Executive Summary (COSO, Internal Control – Integrated Framework (Mai 2013): fünf Komponenten, siebzehn Prinzipien)."
         },
-        "hash": "b6bc657c0f8474c5e4270096d8f3ac8af2ba4e78d6e5e7c07f3cbcca02418374",
+        "hash": "f204e69647ce9d75c4e8301f4c0ce4af01b8efe7b87a5598f519f68e5abbef30",
         "fundstellen": 22
       },
       "sprachen": [
         "de"
       ],
-      "fassungen": 1
+      "fassungen": 2
     },
     "cra": {
       "fassung": {
@@ -228,21 +228,21 @@
     },
     "csa-ccm": {
       "fassung": {
-        "id": "2026-10-01",
-        "stand": "2026-10-01T00:00:00Z",
-        "abgerufen": "2026-10-08T20:21:00Z",
+        "id": "2027-01-02",
+        "stand": "2027-01-02T00:00:00Z",
+        "abgerufen": "2027-01-02T13:50:57Z",
         "quelle": {
-          "name": "Eigene Zusammenfassung (KI-erstellt, ungeprüft) – Bezugsfassung: Cloud Controls Matrix v4.x",
-          "url": "https://cloudsecurityalliance.org/research/cloud-controls-matrix",
-          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein Cloud Security Alliance, Cloud Controls Matrix (Cloud Controls Matrix v4.x)."
+          "name": "Eigene Zusammenfassung (KI-erstellt, am 02.01.2027 an der Matrix v4.1.1 der CSA abgeglichen, am Original abgeglichen) – Bezugsfassung: Cloud Controls Matrix v4.1 (Stand 4.1.1 vom 1. Oktober 2026): 17 Domänen, 207 Controls",
+          "url": "https://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4-1",
+          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein Cloud Security Alliance, Cloud Controls Matrix v4.1 (Cloud Controls Matrix v4.1 (Stand 4.1.1 vom 1. Oktober 2026): 17 Domänen, 207 Controls)."
         },
-        "hash": "2506e1954441731f29bf4208b452b1b4382afb6d5f7962ea55cd4312d0820e64",
+        "hash": "3135608230669a65cdc1ca495e7dfd8f5d4ea6b5b5d6aa5bb86c07f0fac49151",
         "fundstellen": 17
       },
       "sprachen": [
         "de"
       ],
-      "fassungen": 1
+      "fassungen": 2
     },
     "data-act": {
       "fassung": {
@@ -583,39 +583,39 @@
     },
     "gdv-coc": {
       "fassung": {
-        "id": "2026-10-01",
-        "stand": "2026-10-01T00:00:00Z",
-        "abgerufen": "2026-10-08T20:21:03Z",
+        "id": "2027-01-02",
+        "stand": "2027-01-02T00:00:00Z",
+        "abgerufen": "2027-01-02T13:50:59Z",
         "quelle": {
-          "name": "Eigene Zusammenfassung (KI-erstellt, ungeprüft) – Bezugsfassung: Verhaltensregeln für den Umgang mit personenbezogenen Daten durch die deutsche Versicherungswirtschaft (Code of Conduct), nach der Datenschutz-Grundverordnung überarbeitete Fassung",
-          "url": "https://www.gdv.de/",
-          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein GDV, Verhaltensregeln für den Umgang mit personenbezogenen Daten (Code of Conduct) (Verhaltensregeln für den Umgang mit personenbezogenen Daten durch die deutsche Versicherungswirtschaft (Code of Conduct), nach der Datenschutz-Grundverordnung überarbeitete Fassung)."
+          "name": "Eigene Zusammenfassung (KI-erstellt, am 02.01.2027 vollständig an der vom GDV veröffentlichten Fassung abgeglichen, am Original abgeglichen) – Bezugsfassung: Verhaltensregeln des GDV für die Versicherungswirtschaft nach Artikel 40 DSGVO (Code of Conduct), Stand 10.10.2025",
+          "url": "https://www.gdv.de/gdv/service/datenschutzkodex",
+          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein GDV, Verhaltensregeln Datenschutz (Verhaltensregeln des GDV für die Versicherungswirtschaft nach Artikel 40 DSGVO (Code of Conduct), Stand 10.10.2025)."
         },
-        "hash": "7dce045a21209bc96e97d5cf5ee07d3c86acd573249f9b5fb920b5d8e0e56a6c",
+        "hash": "32748b376507be122ccee9484ee03dab33edf3b328ae066835dcc0a36c497dd5",
         "fundstellen": 12
       },
       "sprachen": [
         "de"
       ],
-      "fassungen": 1
+      "fassungen": 2
     },
     "gobd": {
       "fassung": {
-        "id": "2026-10-08",
-        "stand": "2026-10-08T00:00:00Z",
-        "abgerufen": "2026-10-08T20:21:04Z",
+        "id": "2027-01-02",
+        "stand": "2027-01-02T00:00:00Z",
+        "abgerufen": "2027-01-02T13:51:00Z",
         "quelle": {
-          "name": "Eigene Zusammenfassung (KI-erstellt aus dem Gedächtnis, Änderungsstand gegen die BMF-Seite geprüft, ungeprüft) – Bezugsfassung: BMF-Schreiben „Grundsätze zur ordnungsmäßigen Führung und Aufbewahrung von Büchern, Aufzeichnungen und Unterlagen in elektronischer Form sowie zum Datenzugriff (GoBD)“ vom 28.11.2019, zuletzt geändert durch BMF-Schreiben vom 14.07.2025 (2. Änderung aufgrund verschiedener gesetzlicher Änderungen); 1. Änderung am 11.03.2024",
+          "name": "Eigene Zusammenfassung (KI-erstellt, am 02.01.2027 vollständig an den BMF-Schreiben von 2019, 2024 und 2025 abgeglichen, am Original abgeglichen) – Bezugsfassung: GoBD – BMF-Schreiben vom 28. November 2019 (BStBl I S. 1269), zuletzt geändert am 14. Juli 2025",
           "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Weitere_Steuerthemen/Abgabenordnung/2025-07-14-GoBD-2-aenderung.html",
-          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein Bundesministerium der Finanzen, GoBD (BMF-Schreiben „Grundsätze zur ordnungsmäßigen Führung und Aufbewahrung von Büchern, Aufzeichnungen und Unterlagen in elektronischer Form sowie zum Datenzugriff (GoBD)“ vom 28.11.2019, zuletzt geändert durch BMF-Schreiben vom 14.07.2025 (2. Änderung aufgrund verschiedener gesetzlicher Änderungen); 1. Änderung am 11.03.2024)."
+          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein Bundesministerium der Finanzen, GoBD (Fassung 14.07.2025) (GoBD – BMF-Schreiben vom 28. November 2019 (BStBl I S. 1269), zuletzt geändert am 14. Juli 2025)."
         },
-        "hash": "6ca8d757631f1dbf6ae19a067c18d23f3923fa92816ee987254c6404315331ab",
+        "hash": "30a8a19ba13596dbcca86d67dcd22b868799cbae6546515b22b107607d17fa65",
         "fundstellen": 10
       },
       "sprachen": [
         "de"
       ],
-      "fassungen": 1
+      "fassungen": 2
     },
     "hgb": {
       "fassung": {
@@ -638,201 +638,201 @@
     },
     "idw-ps330": {
       "fassung": {
-        "id": "2026-10-08",
-        "stand": "2026-10-08T00:00:00Z",
-        "abgerufen": "2026-10-08T20:21:04Z",
+        "id": "2027-01-02",
+        "stand": "2027-01-02T00:00:00Z",
+        "abgerufen": "2027-01-02T13:45:05Z",
         "quelle": {
-          "name": "Eigene Zusammenfassung (KI-erstellt aus dem Gedächtnis, nicht gegen das Original abgeglichen, ungeprüft) – Bezugsfassung: IDW PS 330 – Abschlussprüfung bei Einsatz von Informationstechnologie",
-          "url": "https://www.idw.de/",
-          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein IDW PS 330 (IDW PS 330 – Abschlussprüfung bei Einsatz von Informationstechnologie)."
+          "name": "Eigene Zusammenfassung (KI-erstellt; Status am 02.01.2027 an Angaben des IDW geprüft, Inhalte nicht, ungeprüft) – Bezugsfassung: IDW PS 330 – Abschlussprüfung bei Einsatz von Informationstechnologie (Stand 24.09.2002), abgelöst durch ISA [DE] 315 (Revised 2019)",
+          "url": "https://www.idw.de/news/isa-de-315-revised-2019-zu-risiken-wesentlicher-falscher-darstellungen-verabschiedet.html",
+          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein IDW, Meldung zu ISA [DE] 315 (Revised 2019) (IDW PS 330 – Abschlussprüfung bei Einsatz von Informationstechnologie (Stand 24.09.2002), abgelöst durch ISA [DE] 315 (Revised 2019))."
         },
-        "hash": "9f951c0f80611c1bc524f979c5c4fa7f2df0d019f32afe1a1808d77279c2368a",
+        "hash": "9c7b06f12af42ab7f576d93da8cc2c729d156bbc94cb3aee132166c97750696e",
         "fundstellen": 3
       },
       "sprachen": [
         "de"
       ],
-      "fassungen": 1
+      "fassungen": 2
     },
     "idw-ps860": {
       "fassung": {
-        "id": "2026-10-08",
-        "stand": "2026-10-08T00:00:00Z",
-        "abgerufen": "2026-10-08T20:21:05Z",
+        "id": "2027-01-02",
+        "stand": "2027-01-02T00:00:00Z",
+        "abgerufen": "2027-01-02T13:51:01Z",
         "quelle": {
-          "name": "Eigene Zusammenfassung (KI-erstellt aus dem Gedächtnis, nicht gegen das Original abgeglichen, ungeprüft) – Bezugsfassung: IDW PS 860 – IT-Prüfung außerhalb der Abschlussprüfung",
-          "url": "https://www.idw.de/",
-          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein IDW PS 860 (IDW PS 860 – IT-Prüfung außerhalb der Abschlussprüfung)."
+          "name": "Eigene Zusammenfassung (KI-erstellt, am 02.01.2027 am Standardtext in der Leseprobe des IDW Verlags abgeglichen, am Original abgeglichen) – Bezugsfassung: IDW PS 860 – IT-Prüfung außerhalb der Abschlussprüfung (Stand 02.03.2018, redaktionell geändert 26.03.2021)",
+          "url": "https://shop.idw-verlag.de/media/28/1a/3f/1741097325/12121_IT-Prfung_Inhalt.pdf",
+          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein IDW Verlag, Leseprobe „IT-Prüfung“ (IDW PS 860) (IDW PS 860 – IT-Prüfung außerhalb der Abschlussprüfung (Stand 02.03.2018, redaktionell geändert 26.03.2021))."
         },
-        "hash": "b25c1ebda83ed9e44696f9dee88962ab0891e7dbe5dd6bc2779eaab7c086d3e3",
+        "hash": "54adabf708cf3e5fe0082c5a1325be48dea4f3cff470b89786a6311847ecd644",
         "fundstellen": 3
       },
       "sprachen": [
         "de"
       ],
-      "fassungen": 1
+      "fassungen": 2
     },
     "idw-ps951": {
       "fassung": {
-        "id": "2026-10-08",
-        "stand": "2026-10-08T00:00:00Z",
-        "abgerufen": "2026-10-08T20:21:06Z",
+        "id": "2027-01-02",
+        "stand": "2027-01-02T00:00:00Z",
+        "abgerufen": "2027-01-02T13:45:07Z",
         "quelle": {
-          "name": "Eigene Zusammenfassung (KI-erstellt aus dem Gedächtnis, nicht gegen das Original abgeglichen, ungeprüft) – Bezugsfassung: IDW PS 951 – Die Prüfung des internen Kontrollsystems bei Dienstleistungsunternehmen",
-          "url": "https://www.idw.de/",
-          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein IDW PS 951 (IDW PS 951 – Die Prüfung des internen Kontrollsystems bei Dienstleistungsunternehmen)."
+          "name": "Eigene Zusammenfassung (KI-erstellt; Fassung und Gliederung am 02.01.2027 am Inhaltsverzeichnis des IDW Verlags abgeglichen, Inhalte nicht, ungeprüft) – Bezugsfassung: IDW PS 951 n.F. (03.2021) – Die Prüfung des internen Kontrollsystems bei Dienstleistungsunternehmen",
+          "url": "https://shop.idw-verlag.de/media/53/9c/a2/1623076113/978-3-8021-2666-6_inh.pdf",
+          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein IDW Verlag, IDW PS 951 n.F. (Inhaltsverzeichnis) (IDW PS 951 n.F. (03.2021) – Die Prüfung des internen Kontrollsystems bei Dienstleistungsunternehmen)."
         },
-        "hash": "cf20c0b10e2c08cb27dd77fc6d54f1df8e29105d4bd718a7a41906d92d11c866",
+        "hash": "785fc89d542af9a790c586f7dae7d672bb716f4c4f3cd8b6036efba9453b0c97",
         "fundstellen": 3
       },
       "sprachen": [
         "de"
       ],
-      "fassungen": 1
+      "fassungen": 2
     },
     "isae3402": {
       "fassung": {
-        "id": "2026-10-08",
-        "stand": "2026-10-08T00:00:00Z",
-        "abgerufen": "2026-10-08T20:21:07Z",
+        "id": "2027-01-02",
+        "stand": "2027-01-02T00:00:00Z",
+        "abgerufen": "2027-01-02T13:51:02Z",
         "quelle": {
-          "name": "Eigene Zusammenfassung (KI-erstellt aus dem Gedächtnis, nicht gegen das Original abgeglichen, ungeprüft) – Bezugsfassung: ISAE 3402 – Assurance Reports on Controls at a Service Organization (IAASB)",
-          "url": "https://www.iaasb.org/",
-          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein IAASB, ISAE 3402 (ISAE 3402 – Assurance Reports on Controls at a Service Organization (IAASB))."
+          "name": "Eigene Zusammenfassung (KI-erstellt, am 02.01.2027 am Standardtext im IAASB-Handbuch 2021 abgeglichen, am Original abgeglichen) – Bezugsfassung: ISAE 3402 – Assurance Reports on Controls at a Service Organization (IAASB), Fassung im Handbuch 2021",
+          "url": "https://www.ifac.org/system/files/publications/files/IAASB-2021-Handbook-Volume-2.pdf",
+          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein IAASB, Handbook 2021, Volume 2 (ISAE 3402) (ISAE 3402 – Assurance Reports on Controls at a Service Organization (IAASB), Fassung im Handbuch 2021)."
         },
-        "hash": "63c73cefa718f23c6480d613f7717a8ae90c7c39b3f65941ae47f8aec51afc53",
+        "hash": "6d88f1bce712a404ddd3e8d80d9c6b290f02d6a7163ac79842a2ec465853149f",
         "fundstellen": 4
       },
       "sprachen": [
         "de"
       ],
-      "fassungen": 1
+      "fassungen": 2
     },
     "iso22301": {
       "fassung": {
-        "id": "2026-10-08",
-        "stand": "2026-10-08T00:00:00Z",
-        "abgerufen": "2026-10-08T20:21:07Z",
+        "id": "2027-01-02",
+        "stand": "2027-01-02T00:00:00Z",
+        "abgerufen": "2027-01-02T13:45:14Z",
         "quelle": {
-          "name": "Eigene Zusammenfassung (KI-erstellt aus dem Gedächtnis, nicht gegen das Original abgeglichen, ungeprüft) – Bezugsfassung: ISO 22301:2019 – Sicherheit und Resilienz – Business-Continuity-Managementsysteme – Anforderungen",
+          "name": "Eigene Zusammenfassung (KI-erstellt; Ausgabe, Klauselnummern und Titel am 02.01.2027 am Inhaltsverzeichnis abgeglichen, Inhalte nicht, ungeprüft) – Bezugsfassung: ISO 22301:2019 mit Änderung 1:2024 – Business-Continuity-Managementsysteme – Anforderungen",
           "url": "https://www.iso.org/standard/75106.html",
-          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein ISO 22301 (ISO 22301:2019 – Sicherheit und Resilienz – Business-Continuity-Managementsysteme – Anforderungen)."
+          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein ISO 22301:2019 (ISO 22301:2019 mit Änderung 1:2024 – Business-Continuity-Managementsysteme – Anforderungen)."
         },
-        "hash": "bec8a37406a659552c25f73ddd2a5bece0c5620d2dfff3af29f70b5357c56959",
+        "hash": "b6db93a9fbe2db303c0b73badf7a46e9dd593235538f8274c1826918e0c7640c",
         "fundstellen": 12
       },
       "sprachen": [
         "de"
       ],
-      "fassungen": 1
+      "fassungen": 2
     },
     "iso27001": {
       "fassung": {
-        "id": "2026-10-01",
-        "stand": "2026-10-01T00:00:00Z",
-        "abgerufen": "2026-10-08T20:21:08Z",
+        "id": "2027-01-02",
+        "stand": "2027-01-02T00:00:00Z",
+        "abgerufen": "2027-01-02T13:45:09Z",
         "quelle": {
-          "name": "Eigene Zusammenfassung (KI-erstellt, ungeprüft) – Bezugsfassung: ISO/IEC 27001:2022",
+          "name": "Eigene Zusammenfassung (KI-erstellt; Klauseln 4–10, Kennungen und Titel am 02.01.2027 an Normvorschau und DIN-Inhaltsverzeichnis abgeglichen, Inhalte nicht, ungeprüft) – Bezugsfassung: ISO/IEC 27001:2022 mit Änderung 1:2024",
           "url": "https://www.iso.org/standard/27001",
-          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein ISO/IEC 27001 (ISO/IEC 27001:2022)."
+          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein ISO/IEC 27001 (ISO/IEC 27001:2022 mit Änderung 1:2024)."
         },
-        "hash": "ffc9810a01897458914132866c9701eb700520fbf1513d12a9dfa57a25d81d43",
+        "hash": "647ef4f1b70dc568bba2f3f371fe174f02ba22bf87e619a70e35e33ed09ec02b",
         "fundstellen": 100
       },
       "sprachen": [
         "de"
       ],
-      "fassungen": 1
+      "fassungen": 2
     },
     "iso27002": {
       "fassung": {
-        "id": "2026-10-08",
-        "stand": "2026-10-08T00:00:00Z",
-        "abgerufen": "2026-10-08T20:21:09Z",
+        "id": "2027-01-02",
+        "stand": "2027-01-02T00:00:00Z",
+        "abgerufen": "2027-01-02T13:45:10Z",
         "quelle": {
-          "name": "Eigene Zusammenfassung (KI-erstellt aus dem Gedächtnis, nicht gegen die Norm abgeglichen, ungeprüft) – Bezugsfassung: ISO/IEC 27002:2022 – Informationssicherheit, Cybersicherheit und Datenschutz – Informationssicherheitsmaßnahmen (93 Controls)",
-          "url": "https://www.iso.org/standard/75652.html",
-          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein ISO/IEC 27002:2022 (ISO/IEC 27002:2022 – Informationssicherheit, Cybersicherheit und Datenschutz – Informationssicherheitsmaßnahmen (93 Controls))."
+          "name": "Eigene Zusammenfassung (KI-erstellt; Kennungen und Titel am 02.01.2027 am DIN-Inhaltsverzeichnis abgeglichen, Inhalte nicht, ungeprüft) – Bezugsfassung: ISO/IEC 27002:2022 (3. Ausgabe) – Informationssicherheitsmaßnahmen, 93 Controls; deutsch DIN EN ISO/IEC 27002:2024-01",
+          "url": "https://www.din.de/de/mitwirken/normenausschuesse/nia/veroeffentlichungen/wdc-beuth:din21:360599954",
+          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein DIN EN ISO/IEC 27002:2024-01 (Inhaltsverzeichnis) (ISO/IEC 27002:2022 (3. Ausgabe) – Informationssicherheitsmaßnahmen, 93 Controls; deutsch DIN EN ISO/IEC 27002:2024-01)."
         },
-        "hash": "c488667cf41ba37b12385cac9992de762470947a7a7f6db0e5efef258717d991",
+        "hash": "092f971f0a2e7ac5ec76ba607fa01874a4d7521f7f68e58c4f77c49f413beb2e",
         "fundstellen": 94
       },
       "sprachen": [
         "de"
       ],
-      "fassungen": 1
+      "fassungen": 2
     },
     "iso27005": {
       "fassung": {
-        "id": "2026-10-08",
-        "stand": "2026-10-08T00:00:00Z",
-        "abgerufen": "2026-10-08T20:21:10Z",
+        "id": "2027-01-02",
+        "stand": "2027-01-02T00:00:00Z",
+        "abgerufen": "2027-01-02T13:45:11Z",
         "quelle": {
-          "name": "Eigene Zusammenfassung (KI-erstellt aus dem Gedächtnis, nicht gegen das Original abgeglichen, ungeprüft) – Bezugsfassung: ISO/IEC 27005 – Leitfaden zum Management von Informationssicherheitsrisiken (Ausgabe 2022)",
+          "name": "Eigene Zusammenfassung (KI-erstellt; Ausgabe, Aufbau und Prozessschritte am 02.01.2027 am Inhaltsverzeichnis abgeglichen, Inhalte nicht, ungeprüft) – Bezugsfassung: ISO/IEC 27005:2022 (4. Ausgabe) – Leitfaden zum Umgang mit Informationssicherheitsrisiken",
           "url": "https://www.iso.org/standard/80585.html",
-          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein ISO/IEC 27005 (ISO/IEC 27005 – Leitfaden zum Management von Informationssicherheitsrisiken (Ausgabe 2022))."
+          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein ISO/IEC 27005:2022 (ISO/IEC 27005:2022 (4. Ausgabe) – Leitfaden zum Umgang mit Informationssicherheitsrisiken)."
         },
-        "hash": "88820f2ffc47c280305a673c71942a4ecf6dd15f98d8c252a34f3770ba5f7f33",
+        "hash": "7fd761d70d4fd6c68d7ae6d3830ad408d1a24744a04c5ee3a8bd5543accd765c",
         "fundstellen": 8
       },
       "sprachen": [
         "de"
       ],
-      "fassungen": 1
+      "fassungen": 2
     },
     "iso27017": {
       "fassung": {
-        "id": "2026-10-08",
-        "stand": "2026-10-08T00:00:00Z",
-        "abgerufen": "2026-10-08T20:21:11Z",
+        "id": "2027-01-02",
+        "stand": "2027-01-02T00:00:00Z",
+        "abgerufen": "2027-01-02T13:45:12Z",
         "quelle": {
-          "name": "Eigene Zusammenfassung (KI-erstellt aus dem Gedächtnis, nicht gegen das Original abgeglichen, ungeprüft) – Bezugsfassung: ISO/IEC 27017:2015 – Verhaltenskodex für Informationssicherheitsmaßnahmen für Cloud-Dienste auf der Grundlage von ISO/IEC 27002",
-          "url": "https://www.iso.org/standard/43757.html",
-          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein ISO/IEC 27017 (ISO/IEC 27017:2015 – Verhaltenskodex für Informationssicherheitsmaßnahmen für Cloud-Dienste auf der Grundlage von ISO/IEC 27002)."
+          "name": "Eigene Zusammenfassung (KI-erstellt; Ausgabe, Kennungen und Themen der vier Zusatzcontrols 2026 am 02.01.2027 an der Normvorschau abgeglichen, Inhalte nicht, ungeprüft) – Bezugsfassung: ISO/IEC 27017:2026 (2. Ausgabe, Juli 2026) und die abgelöste Ausgabe ISO/IEC 27017:2015",
+          "url": "https://webstore.iec.ch/en/publication/115400",
+          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein ISO/IEC 27017:2026 (IEC Webstore) (ISO/IEC 27017:2026 (2. Ausgabe, Juli 2026) und die abgelöste Ausgabe ISO/IEC 27017:2015)."
         },
-        "hash": "61aa71c4c9eadfed865c0923a45f9267aa7500261537914bcfccc2a4c0c4dbff",
-        "fundstellen": 8
+        "hash": "f26238e95d1b86f72425c8ac002fcd9641ad5920e79fa13c06b5fbdaf907346d",
+        "fundstellen": 12
       },
       "sprachen": [
         "de"
       ],
-      "fassungen": 1
+      "fassungen": 2
     },
     "iso27018": {
       "fassung": {
-        "id": "2026-10-08",
-        "stand": "2026-10-08T00:00:00Z",
-        "abgerufen": "2026-10-08T20:21:11Z",
+        "id": "2027-01-02",
+        "stand": "2027-01-02T00:00:00Z",
+        "abgerufen": "2027-01-02T13:45:13Z",
         "quelle": {
-          "name": "Eigene Zusammenfassung (KI-erstellt aus dem Gedächtnis, nicht gegen das Original abgeglichen, ungeprüft) – Bezugsfassung: ISO/IEC 27018:2019 – Leitfaden zum Schutz personenbezogener Daten (PII) in öffentlichen Clouds, in denen der Anbieter als Auftragsverarbeiter handelt",
-          "url": "https://www.iso.org/standard/76559.html",
-          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein ISO/IEC 27018 (ISO/IEC 27018:2019 – Leitfaden zum Schutz personenbezogener Daten (PII) in öffentlichen Clouds, in denen der Anbieter als Auftragsverarbeiter handelt)."
+          "name": "Eigene Zusammenfassung (KI-erstellt; Ausgabe und Aufbau am 02.01.2027 an der Normvorschau abgeglichen, Inhalte nicht, ungeprüft) – Bezugsfassung: ISO/IEC 27018:2025 (3. Ausgabe, August 2025); Inhalte auf Grundlage der Ausgabe 2019",
+          "url": "https://webstore.iec.ch/en/publication/109374",
+          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein ISO/IEC 27018:2025 (IEC Webstore) (ISO/IEC 27018:2025 (3. Ausgabe, August 2025); Inhalte auf Grundlage der Ausgabe 2019)."
         },
-        "hash": "6de5cc6764984810c043d1b4e2261a889d55fa9bee85d7fbe4245bf4d706f864",
+        "hash": "ccf1a9f08d1438efdbeca869b8755fb8cb207bf619c1afd1948e164f2840c55d",
         "fundstellen": 10
       },
       "sprachen": [
         "de"
       ],
-      "fassungen": 1
+      "fassungen": 2
     },
     "itil4": {
       "fassung": {
-        "id": "2026-10-01",
-        "stand": "2026-10-01T00:00:00Z",
-        "abgerufen": "2026-10-08T20:21:12Z",
+        "id": "2027-01-02",
+        "stand": "2027-01-02T00:00:00Z",
+        "abgerufen": "2027-01-02T13:45:18Z",
         "quelle": {
-          "name": "Eigene Zusammenfassung (KI-erstellt, ungeprüft) – Bezugsfassung: ITIL 4 (Service Value System, 34 Practices)",
-          "url": "https://www.peoplecert.org/",
-          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein ITIL 4 (PeopleCert / AXELOS) (ITIL 4 (Service Value System, 34 Practices))."
+          "name": "Eigene Zusammenfassung (KI-erstellt; Zahl, Gruppen und Namen der 34 Practices am 02.01.2027 an öffentlichen Übersichten abgeglichen, Inhalte nicht, ungeprüft) – Bezugsfassung: ITIL 4 (Service Value System, 34 Practices)",
+          "url": "https://www.peoplecert.org/help-and-support/faq-itil",
+          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein PeopleCert, ITIL – häufige Fragen (ITIL 4 (Service Value System, 34 Practices))."
         },
-        "hash": "79dc4a2efb56f36d0cf52c491e979dc0dbf336a00426c104ae99708e8a5cd75b",
+        "hash": "3f6a004e21bac0d0da8eaf3439dc8a79934866d2daa3b02606e58576be86e6ca",
         "fundstellen": 34
       },
       "sprachen": [
         "de"
       ],
-      "fassungen": 1
+      "fassungen": 2
     },
     "mago-kleine-vu": {
       "fassung": {
@@ -929,21 +929,21 @@
     },
     "nist-csf2": {
       "fassung": {
-        "id": "2026-10-01",
-        "stand": "2026-10-01T00:00:00Z",
-        "abgerufen": "2026-10-08T20:21:14Z",
+        "id": "2027-01-02",
+        "stand": "2027-01-02T00:00:00Z",
+        "abgerufen": "2027-01-02T13:51:03Z",
         "quelle": {
-          "name": "Eigene Zusammenfassung (KI-erstellt, ungeprüft) – Bezugsfassung: NIST Cybersecurity Framework 2.0",
-          "url": "https://www.nist.gov/cyberframework",
-          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein NIST Cybersecurity Framework (NIST Cybersecurity Framework 2.0)."
+          "name": "Eigene Zusammenfassung (KI-erstellt, am 02.01.2027 vollständig an NIST CSWP 29 abgeglichen, am Original abgeglichen) – Bezugsfassung: NIST Cybersecurity Framework 2.0 (NIST CSWP 29, 26. Februar 2024)",
+          "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+          "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein NIST CSWP 29, The NIST Cybersecurity Framework (CSF) 2.0 (NIST Cybersecurity Framework 2.0 (NIST CSWP 29, 26. Februar 2024))."
         },
-        "hash": "2b7f76b40e4c4e4f05692555bda808ec3661633ce1a251dd4700182ee5e513cf",
+        "hash": "f7ec9aa11994a2b9a0f8406428bb902587e3c3ca1ef699e684251f42b84d1215",
         "fundstellen": 6
       },
       "sprachen": [
         "de"
       ],
-      "fassungen": 1
+      "fassungen": 2
     },
     "sii-dvo": {
       "fassung": {

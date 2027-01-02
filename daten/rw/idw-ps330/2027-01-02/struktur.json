@@ -1,0 +1,60 @@
+{
+  "regelwerk": "idw-ps330",
+  "fassung": "2027-01-02",
+  "abgerufen": "2027-01-02T13:45:05Z",
+  "quelle": {
+    "name": "Eigene Zusammenfassung (KI-erstellt; Status am 02.01.2027 an Angaben des IDW geprüft, Inhalte nicht, ungeprüft) – Bezugsfassung: IDW PS 330 – Abschlussprüfung bei Einsatz von Informationstechnologie (Stand 24.09.2002), abgelöst durch ISA [DE] 315 (Revised 2019)",
+    "url": "https://www.idw.de/news/isa-de-315-revised-2019-zu-risiken-wesentlicher-falscher-darstellungen-verabschiedet.html",
+    "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein IDW, Meldung zu ISA [DE] 315 (Revised 2019) (IDW PS 330 – Abschlussprüfung bei Einsatz von Informationstechnologie (Stand 24.09.2002), abgelöst durch ISA [DE] 315 (Revised 2019))."
+  },
+  "sprachen": [
+    "de"
+  ],
+  "knoten": [
+    {
+      "id": "g_p",
+      "art": "abschnitt",
+      "nummer": "P",
+      "bez": "P",
+      "titel": {
+        "de": "Prüfungsstandard"
+      },
+      "pfad": "gr/p",
+      "kinder": [
+        {
+          "id": "z_z",
+          "art": "control",
+          "nummer": "Z",
+          "bez": "Z",
+          "titel": {
+            "de": "Zweck und Anwendungsfall"
+          },
+          "pfad": "a/zweck",
+          "text": true
+        },
+        {
+          "id": "z_k",
+          "art": "control",
+          "nummer": "K",
+          "bez": "K",
+          "titel": {
+            "de": "Generelle IT-Kontrollen und Anwendungskontrollen"
+          },
+          "pfad": "a/kontrollen",
+          "text": true
+        },
+        {
+          "id": "z_a",
+          "art": "control",
+          "nummer": "A",
+          "bez": "A",
+          "titel": {
+            "de": "Auslagerung der IT"
+          },
+          "pfad": "a/auslagerung",
+          "text": true
+        }
+      ]
+    }
+  ]
+}

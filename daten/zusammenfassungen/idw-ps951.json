@@ -1,13 +1,13 @@
 {
   "regelwerk": "idw-ps951",
-  "bezugsfassung": "IDW PS 951 – Die Prüfung des internen Kontrollsystems bei Dienstleistungsunternehmen",
-  "stand": "2026-10-08",
-  "herkunft": "KI-erstellt aus dem Gedächtnis, nicht gegen das Original abgeglichen",
+  "bezugsfassung": "IDW PS 951 n.F. (03.2021) – Die Prüfung des internen Kontrollsystems bei Dienstleistungsunternehmen",
+  "stand": "2027-01-02",
+  "herkunft": "KI-erstellt; Fassung und Gliederung am 02.01.2027 am Inhaltsverzeichnis des IDW Verlags abgeglichen, Inhalte nicht",
   "geprueft": false,
-  "hinweis": "Der Prüfungsstandard des Instituts der Wirtschaftsprüfer (IDW) ist nicht frei zugänglich, die Zusammenfassung beschreibt Zweck und Anwendungsfall in eigenen Worten und nur grob (so verlangt es der Auftrag für IDW-Standards). Der IDW überarbeitet seine Prüfungsstandards fortlaufend; ob die hier beschriebene Fassung noch gilt oder durch eine neue Fassung ersetzt wurde, ist vor einer Verwendung beim IDW zu prüfen. Die Beschreibung stammt aus dem Gedächtnis. Der Standard ist inhaltlich mit ISAE 3402 abgestimmt.",
+  "hinweis": "Geprüft am 02.01.2027: Fassung (n.F., Stand 26.03.2021; Neufassung von 2013, 2021 redaktionell angepasst) an der IDW-Liste der Verlautbarungen vom 08.12.2026, Aufbau und Berichtstypen am öffentlichen Inhaltsverzeichnis des IDW Verlags. Der Standardtext ist nicht frei zugänglich; die Inhalte sind deshalb nicht geprüft. Der Standard ist an ISAE 3402 angelehnt.",
   "quelle": {
-    "name": "IDW PS 951",
-    "url": "https://www.idw.de/"
+    "name": "IDW Verlag, IDW PS 951 n.F. (Inhaltsverzeichnis)",
+    "url": "https://shop.idw-verlag.de/media/53/9c/a2/1623076113/978-3-8021-2666-6_inh.pdf"
   },
   "gruppen": [
     {
@@ -39,10 +39,10 @@
       "titel": "Typen der Berichte",
       "gruppe": "P",
       "pfad": "a/typen",
-      "zweck": "Wie bei ISAE 3402 gibt es Berichte zum Aufbau der Kontrollen zu einem Stichtag (Typ A) und zusätzlich zur Wirksamkeit über einen Zeitraum (Typ B).",
+      "zweck": "Wie bei ISAE 3402 gibt es zwei Berichtstypen: Typ 1 zur Angemessenheit der Kontrollen zu einem Zeitpunkt, Typ 2 zusätzlich zur Wirksamkeit über einen Zeitraum.",
       "anforderungen": [
-        "Typ A: Angemessenheit des Aufbaus zu einem Zeitpunkt",
-        "Typ B: zusätzlich Wirksamkeit über einen Zeitraum"
+        "Typ 1: Angemessenheit zu einem Zeitpunkt",
+        "Typ 2: zusätzlich Wirksamkeit über einen Zeitraum"
       ],
       "nachweise": [
         "Berichtstyp und Berichtszeitraum prüfen"

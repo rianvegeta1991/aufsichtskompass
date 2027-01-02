@@ -11,6 +11,19 @@
         "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein IDW PS 860 (IDW PS 860 – IT-Prüfung außerhalb der Abschlussprüfung)."
       },
       "hash": "b25c1ebda83ed9e44696f9dee88962ab0891e7dbe5dd6bc2779eaab7c086d3e3",
+      "gueltig_bis": "2027-01-02T00:00:00Z",
+      "fundstellen": 3
+    },
+    {
+      "id": "2027-01-02",
+      "stand": "2027-01-02T00:00:00Z",
+      "abgerufen": "2027-01-02T13:51:01Z",
+      "quelle": {
+        "name": "Eigene Zusammenfassung (KI-erstellt, am 02.01.2027 am Standardtext in der Leseprobe des IDW Verlags abgeglichen, am Original abgeglichen) – Bezugsfassung: IDW PS 860 – IT-Prüfung außerhalb der Abschlussprüfung (Stand 02.03.2018, redaktionell geändert 26.03.2021)",
+        "url": "https://shop.idw-verlag.de/media/28/1a/3f/1741097325/12121_IT-Prfung_Inhalt.pdf",
+        "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein IDW Verlag, Leseprobe „IT-Prüfung“ (IDW PS 860) (IDW PS 860 – IT-Prüfung außerhalb der Abschlussprüfung (Stand 02.03.2018, redaktionell geändert 26.03.2021))."
+      },
+      "hash": "54adabf708cf3e5fe0082c5a1325be48dea4f3cff470b89786a6311847ecd644",
       "fundstellen": 3
     }
   ]

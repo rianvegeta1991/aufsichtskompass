@@ -1,0 +1,137 @@
+{
+  "regelwerk": "gobd",
+  "fassung": "2027-01-02",
+  "abgerufen": "2027-01-02T13:51:00Z",
+  "quelle": {
+    "name": "Eigene Zusammenfassung (KI-erstellt, am 02.01.2027 vollständig an den BMF-Schreiben von 2019, 2024 und 2025 abgeglichen, am Original abgeglichen) – Bezugsfassung: GoBD – BMF-Schreiben vom 28. November 2019 (BStBl I S. 1269), zuletzt geändert am 14. Juli 2025",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Weitere_Steuerthemen/Abgabenordnung/2025-07-14-GoBD-2-aenderung.html",
+    "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein Bundesministerium der Finanzen, GoBD (Fassung 14.07.2025) (GoBD – BMF-Schreiben vom 28. November 2019 (BStBl I S. 1269), zuletzt geändert am 14. Juli 2025)."
+  },
+  "sprachen": [
+    "de"
+  ],
+  "knoten": [
+    {
+      "id": "g_g",
+      "art": "abschnitt",
+      "nummer": "G",
+      "bez": "G",
+      "titel": {
+        "de": "Gegenstände der GoBD"
+      },
+      "pfad": "gr/g",
+      "kinder": [
+        {
+          "id": "z_g1",
+          "art": "control",
+          "nummer": "G1",
+          "bez": "G1",
+          "titel": {
+            "de": "Zweck, Rechtsgrundlage und Anwendungsbereich"
+          },
+          "pfad": "go/g1",
+          "text": true
+        },
+        {
+          "id": "z_g2",
+          "art": "control",
+          "nummer": "G2",
+          "bez": "G2",
+          "titel": {
+            "de": "Verantwortlichkeit des Steuerpflichtigen"
+          },
+          "pfad": "go/g2",
+          "text": true
+        },
+        {
+          "id": "z_g3",
+          "art": "control",
+          "nummer": "G3",
+          "bez": "G3",
+          "titel": {
+            "de": "Grundsätze der Nachvollziehbarkeit und Nachprüfbarkeit"
+          },
+          "pfad": "go/g3",
+          "text": true
+        },
+        {
+          "id": "z_g4",
+          "art": "control",
+          "nummer": "G4",
+          "bez": "G4",
+          "titel": {
+            "de": "Grundsätze der Wahrheit, Klarheit und fortlaufenden Aufzeichnung"
+          },
+          "pfad": "go/g4",
+          "text": true
+        },
+        {
+          "id": "z_g5",
+          "art": "control",
+          "nummer": "G5",
+          "bez": "G5",
+          "titel": {
+            "de": "Belegwesen und Erfassung der Geschäftsvorfälle"
+          },
+          "pfad": "go/g5",
+          "text": true
+        },
+        {
+          "id": "z_g6",
+          "art": "control",
+          "nummer": "G6",
+          "bez": "G6",
+          "titel": {
+            "de": "Internes Kontrollsystem (IKS)"
+          },
+          "pfad": "go/g6",
+          "text": true
+        },
+        {
+          "id": "z_g7",
+          "art": "control",
+          "nummer": "G7",
+          "bez": "G7",
+          "titel": {
+            "de": "Datensicherheit"
+          },
+          "pfad": "go/g7",
+          "text": true
+        },
+        {
+          "id": "z_g8",
+          "art": "control",
+          "nummer": "G8",
+          "bez": "G8",
+          "titel": {
+            "de": "Verfahrensdokumentation"
+          },
+          "pfad": "go/g8",
+          "text": true
+        },
+        {
+          "id": "z_g9",
+          "art": "control",
+          "nummer": "G9",
+          "bez": "G9",
+          "titel": {
+            "de": "Aufbewahrung, Archivierung, Migration"
+          },
+          "pfad": "go/g9",
+          "text": true
+        },
+        {
+          "id": "z_g10",
+          "art": "control",
+          "nummer": "G10",
+          "bez": "G10",
+          "titel": {
+            "de": "Datenzugriff der Finanzverwaltung (Z1, Z2, Z3)"
+          },
+          "pfad": "go/g10",
+          "text": true
+        }
+      ]
+    }
+  ]
+}

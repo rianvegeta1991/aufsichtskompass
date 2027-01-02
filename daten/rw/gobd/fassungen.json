@@ -11,6 +11,19 @@
         "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein Bundesministerium der Finanzen, GoBD (BMF-Schreiben „Grundsätze zur ordnungsmäßigen Führung und Aufbewahrung von Büchern, Aufzeichnungen und Unterlagen in elektronischer Form sowie zum Datenzugriff (GoBD)“ vom 28.11.2019, zuletzt geändert durch BMF-Schreiben vom 14.07.2025 (2. Änderung aufgrund verschiedener gesetzlicher Änderungen); 1. Änderung am 11.03.2024)."
       },
       "hash": "6ca8d757631f1dbf6ae19a067c18d23f3923fa92816ee987254c6404315331ab",
+      "gueltig_bis": "2027-01-02T00:00:00Z",
+      "fundstellen": 10
+    },
+    {
+      "id": "2027-01-02",
+      "stand": "2027-01-02T00:00:00Z",
+      "abgerufen": "2027-01-02T13:51:00Z",
+      "quelle": {
+        "name": "Eigene Zusammenfassung (KI-erstellt, am 02.01.2027 vollständig an den BMF-Schreiben von 2019, 2024 und 2025 abgeglichen, am Original abgeglichen) – Bezugsfassung: GoBD – BMF-Schreiben vom 28. November 2019 (BStBl I S. 1269), zuletzt geändert am 14. Juli 2025",
+        "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Weitere_Steuerthemen/Abgabenordnung/2025-07-14-GoBD-2-aenderung.html",
+        "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein Bundesministerium der Finanzen, GoBD (Fassung 14.07.2025) (GoBD – BMF-Schreiben vom 28. November 2019 (BStBl I S. 1269), zuletzt geändert am 14. Juli 2025)."
+      },
+      "hash": "30a8a19ba13596dbcca86d67dcd22b868799cbae6546515b22b107607d17fa65",
       "fundstellen": 10
     }
   ]

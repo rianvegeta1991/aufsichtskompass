@@ -1,21 +1,95 @@
 {
   "regelwerk": "iso27017",
-  "bezugsfassung": "ISO/IEC 27017:2015 – Verhaltenskodex für Informationssicherheitsmaßnahmen für Cloud-Dienste auf der Grundlage von ISO/IEC 27002",
-  "stand": "2026-10-08",
-  "herkunft": "KI-erstellt aus dem Gedächtnis, nicht gegen das Original abgeglichen",
+  "bezugsfassung": "ISO/IEC 27017:2026 (2. Ausgabe, Juli 2026) und die abgelöste Ausgabe ISO/IEC 27017:2015",
+  "stand": "2027-01-02",
+  "herkunft": "KI-erstellt; Ausgabe, Kennungen und Themen der vier Zusatzcontrols 2026 am 02.01.2027 an der Normvorschau abgeglichen, Inhalte nicht",
   "geprueft": false,
-  "hinweis": "Kein zulässiger Volltext: ISO/IEC 27017 ist urheberrechtlich geschützt und kostenpflichtig. Hier stehen ausschließlich eigene, knappe Beschreibungen in eigenen Worten – keine übernommenen Formulierungen. Die Norm besteht aus zwei Teilen: ergänzende Umsetzungshinweise zu bestehenden Controls der ISO/IEC 27002 und sieben eigene, cloudspezifische Controls (Präfix CLD). Sie richtet sich sowohl an Cloud-Kunden als auch an Cloud-Anbieter. Die Bezeichnungen und Nummern stammen aus der Ausgabe 2015, die an die 27002:2013 gebunden ist. Ob inzwischen eine an die 27002:2022 angepasste Neuausgabe vorliegt, ist zu prüfen. Zuordnung und Wortlaut sind gegen die Norm abzugleichen.",
+  "hinweis": "Kein zulässiger Volltext: kostenpflichtige Norm, hier nur eigene Worte. Geprüft am 02.01.2027: Die Ausgabe 2026 ersetzt die von 2015, baut auf ISO/IEC 27002:2022 auf und führt nur noch vier zusätzliche Controls (5.38, 5.39, 8.35 und 8.36, jeweils mit dem Zusatz CLD); Quelle sind Vorschau und Katalogseite der IEC. Nicht geprüft sind die Inhalte beider Ausgaben. Die sieben Controls der Ausgabe 2015 bleiben zum Nachschlagen stehen; Anhang A der neuen Ausgabe enthält die amtliche Entsprechungstabelle, die hier nicht vorliegt.",
   "quelle": {
-    "name": "ISO/IEC 27017",
-    "url": "https://www.iso.org/standard/43757.html"
+    "name": "ISO/IEC 27017:2026 (IEC Webstore)",
+    "url": "https://webstore.iec.ch/en/publication/115400"
   },
   "gruppen": [
     {
+      "kennung": "N",
+      "titel": "Ausgabe 2026: zusätzliche Cloud-Controls"
+    },
+    {
       "kennung": "C",
-      "titel": "Cloud-spezifische Controls und Leitlinien"
+      "titel": "Ausgabe 2015 (abgelöst): Cloud-Controls und Leitlinien"
     }
   ],
   "eintraege": [
+    {
+      "kennung": "5.38 CLD",
+      "titel": "Geteilte Rollen und Verantwortlichkeiten in der Cloud-Umgebung",
+      "gruppe": "N",
+      "pfad": "c/5.38",
+      "zweck": "Kunde und Anbieter legen gemeinsam fest, wer welche Sicherheitsaufgabe übernimmt.",
+      "anforderungen": [
+        "Aufgaben zwischen Kunde und Anbieter eindeutig zuordnen und dokumentieren",
+        "Zuordnung bei Änderungen des Dienstes überprüfen"
+      ],
+      "nachweise": [
+        "Verantwortungsmatrix"
+      ],
+      "bezuege": [
+        "Dem Thema nach Nachfolger von CLD.6.3.1 der Ausgabe 2015. Artikel 30 Absatz 2 Buchstabe a DORA verlangt eine klare Leistungsbeschreibung im Vertrag."
+      ]
+    },
+    {
+      "kennung": "5.39 CLD",
+      "titel": "Vereinbarungen zu Rollen von Cloud-Partnern",
+      "gruppe": "N",
+      "pfad": "c/5.39",
+      "zweck": "Neben Kunde und Anbieter wirken oft Partner mit, etwa Integratoren oder Vermittler von Cloud-Diensten. Auch ihre Rolle ist zu vereinbaren.",
+      "anforderungen": [
+        "Beteiligte Partner und ihre Aufgaben ermitteln",
+        "Rollen und Sicherheitspflichten vertraglich festhalten"
+      ],
+      "nachweise": [
+        "Vereinbarungen mit Cloud-Partnern"
+      ],
+      "bezuege": [
+        "Unterauftragsvergabe nach Artikel 30 Absatz 2 Buchstabe a DORA und Delegierter Verordnung (EU) 2025/532."
+      ]
+    },
+    {
+      "kennung": "8.35 CLD",
+      "titel": "Trennung in virtuellen Umgebungen",
+      "gruppe": "N",
+      "pfad": "c/8.35",
+      "zweck": "Virtuelle Umgebungen verschiedener Kunden und die des Anbieters sind voneinander zu trennen.",
+      "anforderungen": [
+        "Mandantentrennung technisch durchsetzen",
+        "Trennung nachweisen lassen"
+      ],
+      "nachweise": [
+        "Architekturdokumentation",
+        "Prüfberichte des Anbieters"
+      ],
+      "bezuege": [
+        "Dem Thema nach Nachfolger von CLD.9.5.1 der Ausgabe 2015."
+      ]
+    },
+    {
+      "kennung": "8.36 CLD",
+      "titel": "Unbefugte Nutzung von Cloud-Diensten erkennen und verhindern",
+      "gruppe": "N",
+      "pfad": "c/8.36",
+      "zweck": "Cloud-Dienste, die ohne Freigabe genutzt werden, sollen auffallen und unterbunden werden können.",
+      "anforderungen": [
+        "Genutzte Cloud-Dienste ermitteln und mit den freigegebenen abgleichen",
+        "Nicht freigegebene Nutzung unterbinden oder in die Freigabe überführen"
+      ],
+      "nachweise": [
+        "Verzeichnis freigegebener Cloud-Dienste",
+        "Auswertungen zur Cloud-Nutzung"
+      ],
+      "bezuege": [
+        "Nicht erfasste Dienste fehlen auch im Informationsregister nach Artikel 28 Absatz 3 DORA."
+      ]
+    },
     {
       "kennung": "CLD.6.3.1",
       "titel": "Gemeinsame Rollen und Verantwortlichkeiten in der Cloud-Umgebung",

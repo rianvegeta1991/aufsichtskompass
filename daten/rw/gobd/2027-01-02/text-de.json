@@ -1,0 +1,410 @@
+{
+  "z_g1": {
+    "h": "772e4aa9c2dce00998f95eb2b2d81ec0",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die GoBD legen aus Sicht der Finanzverwaltung aus, was Ordnungsmäßigkeit bei elektronisch geführten Büchern und Aufzeichnungen nach den §§ 145 bis 147 der Abgabenordnung bedeutet, und regeln den Datenzugriff der Finanzverwaltung. Für elektronische Bücher gelten dieselben Grundsätze wie für manuell geführte (Rz. 22)."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Erfasst sind auch Vor- und Nebensysteme, soweit sie aufzeichnungs- oder aufbewahrungspflichtige Daten enthalten; es kommt nicht darauf an, ob das System selbst betrieben, ausgelagert oder in der Cloud genutzt wird (Rz. 20)"
+          },
+          {
+            "m": "2.",
+            "t": "Auch freiwillig geführte Bücher und Aufzeichnungen müssen den Anforderungen genügen (Rz. 28)"
+          },
+          {
+            "m": "3.",
+            "t": "Technische Vorgaben oder Standards macht das Schreiben nicht (Rz. 10)"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Zuordnung der Systeme zu den aufzeichnungs- und aufbewahrungspflichtigen Daten."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Grundlage in der Abgabenordnung (§§ 145 bis 147 AO) und im Handelsgesetzbuch (§§ 238, 239, 257 HGB); beide im Bestand."
+      }
+    ]
+  },
+  "z_g10": {
+    "h": "413c850a0c4c8b1b32814144269e519d",
+    "b": [
+      {
+        "art": "p",
+        "t": "Bei einer Außenprüfung darf die Finanzverwaltung auf die steuerlich relevanten elektronischen Daten zugreifen. Sie wählt nach pflichtgemäßem Ermessen unter drei Formen, auch nebeneinander: unmittelbarer Zugriff (Z1), mittelbarer Zugriff (Z2) und Datenüberlassung (Z3) (Rz. 158 bis 178)."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Z1: Nur-Lesezugriff der Prüfer auf das System vor Ort; ein Fernzugriff ist nicht vorgesehen"
+          },
+          {
+            "m": "2.",
+            "t": "Z2: maschinelle Auswertung durch das Unternehmen oder einen Dritten nach Vorgabe der Prüfer; seit 2025 kann das Ergebnis auch in einem maschinell auswertbaren Format verlangt werden"
+          },
+          {
+            "m": "3.",
+            "t": "Z3: Überlassung der Daten in maschinell auswertbarem Format, auf Datenträger oder über eine Austauschplattform; seit 2024 spricht das Schreiben deshalb von Datenüberlassung"
+          },
+          {
+            "m": "4.",
+            "t": "Überlassene Daten werden spätestens nach Bestandskraft der Bescheide gelöscht oder zurückgegeben"
+          },
+          {
+            "m": "5.",
+            "t": "Zertifikate oder Testate Dritter binden die Finanzverwaltung nicht (Rz. 181)"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Beschreibung der Zugriffswege im Prüfungsfall, Zugriffsberechtigung für Prüfer."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Zugriff und Prüfungsrechte sind auch Gegenstand der Vertragsgestaltung mit Dienstleistern (Artikel 30 DORA)."
+      }
+    ]
+  },
+  "z_g2": {
+    "h": "d86fa9a58140fbf6fab5af1ad4d11a5b",
+    "b": [
+      {
+        "art": "p",
+        "t": "Verantwortlich für die Ordnungsmäßigkeit ist allein der Steuerpflichtige, auch wenn er Buchführung oder Datenverarbeitung ganz oder teilweise an Dritte überträgt (Rz. 21)."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Die Verantwortung bleibt auch bei Auslagerung der Buchführung oder bei Cloud-Lösungen beim Steuerpflichtigen"
+          },
+          {
+            "m": "2.",
+            "t": "Der Steuerpflichtige muss Zugriff und Aufbewahrung auch dann sicherstellen, wenn Daten bei einem Dienstleister liegen"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Vertragliche Regelung von Zugriff, Aufbewahrung und Rückgabe der Daten beim Dienstleister."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Bei IKT-Dienstleistern treffen die GoBD und DORA (Artikel 28 bis 30) zusammen, insbesondere bei Ausstiegsstrategie und Datenrückgabe."
+      }
+    ]
+  },
+  "z_g3": {
+    "h": "1b0be003d559463a76b21bc139d1c291",
+    "b": [
+      {
+        "art": "p",
+        "t": "Ein sachverständiger Dritter muss sich in angemessener Zeit einen Überblick über die Geschäftsvorfälle und die Lage des Unternehmens verschaffen können. Jeder Geschäftsvorfall muss sich vom Beleg bis zum Abschluss und zurück verfolgen lassen (Rz. 30 bis 35, 145 bis 150)."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Progressive und retrograde Prüfbarkeit: vom Beleg zum Abschluss und umgekehrt"
+          },
+          {
+            "m": "2.",
+            "t": "Aussagekräftige, vollständige Verfahrensdokumentation, aus der auch frühere Verfahrensstände hervorgehen"
+          },
+          {
+            "m": "3.",
+            "t": "Nachprüfbarkeit für die gesamte Dauer der Aufbewahrungsfrist"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Prüfpfad vom Beleg bis zur Bilanz."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Ergänzt die Protokollierungsanforderungen von Artikel 12 des RTS zum IKT-Risikomanagementrahmen."
+      }
+    ]
+  },
+  "z_g4": {
+    "h": "5dce778fca70eb8f97b0fcfbd1513fc6",
+    "b": [
+      {
+        "art": "p",
+        "t": "Aufzeichnungen müssen vollständig, einzeln, richtig, zeitgerecht, geordnet und unveränderbar sein (Rz. 36 bis 60, 107 bis 112)."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Vollständigkeit: Geschäftsvorfälle sind grundsätzlich einzeln und lückenlos aufzuzeichnen (Rz. 36 ff.)"
+          },
+          {
+            "m": "2.",
+            "t": "Richtigkeit: Aufzeichnungen geben den Vorfall zutreffend wieder"
+          },
+          {
+            "m": "3.",
+            "t": "Zeitgerechtheit: Kasseneinnahmen und -ausgaben täglich (Rz. 48); bei unbaren Vorgängen ist eine Erfassung innerhalb von zehn Tagen unbedenklich (Rz. 47)"
+          },
+          {
+            "m": "4.",
+            "t": "Ordnung: systematisch, übersichtlich und auffindbar"
+          },
+          {
+            "m": "5.",
+            "t": "Unveränderbarkeit: Änderungen und Löschungen müssen erkennbar bleiben; die bloße Ablage im Dateisystem genügt ohne zusätzliche Maßnahmen regelmäßig nicht (Rz. 110)"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Berechtigungskonzept, Änderungsprotokolle, Schutz vor nachträglicher Veränderung."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Unveränderbarkeit berührt die Protokollsicherheit nach Artikel 12 des RTS zum IKT-Risikomanagementrahmen (Schutz vor Manipulation und Löschung)."
+      }
+    ]
+  },
+  "z_g5": {
+    "h": "fa44a82c63c68a4bbea45d89a90cf7b4",
+    "b": [
+      {
+        "art": "p",
+        "t": "Keine Buchung ohne Beleg. Belege sind zeitnah zu erfassen, gegen Verlust zu sichern und der Buchung eindeutig zuzuordnen (Rz. 61 bis 81); das bildliche Erfassen von Papierbelegen ist mit dokumentiertem Verfahren zulässig (Rz. 130 bis 141)."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Belege zeitnah sichern und mit der Buchung verknüpfen"
+          },
+          {
+            "m": "2.",
+            "t": "Bildliches Erfassen dokumentieren, am besten in einer Organisationsanweisung: wer, wann, was, mit welcher Qualitätskontrolle"
+          },
+          {
+            "m": "3.",
+            "t": "Empfangene elektronische Belege im empfangenen Format aufbewahren; bei Umwandlung in ein eigenes Format gelten die Bedingungen der Rz. 135"
+          },
+          {
+            "m": "4.",
+            "t": "E-Rechnungen: Seit 2025 genügt die Aufbewahrung des strukturierten Datenteils; der bildhafte Teil ist nur zusätzlich aufzubewahren, wenn er weitere steuerlich bedeutsame Angaben enthält (Rz. 131)"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Verfahrensdokumentation zum Scannen und zur Belegablage."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Die Regeln zur E-Rechnung stammen aus der Änderung vom 14. Juli 2025; die Änderung vom 11. März 2024 betraf vor allem Datenzugriff, Datenüberlassung und Beweiskraft."
+      }
+    ]
+  },
+  "z_g6": {
+    "h": "96a3dcf19f39d66f99ae72e89ce46d0a",
+    "b": [
+      {
+        "art": "p",
+        "t": "Der Steuerpflichtige richtet Kontrollen ein, übt sie aus und protokolliert sie (Rz. 100). Wie das interne Kontrollsystem aussieht, hängt von Komplexität, Organisation und eingesetztem System ab (Rz. 101)."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Zugangs- und Zugriffsberechtigungen, Funktionstrennung"
+          },
+          {
+            "m": "2.",
+            "t": "Erfassungs-, Abstimmungs- und Verarbeitungskontrollen, Plausibilitätsprüfungen"
+          },
+          {
+            "m": "3.",
+            "t": "Schutz vor Verfälschung von Programmen, Daten und Dokumenten"
+          },
+          {
+            "m": "4.",
+            "t": "Anlassbezogen, etwa bei einem Systemwechsel, prüfen, ob das eingesetzte System dem dokumentierten entspricht (Rz. 101)"
+          },
+          {
+            "m": "5.",
+            "t": "Die Beschreibung des Kontrollsystems ist Teil der Verfahrensdokumentation (Rz. 102)"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Kontrollverzeichnis, Berechtigungsauswertungen, Abstimmprotokolle."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: § 29 VAG verlangt ein internes Kontrollsystem; Funktionstrennung und Berechtigungen decken sich mit Artikel 21 des RTS zum IKT-Risikomanagementrahmen."
+      }
+    ]
+  },
+  "z_g7": {
+    "h": "338ff55d7ae4542752b1fcaf131921b9",
+    "b": [
+      {
+        "art": "p",
+        "t": "Das DV-System ist gegen Verlust und gegen unberechtigte Eingaben und Veränderungen zu schützen. Sind Daten nicht ausreichend geschützt und deshalb nicht mehr vorlegbar, ist die Buchführung formell nicht ordnungsgemäß (Rz. 103 bis 106)."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Schutz gegen Unauffindbarkeit, Vernichtung, Untergang und Diebstahl"
+          },
+          {
+            "m": "2.",
+            "t": "Schutz gegen unberechtigte Eingaben und Veränderungen"
+          },
+          {
+            "m": "3.",
+            "t": "Das Vorgehen zur Datensicherung in der Verfahrensdokumentation beschreiben"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Datensicherungs- und Wiederherstellungsnachweise."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Deckt sich in der Zielrichtung mit Artikel 12 DORA (Datensicherung und Wiederherstellung); DORA stellt strengere Anforderungen an die technische Trennung."
+      }
+    ]
+  },
+  "z_g8": {
+    "h": "ea643c991d553ef75ea5058b603e2e45",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Verfahrensdokumentation beschreibt den organisatorisch und technisch gewollten Prozess von der Entstehung der Information über Verarbeitung und Speicherung bis zum Wiederfinden und zur Reproduktion. Sie muss für einen sachverständigen Dritten verständlich und in angemessener Zeit nachprüfbar sein (Rz. 151 bis 155)."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "In der Regel vier Bestandteile: allgemeine Beschreibung, Anwenderdokumentation, technische Systemdokumentation, Betriebsdokumentation (Rz. 153)"
+          },
+          {
+            "m": "2.",
+            "t": "Mit dem tatsächlich gelebten Verfahren übereinstimmen und versioniert mit Änderungshistorie vorliegen (Rz. 154)"
+          },
+          {
+            "m": "3.",
+            "t": "Fehlt sie oder ist sie ungenügend, ist das nur dann ein Mangel mit sachlichem Gewicht, wenn es die Nachvollziehbarkeit und Nachprüfbarkeit beeinträchtigt (Rz. 155)"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Verfahrensdokumentation je Buchführungs- und Aufzeichnungsverfahren mit Versionsstand."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Entspricht inhaltlich der Dokumentation der IKT-Systeme nach Artikel 8 DORA und dem Assetinventar."
+      }
+    ]
+  },
+  "z_g9": {
+    "h": "f04f8bf80d2e41e5af4345812c236104",
+    "b": [
+      {
+        "art": "p",
+        "t": "Aufbewahrungspflichtige elektronische Unterlagen müssen über die gesetzliche Frist verfügbar, lesbar und maschinell auswertbar bleiben (Rz. 113 bis 144)."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Aufbewahrungsfristen nach § 147 AO und § 257 HGB"
+          },
+          {
+            "m": "2.",
+            "t": "Im Unternehmen entstandene oder dort eingegangene elektronische Unterlagen in elektronischer Form aufbewahren; ein Ausdruck ersetzt sie nicht"
+          },
+          {
+            "m": "3.",
+            "t": "Bei Systemwechsel oder Auslagerung: Daten entweder vollständig mit gleichwertigen Auswertungsmöglichkeiten überführen oder das Altsystem vorhalten (Rz. 142)"
+          },
+          {
+            "m": "4.",
+            "t": "Erleichterung nach § 147 Absatz 6 AO: Nach Ablauf des fünften Kalenderjahres nach der Umstellung genügt die Datenüberlassung (Z3), sofern noch keine Außenprüfung begonnen hat (Rz. 164)"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Aufbewahrungs- und Löschkonzept, Migrationsdokumentation."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Kollidiert mit der Speicherbegrenzung nach Artikel 5 Absatz 1 Buchstabe e DSGVO nur scheinbar: die gesetzliche Aufbewahrungspflicht trägt die Speicherung."
+      }
+    ]
+  }
+}

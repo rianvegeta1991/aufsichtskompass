@@ -1,0 +1,494 @@
+{
+  "z_k01": {
+    "h": "63128b9259149c8ca93c4985e0b2562f",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Verhaltensregeln gelten für die Verarbeitung personenbezogener Daten im Versicherungsgeschäft (Artikel 1) und verpflichten die Unternehmen, die ihnen beigetreten sind (Artikel 30). Sie konkretisieren die Datenschutz-Grundverordnung, sind von der Datenschutzaufsicht genehmigt und ersetzen den Kodex vom 1. August 2018."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Beitritt gegenüber dem GDV erklären; er wird in einer Liste veröffentlicht"
+          },
+          {
+            "m": "2.",
+            "t": "Bestandskunden über den Beitritt im Internet und spätestens mit der nächsten Vertragspost informieren"
+          },
+          {
+            "m": "3.",
+            "t": "Wirksam ist immer die jeweils gültige Fassung; eine Rücknahme des Beitritts ist jederzeit möglich"
+          },
+          {
+            "m": "4.",
+            "t": "Die Regeln werden spätestens alle fünf Jahre evaluiert (Artikel 31)"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Beitrittserklärung und Eintrag in der Beitrittsliste, Innerbetriebliche Datenschutzrichtlinie mit Bezug auf die Verhaltensregeln."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Artikel 40 und 41 DSGVO regeln Verhaltensregeln, ihre Genehmigung und ihre Überwachung. Der Beitritt ist freiwillig."
+      }
+    ]
+  },
+  "z_k02": {
+    "h": "0ffbc600a0032440fc963d229060236a",
+    "b": [
+      {
+        "art": "p",
+        "t": "Daten werden für die Zwecke des Versicherungsgeschäfts verarbeitet, soweit es für Begründung, Durchführung und Beendigung von Versicherungsverhältnissen erforderlich ist (Artikel 2)."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Zwecke je Verarbeitung festlegen und dokumentieren"
+          },
+          {
+            "m": "2.",
+            "t": "Rechtsgrundlage je Zweck bestimmen"
+          },
+          {
+            "m": "3.",
+            "t": "Datenbestand auf das Erforderliche begrenzen"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Verzeichnis der Verarbeitungstätigkeiten, Löschkonzept."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Artikel 5 und 6 DSGVO. Die Verarbeitung von Beschäftigtendaten ist nicht Gegenstand der Verhaltensregeln."
+      }
+    ]
+  },
+  "z_k03": {
+    "h": "b5a1207cf72837bf3e19311f34e0a246",
+    "b": [
+      {
+        "art": "p",
+        "t": "Texte für Betroffene sind verständlich, klar und leicht zugänglich (Artikel 4). Erhoben wird in der Regel bei den Betroffenen selbst; sie werden dabei über die Verarbeitung informiert (Artikel 7), bei Erhebung über Dritte nachträglich (Artikel 8)."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Informationen bei der Erhebung bereitstellen"
+          },
+          {
+            "m": "2.",
+            "t": "Bei Erhebung über Dritte in angemessener Frist informieren, längstens innerhalb eines Monats"
+          },
+          {
+            "m": "3.",
+            "t": "Bekanntzugebende Angaben im Internet veröffentlichen und auf Anfrage in Textform zusenden"
+          },
+          {
+            "m": "4.",
+            "t": "Bei einer Datenschutzverletzung mit voraussichtlich hohem Risiko die Betroffenen benachrichtigen"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Datenschutzhinweise in den Antragsunterlagen, Nachweis der Aktualisierung."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Artikel 12 bis 14 und 34 DSGVO."
+      }
+    ]
+  },
+  "z_k04": {
+    "h": "0ec4693fa09c38c253082ab2ca11d0ac",
+    "b": [
+      {
+        "art": "p",
+        "t": "Stützt sich eine Verarbeitung auf Einwilligung oder Schweigepflichtentbindung, müssen diese freiwillig, informiert, unmissverständlich und nicht widerrufen sein (Artikel 5). Werbung ist nur mit Einwilligung oder nach Interessenabwägung zulässig, der Direktwerbung kann widersprochen werden (Artikel 18); für Marktumfragen gilt Artikel 19."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Zur Verarbeitung von Gesundheitsdaten muss die Einwilligung ausdrücklich und für festgelegte Zwecke abgegeben sein"
+          },
+          {
+            "m": "2.",
+            "t": "Einwilligungen sind auch elektronisch oder mündlich möglich; der Inhalt muss nachweisbar sein, mündliche werden in Textform bestätigt"
+          },
+          {
+            "m": "3.",
+            "t": "Minderjährige können bei Einsichtsfähigkeit selbst einwilligen, in der Regel ab 16 Jahren"
+          },
+          {
+            "m": "4.",
+            "t": "Auf den jederzeit möglichen Widerruf und seine Folgen hinweisen"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Einwilligungstexte, Protokoll der Erteilungen und Widerrufe."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Artikel 6 Absatz 1 Buchstabe a und Artikel 7 DSGVO; § 7 UWG für Werbung."
+      }
+    ]
+  },
+  "z_k05": {
+    "h": "83fee006e9297ba683499ec8b1dbd936",
+    "b": [
+      {
+        "art": "p",
+        "t": "Gesundheitsdaten und andere besondere Kategorien werden nur auf gesetzlicher Grundlage oder mit Einwilligung verarbeitet, bei Bedarf zusammen mit einer Schweigepflichtentbindung (Artikel 6)."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Gesetzliche Grundlage oder Einwilligung je Fall bestimmen, etwa Geltendmachung oder Abwehr von Rechtsansprüchen"
+          },
+          {
+            "m": "2.",
+            "t": "Gesundheitsdaten bei Ärzten und anderen Dritten nur unter den Voraussetzungen des § 213 VVG erheben"
+          },
+          {
+            "m": "3.",
+            "t": "Zugriff im Unternehmen eng begrenzen"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Berechtigungskonzept mit besonderer Schutzklasse, Zugriffsprotokolle, Schulungsnachweise der betroffenen Bereiche."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Artikel 9 DSGVO und § 213 VVG; Artikel 32 DSGVO verlangt dem Risiko angemessene Maßnahmen, was bei diesen Daten ein höheres Maß bedeutet."
+      }
+    ]
+  },
+  "z_k06": {
+    "h": "c0a259e7708ef814d61684af8251f373",
+    "b": [
+      {
+        "art": "p",
+        "t": "Für Antrag, Vertrag und Leistungsfall wird beschrieben, welche Daten bei wem erhoben werden dürfen (Artikel 7, 8 und 15) und wie Statistik, Tarifierung, Scoring, Bonitätsdaten und automatisierte Entscheidungen einzuordnen sind (Artikel 10 bis 13)."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Daten grundsätzlich bei den Betroffenen erheben, bei Dritten nur in den vorgesehenen Fällen"
+          },
+          {
+            "m": "2.",
+            "t": "Scoring und Bonitätsabfragen nur nach den gesetzlichen Regeln"
+          },
+          {
+            "m": "3.",
+            "t": "Automatisierte Einzelentscheidungen nur, wenn zulässig; Betroffene darüber informieren und eine Prüfung durch einen Menschen ermöglichen"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Verfahrensbeschreibungen für Antrag und Leistung, Dokumentation der Erhebungen bei Dritten."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Artikel 6 Absatz 1 Buchstabe b DSGVO (Vertragserfüllung); bei vollautomatisierten Entscheidungen zusätzlich Artikel 22 DSGVO."
+      }
+    ]
+  },
+  "z_k07": {
+    "h": "fefd7d0e40035cf1962bfe0bc12fd9fb",
+    "b": [
+      {
+        "art": "p",
+        "t": "Das Hinweis- und Informationssystem (HIS) der Versicherungswirtschaft dient der Risikobeurteilung, der Sachverhaltsaufklärung und der Betrugsbekämpfung; Zugriff und Speicherdauer sind begrenzt (Artikel 14). Artikel 15 regelt die Aufklärung von Widersprüchlichkeiten."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Getrennte Datenbestände für Antrag und Leistung, Zugriff nach Sparte und Aufgabe getrennt"
+          },
+          {
+            "m": "2.",
+            "t": "Vor einer Einmeldung Interessen abwägen und dies dokumentieren; Gesundheitsdaten werden nicht gemeldet"
+          },
+          {
+            "m": "3.",
+            "t": "Ein Treffer ist nur ein Hinweis, nie die alleinige Entscheidungsgrundlage"
+          },
+          {
+            "m": "4.",
+            "t": "Über die Nutzung des HIS bei Vertragsschluss und über Einmeldungen informieren"
+          },
+          {
+            "m": "5.",
+            "t": "Löschung spätestens am Ende des vierten Jahres; bei erneuter Meldung und in bestimmten Fällen der Lebensversicherung höchstens zehn Jahre; bei nicht zustande gekommenem Vertrag drei Jahre"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Verfahrensanweisung zur Missbrauchsbekämpfung, Protokoll der Einmeldungen und Unterrichtungen."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Artikel 6 Absatz 1 Buchstabe f DSGVO (berechtigtes Interesse) mit Abwägung; Artikel 14 DSGVO für die Unterrichtung."
+      }
+    ]
+  },
+  "z_k08": {
+    "h": "faaa945cb404a564e66f314ea2e2cebc",
+    "b": [
+      {
+        "art": "p",
+        "t": "Für gemeinsame Stammdaten in der Unternehmensgruppe (Artikel 9), den Austausch mit anderen Versicherern (Artikel 16), die Weitergabe an Rückversicherer (Artikel 17) und an selbstständige Vermittler (Artikel 20) werden Zweck und Umfang eingegrenzt."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Gemeinsam nutzbare Stammdaten nur mit passenden technischen und organisatorischen Maßnahmen, etwa Berechtigungskonzepten"
+          },
+          {
+            "m": "2.",
+            "t": "Rückversicherer erhalten Daten anonymisiert oder möglichst früh ohne Personenbezug; personenbezogen nur, soweit erforderlich"
+          },
+          {
+            "m": "3.",
+            "t": "Vermittler erhalten nur, was sie für Antrag, Vertrag oder Betreuung brauchen"
+          },
+          {
+            "m": "4.",
+            "t": "Vor einem Wechsel des Versicherungsvertreters mindestens zwei Wochen vorher informieren und auf das Widerspruchsrecht hinweisen"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Übersicht der Empfängerkategorien, Vereinbarungen mit Vermittlern und Rückversicherern."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Artikel 13 Absatz 1 Buchstabe e DSGVO verlangt die Angabe der Empfänger; ein Konzernprivileg kennt die DSGVO nicht."
+      }
+    ]
+  },
+  "z_k09": {
+    "h": "950fe64b98ad39ed91237579f5d86f48",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Regeln unterscheiden Auftragsverarbeitung (Artikel 21), eigenverantwortlich tätige Dienstleister (Artikel 22) und gemeinsam Verantwortliche in einer Gruppe (Artikel 22a)."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Aktuelle Liste der Auftragsverarbeiter und Dienstleister führen und in geeigneter Form bekannt geben"
+          },
+          {
+            "m": "2.",
+            "t": "Datenschutzbeauftragte an den Vertragsklauseln beteiligen"
+          },
+          {
+            "m": "3.",
+            "t": "Übermittlung an eigenverantwortliche Dienstleister nur nach den Voraussetzungen des Artikels 22"
+          },
+          {
+            "m": "4.",
+            "t": "Bei gemeinsamer Verantwortung Zwecke, Beteiligte und Ansprechpartner offenlegen"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Verträge zur Auftragsverarbeitung, Verzeichnis der Auftragsverarbeiter, Überwachungsnachweise."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Artikel 26 und 28 DSGVO; für IKT-Dienstleistungen treten die Pflichten der Artikel 28 bis 30 DORA hinzu, einschließlich Informationsregister und Ausstiegsstrategie."
+      }
+    ]
+  },
+  "z_k10": {
+    "h": "6ef9c7800d6272b51edd08d49ae876f4",
+    "b": [
+      {
+        "art": "p",
+        "t": "Auskunft (Artikel 23), Datenübertragbarkeit (Artikel 24), Löschung (Artikel 25) und der Umgang mit Beschwerden (Artikel 29) sind geregelt."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Auskunft bei großen Datenmengen gestuft möglich: Das Unternehmen darf um Präzisierung bitten"
+          },
+          {
+            "m": "2.",
+            "t": "Identität der Anfragenden prüfen"
+          },
+          {
+            "m": "3.",
+            "t": "Beschwerden unverzüglich beantworten, spätestens innerhalb eines Monats, oder einen Zwischenbescheid geben"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Verfahrensanweisung Betroffenenrechte, Auswertung der Bearbeitungsfristen, Beschwerdeverzeichnis."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Artikel 15 bis 22 DSGVO; Artikel 12 Absatz 3 DSGVO setzt die Monatsfrist."
+      }
+    ]
+  },
+  "z_k11": {
+    "h": "bf9c9cbc123b822ca9714618db40dc61",
+    "b": [
+      {
+        "art": "p",
+        "t": "Technische und organisatorische Maßnahmen richten sich nach Risiko und Stand der Technik (Artikel 3); der Datenbestand wird regelmäßig auf Löschung geprüft (Artikel 25), und bei voraussichtlich hohem Risiko ist eine Datenschutz-Folgenabschätzung nötig (Artikel 27)."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Maßnahmen am Risiko ausrichten und überprüfen"
+          },
+          {
+            "m": "2.",
+            "t": "Datenbestand mindestens einmal jährlich auf Löschung prüfen, auf Verlangen unverzüglich"
+          },
+          {
+            "m": "3.",
+            "t": "Keine Löschung, soweit Aufbewahrungspflichten oder Rechtsansprüche entgegenstehen"
+          },
+          {
+            "m": "4.",
+            "t": "Schwellwertanalyse durchführen und bei hohem Risiko eine Datenschutz-Folgenabschätzung vornehmen"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Maßnahmenverzeichnis, Löschkonzept mit Fristen je Datenart, Löschprotokolle."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Artikel 17, 32 und 35 DSGVO; die Fristen folgen unter anderem § 257 HGB und § 147 AO, die Informationssicherheit zusätzlich Artikel 9 DORA."
+      }
+    ]
+  },
+  "z_k12": {
+    "h": "87281b6b332286b92004a4c1f7a68775",
+    "b": [
+      {
+        "art": "p",
+        "t": "Im Unternehmen überwachen Datenschutzbeauftragte die Einhaltung (Artikel 28), von außen eine akkreditierte Überwachungsstelle (Artikel 29a bis 29k). Ihre Maßnahmen reichen stufenweise bis zum Ausschluss von den Verhaltensregeln."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Beschäftigte zur Vertraulichkeit verpflichten (Artikel 26)"
+          },
+          {
+            "m": "2.",
+            "t": "Datenschutzbeauftragte benennen; sie überwachen weisungsunabhängig"
+          },
+          {
+            "m": "3.",
+            "t": "Die Überwachungsstelle prüft vor dem Beitritt, ob das Unternehmen die Regeln anwenden kann, und jährlich eine Stichprobe der beigetretenen Unternehmen"
+          },
+          {
+            "m": "4.",
+            "t": "Bei Anfragen und Prüfungen der Überwachungsstelle mitwirken"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Bestellungsurkunde und Berichte der datenschutzbeauftragten Person, Prüfberichte, Verzeichnis der Datenschutzverstöße."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Artikel 37 bis 39 DSGVO zu Datenschutzbeauftragten, Artikel 41 DSGVO zur Überwachungsstelle. Diese Aufgabe nimmt laut GDV die SCOPE Germany Monitoring UG wahr."
+      }
+    ]
+  }
+}

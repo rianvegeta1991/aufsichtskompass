@@ -1,5 +1,5 @@
 {
-  "gebaut": "2027-01-02T13:39:22Z",
+  "gebaut": "2027-01-02T13:50:59Z",
   "indizes": [
     {
       "regelwerk": "ai-act",
@@ -67,15 +67,15 @@
     {
       "regelwerk": "cobit2019",
       "sprache": "de",
-      "fassung": "2026-10-01",
-      "datei": "rw/cobit2019/2026-10-01/index-de.json",
+      "fassung": "2027-01-02",
+      "datei": "rw/cobit2019/2027-01-02/index-de.json",
       "dokumente": 40
     },
     {
       "regelwerk": "coso-ic",
       "sprache": "de",
-      "fassung": "2026-10-08",
-      "datei": "rw/coso-ic/2026-10-08/index-de.json",
+      "fassung": "2027-01-02",
+      "datei": "rw/coso-ic/2027-01-02/index-de.json",
       "dokumente": 22
     },
     {
@@ -88,8 +88,8 @@
     {
       "regelwerk": "csa-ccm",
       "sprache": "de",
-      "fassung": "2026-10-01",
-      "datei": "rw/csa-ccm/2026-10-01/index-de.json",
+      "fassung": "2027-01-02",
+      "datei": "rw/csa-ccm/2027-01-02/index-de.json",
       "dokumente": 17
     },
     {
@@ -221,15 +221,15 @@
     {
       "regelwerk": "gdv-coc",
       "sprache": "de",
-      "fassung": "2026-10-01",
-      "datei": "rw/gdv-coc/2026-10-01/index-de.json",
+      "fassung": "2027-01-02",
+      "datei": "rw/gdv-coc/2027-01-02/index-de.json",
       "dokumente": 12
     },
     {
       "regelwerk": "gobd",
       "sprache": "de",
-      "fassung": "2026-10-08",
-      "datei": "rw/gobd/2026-10-08/index-de.json",
+      "fassung": "2027-01-02",
+      "datei": "rw/gobd/2027-01-02/index-de.json",
       "dokumente": 10
     },
     {
@@ -242,78 +242,78 @@
     {
       "regelwerk": "idw-ps330",
       "sprache": "de",
-      "fassung": "2026-10-08",
-      "datei": "rw/idw-ps330/2026-10-08/index-de.json",
+      "fassung": "2027-01-02",
+      "datei": "rw/idw-ps330/2027-01-02/index-de.json",
       "dokumente": 3
     },
     {
       "regelwerk": "idw-ps860",
       "sprache": "de",
-      "fassung": "2026-10-08",
-      "datei": "rw/idw-ps860/2026-10-08/index-de.json",
+      "fassung": "2027-01-02",
+      "datei": "rw/idw-ps860/2027-01-02/index-de.json",
       "dokumente": 3
     },
     {
       "regelwerk": "idw-ps951",
       "sprache": "de",
-      "fassung": "2026-10-08",
-      "datei": "rw/idw-ps951/2026-10-08/index-de.json",
+      "fassung": "2027-01-02",
+      "datei": "rw/idw-ps951/2027-01-02/index-de.json",
       "dokumente": 3
     },
     {
       "regelwerk": "isae3402",
       "sprache": "de",
-      "fassung": "2026-10-08",
-      "datei": "rw/isae3402/2026-10-08/index-de.json",
+      "fassung": "2027-01-02",
+      "datei": "rw/isae3402/2027-01-02/index-de.json",
       "dokumente": 4
     },
     {
       "regelwerk": "iso22301",
       "sprache": "de",
-      "fassung": "2026-10-08",
-      "datei": "rw/iso22301/2026-10-08/index-de.json",
+      "fassung": "2027-01-02",
+      "datei": "rw/iso22301/2027-01-02/index-de.json",
       "dokumente": 12
     },
     {
       "regelwerk": "iso27001",
       "sprache": "de",
-      "fassung": "2026-10-01",
-      "datei": "rw/iso27001/2026-10-01/index-de.json",
+      "fassung": "2027-01-02",
+      "datei": "rw/iso27001/2027-01-02/index-de.json",
       "dokumente": 100
     },
     {
       "regelwerk": "iso27002",
       "sprache": "de",
-      "fassung": "2026-10-08",
-      "datei": "rw/iso27002/2026-10-08/index-de.json",
+      "fassung": "2027-01-02",
+      "datei": "rw/iso27002/2027-01-02/index-de.json",
       "dokumente": 94
     },
     {
       "regelwerk": "iso27005",
       "sprache": "de",
-      "fassung": "2026-10-08",
-      "datei": "rw/iso27005/2026-10-08/index-de.json",
+      "fassung": "2027-01-02",
+      "datei": "rw/iso27005/2027-01-02/index-de.json",
       "dokumente": 8
     },
     {
       "regelwerk": "iso27017",
       "sprache": "de",
-      "fassung": "2026-10-08",
-      "datei": "rw/iso27017/2026-10-08/index-de.json",
-      "dokumente": 8
+      "fassung": "2027-01-02",
+      "datei": "rw/iso27017/2027-01-02/index-de.json",
+      "dokumente": 12
     },
     {
       "regelwerk": "iso27018",
       "sprache": "de",
-      "fassung": "2026-10-08",
-      "datei": "rw/iso27018/2026-10-08/index-de.json",
+      "fassung": "2027-01-02",
+      "datei": "rw/iso27018/2027-01-02/index-de.json",
       "dokumente": 10
     },
     {
       "regelwerk": "itil4",
       "sprache": "de",
-      "fassung": "2026-10-01",
-      "datei": "rw/itil4/2026-10-01/index-de.json",
+      "fassung": "2027-01-02",
+      "datei": "rw/itil4/2027-01-02/index-de.json",
       "dokumente": 34
     },
     {
@@ -354,8 +354,8 @@
     {
       "regelwerk": "nist-csf2",
       "sprache": "de",
-      "fassung": "2026-10-01",
-      "datei": "rw/nist-csf2/2026-10-01/index-de.json",
+      "fassung": "2027-01-02",
+      "datei": "rw/nist-csf2/2027-01-02/index-de.json",
       "dokumente": 6
     },
     {

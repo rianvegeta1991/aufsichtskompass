@@ -1,13 +1,13 @@
 {
   "regelwerk": "iso27018",
-  "bezugsfassung": "ISO/IEC 27018:2019 – Leitfaden zum Schutz personenbezogener Daten (PII) in öffentlichen Clouds, in denen der Anbieter als Auftragsverarbeiter handelt",
-  "stand": "2026-10-08",
-  "herkunft": "KI-erstellt aus dem Gedächtnis, nicht gegen das Original abgeglichen",
+  "bezugsfassung": "ISO/IEC 27018:2025 (3. Ausgabe, August 2025); Inhalte auf Grundlage der Ausgabe 2019",
+  "stand": "2027-01-02",
+  "herkunft": "KI-erstellt; Ausgabe und Aufbau am 02.01.2027 an der Normvorschau abgeglichen, Inhalte nicht",
   "geprueft": false,
-  "hinweis": "Kein zulässiger Volltext: ISO/IEC 27018 ist urheberrechtlich geschützt und kostenpflichtig. Hier stehen ausschließlich eigene, knappe Beschreibungen in eigenen Worten – keine übernommenen Formulierungen. Die Zusammenfassung ist nach THEMEN gegliedert, NICHT nach den Nummern der Norm: Deren Anhang A ordnet die zusätzlichen Controls den Datenschutzgrundsätzen der ISO/IEC 29100 zu, die genaue Zuordnung ist hier nicht gesichert. Die Norm ergänzt die ISO/IEC 27002 um Controls für Anbieter, die personenbezogene Daten im Auftrag verarbeiten; sie ist kein Ersatz für eine Bewertung nach der Datenschutz-Grundverordnung und begründet keine Konformität mit ihr.",
+  "hinweis": "Kein zulässiger Volltext: kostenpflichtige Norm, hier nur eigene Worte. Geprüft am 02.01.2027: Die Ausgabe 2025 ersetzt die von 2019 und folgt jetzt ISO/IEC 27002:2022; Anhang A ordnet zusätzliche Maßnahmen für Auftragsverarbeiter den Datenschutzgrundsätzen der ISO/IEC 29100 zu. Nicht geprüft: ob die hier nach Themen beschriebenen Maßnahmen in der neuen Ausgabe unverändert sind; die Darstellung beruht auf der Ausgabe 2019. Die Kennungen D1 bis D10 sind eine eigene Ordnung. Die Norm begründet keine Konformität mit der DSGVO.",
   "quelle": {
-    "name": "ISO/IEC 27018",
-    "url": "https://www.iso.org/standard/76559.html"
+    "name": "ISO/IEC 27018:2025 (IEC Webstore)",
+    "url": "https://webstore.iec.ch/en/publication/109374"
   },
   "gruppen": [
     {
@@ -31,7 +31,8 @@
         "Auftragsverarbeitungsvertrag"
       ],
       "bezuege": [
-        "Artikel 28 DSGVO; Verhaltensregeln des GDV, Regelungsfeld Auftragsverarbeitung."
+        "Artikel 28 DSGVO; Verhaltensregeln des GDV, Regelungsfeld Auftragsverarbeitung.",
+        "Aufbau der Ausgabe 2025: Umsetzungshinweise zu den Maßnahmen der ISO/IEC 27002:2022 in den Klauseln 5 bis 8, zusätzliche Maßnahmen für Auftragsverarbeiter in Anhang A. Die folgenden Themen beruhen auf der Ausgabe 2019."
       ]
     },
     {

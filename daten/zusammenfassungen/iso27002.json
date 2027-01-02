@@ -1,13 +1,13 @@
 {
   "regelwerk": "iso27002",
-  "bezugsfassung": "ISO/IEC 27002:2022 – Informationssicherheit, Cybersicherheit und Datenschutz – Informationssicherheitsmaßnahmen (93 Controls)",
-  "stand": "2026-10-08",
-  "herkunft": "KI-erstellt aus dem Gedächtnis, nicht gegen die Norm abgeglichen",
+  "bezugsfassung": "ISO/IEC 27002:2022 (3. Ausgabe) – Informationssicherheitsmaßnahmen, 93 Controls; deutsch DIN EN ISO/IEC 27002:2024-01",
+  "stand": "2027-01-02",
+  "herkunft": "KI-erstellt; Kennungen und Titel am 02.01.2027 am DIN-Inhaltsverzeichnis abgeglichen, Inhalte nicht",
   "geprueft": false,
-  "hinweis": "Kein zulässiger Volltext: ISO/IEC 27002 ist urheberrechtlich geschützt und kostenpflichtig. Hier stehen ausschließlich eigene, knappe Beschreibungen in eigenen Worten, nach Zweck, Umsetzungshinweisen und Nachweisen – keine übernommenen Formulierungen und nicht der Wortlaut der Umsetzungshinweise. Die Nummern und Titel der 93 Controls sind die der Ausgabe 2022 und entsprechen dem Annex A der ISO/IEC 27001:2022; sie stammen aus dem Gedächtnis und sind gegen die Norm abzugleichen. Die Inhalte beschreiben, was ein Control erreichen soll und worauf bei der Umsetzung zu achten ist; sie ersetzen die Norm nicht.",
+  "hinweis": "Kein zulässiger Volltext: kostenpflichtige Norm, hier nur eigene Worte. Geprüft am 02.01.2027: Die Ausgabe 2022 ist die dritte und aktuelle; eine Nachfolge ist erst als Vorprojekt gemeldet. Zahl, Kennungen und deutsche Titel aller 93 Controls sind am öffentlichen Inhaltsverzeichnis der DIN EN ISO/IEC 27002:2024-01 abgeglichen. Nicht geprüft: Zweck, Umsetzungshinweise und Nachweise, weil sie nur im Original stehen.",
   "quelle": {
-    "name": "ISO/IEC 27002:2022",
-    "url": "https://www.iso.org/standard/75652.html"
+    "name": "DIN EN ISO/IEC 27002:2024-01 (Inhaltsverzeichnis)",
+    "url": "https://www.din.de/de/mitwirken/normenausschuesse/nia/veroeffentlichungen/wdc-beuth:din21:360599954"
   },
   "gruppen": [
     {
@@ -52,7 +52,7 @@
     },
     {
       "kennung": "5.1",
-      "titel": "Informationssicherheitsrichtlinien",
+      "titel": "Informationssicherheitspolitik und -richtlinien",
       "gruppe": "5",
       "pfad": "k/5.1",
       "zweck": "Die Leitung gibt die Richtung vor und unterstützt die Informationssicherheit entsprechend den Geschäfts-, Rechts- und Vertragsanforderungen.",
@@ -71,7 +71,7 @@
     },
     {
       "kennung": "5.2",
-      "titel": "Rollen und Verantwortlichkeiten der Informationssicherheit",
+      "titel": "Informationssicherheitsrollen und -verantwortlichkeiten",
       "gruppe": "5",
       "pfad": "k/5.2",
       "zweck": "Es gibt eine definierte, anerkannte Struktur für Umsetzung, Betrieb und Steuerung der Informationssicherheit.",
@@ -109,7 +109,7 @@
     },
     {
       "kennung": "5.4",
-      "titel": "Verantwortung der Leitung",
+      "titel": "Verantwortlichkeiten der Leitung",
       "gruppe": "5",
       "pfad": "k/5.4",
       "zweck": "Die Leitung stellt sicher, dass alle Beschäftigten ihre Verantwortung für Informationssicherheit verstehen und wahrnehmen.",
@@ -164,7 +164,7 @@
     },
     {
       "kennung": "5.7",
-      "titel": "Bedrohungsinformationen",
+      "titel": "Informationen über die Bedrohungslage",
       "gruppe": "5",
       "pfad": "k/5.7",
       "zweck": "Die Bedrohungslage ist bekannt, sodass geeignete Gegenmaßnahmen getroffen werden können.",
@@ -200,7 +200,7 @@
     },
     {
       "kennung": "5.9",
-      "titel": "Verzeichnis der Informationen und zugehörigen Werte",
+      "titel": "Inventar der Informationen und anderer damit verbundener Werte",
       "gruppe": "5",
       "pfad": "k/5.9",
       "zweck": "Informationen und Werte sind identifiziert und ihre Verantwortlichen bekannt.",
@@ -218,7 +218,7 @@
     },
     {
       "kennung": "5.10",
-      "titel": "Zulässiger Gebrauch von Informationen und Werten",
+      "titel": "Zulässiger Gebrauch von Informationen und anderen damit verbundenen Werten",
       "gruppe": "5",
       "pfad": "k/5.10",
       "zweck": "Informationen und Werte werden angemessen gebraucht, geschützt und behandelt.",
@@ -289,7 +289,7 @@
     },
     {
       "kennung": "5.14",
-      "titel": "Informationsübertragung",
+      "titel": "Informationsübermittlung",
       "gruppe": "5",
       "pfad": "k/5.14",
       "zweck": "Die Sicherheit von Informationen bei der Übertragung innerhalb und außerhalb der Organisation bleibt erhalten.",
@@ -325,7 +325,7 @@
     },
     {
       "kennung": "5.16",
-      "titel": "Identitätsverwaltung",
+      "titel": "Identitätsmanagement",
       "gruppe": "5",
       "pfad": "k/5.16",
       "zweck": "Die vollständige Lebensdauer von Identitäten wird gesteuert.",
@@ -343,7 +343,7 @@
     },
     {
       "kennung": "5.17",
-      "titel": "Authentisierungsinformation",
+      "titel": "Authentisierungsinformationen",
       "gruppe": "5",
       "pfad": "k/5.17",
       "zweck": "Die korrekte Authentisierung und die Handhabung von Authentisierungsinformationen sind sichergestellt.",
@@ -396,7 +396,7 @@
     },
     {
       "kennung": "5.20",
-      "titel": "Sicherheit in Lieferantenvereinbarungen",
+      "titel": "Behandlung von Informationssicherheit in Lieferantenvereinbarungen",
       "gruppe": "5",
       "pfad": "k/5.20",
       "zweck": "Mit jedem Lieferanten sind die relevanten Sicherheitsanforderungen vereinbart.",
@@ -413,7 +413,7 @@
     },
     {
       "kennung": "5.21",
-      "titel": "Sicherheit in der IKT-Lieferkette",
+      "titel": "Umgang mit der Informationssicherheit in der IKT-Lieferkette",
       "gruppe": "5",
       "pfad": "k/5.21",
       "zweck": "Die mit der IKT-Lieferkette verbundenen Risiken sind gesteuert.",
@@ -431,7 +431,7 @@
     },
     {
       "kennung": "5.22",
-      "titel": "Überwachung, Überprüfung und Änderungsmanagement von Lieferantenleistungen",
+      "titel": "Überwachung, Überprüfung und Änderungsmanagement von Lieferantendienstleistungen",
       "gruppe": "5",
       "pfad": "k/5.22",
       "zweck": "Der vereinbarte Stand der Informationssicherheit und der Leistungserbringung bleibt erhalten.",
@@ -449,7 +449,7 @@
     },
     {
       "kennung": "5.23",
-      "titel": "Informationssicherheit bei der Nutzung von Cloud-Diensten",
+      "titel": "Informationssicherheit für die Nutzung von Cloud-Diensten",
       "gruppe": "5",
       "pfad": "k/5.23",
       "zweck": "Sicherheit bei Erwerb, Nutzung, Verwaltung und Beendigung von Cloud-Diensten ist festgelegt.",
@@ -468,7 +468,7 @@
     },
     {
       "kennung": "5.24",
-      "titel": "Planung und Vorbereitung des Informationssicherheitsvorfallmanagements",
+      "titel": "Planung und Vorbereitung der Handhabung von Informationssicherheitsvorfällen",
       "gruppe": "5",
       "pfad": "k/5.24",
       "zweck": "Die Reaktion auf Vorfälle ist durch Prozesse, Rollen und Verantwortlichkeiten vorbereitet.",
@@ -486,7 +486,7 @@
     },
     {
       "kennung": "5.25",
-      "titel": "Beurteilung von und Entscheidung über Informationssicherheitsereignisse",
+      "titel": "Beurteilung und Entscheidung über Informationssicherheitsereignisse",
       "gruppe": "5",
       "pfad": "k/5.25",
       "zweck": "Ereignisse werden effizient eingestuft und gegebenenfalls zu Vorfällen erklärt.",
@@ -521,7 +521,7 @@
     },
     {
       "kennung": "5.27",
-      "titel": "Lernen aus Informationssicherheitsvorfällen",
+      "titel": "Erkenntnisse aus Informationssicherheitsvorfällen",
       "gruppe": "5",
       "pfad": "k/5.27",
       "zweck": "Die Wahrscheinlichkeit und Folgen künftiger Vorfälle sinken.",
@@ -539,7 +539,7 @@
     },
     {
       "kennung": "5.28",
-      "titel": "Sammlung von Beweismaterial",
+      "titel": "Sammeln von Beweismaterial",
       "gruppe": "5",
       "pfad": "k/5.28",
       "zweck": "Beweismaterial wird für Disziplinar- und Rechtsverfahren einheitlich und rechtssicher gesichert.",
@@ -573,7 +573,7 @@
     },
     {
       "kennung": "5.30",
-      "titel": "IKT-Bereitschaft für die Geschäftsfortführung",
+      "titel": "IKT-Bereitschaft für Business-Continuity",
       "gruppe": "5",
       "pfad": "k/5.30",
       "zweck": "Die Verfügbarkeit von Informationen und Werten im Fall von Störungen ist sichergestellt.",
@@ -591,7 +591,7 @@
     },
     {
       "kennung": "5.31",
-      "titel": "Rechtliche, gesetzliche, regulatorische und vertragliche Anforderungen",
+      "titel": "Juristische, gesetzliche, regulatorische und vertragliche Anforderungen",
       "gruppe": "5",
       "pfad": "k/5.31",
       "zweck": "Rechtliche und vertragliche Pflichten zur Informationssicherheit werden eingehalten.",
@@ -608,7 +608,7 @@
     },
     {
       "kennung": "5.32",
-      "titel": "Geistiges Eigentum",
+      "titel": "Geistige Eigentumsrechte",
       "gruppe": "5",
       "pfad": "k/5.32",
       "zweck": "Rechte am geistigen Eigentum werden geschützt.",
@@ -642,7 +642,7 @@
     },
     {
       "kennung": "5.34",
-      "titel": "Privatsphäre und Schutz personenbezogener Daten",
+      "titel": "Datenschutz und Schutz personenbezogener Daten (pbD)",
       "gruppe": "5",
       "pfad": "k/5.34",
       "zweck": "Anforderungen zu Privatsphäre und personenbezogenen Daten werden erfüllt.",
@@ -676,7 +676,7 @@
     },
     {
       "kennung": "5.36",
-      "titel": "Einhaltung von Richtlinien, Vorschriften und Standards",
+      "titel": "Einhaltung von Richtlinien, Vorschriften und Normen für die Informationssicherheit",
       "gruppe": "5",
       "pfad": "k/5.36",
       "zweck": "Die Informationssicherheit wird nach den eigenen Richtlinien und Standards umgesetzt.",
@@ -727,7 +727,7 @@
     },
     {
       "kennung": "6.2",
-      "titel": "Arbeitsvertragliche Regelungen",
+      "titel": "Beschäftigungs- und Vertragsbedingungen",
       "gruppe": "6",
       "pfad": "k/6.2",
       "zweck": "Beschäftigte kennen ihre Pflichten zur Informationssicherheit.",
@@ -744,7 +744,7 @@
     },
     {
       "kennung": "6.3",
-      "titel": "Sensibilisierung, Ausbildung und Schulung zur Informationssicherheit",
+      "titel": "Informationssicherheitsbewusstsein, -ausbildung und -schulung",
       "gruppe": "6",
       "pfad": "k/6.3",
       "zweck": "Beschäftigte und Externe haben das nötige Bewusstsein und die Fähigkeiten.",
@@ -762,7 +762,7 @@
     },
     {
       "kennung": "6.4",
-      "titel": "Disziplinarverfahren",
+      "titel": "Maßregelungsprozess",
       "gruppe": "6",
       "pfad": "k/6.4",
       "zweck": "Verstöße gegen die Informationssicherheit haben angemessene, bekannte Folgen.",
@@ -778,7 +778,7 @@
     },
     {
       "kennung": "6.5",
-      "titel": "Verantwortlichkeiten nach Beendigung oder Änderung der Beschäftigung",
+      "titel": "Verantwortlichkeiten bei Beendigung oder Änderung der Beschäftigung",
       "gruppe": "6",
       "pfad": "k/6.5",
       "zweck": "Interessen der Organisation bleiben beim Ausscheiden oder Wechsel geschützt.",
@@ -812,7 +812,7 @@
     },
     {
       "kennung": "6.7",
-      "titel": "Arbeiten aus der Ferne",
+      "titel": "Remote-Arbeit",
       "gruppe": "6",
       "pfad": "k/6.7",
       "zweck": "Informationen sind geschützt, wenn Beschäftigte außerhalb der Räume arbeiten.",
@@ -846,7 +846,7 @@
     },
     {
       "kennung": "7.1",
-      "titel": "Physische Sicherheitsbereiche",
+      "titel": "Physische Sicherheitsperimeter",
       "gruppe": "7",
       "pfad": "k/7.1",
       "zweck": "Unbefugter physischer Zugang, Schäden und Störungen werden verhindert.",
@@ -881,7 +881,7 @@
     },
     {
       "kennung": "7.3",
-      "titel": "Sicherung von Büros, Räumen und Einrichtungen",
+      "titel": "Sichern von Büros, Räumen und Einrichtungen",
       "gruppe": "7",
       "pfad": "k/7.3",
       "zweck": "Physische Sicherheit für Büros, Räume und Einrichtungen ist umgesetzt.",
@@ -949,7 +949,7 @@
     },
     {
       "kennung": "7.7",
-      "titel": "Aufgeräumter Arbeitsplatz und Bildschirmsperre",
+      "titel": "Aufgeräumte Arbeitsumgebung und Bildschirmsperren",
       "gruppe": "7",
       "pfad": "k/7.7",
       "zweck": "Unbefugter Zugriff auf Informationen am Arbeitsplatz wird verhindert.",
@@ -965,7 +965,7 @@
     },
     {
       "kennung": "7.8",
-      "titel": "Platzierung und Schutz von Geräten",
+      "titel": "Platzierung und Schutz von Geräten und Betriebsmitteln",
       "gruppe": "7",
       "pfad": "k/7.8",
       "zweck": "Risiken durch Umweltgefahren und unbefugten Zugriff auf Geräte sind verringert.",
@@ -1051,7 +1051,7 @@
     },
     {
       "kennung": "7.13",
-      "titel": "Instandhaltung von Geräten",
+      "titel": "Instandhaltung von Geräten und Betriebsmitteln",
       "gruppe": "7",
       "pfad": "k/7.13",
       "zweck": "Verfügbarkeit, Integrität und Vertraulichkeit werden durch Wartung erhalten.",
@@ -1068,7 +1068,7 @@
     },
     {
       "kennung": "7.14",
-      "titel": "Sichere Entsorgung oder Wiederverwendung von Geräten",
+      "titel": "Sichere Entsorgung oder Wiederverwendung von Geräten und Betriebsmitteln",
       "gruppe": "7",
       "pfad": "k/7.14",
       "zweck": "Informationen gelangen nicht durch Entsorgung oder Wiederverwendung in falsche Hände.",
@@ -1084,7 +1084,7 @@
     },
     {
       "kennung": "8.1",
-      "titel": "Endgeräte der Benutzer",
+      "titel": "Endpunktgeräte des Benutzers",
       "gruppe": "8",
       "pfad": "k/8.1",
       "zweck": "Informationen auf Endgeräten sind geschützt.",
@@ -1101,7 +1101,7 @@
     },
     {
       "kennung": "8.2",
-      "titel": "Privilegierte Zugriffsrechte",
+      "titel": "Privilegierte Zugangsrechte",
       "gruppe": "8",
       "pfad": "k/8.2",
       "zweck": "Nur autorisierte Benutzer erhalten privilegierte Rechte.",
@@ -1118,7 +1118,7 @@
     },
     {
       "kennung": "8.3",
-      "titel": "Einschränkung des Informationszugriffs",
+      "titel": "Informationszugangsbeschränkung",
       "gruppe": "8",
       "pfad": "k/8.3",
       "zweck": "Unbefugter Zugriff wird verhindert.",
@@ -1135,7 +1135,7 @@
     },
     {
       "kennung": "8.4",
-      "titel": "Zugriff auf Quellcode",
+      "titel": "Zugriff auf den Quellcode",
       "gruppe": "8",
       "pfad": "k/8.4",
       "zweck": "Quellcode und Entwicklungswerkzeuge sind vor Änderung und Missbrauch geschützt.",
@@ -1186,7 +1186,7 @@
     },
     {
       "kennung": "8.7",
-      "titel": "Schutz vor Schadsoftware",
+      "titel": "Schutz gegen Schadsoftware",
       "gruppe": "8",
       "pfad": "k/8.7",
       "zweck": "Informationen und Werte sind gegen Schadsoftware geschützt.",
@@ -1204,7 +1204,7 @@
     },
     {
       "kennung": "8.8",
-      "titel": "Umgang mit technischen Schwachstellen",
+      "titel": "Handhabung von technischen Schwachstellen",
       "gruppe": "8",
       "pfad": "k/8.8",
       "zweck": "Ausnutzung technischer Schwachstellen wird verhindert.",
@@ -1271,7 +1271,7 @@
     },
     {
       "kennung": "8.12",
-      "titel": "Verhinderung von Datenabfluss",
+      "titel": "Verhinderung von Datenlecks",
       "gruppe": "8",
       "pfad": "k/8.12",
       "zweck": "Unbefugte Offenlegung und Extraktion von Informationen werden verhindert.",
@@ -1337,7 +1337,7 @@
     },
     {
       "kennung": "8.16",
-      "titel": "Überwachungsaktivitäten",
+      "titel": "Überwachung von Aktivitäten",
       "gruppe": "8",
       "pfad": "k/8.16",
       "zweck": "Anomales Verhalten wird erkannt und bewertet.",
@@ -1371,7 +1371,7 @@
     },
     {
       "kennung": "8.18",
-      "titel": "Gebrauch privilegierter Hilfsprogramme",
+      "titel": "Gebrauch von Hilfsprogrammen mit privilegierten Rechten",
       "gruppe": "8",
       "pfad": "k/8.18",
       "zweck": "Hilfsprogramme, die Kontrollen umgehen können, werden eingeschränkt.",
@@ -1387,7 +1387,7 @@
     },
     {
       "kennung": "8.19",
-      "titel": "Installation von Software auf Produktivsystemen",
+      "titel": "Installation von Software auf Systemen in Betrieb",
       "gruppe": "8",
       "pfad": "k/8.19",
       "zweck": "Produktivbetrieb bleibt integer.",
@@ -1451,7 +1451,7 @@
     },
     {
       "kennung": "8.23",
-      "titel": "Web-Filterung",
+      "titel": "Webfilterung",
       "gruppe": "8",
       "pfad": "k/8.23",
       "zweck": "Zugriff auf schädliche Webseiten wird verhindert.",
@@ -1467,7 +1467,7 @@
     },
     {
       "kennung": "8.24",
-      "titel": "Einsatz von Kryptografie",
+      "titel": "Verwendung von Kryptographie",
       "gruppe": "8",
       "pfad": "k/8.24",
       "zweck": "Kryptografie wird wirksam und angemessen eingesetzt.",
@@ -1485,7 +1485,7 @@
     },
     {
       "kennung": "8.25",
-      "titel": "Sicherer Entwicklungslebenszyklus",
+      "titel": "Lebenszyklus einer sicheren Entwicklung",
       "gruppe": "8",
       "pfad": "k/8.25",
       "zweck": "Informationssicherheit ist über den Entwicklungslebenszyklus eingebaut.",
@@ -1501,7 +1501,7 @@
     },
     {
       "kennung": "8.26",
-      "titel": "Sicherheitsanforderungen an Anwendungen",
+      "titel": "Anforderungen an die Anwendungssicherheit",
       "gruppe": "8",
       "pfad": "k/8.26",
       "zweck": "Sicherheitsanforderungen werden bei Entwicklung und Beschaffung festgelegt.",
@@ -1517,7 +1517,7 @@
     },
     {
       "kennung": "8.27",
-      "titel": "Grundsätze für sichere Systemarchitektur und Entwicklung",
+      "titel": "Sichere Systemarchitektur und Entwicklungsgrundsätze",
       "gruppe": "8",
       "pfad": "k/8.27",
       "zweck": "Systeme werden nach Sicherheitsgrundsätzen gebaut.",
@@ -1533,7 +1533,7 @@
     },
     {
       "kennung": "8.28",
-      "titel": "Sichere Programmierung",
+      "titel": "Sichere Codierung",
       "gruppe": "8",
       "pfad": "k/8.28",
       "zweck": "Software wird mit weniger Schwachstellen geschrieben.",
@@ -1550,7 +1550,7 @@
     },
     {
       "kennung": "8.29",
-      "titel": "Sicherheitsprüfungen in Entwicklung und Abnahme",
+      "titel": "Sicherheitsprüfung bei Entwicklung und Abnahme",
       "gruppe": "8",
       "pfad": "k/8.29",
       "zweck": "Sicherheitsanforderungen sind vor der Inbetriebnahme geprüft.",
@@ -1566,7 +1566,7 @@
     },
     {
       "kennung": "8.30",
-      "titel": "Ausgelagerte Entwicklung",
+      "titel": "Ausgegliederte Entwicklung",
       "gruppe": "8",
       "pfad": "k/8.30",
       "zweck": "Sicherheit bei ausgelagerter Entwicklung ist gewährleistet.",
@@ -1593,12 +1593,12 @@
         "Umgebungskonzept"
       ],
       "bezuege": [
-        "Entspricht Control A.8.31 der ISO/IEC 27001:2022. Artikel 8 Absatz 7 DORA verlangt getrennte Umgebungen."
+        "Entspricht Control A.8.31 der ISO/IEC 27001:2022. Artikel 8 Absatz 2 Buchstabe b des RTS zum IKT-Risikomanagementrahmen verlangt getrennte Umgebungen."
       ]
     },
     {
       "kennung": "8.32",
-      "titel": "Änderungsmanagement",
+      "titel": "Änderungssteuerung",
       "gruppe": "8",
       "pfad": "k/8.32",
       "zweck": "Änderungen werden kontrolliert und nachvollziehbar durchgeführt.",
@@ -1626,12 +1626,12 @@
         "Testdatenkonzept"
       ],
       "bezuege": [
-        "Entspricht Control A.8.33 der ISO/IEC 27001:2022. Datenschutz nach DSGVO und Artikel 8 Absatz 7 DORA."
+        "Entspricht Control A.8.33 der ISO/IEC 27001:2022. Datenschutz nach DSGVO; Artikel 16 Absatz 5 und 6 des RTS zum IKT-Risikomanagementrahmen lassen Produktionsdaten außerhalb der Produktion grundsätzlich nur anonymisiert, pseudonymisiert oder randomisiert zu."
       ]
     },
     {
       "kennung": "8.34",
-      "titel": "Schutz von Informationssystemen während Audit-Tests",
+      "titel": "Schutz der Informationssysteme während Tests im Rahmen von Audits",
       "gruppe": "8",
       "pfad": "k/8.34",
       "zweck": "Audits stören den Betrieb nicht.",

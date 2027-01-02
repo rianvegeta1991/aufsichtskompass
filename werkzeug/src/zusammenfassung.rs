@@ -85,7 +85,8 @@ pub fn bauen(d: &Datei) -> Result<Gebaut> {
 
     let herkunft = d.herkunft.clone().unwrap_or_else(|| "manuell".into());
     let pruefstand = if d.geprueft {
-        "fachlich geprüft"
+        // Nicht "fachlich geprüft": das klänge nach der Durchsicht durch einen Menschen.
+        "am Original abgeglichen"
     } else {
         "ungeprüft"
     };

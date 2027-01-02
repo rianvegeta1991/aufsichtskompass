@@ -1,12 +1,12 @@
 {
   "regelwerk": "iso22301",
-  "bezugsfassung": "ISO 22301:2019 – Sicherheit und Resilienz – Business-Continuity-Managementsysteme – Anforderungen",
-  "stand": "2026-10-08",
-  "herkunft": "KI-erstellt aus dem Gedächtnis, nicht gegen das Original abgeglichen",
+  "bezugsfassung": "ISO 22301:2019 mit Änderung 1:2024 – Business-Continuity-Managementsysteme – Anforderungen",
+  "stand": "2027-01-02",
+  "herkunft": "KI-erstellt; Ausgabe, Klauselnummern und Titel am 02.01.2027 am Inhaltsverzeichnis abgeglichen, Inhalte nicht",
   "geprueft": false,
-  "hinweis": "Kein zulässiger Volltext: ISO 22301 ist urheberrechtlich geschützt und kostenpflichtig. Hier stehen ausschließlich eigene, knappe Beschreibungen in eigenen Worten – keine übernommenen Formulierungen. Die Norm folgt der übergeordneten Struktur für Managementsystemnormen (High Level Structure) mit den Klauseln 4 bis 10; die Unterklauseln im Betrieb (Klausel 8) sind das Besondere. Die Zählung stammt aus dem Gedächtnis und ist gegen die Norm abzugleichen. Zertifiziert wird nach der ISO 22301; die ISO 22313 ist der zugehörige Leitfaden.",
+  "hinweis": "Kein zulässiger Volltext: kostenpflichtige Norm, hier nur eigene Worte. Geprüft am 02.01.2027: Die Ausgabe 2019 mit Änderung 1:2024 (Klimawandel) gilt, eine dritte Ausgabe ist in Arbeit; Klauseln 4 bis 10 und 8.1 bis 8.6 entsprechen dem öffentlichen DIN-Inhaltsverzeichnis. Nicht geprüft: die inhaltlichen Aussagen. Die Bezüge zu DORA sind am Verordnungstext geprüft. Leitfaden zur Norm ist ISO 22313.",
   "quelle": {
-    "name": "ISO 22301",
+    "name": "ISO 22301:2019",
     "url": "https://www.iso.org/standard/75106.html"
   },
   "gruppen": [
@@ -25,7 +25,8 @@
       "anforderungen": [
         "Interne und externe Themen bestimmen",
         "Anforderungen interessierter Parteien und rechtliche Pflichten ermitteln",
-        "Anwendungsbereich dokumentieren"
+        "Anwendungsbereich dokumentieren",
+        "Prüfen, ob der Klimawandel für die Geschäftsfortführung ein relevantes Thema ist (Änderung 1:2024)"
       ],
       "nachweise": [
         "Kontextanalyse",
@@ -105,7 +106,7 @@
         "Prozessbeschreibungen"
       ],
       "bezuege": [
-        "Auslagerungen berücksichtigt Artikel 25 des RTS zum IKT-Risikomanagementrahmen bei den Geschäftsfortführungsplänen."
+        "Nach Artikel 25 Absatz 2 Buchstabe b des RTS zum IKT-Risikomanagementrahmen beziehen Tests der Geschäftsfortführungspläne gegebenenfalls auch Leistungen von IKT-Drittdienstleistern ein."
       ]
     },
     {
@@ -125,7 +126,7 @@
         "Risikobeurteilung"
       ],
       "bezuege": [
-        "Business-Impact-Analyse nach Artikel 11 Absatz 5 DORA; Wiederherstellungsziele nach Artikel 12 Absatz 5."
+        "Business-Impact-Analyse nach Artikel 11 Absatz 5 DORA; Wiederherstellungsziele nach Artikel 12 Absatz 6."
       ]
     },
     {

@@ -11,7 +11,20 @@
         "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein ISO/IEC 27017 (ISO/IEC 27017:2015 – Verhaltenskodex für Informationssicherheitsmaßnahmen für Cloud-Dienste auf der Grundlage von ISO/IEC 27002)."
       },
       "hash": "61aa71c4c9eadfed865c0923a45f9267aa7500261537914bcfccc2a4c0c4dbff",
+      "gueltig_bis": "2027-01-02T00:00:00Z",
       "fundstellen": 8
+    },
+    {
+      "id": "2027-01-02",
+      "stand": "2027-01-02T00:00:00Z",
+      "abgerufen": "2027-01-02T13:45:12Z",
+      "quelle": {
+        "name": "Eigene Zusammenfassung (KI-erstellt; Ausgabe, Kennungen und Themen der vier Zusatzcontrols 2026 am 02.01.2027 an der Normvorschau abgeglichen, Inhalte nicht, ungeprüft) – Bezugsfassung: ISO/IEC 27017:2026 (2. Ausgabe, Juli 2026) und die abgelöste Ausgabe ISO/IEC 27017:2015",
+        "url": "https://webstore.iec.ch/en/publication/115400",
+        "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein ISO/IEC 27017:2026 (IEC Webstore) (ISO/IEC 27017:2026 (2. Ausgabe, Juli 2026) und die abgelöste Ausgabe ISO/IEC 27017:2015)."
+      },
+      "hash": "f26238e95d1b86f72425c8ac002fcd9641ad5920e79fa13c06b5fbdaf907346d",
+      "fundstellen": 12
     }
   ]
 }

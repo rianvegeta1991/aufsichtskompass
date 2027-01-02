@@ -584,6 +584,276 @@
         "z_up"
       ],
       "quelle": "https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/CloudComputing/Anforderungskatalog/2026/C5_2026.html"
+    },
+    {
+      "zeitpunkt": "2027-01-02T13:45:03Z",
+      "regelwerk": "gobd",
+      "fassung": "2027-01-02",
+      "vorherige": "2026-10-08",
+      "art": "neue Fassung",
+      "geaendert": [
+        "z_g1",
+        "z_g10",
+        "z_g2",
+        "z_g3",
+        "z_g4",
+        "z_g5",
+        "z_g6",
+        "z_g7",
+        "z_g8",
+        "z_g9"
+      ],
+      "quelle": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Weitere_Steuerthemen/Abgabenordnung/2025-07-14-GoBD-2-aenderung.html"
+    },
+    {
+      "zeitpunkt": "2027-01-02T13:45:04Z",
+      "regelwerk": "coso-ic",
+      "fassung": "2027-01-02",
+      "vorherige": "2026-10-08",
+      "art": "neue Fassung",
+      "geaendert": [
+        "z_k4",
+        "z_p11"
+      ],
+      "quelle": "https://www.coso.org/_files/ugd/3059fc_1df7d5dd38074006bce8fdf621a942cf.pdf"
+    },
+    {
+      "zeitpunkt": "2027-01-02T13:45:05Z",
+      "regelwerk": "idw-ps330",
+      "fassung": "2027-01-02",
+      "vorherige": "2026-10-08",
+      "art": "neue Fassung",
+      "geaendert": [
+        "z_z"
+      ],
+      "quelle": "https://www.idw.de/news/isa-de-315-revised-2019-zu-risiken-wesentlicher-falscher-darstellungen-verabschiedet.html"
+    },
+    {
+      "zeitpunkt": "2027-01-02T13:45:06Z",
+      "regelwerk": "idw-ps860",
+      "fassung": "2027-01-02",
+      "vorherige": "2026-10-08",
+      "art": "neue Fassung",
+      "geaendert": [
+        "z_a",
+        "z_b",
+        "z_z"
+      ],
+      "quelle": "https://shop.idw-verlag.de/media/28/1a/3f/1741097325/12121_IT-Prfung_Inhalt.pdf"
+    },
+    {
+      "zeitpunkt": "2027-01-02T13:45:07Z",
+      "regelwerk": "idw-ps951",
+      "fassung": "2027-01-02",
+      "vorherige": "2026-10-08",
+      "art": "neue Fassung",
+      "geaendert": [
+        "z_t"
+      ],
+      "quelle": "https://shop.idw-verlag.de/media/53/9c/a2/1623076113/978-3-8021-2666-6_inh.pdf"
+    },
+    {
+      "zeitpunkt": "2027-01-02T13:45:08Z",
+      "regelwerk": "isae3402",
+      "fassung": "2027-01-02",
+      "vorherige": "2026-10-08",
+      "art": "neue Fassung",
+      "geaendert": [
+        "z_k",
+        "z_n",
+        "z_t",
+        "z_z"
+      ],
+      "quelle": "https://www.ifac.org/system/files/publications/files/IAASB-2021-Handbook-Volume-2.pdf"
+    },
+    {
+      "zeitpunkt": "2027-01-02T13:45:09Z",
+      "regelwerk": "iso27001",
+      "fassung": "2027-01-02",
+      "vorherige": "2026-10-01",
+      "art": "neue Fassung",
+      "geaendert": [
+        "z_4",
+        "z_a_5_8",
+        "z_a_8_24",
+        "z_a_8_32"
+      ],
+      "quelle": "https://www.iso.org/standard/27001"
+    },
+    {
+      "zeitpunkt": "2027-01-02T13:45:10Z",
+      "regelwerk": "iso27002",
+      "fassung": "2027-01-02",
+      "vorherige": "2026-10-08",
+      "art": "neue Fassung",
+      "geaendert": [
+        "z_8_31",
+        "z_8_33"
+      ],
+      "quelle": "https://www.din.de/de/mitwirken/normenausschuesse/nia/veroeffentlichungen/wdc-beuth:din21:360599954"
+    },
+    {
+      "zeitpunkt": "2027-01-02T13:45:11Z",
+      "regelwerk": "iso27005",
+      "fassung": "2027-01-02",
+      "vorherige": "2026-10-08",
+      "art": "neue Fassung",
+      "geaendert": [
+        "z_p1",
+        "z_p2",
+        "z_p3",
+        "z_p4",
+        "z_p5",
+        "z_p6",
+        "z_p7",
+        "z_p8"
+      ],
+      "quelle": "https://www.iso.org/standard/80585.html"
+    },
+    {
+      "zeitpunkt": "2027-01-02T13:45:12Z",
+      "regelwerk": "iso27017",
+      "fassung": "2027-01-02",
+      "vorherige": "2026-10-08",
+      "art": "neue Fassung",
+      "neu": [
+        "z_5_38_cld",
+        "z_5_39_cld",
+        "z_8_35_cld",
+        "z_8_36_cld"
+      ],
+      "quelle": "https://webstore.iec.ch/en/publication/115400"
+    },
+    {
+      "zeitpunkt": "2027-01-02T13:45:13Z",
+      "regelwerk": "iso27018",
+      "fassung": "2027-01-02",
+      "vorherige": "2026-10-08",
+      "art": "neue Fassung",
+      "geaendert": [
+        "z_d1"
+      ],
+      "quelle": "https://webstore.iec.ch/en/publication/109374"
+    },
+    {
+      "zeitpunkt": "2027-01-02T13:45:14Z",
+      "regelwerk": "iso22301",
+      "fassung": "2027-01-02",
+      "vorherige": "2026-10-08",
+      "art": "neue Fassung",
+      "geaendert": [
+        "z_4",
+        "z_8_1",
+        "z_8_2"
+      ],
+      "quelle": "https://www.iso.org/standard/75106.html"
+    },
+    {
+      "zeitpunkt": "2027-01-02T13:45:16Z",
+      "regelwerk": "cobit2019",
+      "fassung": "2027-01-02",
+      "vorherige": "2026-10-01",
+      "art": "neue Fassung",
+      "geaendert": [
+        "z_apo06",
+        "z_apo09",
+        "z_bai03",
+        "z_bai04",
+        "z_bai06",
+        "z_bai07",
+        "z_bai08",
+        "z_dss03",
+        "z_edm04",
+        "z_mea04"
+      ],
+      "quelle": "https://www.isaca.org/resources/cobit"
+    },
+    {
+      "zeitpunkt": "2027-01-02T13:45:18Z",
+      "regelwerk": "itil4",
+      "fassung": "2027-01-02",
+      "vorherige": "2026-10-01",
+      "art": "neue Fassung",
+      "geaendert": [
+        "z_sm01",
+        "z_sm03",
+        "z_sm04",
+        "z_sm08",
+        "z_sm17",
+        "z_tm02",
+        "z_tm03"
+      ],
+      "quelle": "https://www.peoplecert.org/help-and-support/faq-itil"
+    },
+    {
+      "zeitpunkt": "2027-01-02T13:45:20Z",
+      "regelwerk": "csa-ccm",
+      "fassung": "2027-01-02",
+      "vorherige": "2026-10-01",
+      "art": "neue Fassung",
+      "neu": [
+        "z_i_s"
+      ],
+      "geaendert": [
+        "z_a_a",
+        "z_ais",
+        "z_bcr",
+        "z_ccc",
+        "z_cek",
+        "z_dcs",
+        "z_dsp",
+        "z_grc",
+        "z_hrs",
+        "z_iam",
+        "z_ipy",
+        "z_log",
+        "z_sef",
+        "z_sta",
+        "z_tvm",
+        "z_uem"
+      ],
+      "entfallen": [
+        "z_ivs"
+      ],
+      "quelle": "https://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4-1"
+    },
+    {
+      "zeitpunkt": "2027-01-02T13:45:22Z",
+      "regelwerk": "nist-csf2",
+      "fassung": "2027-01-02",
+      "vorherige": "2026-10-01",
+      "art": "neue Fassung",
+      "geaendert": [
+        "z_de",
+        "z_gv",
+        "z_id",
+        "z_pr",
+        "z_rc",
+        "z_rs"
+      ],
+      "quelle": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+    },
+    {
+      "zeitpunkt": "2027-01-02T13:45:25Z",
+      "regelwerk": "gdv-coc",
+      "fassung": "2027-01-02",
+      "vorherige": "2026-10-01",
+      "art": "neue Fassung",
+      "geaendert": [
+        "z_k01",
+        "z_k02",
+        "z_k03",
+        "z_k04",
+        "z_k05",
+        "z_k06",
+        "z_k07",
+        "z_k08",
+        "z_k09",
+        "z_k10",
+        "z_k11",
+        "z_k12"
+      ],
+      "quelle": "https://www.gdv.de/gdv/service/datenschutzkodex"
     }
   ]
 }

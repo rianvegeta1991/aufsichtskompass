@@ -1,13 +1,13 @@
 {
   "regelwerk": "idw-ps860",
-  "bezugsfassung": "IDW PS 860 – IT-Prüfung außerhalb der Abschlussprüfung",
-  "stand": "2026-10-08",
-  "herkunft": "KI-erstellt aus dem Gedächtnis, nicht gegen das Original abgeglichen",
-  "geprueft": false,
-  "hinweis": "Der Prüfungsstandard des Instituts der Wirtschaftsprüfer (IDW) ist nicht frei zugänglich, die Zusammenfassung beschreibt Zweck und Anwendungsfall in eigenen Worten und nur grob (so verlangt es der Auftrag für IDW-Standards). Der IDW überarbeitet seine Prüfungsstandards fortlaufend; ob die hier beschriebene Fassung noch gilt oder durch eine neue Fassung ersetzt wurde, ist vor einer Verwendung beim IDW zu prüfen. Die Beschreibung stammt aus dem Gedächtnis.",
+  "bezugsfassung": "IDW PS 860 – IT-Prüfung außerhalb der Abschlussprüfung (Stand 02.03.2018, redaktionell geändert 26.03.2021)",
+  "stand": "2027-01-02",
+  "herkunft": "KI-erstellt, am 02.01.2027 am Standardtext in der Leseprobe des IDW Verlags abgeglichen",
+  "geprueft": true,
+  "hinweis": "Eigene Zusammenfassung in eigenen Worten; Textziffern (Tz.) als Fundstelle. Alle drei Einträge wurden am 02.01.2027 am Text des Standards geprüft, den der IDW Verlag in einer öffentlichen Leseprobe zeigt. Der Standard steht in der IDW-Liste der Verlautbarungen (Stand 08.12.2026). „Nachweise“ und „Bezüge“ sind eigene Angaben.",
   "quelle": {
-    "name": "IDW PS 860",
-    "url": "https://www.idw.de/"
+    "name": "IDW Verlag, Leseprobe „IT-Prüfung“ (IDW PS 860)",
+    "url": "https://shop.idw-verlag.de/media/28/1a/3f/1741097325/12121_IT-Prfung_Inhalt.pdf"
   },
   "gruppen": [
     {
@@ -21,34 +21,35 @@
       "titel": "Zweck und Anwendungsfall",
       "gruppe": "P",
       "pfad": "a/zweck",
-      "zweck": "Der Standard regelt, wie Wirtschaftsprüfer IT-Prüfungen durchführen, die nicht Teil einer Abschlussprüfung sind: etwa die Prüfung von IT-Systemen, IT-Prozessen und IT-Sicherheit auf Beauftragung des Unternehmens. Er gibt einen einheitlichen Rahmen für Auftragsannahme, Durchführung und Berichterstattung.",
+      "zweck": "Der Standard regelt, wie Wirtschaftsprüfer IT-Systeme außerhalb der Abschlussprüfung prüfen: freiwillige Aufträge mit hinreichender Sicherheit, im Einklang mit ISAE 3000 (Revised). Er gilt für Prüfungen, die nach dem 30. April 2018 beauftragt wurden.",
       "anforderungen": [
-        "Prüfungsgegenstand und Prüfungsmaßstäbe vorab festlegen",
-        "Prüfungsergebnisse in einem Bericht oder einer Bescheinigung darstellen"
+        "Prüfungsgegenstand klar abgrenzen: etwa Infrastruktur, Anwendungen, Daten, Prozesse, IT-Umfeld und Organisation",
+        "Geeignete Kriterien festlegen: relevant, vollständig, verlässlich, neutral und verständlich (Tz. 32)",
+        "Nicht anwenden, wo ein spezieller Standard besteht, zum Beispiel IDW PS 880 für Software oder IDW PS 951 für Dienstleister"
       ],
       "nachweise": [
         "Prüfungsauftrag mit Gegenstand und Maßstab"
       ],
       "bezuege": [
-        "Für Versicherer als Rahmen für Prüfungen von IT-Sicherheit und Notfallvorsorge denkbar; die Prüfung nach DORA richtet sich nach Kapitel II und IV."
+        "Für bestimmte Gegenstände gibt es IDW Prüfungshinweise, unter anderem 9.860.1 (Datenschutz), 9.860.2 (KRITIS), 9.860.3 (Cloud) und 9.860.4 (GoBD). Prüfungen nach DORA richten sich nach deren Kapiteln II, IV und V."
       ]
     },
     {
       "kennung": "A",
-      "titel": "Arten der Prüfung",
+      "titel": "Auftragsarten und Umfang der Prüfung",
       "gruppe": "P",
       "pfad": "a/arten",
-      "zweck": "Unterschieden werden Systemprüfungen, projektbegleitende Prüfungen und Prüfungen einzelner IT-Aspekte. Je nach Auftrag wird die Angemessenheit der Ausgestaltung (Aufbau) oder zusätzlich die Wirksamkeit im Zeitablauf geprüft.",
+      "zweck": "Unterschieden werden zwei Auftragsarten: die Prüfung einer Erklärung der gesetzlichen Vertreter zum IT-System und die direkte IT-Prüfung ohne eine solche Erklärung (Tz. 6). Beide gibt es als Angemessenheits- oder als Wirksamkeitsprüfung.",
       "anforderungen": [
-        "Aufbauprüfung zu einem Zeitpunkt",
-        "Wirksamkeitsprüfung über einen Zeitraum",
-        "Projektbegleitung mit Zwischenberichten"
+        "Angemessenheitsprüfung: Sind die Maßnahmen geeignet und zum Prüfungszeitpunkt eingerichtet?",
+        "Wirksamkeitsprüfung: zusätzlich, ob die Maßnahmen über einen Zeitraum wirksam waren",
+        "Projektbegleitende Prüfungen gehören nicht hierher; dafür gibt es IDW PS 850"
       ],
       "nachweise": [
         "Prüfungsbericht"
       ],
       "bezuege": [
-        "Der Unterschied zwischen Aufbau- und Wirksamkeitsprüfung entspricht Typ 1 und Typ 2 nach ISAE 3402."
+        "Angemessenheits- und Wirksamkeitsprüfung ähneln im Zuschnitt Typ 1 und Typ 2 nach ISAE 3402 und IDW PS 951."
       ]
     },
     {
@@ -56,17 +57,18 @@
       "titel": "Berichterstattung und Verwendung der Ergebnisse",
       "gruppe": "P",
       "pfad": "a/bericht",
-      "zweck": "Das Ergebnis wird in einem Prüfungsbericht oder einer Bescheinigung dargestellt, mit Auftrag, Prüfungsgegenstand, angewandten Maßstäben, Vorgehen, Feststellungen und Urteil. Der Bericht richtet sich an den Auftraggeber; die Weitergabe an Dritte ist zu regeln.",
+      "zweck": "Das Ergebnis ist ein schriftlicher Prüfungsvermerk oder ein Prüfungsbericht, jeweils mit einem Prüfungsurteil (Tz. 102 bis 115). Der Prüfungsbericht beschreibt zusätzlich Prüfungshandlungen und Feststellungen.",
       "anforderungen": [
-        "Prüfungsmaßstab und Reichweite des Urteils ausdrücklich benennen",
-        "Feststellungen nach Schwere einordnen",
-        "Verwendung und Weitergabe des Berichts beschränken"
+        "Gegenstand, angewandte Kriterien und Verantwortlichkeiten benennen",
+        "Das Urteil klar von Hinweisen, Feststellungen und Empfehlungen trennen (Tz. 104)",
+        "Auf Zweck und Adressatenkreis hinweisen: Für andere Zwecke kann das Ergebnis ungeeignet sein",
+        "Auf die Grenzen der Aussage und der Übertragung in die Zukunft hinweisen"
       ],
       "nachweise": [
-        "Bericht mit Verteiler und Verwendungsbeschränkung"
+        "Prüfungsvermerk oder Prüfungsbericht mit Adressatenkreis"
       ],
       "bezuege": [
-        "Prüfungsfeststellungen sind Maßnahmen zu überführen und dem Leitungsorgan zu berichten (Artikel 13 Absatz 5 DORA)."
+        "Prüfungsfeststellungen sind in Maßnahmen zu überführen und dem Leitungsorgan zu berichten (Artikel 13 Absatz 5 DORA)."
       ]
     }
   ]

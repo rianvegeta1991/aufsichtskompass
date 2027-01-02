@@ -11,6 +11,19 @@
         "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein GDV, Verhaltensregeln für den Umgang mit personenbezogenen Daten (Code of Conduct) (Verhaltensregeln für den Umgang mit personenbezogenen Daten durch die deutsche Versicherungswirtschaft (Code of Conduct), nach der Datenschutz-Grundverordnung überarbeitete Fassung)."
       },
       "hash": "7dce045a21209bc96e97d5cf5ee07d3c86acd573249f9b5fb920b5d8e0e56a6c",
+      "gueltig_bis": "2027-01-02T00:00:00Z",
+      "fundstellen": 12
+    },
+    {
+      "id": "2027-01-02",
+      "stand": "2027-01-02T00:00:00Z",
+      "abgerufen": "2027-01-02T13:50:59Z",
+      "quelle": {
+        "name": "Eigene Zusammenfassung (KI-erstellt, am 02.01.2027 vollständig an der vom GDV veröffentlichten Fassung abgeglichen, am Original abgeglichen) – Bezugsfassung: Verhaltensregeln des GDV für die Versicherungswirtschaft nach Artikel 40 DSGVO (Code of Conduct), Stand 10.10.2025",
+        "url": "https://www.gdv.de/gdv/service/datenschutzkodex",
+        "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein GDV, Verhaltensregeln Datenschutz (Verhaltensregeln des GDV für die Versicherungswirtschaft nach Artikel 40 DSGVO (Code of Conduct), Stand 10.10.2025)."
+      },
+      "hash": "32748b376507be122ccee9484ee03dab33edf3b328ae066835dcc0a36c497dd5",
       "fundstellen": 12
     }
   ]
