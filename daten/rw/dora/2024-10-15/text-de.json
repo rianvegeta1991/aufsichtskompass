@@ -2744,7 +2744,7 @@
     ]
   },
   "035.001": {
-    "h": "d32a12e43124fd5ec8d6778fece6227a",
+    "h": "7353148e944262d428131a90477b989d",
     "b": [
       {
         "art": "p",
@@ -2767,7 +2767,7 @@
           },
           {
             "m": "d)",
-            "t": "Empfehlungen zu den in Artikel 33 Absatz 3 genannten Bereichen abzugeben, insbesondere in Bezug auf Folgendes: Für die Zwecke der Ziffer iv des vorliegenden Buchstabens übermitteln IKT-Drittdienstleister der federführenden Überwachungsbehörde unter Verwendung der in Artikel 41 Absatz 1 Buchstabe b genannten Vorlage Informationen über die Unterauftragsvergabe.",
+            "t": "Empfehlungen zu den in Artikel 33 Absatz 3 genannten Bereichen abzugeben, insbesondere in Bezug auf Folgendes:",
             "u": [
               {
                 "m": "i)",
@@ -2798,6 +2798,10 @@
                     "t": "die federführende Überwachungsbehörde ist der Ansicht, dass diese Unterauftragsvergabe ein eindeutiges und ernstes Risiko für die Finanzstabilität der Union oder für Finanzunternehmen darstellt, einschließlich der Fähigkeit von Finanzunternehmen, Aufsichtsanforderungen zu erfüllen."
                   }
                 ]
+              },
+              {
+                "m": "",
+                "t": "Für die Zwecke der Ziffer iv des vorliegenden Buchstabens übermitteln IKT-Drittdienstleister der federführenden Überwachungsbehörde unter Verwendung der in Artikel 41 Absatz 1 Buchstabe b genannten Vorlage Informationen über die Unterauftragsvergabe."
               }
             ]
           }
@@ -4219,7 +4223,7 @@
     ]
   },
   "art_20": {
-    "h": "f920bbf5d5c998e3f7f0d6fa93eadcde",
+    "h": "007031e8dbee63839b0b930a40e46689",
     "b": [
       {
         "art": "p",
@@ -4230,7 +4234,7 @@
         "p": [
           {
             "m": "a)",
-            "t": "gemeinsame Entwürfe technischer Regulierungsstandards, um Bei der Ausarbeitung dieser Entwürfe technischer Regulierungsstandards berücksichtigen die ESA die Größe und das Gesamtrisikoprofil des Finanzunternehmens sowie die Art, den Umfang und die Komplexität seiner Dienstleistungen, Tätigkeiten und Geschäfte, um insbesondere sicherzustellen, dass den Besonderheiten der Finanzsektoren für die Zwecke des vorliegenden Absatzes Buchstabe a Ziffer ii gegebenenfalls durch unterschiedliche Fristen Rechnung getragen wird, unbeschadet der Beibehaltung eines kohärenten Ansatzes für die Meldung IKT-bezogener Vorfälle gemäß dieser Verordnung und gemäß der Richtlinie (EU) 2022/2555. Die ESA legen — sofern zutreffend — eine Begründung vor, wenn sie von den im Rahmen jener Richtlinie verfolgten Ansätzen abweichen;",
+            "t": "gemeinsame Entwürfe technischer Regulierungsstandards, um",
             "u": [
               {
                 "m": "i)",
@@ -4243,6 +4247,10 @@
               {
                 "m": "iii)",
                 "t": "den Inhalt der Meldung erheblicher Cyberbedrohungen festzulegen."
+              },
+              {
+                "m": "",
+                "t": "Bei der Ausarbeitung dieser Entwürfe technischer Regulierungsstandards berücksichtigen die ESA die Größe und das Gesamtrisikoprofil des Finanzunternehmens sowie die Art, den Umfang und die Komplexität seiner Dienstleistungen, Tätigkeiten und Geschäfte, um insbesondere sicherzustellen, dass den Besonderheiten der Finanzsektoren für die Zwecke des vorliegenden Absatzes Buchstabe a Ziffer ii gegebenenfalls durch unterschiedliche Fristen Rechnung getragen wird, unbeschadet der Beibehaltung eines kohärenten Ansatzes für die Meldung IKT-bezogener Vorfälle gemäß dieser Verordnung und gemäß der Richtlinie (EU) 2022/2555. Die ESA legen — sofern zutreffend — eine Begründung vor, wenn sie von den im Rahmen jener Richtlinie verfolgten Ansätzen abweichen;"
               }
             ]
           },
@@ -4669,7 +4677,7 @@
     ]
   },
   "art_60": {
-    "h": "800140f6abe6791ae1c5494a189bf240",
+    "h": "566db55ae15726ed077a09ebaa78f37b",
     "b": [
       {
         "art": "p",
@@ -4684,7 +4692,17 @@
             "u": [
               {
                 "m": "a)",
-                "t": "Absatz 3 erhält folgende Fassung: (*2) Verordnung (EU) 2022/2554 des Europäischen Parlaments und des Rates vom 14. Dezember 2022 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011 (ABl. L 333 vom 27.12.2022, S. 1).“ \""
+                "t": "Absatz 3 erhält folgende Fassung:",
+                "u": [
+                  {
+                    "m": "",
+                    "t": "„(3) Eine CCP muss dauerhaft über eine Organisationsstruktur verfügen, die Kontinuität und ein ordnungsgemäßes Funktionieren im Hinblick auf die Erbringung ihrer Dienstleistungen und Ausübung ihrer Tätigkeiten gewährleistet. Sie muss angemessene und verhältnismäßige Systeme, Ressourcen und Verfahren einsetzen, einschließlich IKT-Systemen, die gemäß der Verordnung (EU) 2022/2554 des Europäischen Parlaments und des Rates () betrieben werden."
+                  },
+                  {
+                    "m": "",
+                    "t": "(*2) Verordnung (EU) 2022/2554 des Europäischen Parlaments und des Rates vom 14. Dezember 2022 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011 (ABl. L 333 vom 27.12.2022, S. 1).“ \""
+                  }
+                ]
               },
               {
                 "m": "b)",
@@ -4698,21 +4716,49 @@
             "u": [
               {
                 "m": "a)",
-                "t": "Absatz 1 erhält folgende Fassung:"
+                "t": "Absatz 1 erhält folgende Fassung:",
+                "u": [
+                  {
+                    "m": "",
+                    "t": "„(1) Eine CCP hat eine angemessene Geschäftsfortführungsleitlinie sowie einen Notfallwiederherstellungsplan — der eine IKT-Geschäftsfortführungsleitlinie und IKT- Reaktions- und Wiederherstellungspläne umfasst, die nach der Verordnung (EU) 2022/2554 aufgestellt und umgesetzt werden — festzulegen, umzusetzen und zu befolgen, mit dem Ziel eine Aufrechterhaltung der Funktionen der CCP, eine rechtzeitige Wiederherstellung des Geschäftsbetriebs sowie eine Erfüllung der Pflichten der CCP zu gewährleisten.“"
+                  }
+                ]
               },
               {
                 "m": "b)",
-                "t": "Absatz 3 Unterabsatz 1 erhält folgende Fassung:"
+                "t": "Absatz 3 Unterabsatz 1 erhält folgende Fassung:",
+                "u": [
+                  {
+                    "m": "",
+                    "t": "„(3) Um die einheitliche Anwendung dieses Artikels zu gewährleisten, erarbeitet die ESMA nach Anhörung der Mitglieder des ESZB Entwürfe für technische Regulierungsstandards, in denen der Mindestinhalt und die Anforderungen an die Geschäftsfortführungsleitlinie und an den Notfallwiederherstellungsplan, unter Ausschluss der IKT-Geschäftsfortführungsleitlinie und der Pläne für Notfallwiederherstellung, festgelegt werden.“"
+                  }
+                ]
               }
             ]
           },
           {
             "m": "3.",
-            "t": "Artikel 56 Absatz 3 Unterabsatz 1 erhält folgende Fassung:"
+            "t": "Artikel 56 Absatz 3 Unterabsatz 1 erhält folgende Fassung:",
+            "u": [
+              {
+                "m": "",
+                "t": "„(3) Um die einheitliche Anwendung dieses Artikels zu gewährleisten, erarbeitet die ESMA Entwürfe für technische Regulierungsstandards, in denen die Einzelheiten des in Absatz 1 genannten Antrags auf Registrierung festgelegt werden, mit Ausnahme der Anforderungen im Zusammenhang mit dem IKT-Risikomanagement.“"
+              }
+            ]
           },
           {
             "m": "4.",
-            "t": "Artikel 79 Absätze 1 und 2 erhält folgende Fassung:"
+            "t": "Artikel 79 Absätze 1 und 2 erhält folgende Fassung:",
+            "u": [
+              {
+                "m": "",
+                "t": "„(1) Ein Transaktionsregister ermittelt Quellen operationeller Risiken und minimiert diese Risiken durch die Entwicklung angemessener Systeme, Kontrollen und Verfahren, einschließlich IKT-Systemen, die gemäß der Verordnung (EU) 2022/2554 betrieben werden."
+              },
+              {
+                "m": "",
+                "t": "(2) Ein Transaktionsregister hat eine angemessene Geschäftsfortführungsleitlinie und einen Notfallwiederherstellungsplan — einschließlich einer IKT-Geschäftsfortführungsleitlinie und IKT-Reaktions- und Wiederherstellungsplänen, die nach der Verordnung (EU) 2022/2554 eingerichtet werden — festzulegen, umzusetzen und zu befolgen, mit dem Ziel, die Aufrechterhaltung der Funktionen des Transaktionsregisters, die rechtzeitige Wiederherstellung des Geschäftsbetriebs sowie die Erfüllung der Pflichten des Transaktionsregisters zu gewährleisten.“"
+              }
+            ]
           },
           {
             "m": "5.",
@@ -4783,7 +4829,7 @@
     ]
   },
   "art_61": {
-    "h": "7ad4c2dafa4d62968eb62f7930d4fb03",
+    "h": "e16b61f4c425847086c19cb90f5da9df",
     "b": [
       {
         "art": "p",
@@ -4794,7 +4840,17 @@
         "p": [
           {
             "m": "1.",
-            "t": "Absatz 1 erhält folgende Fassung: (*3) Verordnung (EU) 2022/2554 des Europäischen Parlaments und des Rates vom 14. Dezember 2022 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011 (ABl. L 333 vom 27.12.2022, S. 1).“ \""
+            "t": "Absatz 1 erhält folgende Fassung:",
+            "u": [
+              {
+                "m": "",
+                "t": "„(1) Ein Zentralverwahrer ermittelt Quellen des internen und externen operationellen Risikos und hält deren Auswirkungen durch den Einsatz angemessener IKT-Tools, Verfahren und Strategien, die gemäß der Verordnung (EU) 2022/2554 des Europäischen Parlaments und des Rates () eingerichtet und verwaltet werden, sowie durch alle anderen relevanten angemessenen Instrumente, Kontrollen und Verfahren für andere Arten operationeller Risiken, auch für alle von ihm betriebenen Wertpapierliefer- und -abrechnungssysteme, so gering wie möglich."
+              },
+              {
+                "m": "",
+                "t": "(*3) Verordnung (EU) 2022/2554 des Europäischen Parlaments und des Rates vom 14. Dezember 2022 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011 (ABl. L 333 vom 27.12.2022, S. 1).“ \""
+              }
+            ]
           },
           {
             "m": "2.",
@@ -4802,22 +4858,44 @@
           },
           {
             "m": "3.",
-            "t": "Absätze 3 und 4 erhalten folgende Fassung:"
+            "t": "Absätze 3 und 4 erhalten folgende Fassung:",
+            "u": [
+              {
+                "m": "",
+                "t": "„(3) Für die von ihm erbrachten Dienstleistungen und jedes von ihm betriebene Wertpapierliefer- und -abrechnungssystem legt ein Zentralverwahrer eine angemessene Geschäftsfortführungsleitlinie sowie einen Notfallwiederherstellungsplan, einschließlich einer IKT-Geschäftsfortführungsleitlinie und IKT-Reaktions- und Wiederherstellungspläne, die gemäß der Verordnung (EU) 2022/2554 eingerichtet werden, fest, die er anwendet und befolgt, um bei Ereignissen, die ein beträchtliches Risiko einer Beeinträchtigung des Geschäftsbetriebs bergen, das Aufrechterhalten der Dienstleistungen, die rasche Wiederherstellung des Geschäftsbetriebs und die Erfüllung seiner Pflichten zu gewährleisten."
+              },
+              {
+                "m": "",
+                "t": "(4) Der Plan nach Absatz 3 muss eine Wiederherstellung aller Geschäfte und Positionen der Teilnehmer zum Zeitpunkt der Störung ermöglichen, damit die Teilnehmer eines Zentralverwahrers ihre Tätigkeiten in sicherer Weise fortsetzen und Lieferungen und Abrechnungen zum geplanten Termin vornehmen können; hierzu gehört auch die Vorsorge, dass kritische IT-Systeme nach der Störung wieder in Betrieb genommen werden können, so wie in Artikel 12 Absätze 5 und 7 der Verordnung (EU) 2022/2554 vorgesehen.“"
+              }
+            ]
           },
           {
             "m": "4.",
-            "t": "Absatz 6 erhält folgende Fassung:"
+            "t": "Absatz 6 erhält folgende Fassung:",
+            "u": [
+              {
+                "m": "",
+                "t": "„(6) Ein Zentralverwahrer ermittelt, überwacht und managt die Risiken, die von wichtigen Teilnehmern an den von ihm betriebenen Wertpapierliefer- und -abrechnungssystemen sowie von Dienstleistern und Versorgungsbetrieben, anderen Zentralverwahrern oder anderen Marktinfrastrukturen für seinen Geschäftsbetrieb ausgehen könnten. Er unterrichtet die zuständige Behörde sowie die betreffenden Behörden auf Verlangen über alle solchermaßen ermittelten Risiken. Er unterrichtet die zuständige Behörde sowie die betreffenden Behörden ferner unverzüglich über alle Störfälle infolge dieser Risiken, die nicht im Zusammenhang mit dem IKT-Risiko auftreten.“"
+              }
+            ]
           },
           {
             "m": "5.",
-            "t": "Absatz 7 Unterabsatz 1 erhält folgende Fassung:"
+            "t": "Absatz 7 Unterabsatz 1 erhält folgende Fassung:",
+            "u": [
+              {
+                "m": "",
+                "t": "„(7) Die ESMA arbeitet in enger Abstimmung mit den Mitgliedern des ESZB Entwürfe technischer Regulierungsstandards aus, in denen die operationellen Risiken nach den Absätzen 1 und 6 — mit Ausnahme von IKT-Risiken — sowie die Verfahren zur Prüfung, Bewältigung oder Minimierung dieser Risiken einschließlich der Geschäftsfortführungsleitlinien und der Notfallsanierungspläne nach den Absätzen 3 und 4 sowie der Verfahren zu ihrer Beurteilung präzisiert werden.“"
+              }
+            ]
           }
         ]
       }
     ]
   },
   "art_62": {
-    "h": "ccf68bd3e2009f1482d720c1f94df98e",
+    "h": "5d301e927b3db210acb4b0d9455ba2f7",
     "b": [
       {
         "art": "p",
@@ -4832,11 +4910,15 @@
             "u": [
               {
                 "m": "a)",
-                "t": "Absatz 4 erhält folgende Fassung: (*4) Verordnung (EU) 2022/2554 des Europäischen Parlaments und des Rates vom 14. Dezember 2022 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011 (ABl. L 333 vom 27.12.2022, S. 1).“ \"",
+                "t": "Absatz 4 erhält folgende Fassung:",
                 "u": [
                   {
                     "m": "„(4)",
                     "t": "Ein APA muss die in der Verordnung (EU) 2022/2554 des Europäischen Parlaments und des Rates () festgelegten Anforderungen in Bezug auf die Sicherheit von Netzwerk- und Informationssystemen erfüllen.“"
+                  },
+                  {
+                    "m": "",
+                    "t": "(*4) Verordnung (EU) 2022/2554 des Europäischen Parlaments und des Rates vom 14. Dezember 2022 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011 (ABl. L 333 vom 27.12.2022, S. 1).“ \""
                   }
                 ]
               },
@@ -4858,7 +4940,13 @@
             "u": [
               {
                 "m": "a)",
-                "t": "Absatz 5 erhält folgende Fassung:"
+                "t": "Absatz 5 erhält folgende Fassung:",
+                "u": [
+                  {
+                    "m": "",
+                    "t": "„(5) Ein CTP muss die in der Verordnung (EU) 2022/2554 festgelegten Anforderungen in Bezug auf die Sicherheit von Netzwerk- und Informationssystemen erfüllen.“"
+                  }
+                ]
               },
               {
                 "m": "b)",
@@ -4878,7 +4966,13 @@
             "u": [
               {
                 "m": "a)",
-                "t": "Absatz 3 erhält folgende Fassung:"
+                "t": "Absatz 3 erhält folgende Fassung:",
+                "u": [
+                  {
+                    "m": "",
+                    "t": "„(3) Ein ARM muss die in der Verordnung (EU) 2022/2554 festgelegten Anforderungen in Bezug auf die Sicherheit von Netzwerk- und Informationssystemen erfüllen.“"
+                  }
+                ]
               },
               {
                 "m": "b)",

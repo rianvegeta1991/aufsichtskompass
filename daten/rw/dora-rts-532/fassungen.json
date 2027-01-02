@@ -4,7 +4,7 @@
     {
       "id": "2025-07-02",
       "stand": "Wed, 02 Jul 2025 06:30:37 GMT",
-      "abgerufen": "2026-10-08T19:57:12Z",
+      "abgerufen": "2027-01-02T13:42:16Z",
       "quelle": {
         "name": "EUR-Lex / CELLAR (Amt für Veröffentlichungen der EU)",
         "url": "https://publications.europa.eu/resource/celex/32025R0532",
@@ -13,7 +13,8 @@
       },
       "etag": "\"Con-20250702083037000\"",
       "hash": "e7a77ec68296961925804552a1992373f6b2e261991a9752321fdaee168d3d33",
-      "fundstellen": 28
+      "fundstellen": 28,
+      "textanteil": 1.0
     }
   ]
 }

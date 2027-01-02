@@ -106,11 +106,15 @@
     ]
   },
   "003.002": {
-    "h": "08af7fb7cbadd49dac03e8fc6c4e3e49",
+    "h": "8cf7a7fd55d0830f5109cbf0bcb26f50",
     "b": [
       {
         "art": "p",
         "t": "Bei jedem kritischen IKT-Drittdienstleister basiert der Umsatzkoeffizient auf dem in Artikel 2 genannten zugrunde zu legenden Umsatz und berechnet sich wie folgt:"
+      },
+      {
+        "art": "p",
+        "t": "[Formel oder Abbildung – in der Quelle nur als Bild]"
       }
     ]
   },

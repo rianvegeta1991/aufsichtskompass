@@ -416,7 +416,7 @@
     ]
   },
   "anx_1": {
-    "h": "59e3f64f7f67ab86fea77ef00bfe45c1",
+    "h": "f165c1351233e9e48cbba31a4099f64e",
     "b": [
       {
         "art": "liste",
@@ -427,43 +427,171 @@
           },
           {
             "m": "",
-            "t": "Allgemeine Angaben"
+            "t": "Allgemeine Angaben | ",
+            "u": [
+              {
+                "m": "—",
+                "t": "Name des kritischen IKT-Drittdienstleisters."
+              },
+              {
+                "m": "—",
+                "t": "Rechtsträgerkennung des kritischen IKT-Drittdienstleisters."
+              },
+              {
+                "m": "—",
+                "t": "Name der Kontaktperson und Kontaktdaten des kritischen IKT-Drittdienstleisters."
+              },
+              {
+                "m": "—",
+                "t": "Datum der Übermittlung der Vorlage."
+              }
+            ]
           },
           {
             "m": "",
-            "t": "Überblick über die Vereinbarungen über die Unterauftragsvergabe"
+            "t": "Überblick über die Vereinbarungen über die Unterauftragsvergabe | ",
+            "u": [
+              {
+                "m": "—",
+                "t": "Erfassung der Vereinbarungen über die Unterauftragsvergabe, einschließlich einer kurzen Beschreibung des Zwecks und des Umfangs des Vertragsverhältnisses mit Unterauftragnehmern (einschließlich Angaben zum Grad der Kritikalität oder zur Bedeutung der Vereinbarungen über die Unterauftragsvergabe für den kritischen IKT-Drittdienstleister)."
+              },
+              {
+                "m": "—",
+                "t": "Spezifikation und Beschreibung der Arten von IKT-Dienstleistungen, die an Unterauftragnehmer vergeben werden, und ihrer Bedeutung für die IKT-Dienstleistungen, die für Finanzunternehmen erbracht werden, nach Maßgabe der gemäß Artikel 28 Absatz 9 der Verordnung (EU) 2022/2554 erlassenen technischen Durchführungsstandards."
+              },
+              {
+                "m": "—",
+                "t": "Bitte bei der Spezifizierung der Arten von IKT-Dienstleistungen die Liste in Anhang IV der gemäß Artikel 28 Absatz 9 der Verordnung (EU) 2022/2554 erlassenen technischen Durchführungsstandards verwenden."
+              }
+            ]
           },
           {
             "m": "",
-            "t": "Angaben zu Unterauftragnehmern"
+            "t": "Angaben zu Unterauftragnehmern | ",
+            "u": [
+              {
+                "m": "—",
+                "t": "Name und Angaben zur juristischen Person (einschließlich Rechtsträgerkennung) für jeden einzelnen Unterauftragnehmer."
+              },
+              {
+                "m": "—",
+                "t": "Kontaktdaten der Mitarbeiter, die in der Verwaltungsstruktur des kritischen IKT-Drittdienstleisters für die einzelnen Unteraufträge zuständig sind."
+              },
+              {
+                "m": "—",
+                "t": "Überblick für jeden einzelnen Unterauftragnehmer über die Fachkenntnisse, die Erfahrung und die Qualifikationen im Zusammenhang mit den in Auftrag gegebenen IKT-Dienstleistungen."
+              }
+            ]
           },
           {
             "m": "",
-            "t": "Beschreibung der von Unterauftragnehmern erbrachten Dienstleistungen"
+            "t": "Beschreibung der von Unterauftragnehmern erbrachten Dienstleistungen | ",
+            "u": [
+              {
+                "m": "—",
+                "t": "Detaillierte Beschreibung der einzelnen IKT-Dienstleistungen, die von den einzelnen Unterauftragnehmern erbracht werden."
+              },
+              {
+                "m": "—",
+                "t": "Aufschlüsselung der Zuständigkeiten und Aufgaben, die Unterauftragnehmern übertragen werden, durch Angabe der verschiedenen Aufgaben in den verschiedenen Phasen der IKT-Prozesse."
+              },
+              {
+                "m": "—",
+                "t": "Informationen über den Umfang des Zugangs von Unterauftragnehmern zu personenbezogenen oder anderweitig sensiblen Daten oder Systemen bei der Erbringung von IKT-Dienstleistungen für Finanzunternehmen."
+              },
+              {
+                "m": "—",
+                "t": "Informationen über die Standorte, von denen aus die Unterauftragnehmer ihre Dienstleistungen erbringen, und über die Maßnahmen, die zur Bewältigung von Risiken, die mit außerhalb der Union erbrachten Dienstleistungen einhergehen, ergriffen wurden."
+              }
+            ]
           },
           {
             "m": "",
-            "t": "Governance und Überwachung der Unterauftragsvergabe"
+            "t": "Governance und Überwachung der Unterauftragsvergabe | ",
+            "u": [
+              {
+                "m": "—",
+                "t": "Beschreibung des bestehenden Vertrags- und Governance-Rahmens für die Verwaltung von Unteraufträgen, einschließlich Klauseln für die Einschränkung der Nutzung sensibler Daten."
+              },
+              {
+                "m": "—",
+                "t": "Erläuterung der Verfahren für die Auswahl, Beauftragung und Überwachung von Unterauftragnehmern."
+              },
+              {
+                "m": "—",
+                "t": "Überblick über Leistungsparameter, Dienstgüteziele und -vereinbarungen sowie zentrale Leistungsindikatoren, die zur Bewertung der Leistung und zur Überwachung der Zuverlässigkeit des Unterauftragnehmers herangezogen werden."
+              }
+            ]
           },
           {
             "m": "",
-            "t": "Risikomanagement und Einhaltung der Vorschriften"
+            "t": "Risikomanagement und Einhaltung der Vorschriften | ",
+            "u": [
+              {
+                "m": "—",
+                "t": "Bewertung der Risikoprofile des Unterauftragnehmers und der potenziellen Auswirkungen auf die IKT-Dienstleistungen, die für Finanzunternehmen erbracht werden."
+              },
+              {
+                "m": "—",
+                "t": "Erläuterung der Risikominderungsmaßnahmen, die zur Bewältigung von Risiken im Zusammenhang mit der Unterauftragsvergabe umgesetzt wurden."
+              },
+              {
+                "m": "—",
+                "t": "Detaillierte Angaben zur Einhaltung der einschlägigen Vorschriften, einschließlich der Datenschutz- und Branchenstandards, durch den Unterauftragnehmer."
+              }
+            ]
           },
           {
             "m": "",
-            "t": "Geschäftsfortführung und Notfallplanung"
+            "t": "Geschäftsfortführung und Notfallplanung | ",
+            "u": [
+              {
+                "m": "—",
+                "t": "Überblick über die Geschäftsfortführungspläne und die Reaktions- und Wiederherstellungspläne des Unterauftragnehmers."
+              },
+              {
+                "m": "—",
+                "t": "Beschreibung der getroffenen Vorkehrungen, um die Aufrechterhaltung der Dienste im Falle von Störungen oder der Kündigung des Unterauftragnehmers zu gewährleisten."
+              },
+              {
+                "m": "—",
+                "t": "Häufigkeit der von den Unterauftragnehmern durchgeführten Tests der Geschäftsfortführungspläne und der Reaktions- und Wiederherstellungspläne, Datum der letzten Tests in den letzten drei Jahren und Angaben dazu, ob der kritische IKT-Drittdienstleister an diesen Tests beteiligt war."
+              }
+            ]
           },
           {
             "m": "",
-            "t": "Berichterstattung"
+            "t": "Berichterstattung | ",
+            "u": [
+              {
+                "m": "—",
+                "t": "Beschreibung der Meldesysteme und der Häufigkeit der Berichterstattung zwischen dem kritischen IKT-Drittdienstleister und seinen Unterauftragnehmern."
+              }
+            ]
           },
           {
             "m": "",
-            "t": "Abhilfemaßnahmen und Behandlung von Vorfällen"
+            "t": "Abhilfemaßnahmen und Behandlung von Vorfällen | ",
+            "u": [
+              {
+                "m": "—",
+                "t": "Überblick über die Verfahren für die Behandlung von Sicherheitsvorfällen und -verletzungen oder Verstößen in Verbindung mit dem Unterauftragnehmer."
+              }
+            ]
           },
           {
             "m": "",
-            "t": "Zertifizierungen und Audits"
+            "t": "Zertifizierungen und Audits | ",
+            "u": [
+              {
+                "m": "—",
+                "t": "Informationen über Zertifizierungen, unabhängige Audits oder Bewertungen, die bei Unterauftragnehmern durchgeführt wurden, um ihre Sicherheitskontrollen, Qualitätsstandards oder Einhaltung der Rechtsvorschriften zu validieren."
+              },
+              {
+                "m": "—",
+                "t": "Datum und Häufigkeit der vom kritischen IKT-Drittdienstleister vorgenommenen Audits der Unterauftragnehmer."
+              }
+            ]
           }
         ]
       }

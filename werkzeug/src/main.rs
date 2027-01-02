@@ -13,6 +13,7 @@
 mod bafin;
 mod cellar;
 mod gii;
+mod messung;
 mod oscal;
 mod modell;
 mod netz;
@@ -65,6 +66,7 @@ fn lauf() -> Result<()> {
             println!("{n} belegte Verweise gefunden.");
             Ok(())
         }
+        "messen" => messung::befehl(&daten, wert("--rw").as_deref(), wert("--celex").as_deref(), wert("--quellen").as_deref()),
         "pruefen" => pruefen(&daten),
         _ => {
             println!(
@@ -76,6 +78,7 @@ fn lauf() -> Result<()> {
                    screening [--nur-um 06:30]       Feeds, Seitenueberwachung und neue Rechtsakte\n\
                    lernstand [--bestaetigen]        Lerninhalte gegen den Bestand pruefen\n\
                    zusammenfassungen [--rw <id>]    eigene Zusammenfassungen uebernehmen\n\
+                   messen [--rw <id>]               EU-Texte gegen die Quelle messen (aendert nichts)\n\
                    pruefen                          Datenbestand auf Konsistenz pruefen\n\
                  \n\
                  Gemeinsame Schalter: --daten <pfad> (Standard: ../daten bzw. daten)"
@@ -163,23 +166,30 @@ fn abruf_cellar(daten: &Path, leine: &netz::Leine, k: &Konnektor, erzwingen: boo
         k.sprachen.clone()
     };
     let leit = sprachen[0].clone();
-    let (_, _, _, etag) = register_laden(daten, rw, erzwingen)?;
+    let (_, _, letzte, etag) = register_laden(daten, rw, erzwingen)?;
+    let heute = Utc::now().with_timezone(&chrono_tz::Europe::Berlin).date_naive();
+    let (konsolidiert, kuenftig) = cellar::geltende(&k.konsolidiert, heute);
+    let quelle_celex = konsolidiert.unwrap_or(celex);
+    // Der ETag gehoert zu einer bestimmten Quelle - bei einem Wechsel zaehlt er nicht.
+    let etag = etag.filter(|_| letzte.is_some_and(|f| f.quelle.celex.as_deref() == Some(quelle_celex)));
 
-    println!("[{rw}] CELEX {celex}, Sprachen {sprachen:?} - Abruf laeuft ...");
-    let Some(haupt) = cellar::hole(leine, celex, &leit, etag.as_deref())? else {
+    println!("[{rw}] CELEX {quelle_celex}, Sprachen {sprachen:?} - Abruf laeuft ...");
+    let Some(haupt) = cellar::lade(leine, rw, celex, konsolidiert, &leit, etag.as_deref())? else {
         println!("[{rw}] unveraendert (ETag der Quelle stimmt) - nichts zu tun.");
         return Ok(());
     };
 
-    let geparst = cellar::parse(&haupt.koerper)?;
+    let mut anteil = haupt.anteil;
+    let geparst = haupt.geparst;
     let mut knoten = geparst.knoten;
     let mut sprachtexte = vec![(kurz(&leit), texte_aus(&geparst.texte))];
 
     // Weitere Sprachfassungen: gleiche Kennungen, nur andere Texte und Titel.
     for s in sprachen.iter().skip(1) {
-        match cellar::hole(leine, celex, s, None)? {
+        match cellar::lade(leine, rw, celex, konsolidiert, s, None)? {
             Some(a) => {
-                let g = cellar::parse(&a.koerper)?;
+                anteil = anteil.min(a.anteil);
+                let g = a.geparst;
                 let ks = kurz(s);
                 titel_uebernehmen(&mut knoten, &titelkarte(&g.knoten), &ks);
                 let t = texte_aus(&g.texte);
@@ -194,16 +204,20 @@ fn abruf_cellar(daten: &Path, leine: &netz::Leine, k: &Konnektor, erzwingen: boo
         daten,
         Uebernahme {
             rw: rw.clone(),
+            textanteil: Some(anteil),
             quelle: Quelle {
                 name: "EUR-Lex / CELLAR (Amt für Veröffentlichungen der EU)".into(),
-                url: format!("{}/{celex}", cellar::BASIS),
-                celex: Some(celex.to_string()),
-                hinweis: match k.hinweis.as_deref() {
-                    Some(z) => format!(
-                        "{z} Rechtsverbindlich ist nur die amtlich veröffentlichte Fassung."
-                    ),
-                    None => "Rechtsverbindlich ist nur die amtlich veröffentlichte Fassung.".into(),
-                },
+                url: format!("{}/{quelle_celex}", cellar::BASIS),
+                celex: Some(quelle_celex.to_string()),
+                hinweis: [
+                    konsolidiert.map(|c| cellar::konsolidierungshinweis(c, kuenftig)),
+                    k.hinweis.clone(),
+                    Some("Rechtsverbindlich ist nur die amtlich veröffentlichte Fassung.".into()),
+                ]
+                .into_iter()
+                .flatten()
+                .collect::<Vec<String>>()
+                .join(" "),
             },
             etag: haupt.etag,
             stand: haupt.stand,
@@ -241,6 +255,7 @@ fn abruf_bafin(daten: &Path, leine: &netz::Leine, k: &Konnektor, erzwingen: bool
         daten,
         Uebernahme {
             rw: rw.clone(),
+            textanteil: None,
             quelle: Quelle {
                 name: geparst
                     .titel
@@ -286,6 +301,7 @@ fn abruf_oscal(daten: &Path, leine: &netz::Leine, k: &Konnektor, erzwingen: bool
         daten,
         Uebernahme {
             rw: rw.clone(),
+            textanteil: None,
             quelle: Quelle {
                 // Der Titel der Quelle nennt auch SP 800-53A, dessen Bewertungsteile hier fehlen.
                 name: format!(
@@ -351,6 +367,7 @@ fn abruf_gii(daten: &Path, leine: &netz::Leine, k: &Konnektor, erzwingen: bool) 
         daten,
         Uebernahme {
             rw: rw.clone(),
+            textanteil: None,
             quelle: Quelle {
                 name: format!(
                     "gesetze-im-internet.de ({})",
@@ -374,8 +391,10 @@ struct Uebernahme {
     rw: String,
     quelle: Quelle,
     etag: Option<String>,
-    /// `Last-Modified` der Quelle.
+    /// `Last-Modified` der Quelle, bei konsolidierten Fassungen der Stichtag.
     stand: Option<String>,
+    /// Gemessener Anteil des Quelltextes, soweit der Konnektor ihn misst.
+    textanteil: Option<f64>,
     knoten: Vec<Knoten>,
     /// Erste Sprache ist die Leitsprache; ihr Text entscheidet ueber neue Fassungen.
     sprachtexte: Vec<(String, Textdatei)>,
@@ -403,7 +422,9 @@ fn uebernehmen(daten: &Path, u: Uebernahme, erzwingen: bool) -> Result<()> {
     // `--erzwingen` heisst: die vorhandene Fassung mit dem aktuellen Parser neu erzeugen.
     // Das ist der Weg, eine Parserkorrektur auf den Bestand anzuwenden, ohne eine Fassung
     // zu erfinden, die es bei der Quelle nie gab.
-    let neuschreiben = erzwingen && letzte.is_some();
+    // Nur fuer dieselbe Quelle: Mit dem Wechsel auf eine andere konsolidierte Fassung wuerde
+    // sonst die alte Fassung mit dem Text der neuen ueberschrieben.
+    let neuschreiben = erzwingen && letzte.as_ref().is_some_and(|l| l.quelle.celex == u.quelle.celex);
 
     if let Some(l) = &letzte {
         if l.hash == gesamt && !neuschreiben {
@@ -415,6 +436,7 @@ fn uebernehmen(daten: &Path, u: Uebernahme, erzwingen: bool) -> Result<()> {
             let n = register.fassungen.len() - 1;
             register.fassungen[n].etag = u.etag.clone();
             register.fassungen[n].abgerufen = jetzt();
+            register.fassungen[n].textanteil = u.textanteil;
             schreib_json(&reg_pfad, &register, true)?;
             return Ok(());
         }
@@ -463,6 +485,7 @@ fn uebernehmen(daten: &Path, u: Uebernahme, erzwingen: bool) -> Result<()> {
         register.fassungen[n].abgerufen = jetzt();
         register.fassungen[n].hash = gesamt;
         register.fassungen[n].fundstellen = texte.len();
+        register.fassungen[n].textanteil = u.textanteil;
         // Auch der Quellenhinweis: die App liest ihn aus dem Register. Ohne diese Zeile
         // blieb ein nachtraeglich geaenderter Hinweis (z. B. "Ursprungsfassung, nicht
         // konsolidiert") unsichtbar, obwohl struktur.json ihn laengst trug.
@@ -516,6 +539,7 @@ fn uebernehmen(daten: &Path, u: Uebernahme, erzwingen: bool) -> Result<()> {
         hash: gesamt,
         gueltig_bis: None,
         fundstellen: texte.len(),
+        textanteil: u.textanteil,
     });
     schreib_json(&reg_pfad, &register, true)?;
 
@@ -593,6 +617,7 @@ fn zusammenfassungen(daten: &Path, nur: Option<&str>) -> Result<()> {
             daten,
             Uebernahme {
                 rw: d.regelwerk.clone(),
+                textanteil: None,
                 quelle: g.quelle,
                 etag: None,
                 // Der "Stand" ist hier kein Abrufdatum, sondern der Stand der
@@ -1480,7 +1505,17 @@ fn pruefen(daten: &Path) -> Result<()> {
             let mut adressen: Vec<String> = Vec::new();
             for k in &quellen.konnektoren {
                 match (k.typ.as_str(), &k.celex, &k.kennung) {
-                    ("cellar", Some(c), _) => adressen.push(format!("{}/{c}", cellar::BASIS)),
+                    ("cellar", Some(c), _) => {
+                        adressen.push(format!("{}/{c}", cellar::BASIS));
+                        for kons in &k.konsolidiert {
+                            adressen.push(format!("{}/{kons}", cellar::BASIS));
+                            if cellar::stichtag(kons).is_none() || kons.get(1..10) != c.get(1..10) {
+                                fehler.push(format!(
+                                    "quellen.json: '{kons}' ist keine konsolidierte Fassung von {c}"
+                                ));
+                            }
+                        }
+                    }
                     ("gii", _, Some(n)) => adressen.push(format!("{}/{n}/xml.zip", gii::BASIS)),
                     _ => {}
                 }
@@ -1522,6 +1557,7 @@ fn pruefen(daten: &Path) -> Result<()> {
             }
             let register: Fassungsregister = lies_json(&reg_pfad)?;
             for f in &register.fassungen {
+                fehler.extend(messung::pruefe_fassung(&register.regelwerk, f));
                 let ord = p.join(&f.id);
                 let struktur: Struktur = lies_json(&ord.join("struktur.json"))?;
                 let mut mit_text = Vec::new();
@@ -1863,5 +1899,38 @@ mod tests {
     fn zeitangabe_wird_gelesen() {
         assert_eq!(minuten_des_tages("06:30").unwrap(), 390);
         assert!(minuten_des_tages("halbsieben").is_err());
+    }
+
+    /// Eine Uebernahme mit drei Absaetzen aus der Quelle `celex`.
+    fn uebernahme(celex: &str, stand: &str, wort: &str) -> Uebernahme {
+        let roh = (1..=3)
+            .map(|n| (format!("001.00{n}"), vec![Block::P { t: format!("{wort} {n}") }]))
+            .collect();
+        Uebernahme {
+            rw: "probe".into(),
+            quelle: Quelle { name: "Probe".into(), url: "https://beispiel.test/".into(), celex: Some(celex.into()), hinweis: "-".into() },
+            etag: None,
+            stand: Some(stand.into()),
+            textanteil: Some(1.0),
+            knoten: Vec::new(),
+            sprachtexte: vec![("de".into(), texte_aus(&roh))],
+        }
+    }
+
+    #[test]
+    fn erzwingen_ueberschreibt_keine_fassung_aus_anderer_quelle() {
+        let daten = std::env::temp_dir().join(format!("kompass-erzwingen-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&daten);
+        std::fs::create_dir_all(&daten).unwrap();
+        std::fs::write(daten.join("regelwerke.json"), r#"{"regelwerke":[]}"#).unwrap();
+        uebernehmen(&daten, uebernahme("09999L0001-20250117", "2025-01-17T00:00:00Z", "alt"), false).unwrap();
+        // Stichtag ueberschritten und jemand ruft mit --erzwingen ab: neue Fassung daneben.
+        uebernehmen(&daten, uebernahme("09999L0001-20270130", "2027-01-30T00:00:00Z", "neu"), true).unwrap();
+        let r: Fassungsregister = lies_json(&daten.join("rw/probe/fassungen.json")).unwrap();
+        let ids: Vec<&str> = r.fassungen.iter().map(|f| f.id.as_str()).collect();
+        assert_eq!(ids, ["2025-01-17", "2027-01-30"]);
+        let alt = std::fs::read_to_string(daten.join("rw/probe/2025-01-17/text-de.json")).unwrap();
+        assert!(alt.contains("alt 1") && !alt.contains("neu 1"));
+        let _ = std::fs::remove_dir_all(&daten);
     }
 }

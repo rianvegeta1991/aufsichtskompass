@@ -17,6 +17,20 @@
 //!
 //! Listenpunkte stehen je Punkt in einer eigenen einzeiligen `table` (Marke | Text),
 //! verschachtelte Punkte als Tabelle in der Textzelle.
+//!
+//! **Konsolidierte Fassungen** (CELEX `0....-JJJJMMTT`) tragen dieselben Kennungen an
+//! Artikeln, Kapiteln und Anhaengen, aber anderes Markup im Inneren:
+//!
+//! * `p.title-article-norm`, `p.stitle-article-norm`, `p.title-division-1/2`, `p.title-annex-1/2`
+//! * Absatz: `div.norm > span.no-parag` ("(1)") + `div.norm.inline-element`; weitere
+//!   Unterabsaetze stehen als `p.norm` **hinter** diesem `div`
+//! * Listenpunkt: `div.grid-list > div.grid-list-column-1/2`
+//! * Aenderungsmarken `▼M6`, `►M10 ... ◄` und `—————` fuer gestrichenen Text
+//!
+//! Beide Formen laufen durch denselben `Fluss`. Seine Regel: **Unbekanntes wird betreten,
+//! nicht uebersprungen.** Bis v1.15 wurden `div`-Huellen in Listenpunkten uebergangen -
+//! genau dort stehen in Aenderungsakten die neu gefassten Absaetze und Artikel, und so ging
+//! mehr als die Haelfte ihres Wortlauts verloren. Ob etwas fehlt, misst `messung.rs`.
 
 use crate::modell::{Art, Block, Knoten, Punkt};
 use anyhow::{Context, Result, bail};
@@ -81,6 +95,110 @@ pub struct Geparst {
     pub texte: BTreeMap<String, Vec<Block>>,
 }
 
+/// Eine Sprachfassung, abgerufen, zerlegt und auf Vollstaendigkeit gemessen.
+pub struct Ladung {
+    pub etag: Option<String>,
+    pub stand: Option<String>,
+    pub geparst: Geparst,
+    /// Uebernommener Anteil des Quelltextes (0 bis 1).
+    pub anteil: f64,
+}
+
+/// Abruf, Parser und Vollstaendigkeitsmessung in einem Schritt. Fehlt zu viel Text, endet
+/// der Abruf hier mit einem Fehler - der Bestand bleibt unberuehrt (siehe `messung.rs`).
+/// `None`, wenn die Quelle "unveraendert" meldet.
+pub fn lade(
+    leine: &crate::netz::Leine,
+    rw: &str,
+    celex: &str,
+    konsolidiert: Option<&str>,
+    sprache: &str,
+    etag: Option<&str>,
+) -> Result<Option<Ladung>> {
+    let kurz = if sprache == "eng" { "en" } else { "de" };
+    let Some(a) = hole(leine, konsolidiert.unwrap_or(celex), sprache, etag)? else {
+        return Ok(None);
+    };
+    let mut geparst = parse(&a.koerper)?;
+    let mut anteil = crate::messung::bremse(rw, &a.koerper, kurz, &geparst)?;
+    let mut stand = a.stand;
+    if let Some(k) = konsolidiert {
+        // Konsolidierte Texte fuehren weder Bezugsvermerke noch Erwaegungsgruende. Damit
+        // `eg/47` erreichbar bleibt, kommen sie aus der Ursprungsfassung - so beschriftet.
+        let ur = hole(leine, celex, sprache, None)?
+            .with_context(|| format!("{celex} ({sprache}) nicht geliefert"))?;
+        let ur_geparst = parse(&ur.koerper)?;
+        anteil = anteil.min(crate::messung::bremse(rw, &ur.koerper, kurz, &ur_geparst)?);
+        geparst = mit_praeambel(geparst, ur_geparst);
+        // Stand ist der Stichtag der Konsolidierung, nicht die Dateizeit beim Amt.
+        stand = stichtag(k).map(|d| format!("{d}T00:00:00Z"));
+    }
+    Ok(Some(Ladung { etag: a.etag, stand, geparst, anteil }))
+}
+
+/// Stellt die Praeambel der Ursprungsfassung vor einen konsolidierten Text.
+fn mit_praeambel(mut neu: Geparst, ur: Geparst) -> Geparst {
+    let hat_praeambel = neu.knoten.iter().any(|k| k.art == Art::Praeambel);
+    if hat_praeambel {
+        return neu;
+    }
+    let mut knoten: Vec<Knoten> =
+        ur.knoten.into_iter().filter(|k| k.art == Art::Praeambel).collect();
+    for k in &mut knoten {
+        for (sprache, t) in k.titel.iter_mut() {
+            t.push_str(if sprache == "en" { " (original version)" } else { " (Ursprungsfassung)" });
+        }
+    }
+    knoten.append(&mut neu.knoten);
+    neu.knoten = knoten;
+    neu.texte.extend(
+        ur.texte.into_iter().filter(|(id, _)| id.starts_with("rct_") || id.starts_with("cit_")),
+    );
+    neu
+}
+
+/// Stichtag einer konsolidierten Fassung: `02009L0138-20250117` -> 2025-01-17.
+pub fn stichtag(celex: &str) -> Option<chrono::NaiveDate> {
+    let (akt, datum) = celex.split_once('-')?;
+    if !akt.starts_with('0') {
+        return None;
+    }
+    chrono::NaiveDate::parse_from_str(datum, "%Y%m%d").ok()
+}
+
+/// Die am `heute` geltende konsolidierte Fassung und die naechste kuenftige. Eine Fassung,
+/// deren Stichtag noch nicht erreicht ist, darf nie als geltendes Recht erscheinen.
+pub fn geltende(liste: &[String], heute: chrono::NaiveDate) -> (Option<&str>, Option<&str>) {
+    let mut mit_tag: Vec<(chrono::NaiveDate, &str)> =
+        liste.iter().filter_map(|c| Some((stichtag(c)?, c.as_str()))).collect();
+    mit_tag.sort();
+    let grenze = mit_tag.partition_point(|(d, _)| *d <= heute);
+    (
+        grenze.checked_sub(1).map(|i| mit_tag[i].1),
+        mit_tag.get(grenze).map(|(_, c)| *c),
+    )
+}
+
+/// Pflichthinweis am Text einer konsolidierten Fassung.
+pub fn konsolidierungshinweis(celex: &str, kuenftig: Option<&str>) -> String {
+    let tag = |c: &str| stichtag(c).map(|d| d.format("%d.%m.%Y").to_string()).unwrap_or_default();
+    let mut s = format!(
+        "Konsolidierte Fassung mit Stand {} (CELEX {celex}). Konsolidierte Texte dienen der \
+         Dokumentation und haben keine Rechtswirkung; verbindlich sind allein die im Amtsblatt \
+         der EU veröffentlichten Rechtsakte. „—————“ steht für gestrichenen Text, die \
+         Änderungsmarken der Quelle (▼M1) sind weggelassen. Bezugsvermerke und \
+         Erwägungsgründe stammen aus der Ursprungsfassung.",
+        tag(celex)
+    );
+    if let Some(k) = kuenftig {
+        s.push_str(&format!(
+            " Ab {} gilt eine geänderte Fassung (CELEX {k}), die hier noch nicht eingearbeitet ist.",
+            tag(k)
+        ));
+    }
+    s
+}
+
 /// Zerlegt eine Sprachfassung in Gliederungsbaum und Text je Fundstelle.
 pub fn parse(html: &str) -> Result<Geparst> {
     let dok = Html::parse_document(html);
@@ -119,8 +237,10 @@ struct Lauf {
     /// Index des offenen Kapitels in `wurzel` und des offenen Abschnitts darin.
     kapitel: Option<usize>,
     abschnitt: Option<usize>,
-    /// Wohin der naechste Abschnittstitel gehoert.
-    titel_fuer: Option<(Option<usize>, Option<usize>)>,
+    /// Index des offenen Unterabschnitts im Abschnitt.
+    unter: Option<usize>,
+    /// Der naechste Abschnittstitel gehoert zum zuletzt geoeffneten Gliederungsknoten.
+    titel_offen: bool,
     texte: BTreeMap<String, Vec<Block>>,
 }
 
@@ -164,11 +284,11 @@ impl Lauf {
             let klasse = k.value().attr("class").unwrap_or("");
             let id = k.value().attr("id").unwrap_or("");
             match k.value().name() {
-                "p" if klasse.contains("oj-ti-section-1") => {
+                "p" if klasse.contains("oj-ti-section-1") || klasse.contains("title-division-1") => {
                     self.abschnitts_kopf(&reintext(k));
                     continue;
                 }
-                "p" if klasse.contains("oj-ti-section-2") => {
+                "p" if klasse.contains("oj-ti-section-2") || klasse.contains("title-division-2") => {
                     self.abschnitts_titel(&reintext(k));
                     continue;
                 }
@@ -205,7 +325,23 @@ impl Lauf {
         let Some((art, nummer)) = zerlege_kopf(roh) else {
             return;
         };
-        if art == Art::Abschnitt {
+        if art == Art::Abschnitt && roh.trim().to_lowercase().starts_with("unter") {
+            // "Unterabschnitt 1": gleiche Art, aber eine Ebene tiefer und mit der
+            // Beschriftung der Quelle.
+            let (Some(kap), Some(abs)) = (self.kapitel, self.abschnitt) else { return };
+            let eltern = &mut self.wurzel[kap].kinder[abs];
+            eltern.kinder.push(Knoten {
+                id: format!("{}_unter_{nummer}", eltern.id),
+                art,
+                bez: Some(format!("Unterabschnitt {nummer}")),
+                pfad: Some(format!("{}/unter/{nummer}", eltern.pfad.clone().unwrap_or_default())),
+                nummer: Some(nummer),
+                titel: BTreeMap::new(),
+                text: false,
+                kinder: Vec::new(),
+            });
+            self.unter = Some(eltern.kinder.len() - 1);
+        } else if art == Art::Abschnitt {
             let Some(kap) = self.kapitel else { return };
             let pfad = format!(
                 "{}/abschnitt/{}",
@@ -224,7 +360,7 @@ impl Lauf {
                 kinder: Vec::new(),
             });
             self.abschnitt = Some(self.wurzel[kap].kinder.len() - 1);
-            self.titel_fuer = Some((self.kapitel, self.abschnitt));
+            self.unter = None;
         } else {
             self.wurzel.push(Knoten {
                 id: format!("kap_{nummer}"),
@@ -238,20 +374,27 @@ impl Lauf {
             });
             self.kapitel = Some(self.wurzel.len() - 1);
             self.abschnitt = None;
-            self.titel_fuer = Some((self.kapitel, None));
+            self.unter = None;
         }
+        self.titel_offen = true;
     }
 
     fn abschnitts_titel(&mut self, titel: &str) {
-        let Some((kap, abs)) = self.titel_fuer.take() else {
+        if !std::mem::take(&mut self.titel_offen) {
             return;
-        };
-        let Some(kap) = kap else { return };
-        let ziel = match abs {
-            Some(a) => &mut self.wurzel[kap].kinder[a],
-            None => &mut self.wurzel[kap],
-        };
-        ziel.titel.insert("de".into(), titel.to_string());
+        }
+        if let Some(ziel) = self.offener_knoten() {
+            ziel.titel.insert("de".into(), titel.to_string());
+        }
+    }
+
+    /// Tiefster offener Gliederungsknoten - dort haengen Titel und Artikel.
+    fn offener_knoten(&mut self) -> Option<&mut Knoten> {
+        let mut k = &mut self.wurzel[self.kapitel?];
+        for i in [self.abschnitt, self.unter].into_iter().flatten() {
+            k = &mut k.kinder[i];
+        }
+        Some(k)
     }
 
     /// Erwaegungsgrund oder Bezugsvermerk: ein Block Text, Nummer steht in der Kennung.
@@ -287,7 +430,7 @@ impl Lauf {
         let mut zeilen: Vec<String> = Vec::new();
         for kind in el.children().filter_map(ElementRef::wrap) {
             let klasse = kind.value().attr("class").unwrap_or("");
-            if kind.value().name() == "p" && klasse.contains("oj-doc-ti") {
+            if kind.value().name() == "p" && ist_anhangtitel(klasse) {
                 let t = reintext(kind);
                 if !t.is_empty() {
                     zeilen.push(t);
@@ -304,7 +447,7 @@ impl Lauf {
         let titel = zeilen.iter().skip(1).cloned().collect::<Vec<_>>().join(" ");
 
         let id = format!("anx_{kennung}");
-        let bloecke = anhang_bloecke(el);
+        let bloecke = bloecke_von(el);
         if !bloecke.is_empty() {
             self.texte.insert(id.clone(), bloecke);
         }
@@ -327,60 +470,55 @@ impl Lauf {
     fn artikel(&mut self, el: ElementRef, nummer_roh: &str) {
         let nummer = nummer_roh.trim().to_string();
         let id = format!("art_{nummer}");
-        let ueberschrift = Selector::parse("p.oj-sti-art").unwrap();
         let mut titel = BTreeMap::new();
-        if let Some(t) = el.select(&ueberschrift).next() {
-            titel.insert("de".into(), reintext(t));
+        if let Some(t) = artikeltitel(el) {
+            titel.insert("de".into(), t);
         }
 
-        let mut kinder = Vec::new();
-        // Nummerierte Absaetze liegen als <div id="028.001"> vor. Artikel ohne
-        // Absatznummerierung haben ihren Text unmittelbar im Artikel-div.
+        // Alles, was unmittelbar im Artikel steht, gehoert zu einer Fundstelle: Inhalt vor
+        // dem ersten Absatz zum Artikel selbst, Inhalt danach zum zuletzt begonnenen Absatz
+        // (konsolidierte Fassungen haengen Unterabsaetze als `p.norm` hinter den Absatz).
+        let mut eigen = Fluss::default();
+        let mut absaetze: Vec<(String, String, Fluss)> = Vec::new();
         for kind in el.children() {
-            let Some(k) = ElementRef::wrap(kind) else {
-                continue;
-            };
-            if k.value().name() != "div" {
-                continue;
-            }
-            let kid = k.value().attr("id").unwrap_or("");
-            if !ist_absatz_kennung(kid) {
-                continue;
-            }
-            let mut bloecke = bloecke_von(k);
-            let mut abs_nr = None;
-            if let Some(Block::P { t }) = bloecke.first_mut()
-                && let Some(n) = marke_lesen(t) {
-                    abs_nr = Some(n);
-                    *t = marke_weg(t);
+            if let Some(k) = ElementRef::wrap(kind) {
+                let klasse = k.value().attr("class").unwrap_or("");
+                if ist_artikelkopf(klasse) || klasse.contains("eli-title") {
+                    continue;
                 }
-            let nr = abs_nr.unwrap_or_else(|| {
-                // Rueckfall: laufende Nummer aus der Kennung (028.003 -> 3)
-                kid.split('.')
-                    .nth(1)
-                    .map(|s| s.trim_start_matches('0').to_string())
-                    .unwrap_or_default()
-            });
+                if let Some((kid, nr, fluss)) = absatz_von(k, &nummer)
+                    && !absaetze.iter().any(|(i, n, _)| *i == kid || *n == nr) {
+                        absaetze.push((kid, nr, fluss));
+                        continue;
+                    }
+            }
+            let ziel = match absaetze.last_mut() {
+                Some((_, _, f)) => f,
+                None => &mut eigen,
+            };
+            ziel.knoten(kind, true);
+        }
+
+        let bloecke = eigen.fertig();
+        if !bloecke.is_empty() {
+            self.texte.insert(id.clone(), bloecke);
+        }
+        let mut kinder = Vec::new();
+        for (kid, nr, fluss) in absaetze {
+            let bloecke = fluss.fertig();
             if !bloecke.is_empty() {
-                self.texte.insert(kid.to_string(), bloecke);
+                self.texte.insert(kid.clone(), bloecke);
             }
             kinder.push(Knoten {
-                id: kid.to_string(),
+                id: kid,
                 art: Art::Absatz,
-                nummer: Some(nr.clone()),
+                pfad: Some(format!("art/{nummer}/abs/{nr}")),
+                nummer: Some(nr),
                 bez: None,
                 titel: BTreeMap::new(),
-                pfad: Some(format!("art/{nummer}/abs/{nr}")),
                 text: false,
                 kinder: Vec::new(),
             });
-        }
-
-        if kinder.is_empty() {
-            let bloecke = bloecke_von(el);
-            if !bloecke.is_empty() {
-                self.texte.insert(id.clone(), bloecke);
-            }
         }
 
         let knoten = Knoten {
@@ -393,126 +531,285 @@ impl Lauf {
             text: false,
             kinder,
         };
-        match (self.kapitel, self.abschnitt) {
-            (Some(kap), Some(abs)) => self.wurzel[kap].kinder[abs].kinder.push(knoten),
-            (Some(kap), None) => self.wurzel[kap].kinder.push(knoten),
-            _ => self.wurzel.push(knoten),
+        match self.offener_knoten() {
+            Some(k) => k.kinder.push(knoten),
+            None => self.wurzel.push(knoten),
         }
     }
 }
 
 // ------------------------------------------------------------------ Textteile
 
-/// Bloecke eines Containers in Dokumentreihenfolge. Aufeinanderfolgende
-/// Einzeiler-Tabellen werden zu **einer** Liste zusammengezogen.
+/// Bloecke eines Containers (Erwaegungsgrund, Anhang ...) in Dokumentreihenfolge.
 fn bloecke_von(el: ElementRef) -> Vec<Block> {
-    let mut aus: Vec<Block> = Vec::new();
-    let mut liste: Vec<Punkt> = Vec::new();
+    let mut f = Fluss::default();
     for kind in el.children() {
-        let Some(k) = ElementRef::wrap(kind) else {
-            continue;
-        };
+        let titel = ElementRef::wrap(kind).is_some_and(|k| {
+            let klasse = k.value().attr("class").unwrap_or("");
+            ist_anhangtitel(klasse) || ist_artikelkopf(klasse)
+        });
+        if !titel {
+            f.knoten(kind, true);
+        }
+    }
+    f.fertig()
+}
+
+/// Titelzeilen eines Anhangs - sie stehen im Knoten, nicht im Text.
+fn ist_anhangtitel(klasse: &str) -> bool {
+    klasse.contains("oj-doc-ti") || klasse.contains("title-annex-")
+}
+
+/// "Artikel 6" und die Artikelueberschrift - ebenfalls Sache des Knotens.
+fn ist_artikelkopf(klasse: &str) -> bool {
+    ["oj-ti-art", "oj-sti-art", "title-article-norm"].iter().any(|k| klasse.contains(k))
+}
+
+/// Ueberschrift des Artikels selbst. Nicht per Selektor ueber den ganzen Artikel suchen:
+/// Aenderungsakte zitieren ganze Artikel samt deren Ueberschriften.
+fn artikeltitel(el: ElementRef) -> Option<String> {
+    let ist_titel = |k: &ElementRef| {
         let klasse = k.value().attr("class").unwrap_or("");
-        match k.value().name() {
-            "p" if klasse.contains("oj-ti-art") || klasse.contains("oj-sti-art") => {}
-            "p" => {
-                let t = reintext(k);
-                if !t.is_empty() {
-                    if !liste.is_empty() {
-                        aus.push(Block::Liste {
-                            p: std::mem::take(&mut liste),
-                        });
-                    }
-                    aus.push(Block::P { t });
-                }
-            }
-            "table" => {
-                if let Some(p) = punkt_von_tabelle(k) {
-                    liste.push(p);
-                }
-            }
-            _ => {}
+        klasse.contains("oj-sti-art") || klasse.contains("stitle-article-norm")
+    };
+    let mut zeilen: Vec<String> = Vec::new();
+    for k in el.children().filter_map(ElementRef::wrap) {
+        if ist_titel(&k) {
+            zeilen.push(reintext(k));
+        } else if k.value().attr("class").unwrap_or("").contains("eli-title") {
+            zeilen.extend(k.children().filter_map(ElementRef::wrap).filter(ist_titel).map(reintext));
         }
     }
-    if !liste.is_empty() {
-        aus.push(Block::Liste { p: liste });
+    let t = zeilen.join(" ").trim().to_string();
+    (!t.is_empty()).then_some(t)
+}
+
+/// Ist das Element ein nummerierter Absatz **dieses** Artikels? Liefert Kennung, Nummer
+/// und den Inhalt ohne Absatzmarke.
+fn absatz_von(k: ElementRef, artikel: &str) -> Option<(String, String, Fluss)> {
+    if k.value().name() != "div" {
+        return None;
     }
-    aus
-}
-
-/// Bloecke eines Anhangs. Wie `bloecke_von`, aber ohne die Titelzeilen
-/// (`oj-doc-ti`, die stehen im Knoten), mit vollstaendigen mehrzeiligen Tabellen und
-/// rekursiv: Anhaenge liegen oft in zusaetzlichen `div`-Huellen oder tragen ihre
-/// Nummerierung in `div.oj-enumeration-spacing` (Marke und Text als zwei `p`).
-fn anhang_bloecke(el: ElementRef) -> Vec<Block> {
-    let mut aus: Vec<Block> = Vec::new();
-    let mut liste: Vec<Punkt> = Vec::new();
-    anhang_sammeln(el, &mut aus, &mut liste);
-    abschliessen(&mut aus, &mut liste);
-    aus
-}
-
-fn abschliessen(aus: &mut Vec<Block>, liste: &mut Vec<Punkt>) {
-    if !liste.is_empty() {
-        aus.push(Block::Liste { p: std::mem::take(liste) });
-    }
-}
-
-fn anhang_sammeln(el: ElementRef, aus: &mut Vec<Block>, liste: &mut Vec<Punkt>) {
-    for kind in el.children().filter_map(ElementRef::wrap) {
-        let klasse = kind.value().attr("class").unwrap_or("");
-        match kind.value().name() {
-            "p" if klasse.contains("oj-doc-ti") => {}
-            "p" => {
-                let t = reintext(kind);
-                if !t.is_empty() {
-                    abschliessen(aus, liste);
-                    aus.push(Block::P { t });
-                }
+    let kid = k.value().attr("id").unwrap_or("");
+    if ist_absatz_kennung(kid) {
+        // Amtsblattform: <div id="028.001">. Passt die Nummer nicht zum Artikel, ist es ein
+        // zitierter Absatz eines anderen Rechtsakts ("erhaelt folgende Fassung: ...").
+        let (vorn, hinten) = kid.split_once('.')?;
+        if vorn.trim_start_matches('0') != artikel {
+            return None;
+        }
+        let mut f = Fluss::default();
+        f.kinder(k, true);
+        let mut nr = None;
+        f.abschliessen();
+        if let Some((Block::P { t }, _)) = f.aus.first_mut()
+            && let Some(n) = marke_lesen(t) {
+                *t = marke_weg(t);
+                nr = Some(n);
             }
-            // Zeile aus Marke und Text: <div class="oj-enumeration-spacing"><p>1. </p><p>Text</p></div>
+        // Rueckfall: laufende Nummer aus der Kennung (028.003 -> 3)
+        let nr = nr.unwrap_or_else(|| hinten.trim_start_matches('0').to_string());
+        return Some((kid.to_string(), nr, f));
+    }
+    // Konsolidierte Form: <div class="norm"><span class="no-parag">(1)</span><div ...>
+    let marke = k
+        .children()
+        .filter_map(ElementRef::wrap)
+        .find(|m| m.value().attr("class").unwrap_or("").contains("no-parag"))?;
+    let nr = marke_lesen(&format!("{} ", reintext(marke)))?;
+    let mut f = Fluss::default();
+    for kind in k.children().filter(|n| n.id() != marke.id()) {
+        f.knoten(kind, true);
+    }
+    // Dieselbe Kennung wie im Amtsblatt ("028.001"), damit eine Aenderung als geaenderte
+    // Fundstelle erscheint und nicht als entfallene und neue.
+    Some((format!("{artikel:0>3}.{nr:0>3}"), nr, f))
+}
+
+/// Sammelt Text in Dokumentreihenfolge. Aufeinanderfolgende Listenpunkte werden zu
+/// **einer** Liste zusammengezogen; loser Text (ohne `p`) wird ein eigener Absatz.
+///
+/// Der Merker je Block sagt, ob der Absatz unmittelbar im Container steht - in einem
+/// Listenpunkt gehoert nur solcher Text zum Punkt selbst.
+#[derive(Default)]
+struct Fluss {
+    aus: Vec<(Block, bool)>,
+    liste: Vec<Punkt>,
+    lose: String,
+}
+
+impl Fluss {
+    fn kinder(&mut self, el: ElementRef, direkt: bool) {
+        for kind in el.children() {
+            self.knoten(kind, direkt);
+        }
+    }
+
+    fn knoten(&mut self, kind: ego_tree::NodeRef<Node>, direkt: bool) {
+        if let Node::Text(t) = kind.value() {
+            self.lose.push_str(t);
+            return;
+        }
+        let Some(k) = ElementRef::wrap(kind) else { return };
+        let klasse = k.value().attr("class").unwrap_or("");
+        let name = k.value().name();
+        if ist_inline(name) {
+            sammle_element(k, &mut self.lose);
+            return;
+        }
+        // Absatzmarke und Text eines konsolidierten Absatzes stehen nebeneinander.
+        let weiter = klasse.contains("inline-element");
+        match name {
+            "br" | "hr" | "col" | "colgroup" | "script" | "style" => self.lose.push(' '),
+            "p" => {
+                if !weiter {
+                    self.lose_ab(direkt);
+                }
+                sammle(k, &mut self.lose);
+                self.lose_ab(direkt && !ist_artikelkopf(klasse));
+            }
+            "table" => {
+                self.lose_ab(direkt);
+                self.tabelle(k);
+            }
+            "div" if klasse.contains("grid-list") && !klasse.contains("grid-list-column") => {
+                self.lose_ab(direkt);
+                self.rasterpunkt(k);
+            }
             "div" if klasse.contains("oj-enumeration-spacing") => {
-                let teile: Vec<String> = kind
-                    .children()
-                    .filter_map(ElementRef::wrap)
-                    .map(reintext)
-                    .filter(|t| !t.is_empty())
-                    .collect();
-                match teile.as_slice() {
-                    [marke, rest @ ..] if !rest.is_empty() && ist_marke(marke) => {
-                        liste.push(Punkt { m: marke.clone(), t: rest.join(" "), u: Vec::new() });
-                    }
-                    [] => {}
-                    alle => {
-                        abschliessen(aus, liste);
-                        aus.push(Block::P { t: alle.join(" ") });
-                    }
-                }
+                self.lose_ab(direkt);
+                self.nummernzeile(k);
             }
-            "div" => anhang_sammeln(kind, aus, liste),
-            "table" => {
-                let zeilen = eigene_zeilen(kind);
-                if zeilen.len() > 1 {
-                    // Echte Tabelle: jede Zeile ein Punkt, die Zellen mit " | " getrennt.
-                    for tr in zeilen {
-                        let zellen: Vec<String> = tr
-                            .children()
-                            .filter_map(ElementRef::wrap)
-                            .filter(|z| z.value().name() == "td" || z.value().name() == "th")
-                            .map(reintext)
-                            .filter(|t| !t.is_empty())
-                            .collect();
-                        if !zellen.is_empty() {
-                            liste.push(Punkt { m: String::new(), t: zellen.join(" | "), u: Vec::new() });
-                        }
-                    }
-                } else if let Some(p) = punkt_von_tabelle(kind) {
-                    liste.push(p);
+            _ => {
+                if !weiter {
+                    self.lose_ab(direkt);
                 }
+                // Unbekannte Huelle: hineingehen. Der konsolidierte Absatzrumpf ist Teil
+                // des Containers, jede andere Huelle eine Ebene darunter.
+                self.kinder(k, direkt && weiter);
+                self.lose_ab(direkt && weiter);
             }
-            _ => {}
         }
     }
+
+    /// Angesammelten losen Text als Absatz ablegen.
+    fn lose_ab(&mut self, direkt: bool) {
+        let t = normalisiere(&marken_weg(&std::mem::take(&mut self.lose)));
+        if !t.is_empty() {
+            self.liste_ab();
+            self.aus.push((Block::P { t }, direkt));
+        }
+    }
+
+    fn liste_ab(&mut self) {
+        if !self.liste.is_empty() {
+            self.aus.push((Block::Liste { p: std::mem::take(&mut self.liste) }, false));
+        }
+    }
+
+    fn abschliessen(&mut self) {
+        self.lose_ab(true);
+        self.liste_ab();
+    }
+
+    fn fertig(mut self) -> Vec<Block> {
+        self.abschliessen();
+        self.aus.into_iter().map(|(b, _)| b).collect()
+    }
+
+    fn punkt(&mut self, m: String, (t, u): (String, Vec<Punkt>)) {
+        if !t.is_empty() || !u.is_empty() {
+            self.liste.push(Punkt { m, t, u });
+        }
+    }
+
+    /// `div.grid-list`: Marke in der ersten, Inhalt in der zweiten Spalte.
+    fn rasterpunkt(&mut self, k: ElementRef) {
+        let spalten: Vec<ElementRef> = k.children().filter_map(ElementRef::wrap).collect();
+        match spalten.as_slice() {
+            [marke, inhalt] => self.punkt(reintext(*marke), zelle(*inhalt)),
+            _ => self.punkt(String::new(), zelle(k)),
+        }
+    }
+
+    /// Zeile aus Marke und Text: `<div class="oj-enumeration-spacing"><p>1. </p><p>Text</p></div>`
+    fn nummernzeile(&mut self, k: ElementRef) {
+        let (ganz, unter) = zelle(k);
+        let marke = k.children().find_map(ElementRef::wrap).map(reintext).unwrap_or_default();
+        match ganz.strip_prefix(&marke) {
+            Some(rest) if ist_marke(&marke) && !rest.trim().is_empty() => {
+                self.punkt(marke, (rest.trim().to_string(), unter));
+            }
+            _ => {
+                if !ganz.is_empty() {
+                    self.liste_ab();
+                    self.aus.push((Block::P { t: ganz }, false));
+                }
+                self.liste.extend(unter);
+            }
+        }
+    }
+
+    /// Einzeilige Tabellen mit ein oder zwei Zellen sind Listenpunkte, alles andere echte
+    /// Tabellen: jede Zeile ein Punkt ohne Marke, die Zellen mit " | " getrennt.
+    fn tabelle(&mut self, t: ElementRef) {
+        let zeilen: Vec<Vec<ElementRef>> = eigene_zeilen(t)
+            .into_iter()
+            .map(|tr| {
+                tr.children()
+                    .filter_map(ElementRef::wrap)
+                    .filter(|z| matches!(z.value().name(), "td" | "th"))
+                    .collect()
+            })
+            .collect();
+        if let [zeile] = zeilen.as_slice() {
+            match zeile.as_slice() {
+                [] => return,
+                [inhalt] => return self.punkt(String::new(), zelle(*inhalt)),
+                [marke, inhalt] => return self.punkt(reintext(*marke), zelle(*inhalt)),
+                _ => {}
+            }
+        }
+        for zeile in zeilen {
+            let mut zellen: Vec<(String, Vec<Punkt>)> = zeile
+                .into_iter()
+                .map(zelle)
+                .filter(|(t, u)| !t.is_empty() || !u.is_empty())
+                .collect();
+            // Aufzaehlungen der letzten Zelle bleiben Unterpunkte; in den anderen Zellen
+            // muessten sie hinter dem falschen Text stehen, dort werden sie ausgeschrieben.
+            let unter = zellen.last_mut().map(|z| std::mem::take(&mut z.1)).unwrap_or_default();
+            let text = zellen
+                .into_iter()
+                .map(|(t, u)| {
+                    if u.is_empty() { t } else { format!("{t} {}", Block::Liste { p: u }.nur_text()) }
+                })
+                .map(|t| t.trim().to_string())
+                .collect::<Vec<_>>()
+                .join(" | ");
+            self.punkt(String::new(), (text, unter));
+        }
+    }
+}
+
+/// Inhalt einer Tabellenzelle oder Rasterspalte: der Text des Punktes und was darunter
+/// haengt. Nur die Absaetze am Anfang gehoeren zum Punkt selbst; alles Weitere (zitierte
+/// Artikel, Listen, Unterabsaetze nach einer Liste) folgt als Unterpunkt in der Reihenfolge
+/// der Quelle - ohne Marke, wo die Quelle keine hat.
+fn zelle(el: ElementRef) -> (String, Vec<Punkt>) {
+    let mut f = Fluss::default();
+    f.kinder(el, true);
+    f.abschliessen();
+    let mut text: Vec<String> = Vec::new();
+    let mut unter: Vec<Punkt> = Vec::new();
+    for (block, direkt) in f.aus {
+        match block {
+            Block::P { t } if unter.is_empty() && (direkt || text.is_empty()) => text.push(t),
+            Block::P { t } => unter.push(Punkt { m: String::new(), t, u: Vec::new() }),
+            Block::Liste { p } => unter.extend(p),
+        }
+    }
+    (text.join(" "), unter)
 }
 
 /// Kurze Aufzaehlungsmarke wie "1.", "a)", "(2)", "iii)".
@@ -539,73 +836,74 @@ fn eigene_zeilen(t: ElementRef) -> Vec<ElementRef> {
     aus
 }
 
-/// Ein Listenpunkt: einzeilige Tabelle mit Marke in der ersten und Text in der zweiten Zelle.
-fn punkt_von_tabelle(t: ElementRef) -> Option<Punkt> {
-    let zeile = Selector::parse("tr").unwrap();
-    let zelle = Selector::parse("td").unwrap();
-    let tr = t.select(&zeile).next()?;
-    let zellen: Vec<ElementRef> = tr.select(&zelle).collect();
-    if zellen.is_empty() {
-        return None;
-    }
-    let (marke, inhalt) = if zellen.len() == 1 {
-        (String::new(), zellen[0])
-    } else {
-        (reintext(zellen[0]), zellen[1])
-    };
-    let mut text = Vec::new();
-    let mut unter = Vec::new();
-    for kind in inhalt.children() {
-        let Some(k) = ElementRef::wrap(kind) else {
-            continue;
-        };
-        match k.value().name() {
-            "p" => {
-                let s = reintext(k);
-                if !s.is_empty() {
-                    text.push(s);
-                }
-            }
-            "table" => {
-                if let Some(u) = punkt_von_tabelle(k) {
-                    unter.push(u);
-                }
-            }
-            _ => {}
-        }
-    }
-    let text = text.join(" ");
-    if text.is_empty() && unter.is_empty() {
-        return None;
-    }
-    Some(Punkt { m: marke, t: text, u: unter })
+fn ist_inline(name: &str) -> bool {
+    matches!(name, "span" | "a" | "b" | "i" | "em" | "strong" | "sub" | "sup" | "u" | "img")
 }
 
 /// Reiner Text eines Elements: Fussnotenzeichen und eingebettete Listen bleiben aussen vor.
 fn reintext(el: ElementRef) -> String {
     let mut roh = String::new();
     sammle(el, &mut roh);
-    normalisiere(&roh)
+    normalisiere(&marken_weg(&roh))
 }
+
+/// Formeln liefert die Quelle nur als Bild. Ein stilles Loch im Satz ("errechnet sich wie
+/// folgt: Dabei gilt ...") waere schlimmer als der Hinweis, dass hier etwas steht.
+pub const BILDMARKE: &str = "[Formel oder Abbildung – in der Quelle nur als Bild]";
 
 fn sammle(el: ElementRef, aus: &mut String) {
     for kind in el.children() {
-        match kind.value() {
-            Node::Text(t) => aus.push_str(t),
-            Node::Element(e) => {
-                let klasse = e.attr("class").unwrap_or("");
-                // Hochgestellte Fussnotenzeichen "(1)" wuerden sonst mit Absatzmarken
-                // verwechselt; Tabellen sind eigene Bloecke.
-                if klasse.contains("oj-note") || e.name() == "table" {
-                    continue;
-                }
-                if let Some(k) = ElementRef::wrap(kind) {
-                    sammle(k, aus);
-                }
-            }
-            _ => {}
+        if let Node::Text(t) = kind.value() {
+            aus.push_str(t);
+        } else if let Some(k) = ElementRef::wrap(kind) {
+            sammle_element(k, aus);
         }
     }
+}
+
+fn sammle_element(k: ElementRef, aus: &mut String) {
+    let klasse = k.value().attr("class").unwrap_or("");
+    // Hochgestellte Fussnotenzeichen "(1)" wuerden sonst mit Absatzmarken
+    // verwechselt; Tabellen sind eigene Bloecke.
+    if klasse.contains("oj-note") || k.value().name() == "table" {
+        return;
+    }
+    if k.value().name() == "img" {
+        aus.push(' ');
+        aus.push_str(BILDMARKE);
+        aus.push(' ');
+        return;
+    }
+    // Fussnotenzeichen konsolidierter Fassungen: "(<a id="src.E0001">1</a>)" - samt Klammer.
+    if k.value().attr("id").is_some_and(|i| i.starts_with("src.E")) {
+        aus.push(FUSSNOTE);
+        return;
+    }
+    sammle(k, aus);
+}
+
+/// Platzhalter fuer ein entferntes Fussnotenzeichen, den `marken_weg` samt Klammer tilgt.
+const FUSSNOTE: char = '\u{1}';
+
+/// Entfernt die Redaktionszeichen konsolidierter Fassungen: `▼M6`, `►M10 ... ◄` und
+/// Fussnotenzeichen. Sie stammen vom Amt fuer Veroeffentlichungen, nicht aus dem Rechtstext,
+/// und wuerden Verweise ("Artikel ►M9 77") und die Suche zerreissen.
+pub fn marken_weg(s: &str) -> String {
+    if !s.contains(['▼', '►', '◄', FUSSNOTE]) {
+        return s.to_string();
+    }
+    static MUSTER: std::sync::LazyLock<[regex::Regex; 3]> = std::sync::LazyLock::new(|| {
+        [
+            regex::Regex::new(r"[▼►]\s*[A-Z]+\d*").unwrap(),
+            regex::Regex::new("\\s*\\(?\\s*\u{1}\\s*\\)?").unwrap(),
+            regex::Regex::new(r"\s*◄\s*([,;.:)“]?)").unwrap(),
+        ]
+    });
+    let s = MUSTER[0].replace_all(s, " ");
+    let s = MUSTER[1].replace_all(&s, "");
+    MUSTER[2]
+        .replace_all(&s, |m: &regex::Captures| if m[1].is_empty() { " ".into() } else { m[1].to_string() })
+        .to_string()
 }
 
 pub fn normalisiere(s: &str) -> String {
@@ -641,21 +939,27 @@ fn ist_absatz_kennung(id: &str) -> bool {
 fn marke_lesen(t: &str) -> Option<String> {
     if let Some(rest) = t.strip_prefix('(') {
         let (innen, _) = rest.split_once(')')?;
-        if !innen.is_empty() && innen.len() <= 4 && innen.chars().all(|c| c.is_ascii_digit()) {
-            return Some(innen.to_string());
-        }
-        return None;
+        return ist_absatznummer(innen).then(|| innen.to_string());
     }
     // "1. Financial entities shall ..." - nur wenn danach ein Leerzeichen folgt,
     // damit Zahlen wie "1.000" oder Datumsangaben unangetastet bleiben.
     let (innen, rest) = t.split_once('.')?;
-    if innen.is_empty() || innen.len() > 3 || !innen.chars().all(|c| c.is_ascii_digit()) {
+    if innen.len() > 3 || !ist_absatznummer(innen) {
         return None;
     }
     if !rest.starts_with(' ') {
         return None;
     }
     Some(innen.to_string())
+}
+
+/// "1", "12", "2a" - eingefuegte Absaetze tragen einen Buchstaben.
+fn ist_absatznummer(s: &str) -> bool {
+    let ziffern = s.trim_end_matches(|c: char| c.is_ascii_lowercase());
+    !ziffern.is_empty()
+        && s.len() <= 4
+        && s.len() - ziffern.len() <= 1
+        && ziffern.chars().all(|c| c.is_ascii_digit())
 }
 
 fn marke_weg(t: &str) -> String {
@@ -676,7 +980,7 @@ fn zerlege_kopf(roh: &str) -> Option<(Art, String)> {
     let (wort, nummer) = roh.split_once(' ').unwrap_or((roh.as_str(), ""));
     let art = match wort.to_lowercase().as_str() {
         "kapitel" | "chapter" => Art::Kapitel,
-        "abschnitt" | "section" => Art::Abschnitt,
+        "abschnitt" | "section" | "unterabschnitt" | "subsection" => Art::Abschnitt,
         "titel" | "title" => Art::Teil,
         "anhang" | "annex" => Art::Anhang,
         _ => return None,
@@ -898,5 +1202,201 @@ mod tests {
         assert_eq!(zerlege_kopf("SECTION II"), Some((Art::Abschnitt, "II".into())));
         assert_eq!(zerlege_kopf("ANHANG"), None, "ohne Nummer kein Knoten");
         assert_eq!(zerlege_kopf("Irgendwas X"), None);
+    }
+
+    /// Aenderungsakt in der Bauweise von CELLAR: Der neue Wortlaut steht in `div`-Huellen
+    /// **innerhalb** der Listenpunkte, mit eigenen Kennungen und Artikelueberschriften.
+    const AENDERUNGSAKT: &str = r#"<html><body><div class="eli-container">
+      <div class="eli-subdivision" id="art_1">
+        <p class="oj-ti-art">Artikel 1</p>
+        <p class="oj-normal">Die Probeverordnung wird wie folgt geändert:</p>
+        <table><tbody><tr><td><p class="oj-normal">1.</p></td><td>
+          <p class="oj-normal">Folgender Artikel wird eingefügt:</p>
+          <div id="004A">
+            <p class="oj-ti-art">„Artikel 4a</p>
+            <div class="eli-title"><p class="oj-sti-art">Zitierte Überschrift</p></div>
+            <div id="004A.001">
+              <p class="oj-normal">(1)   Zulässig ist es, sofern</p>
+              <table><tbody><tr><td><p>a)</p></td><td><p>die erste Bedingung erfüllt ist und</p></td></tr></tbody></table>
+              <table><tbody><tr><td><p>b)</p></td><td><p>die zweite Bedingung erfüllt ist.</p></td></tr></tbody></table>
+              <p class="oj-normal">Der Schlusssatz steht nach der Liste.“</p>
+            </div>
+          </div>
+        </td></tr></tbody></table>
+        <table><tbody><tr><td><p class="oj-normal">2.</p></td><td>Zellentext ganz ohne Absatz.</td></tr></tbody></table>
+      </div>
+      <div class="eli-subdivision" id="art_2">
+        <p class="oj-ti-art">Artikel 2</p>
+        <div class="eli-title"><p class="oj-sti-art">Weitere Änderung</p></div>
+        <p class="oj-normal">Artikel 17 erhält folgende Fassung:</p>
+        <div id="017.001"><p class="oj-normal">„(1) Zitierter Absatz.“</p></div>
+      </div>
+      <div class="eli-subdivision" id="art_3">
+        <p class="oj-ti-art">Artikel 3</p>
+        <div id="003.001"><p class="oj-normal">(1) Der Betrag errechnet sich wie folgt:</p>
+          <p><figure><img src="data:image/jpg;base64,AA" alt="Formula"/></figure></p>
+          <table class="oj-table"><tbody>
+            <tr><td><p>Stufe</p></td><td><p>Faktor</p></td><td><p>Hinweis</p></td></tr>
+            <tr><td><p>eins</p></td><td><p>0,5</p></td><td><p>umfasst</p>
+              <table><tbody><tr><td><p>i)</p></td><td><p>Unterpunkt in der Zelle</p></td></tr></tbody></table></td></tr>
+          </tbody></table></div>
+        <p class="oj-normal">Nachsatz ohne Nummer.</p>
+      </div>
+    </div></body></html>"#;
+
+    #[test]
+    fn aenderungsbefehle_behalten_den_zitierten_wortlaut() {
+        let g = parse(AENDERUNGSAKT).unwrap();
+        let ganz: Vec<String> = g.texte["art_1"].iter().map(Block::nur_text).collect();
+        let ganz = ganz.join(" ");
+        // Alles da, und in der Reihenfolge der Quelle.
+        let mut ab = 0;
+        for stelle in [
+            "Folgender Artikel wird eingefügt:",
+            "„Artikel 4a",
+            "Zitierte Überschrift",
+            "(1) Zulässig ist es, sofern",
+            "a) die erste Bedingung",
+            "b) die zweite Bedingung",
+            "Der Schlusssatz steht nach der Liste.“",
+            "2. Zellentext ganz ohne Absatz.",
+        ] {
+            let i = ganz[ab..].find(stelle).unwrap_or_else(|| panic!("'{stelle}' fehlt ab {ab}: {ganz}"));
+            ab += i + stelle.len();
+        }
+        let m = crate::messung::messen(AENDERUNGSAKT, "de", &g.knoten, &g.texte);
+        assert_eq!(m.fehlt, 0, "{:?}", m.proben);
+    }
+
+    #[test]
+    fn zitierte_artikel_und_absaetze_werden_keine_eigenen_fundstellen() {
+        let g = parse(AENDERUNGSAKT).unwrap();
+        assert!(g.knoten[0].titel.is_empty(), "fremde Ueberschrift uebernommen: {:?}", g.knoten[0].titel);
+        assert!(g.knoten[0].kinder.is_empty());
+        // Artikel 2 zitiert Absatz 1 des Artikels 17 - das ist nicht art/2/abs/1.
+        assert!(g.knoten[1].kinder.is_empty());
+        assert!(g.texte["art_2"][1].nur_text().contains("Zitierter Absatz"));
+    }
+
+    #[test]
+    fn formelbild_tabelle_und_nachsatz_gehen_nicht_verloren() {
+        let g = parse(AENDERUNGSAKT).unwrap();
+        let b: Vec<String> = g.texte["003.001"].iter().map(Block::nur_text).collect();
+        assert_eq!(b[0], "Der Betrag errechnet sich wie folgt:");
+        assert_eq!(b[1], BILDMARKE, "ein Bild hinterlaesst kein stilles Loch");
+        assert_eq!(b[2], "Stufe | Faktor | Hinweis eins | 0,5 | umfasst i) Unterpunkt in der Zelle");
+        assert_eq!(b[3], "Nachsatz ohne Nummer.");
+    }
+
+    /// Konsolidierte Fassung: anderes Markup, dieselben Kennungen an Artikel und Kapitel.
+    const KONSOLIDIERT: &str = r##"<html><body>
+      <p class="reference">09999L0001 — DE — 17.01.2025 — 013.001</p>
+      <p class="disclaimer">Dieser Text dient lediglich zu Informationszwecken.</p>
+      <div class="eli-container">
+      <div class="eli-main-title"><p class="title-doc-first">RICHTLINIE ZUR PROBE</p></div>
+      <div class="eli-subdivision" id="enc_1"><div id="cpt_I">
+        <p class="title-division-1">KAPITEL I</p><p class="title-division-2"><span class="boldface">ALLGEMEINES</span></p>
+        <p class="title-division-1">Abschnitt 2</p><p class="title-division-2">Ausnahmen</p>
+        <p class="title-division-1">Unterabschnitt 1</p><p class="title-division-2">Schwellen</p>
+        <div class="eli-subdivision" id="art_4">
+          <p class="title-article-norm">Artikel 4</p>
+          <div class="eli-title"><p class="stitle-article-norm">Ausnahme aufgrund des Volumens</p></div>
+          <div class="norm"><span class="no-parag">(1)  </span><div class="norm inline-element">
+            <p class="norm inline-element">Ausgenommen ist, wer alle Bedingungen erfüllt:</p>
+            <div class="grid-container grid-list"><div class="list grid-list-column-1"><span>a) </span></div>
+              <div class="grid-list-column-2"><p class="norm">höchstens <span><a href="#x"><span class="boldface">►M10</span></a></span> 5 400 000  EUR<span class="boldface"> ◄ </span>;</p></div></div>
+            <div class="grid-container grid-list"><div class="list grid-list-column-1"><span>b) </span></div>
+              <div class="grid-list-column-2"><p class="norm">Einrichtung nach der Verordnung (<a href="#E0001" id="src.E0001"><span class="superscript">1</span></a>) fällt.</p></div></div>
+          </div></div>
+          <p class="modref"><a href="#x">▼M6</a></p>
+          <p class="norm">Ein neuer Unterabsatz zu Absatz 1.</p>
+          <div class="norm"><span class="no-parag">(1a)  </span><div class="norm inline-element">Eingefügter Absatz ohne p.</div></div>
+          <p class="modref"><a href="#x">▼M5</a> —————</p>
+        </div>
+        <div class="eli-subdivision" id="art_77a">
+          <p class="title-article-norm">Artikel 77a</p>
+          <p class="norm">Artikel ohne Absätze.</p>
+        </div>
+      </div></div>
+      <div id="anx_II"><p class="title-annex-1">ANHANG II</p><p class="title-annex-2">Zweige</p>
+        <p class="title-gr-seq-level-1">A. Einteilung</p>
+        <div style="margin-left: 30pt"><p class="norm">1.<span> </span>Unfall</p></div></div>
+      <p class="footnote"><a href="#src.E0001">(1)</a> Fußnotentext.</p>
+      </div></body></html>"##;
+
+    #[test]
+    fn konsolidierte_fassung_bekommt_dieselben_pfade_wie_das_amtsblatt() {
+        let g = parse(KONSOLIDIERT).unwrap();
+        let kap = &g.knoten[0];
+        assert_eq!(kap.pfad.as_deref(), Some("kap/I"));
+        assert_eq!(kap.titel["de"], "ALLGEMEINES");
+        let abschnitt = &kap.kinder[0];
+        assert_eq!(abschnitt.pfad.as_deref(), Some("kap/I/abschnitt/2"));
+        let unter = &abschnitt.kinder[0];
+        assert_eq!(unter.pfad.as_deref(), Some("kap/I/abschnitt/2/unter/1"));
+        assert_eq!(unter.bez.as_deref(), Some("Unterabschnitt 1"));
+        assert_eq!(unter.titel["de"], "Schwellen");
+        let a4 = &unter.kinder[0];
+        assert_eq!(a4.titel["de"], "Ausnahme aufgrund des Volumens");
+        let abs: Vec<(&str, &str)> =
+            a4.kinder.iter().map(|k| (k.id.as_str(), k.pfad.as_deref().unwrap())).collect();
+        // Kennung in der Form des Amtsblatts: nur so wird eine Aenderung als solche erkannt.
+        assert_eq!(abs, [("004.001", "art/4/abs/1"), ("004.01a", "art/4/abs/1a")]);
+        assert_eq!(unter.kinder[1].pfad.as_deref(), Some("art/77a"));
+        assert_eq!(g.knoten[1].pfad.as_deref(), Some("anh/II"));
+        assert_eq!(g.knoten[1].titel["de"], "Zweige");
+    }
+
+    #[test]
+    fn konsolidierter_text_ohne_marken_aber_vollstaendig() {
+        let g = parse(KONSOLIDIERT).unwrap();
+        let b: Vec<String> = g.texte["004.001"].iter().map(Block::nur_text).collect();
+        assert_eq!(b[0], "Ausgenommen ist, wer alle Bedingungen erfüllt:");
+        assert_eq!(b[1], "a) höchstens 5 400 000 EUR; b) Einrichtung nach der Verordnung fällt.");
+        assert_eq!(b[2], "Ein neuer Unterabsatz zu Absatz 1.", "gehoert zu Absatz 1, nicht zum Artikel");
+        let b: Vec<String> = g.texte["004.01a"].iter().map(Block::nur_text).collect();
+        assert_eq!(b, ["Eingefügter Absatz ohne p.", "—————"]);
+        let b: Vec<String> = g.texte["anx_II"].iter().map(Block::nur_text).collect();
+        assert_eq!(b, ["A. Einteilung", "1. Unfall"]);
+
+        let m = crate::messung::messen(KONSOLIDIERT, "de", &g.knoten, &g.texte);
+        assert_eq!(m.fehlt, 0, "{:?}", m.proben);
+        assert!(m.ausgenommen["Aenderungsmarken"] > 0);
+        assert!(m.ausgenommen["Fussnoten"] > 0);
+    }
+
+    #[test]
+    fn praeambel_der_ursprungsfassung_wird_als_solche_beschriftet() {
+        let g = mit_praeambel(parse(KONSOLIDIERT).unwrap(), parse(AUSSCHNITT).unwrap());
+        assert_eq!(g.knoten[1].pfad.as_deref(), Some("eg"));
+        assert_eq!(g.knoten[1].titel["de"], "Erwägungsgründe (Ursprungsfassung)");
+        assert!(g.texte.contains_key("rct_47"));
+        assert!(!g.texte.contains_key("art_7"), "Artikel kommen nur aus der konsolidierten Fassung");
+    }
+
+    #[test]
+    fn kuenftige_fassung_gilt_erst_ab_ihrem_stichtag() {
+        let tag = |j, m, t| chrono::NaiveDate::from_ymd_opt(j, m, t).unwrap();
+        let liste = ["09999L0001-20270130".to_string(), "09999L0001-20250117".to_string()];
+        assert_eq!(
+            geltende(&liste, tag(2027, 1, 29)),
+            (Some("09999L0001-20250117"), Some("09999L0001-20270130"))
+        );
+        assert_eq!(geltende(&liste, tag(2027, 1, 30)), (Some("09999L0001-20270130"), None));
+        assert_eq!(geltende(&liste, tag(2024, 1, 1)), (None, Some("09999L0001-20250117")));
+        assert_eq!(geltende(&[], tag(2027, 1, 1)), (None, None));
+        assert_eq!(stichtag("32009L0138"), None, "Ursprungsfassung hat keinen Stichtag");
+
+        let h = konsolidierungshinweis("09999L0001-20250117", Some("09999L0001-20270130"));
+        assert!(h.contains("keine Rechtswirkung"), "{h}");
+        assert!(h.contains("Stand 17.01.2025") && h.contains("Ab 30.01.2027"), "{h}");
+    }
+
+    #[test]
+    fn eingefuegte_absaetze_tragen_buchstaben() {
+        assert_eq!(marke_lesen("(1a) Abweichend"), Some("1a".into()));
+        assert_eq!(marke_lesen("(ii) zweitens"), None);
+        assert_eq!(marke_lesen("(a) erstens"), None);
+        assert_eq!(marke_lesen("(2024) Jahreszahl"), Some("2024".into()), "wie bisher");
     }
 }

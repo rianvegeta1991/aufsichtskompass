@@ -1,7 +1,7 @@
 {
   "regelwerk": "sii-rl",
   "fassung": "2025-10-17",
-  "abgerufen": "2026-10-08T20:01:19Z",
+  "abgerufen": "2027-01-02T13:42:34Z",
   "quelle": {
     "name": "EUR-Lex / CELLAR (Amt für Veröffentlichungen der EU)",
     "url": "https://publications.europa.eu/resource/celex/32009L0138",
@@ -1144,182 +1144,230 @@
           "pfad": "kap/I/abschnitt/2",
           "kinder": [
             {
-              "id": "art_3",
-              "art": "artikel",
-              "nummer": "3",
+              "id": "kap_I_abschnitt_2_unter_1",
+              "art": "abschnitt",
+              "nummer": "1",
+              "bez": "Unterabschnitt 1",
               "titel": {
-                "de": "Gesetzliche Systeme"
+                "de": "Allgemeines"
               },
-              "pfad": "art/3",
-              "text": true
-            },
-            {
-              "id": "art_4",
-              "art": "artikel",
-              "nummer": "4",
-              "titel": {
-                "de": "Ausnahme vom Anwendungsbereich aufgrund des Volumens"
-              },
-              "pfad": "art/4",
+              "pfad": "kap/I/abschnitt/2/unter/1",
               "kinder": [
                 {
-                  "id": "004.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/4/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "004.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/4/abs/2",
-                  "text": true
-                },
-                {
-                  "id": "004.003",
-                  "art": "absatz",
+                  "id": "art_3",
+                  "art": "artikel",
                   "nummer": "3",
-                  "pfad": "art/4/abs/3",
+                  "titel": {
+                    "de": "Gesetzliche Systeme"
+                  },
+                  "pfad": "art/3",
                   "text": true
                 },
                 {
-                  "id": "004.004",
-                  "art": "absatz",
+                  "id": "art_4",
+                  "art": "artikel",
                   "nummer": "4",
-                  "pfad": "art/4/abs/4",
-                  "text": true
-                },
+                  "titel": {
+                    "de": "Ausnahme vom Anwendungsbereich aufgrund des Volumens"
+                  },
+                  "pfad": "art/4",
+                  "kinder": [
+                    {
+                      "id": "004.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/4/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "004.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/4/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "004.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/4/abs/3",
+                      "text": true
+                    },
+                    {
+                      "id": "004.004",
+                      "art": "absatz",
+                      "nummer": "4",
+                      "pfad": "art/4/abs/4",
+                      "text": true
+                    },
+                    {
+                      "id": "004.005",
+                      "art": "absatz",
+                      "nummer": "5",
+                      "pfad": "art/4/abs/5",
+                      "text": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "kap_I_abschnitt_2_unter_2",
+              "art": "abschnitt",
+              "nummer": "2",
+              "bez": "Unterabschnitt 2",
+              "titel": {
+                "de": "Nichtlebensversicherung"
+              },
+              "pfad": "kap/I/abschnitt/2/unter/2",
+              "kinder": [
                 {
-                  "id": "004.005",
-                  "art": "absatz",
+                  "id": "art_5",
+                  "art": "artikel",
                   "nummer": "5",
-                  "pfad": "art/4/abs/5",
+                  "titel": {
+                    "de": "Geschäfte"
+                  },
+                  "pfad": "art/5",
+                  "text": true
+                },
+                {
+                  "id": "art_6",
+                  "art": "artikel",
+                  "nummer": "6",
+                  "titel": {
+                    "de": "Beistand"
+                  },
+                  "pfad": "art/6",
+                  "kinder": [
+                    {
+                      "id": "006.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/6/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "006.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/6/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "006.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/6/abs/3",
+                      "text": true
+                    },
+                    {
+                      "id": "006.004",
+                      "art": "absatz",
+                      "nummer": "4",
+                      "pfad": "art/6/abs/4",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "id": "art_7",
+                  "art": "artikel",
+                  "nummer": "7",
+                  "titel": {
+                    "de": "Versicherungsunternehmen auf Gegenseitigkeit"
+                  },
+                  "pfad": "art/7",
+                  "text": true
+                },
+                {
+                  "id": "art_8",
+                  "art": "artikel",
+                  "nummer": "8",
+                  "titel": {
+                    "de": "Institute"
+                  },
+                  "pfad": "art/8",
                   "text": true
                 }
               ]
             },
             {
-              "id": "art_5",
-              "art": "artikel",
-              "nummer": "5",
+              "id": "kap_I_abschnitt_2_unter_3",
+              "art": "abschnitt",
+              "nummer": "3",
+              "bez": "Unterabschnitt 3",
               "titel": {
-                "de": "Geschäfte"
+                "de": "Lebensversicherung"
               },
-              "pfad": "art/5",
-              "text": true
-            },
-            {
-              "id": "art_6",
-              "art": "artikel",
-              "nummer": "6",
-              "titel": {
-                "de": "Beistand"
-              },
-              "pfad": "art/6",
+              "pfad": "kap/I/abschnitt/2/unter/3",
               "kinder": [
                 {
-                  "id": "006.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/6/abs/1",
+                  "id": "art_9",
+                  "art": "artikel",
+                  "nummer": "9",
+                  "titel": {
+                    "de": "Geschäfte und Tätigkeiten"
+                  },
+                  "pfad": "art/9",
                   "text": true
                 },
                 {
-                  "id": "006.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/6/abs/2",
-                  "text": true
-                },
-                {
-                  "id": "006.003",
-                  "art": "absatz",
-                  "nummer": "3",
-                  "pfad": "art/6/abs/3",
-                  "text": true
-                },
-                {
-                  "id": "006.004",
-                  "art": "absatz",
-                  "nummer": "4",
-                  "pfad": "art/6/abs/4",
+                  "id": "art_10",
+                  "art": "artikel",
+                  "nummer": "10",
+                  "titel": {
+                    "de": "Einrichtungen, Unternehmen und Institute"
+                  },
+                  "pfad": "art/10",
                   "text": true
                 }
               ]
             },
             {
-              "id": "art_7",
-              "art": "artikel",
-              "nummer": "7",
-              "titel": {
-                "de": "Versicherungsunternehmen auf Gegenseitigkeit"
-              },
-              "pfad": "art/7",
-              "text": true
-            },
-            {
-              "id": "art_8",
-              "art": "artikel",
-              "nummer": "8",
-              "titel": {
-                "de": "Institute"
-              },
-              "pfad": "art/8",
-              "text": true
-            },
-            {
-              "id": "art_9",
-              "art": "artikel",
-              "nummer": "9",
-              "titel": {
-                "de": "Geschäfte und Tätigkeiten"
-              },
-              "pfad": "art/9",
-              "text": true
-            },
-            {
-              "id": "art_10",
-              "art": "artikel",
-              "nummer": "10",
-              "titel": {
-                "de": "Einrichtungen, Unternehmen und Institute"
-              },
-              "pfad": "art/10",
-              "text": true
-            },
-            {
-              "id": "art_11",
-              "art": "artikel",
-              "nummer": "11",
+              "id": "kap_I_abschnitt_2_unter_4",
+              "art": "abschnitt",
+              "nummer": "4",
+              "bez": "Unterabschnitt 4",
               "titel": {
                 "de": "Rückversicherung"
               },
-              "pfad": "art/11",
-              "text": true
-            },
-            {
-              "id": "art_12",
-              "art": "artikel",
-              "nummer": "12",
-              "titel": {
-                "de": "Rückversicherungsunternehmen, die ihre Tätigkeit einstellen"
-              },
-              "pfad": "art/12",
+              "pfad": "kap/I/abschnitt/2/unter/4",
               "kinder": [
                 {
-                  "id": "012.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/12/abs/1",
+                  "id": "art_11",
+                  "art": "artikel",
+                  "nummer": "11",
+                  "titel": {
+                    "de": "Rückversicherung"
+                  },
+                  "pfad": "art/11",
                   "text": true
                 },
                 {
-                  "id": "012.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/12/abs/2",
-                  "text": true
+                  "id": "art_12",
+                  "art": "artikel",
+                  "nummer": "12",
+                  "titel": {
+                    "de": "Rückversicherungsunternehmen, die ihre Tätigkeit einstellen"
+                  },
+                  "pfad": "art/12",
+                  "kinder": [
+                    {
+                      "id": "012.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/12/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "012.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/12/abs/2",
+                      "text": true
+                    }
+                  ]
                 }
               ]
             }
@@ -3493,289 +3541,325 @@
           "pfad": "kap/VI/abschnitt/3",
           "kinder": [
             {
-              "id": "art_87",
-              "art": "artikel",
-              "nummer": "87",
+              "id": "kap_VI_abschnitt_3_unter_1",
+              "art": "abschnitt",
+              "nummer": "1",
+              "bez": "Unterabschnitt 1",
               "titel": {
-                "de": "Eigenmittel"
+                "de": "Bestimmung der eigenmittel"
               },
-              "pfad": "art/87",
-              "text": true
-            },
-            {
-              "id": "art_88",
-              "art": "artikel",
-              "nummer": "88",
-              "titel": {
-                "de": "Basiseigenmittel"
-              },
-              "pfad": "art/88",
-              "text": true
-            },
-            {
-              "id": "art_89",
-              "art": "artikel",
-              "nummer": "89",
-              "titel": {
-                "de": "Ergänzende Eigenmittel"
-              },
-              "pfad": "art/89",
+              "pfad": "kap/VI/abschnitt/3/unter/1",
               "kinder": [
                 {
-                  "id": "089.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/89/abs/1",
+                  "id": "art_87",
+                  "art": "artikel",
+                  "nummer": "87",
+                  "titel": {
+                    "de": "Eigenmittel"
+                  },
+                  "pfad": "art/87",
                   "text": true
                 },
                 {
-                  "id": "089.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/89/abs/2",
+                  "id": "art_88",
+                  "art": "artikel",
+                  "nummer": "88",
+                  "titel": {
+                    "de": "Basiseigenmittel"
+                  },
+                  "pfad": "art/88",
                   "text": true
+                },
+                {
+                  "id": "art_89",
+                  "art": "artikel",
+                  "nummer": "89",
+                  "titel": {
+                    "de": "Ergänzende Eigenmittel"
+                  },
+                  "pfad": "art/89",
+                  "kinder": [
+                    {
+                      "id": "089.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/89/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "089.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/89/abs/2",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "id": "art_90",
+                  "art": "artikel",
+                  "nummer": "90",
+                  "titel": {
+                    "de": "Aufsichtliche Genehmigung der ergänzenden Eigenmittel"
+                  },
+                  "pfad": "art/90",
+                  "kinder": [
+                    {
+                      "id": "090.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/90/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "090.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/90/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "090.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/90/abs/3",
+                      "text": true
+                    },
+                    {
+                      "id": "090.004",
+                      "art": "absatz",
+                      "nummer": "4",
+                      "pfad": "art/90/abs/4",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "id": "art_91",
+                  "art": "artikel",
+                  "nummer": "91",
+                  "titel": {
+                    "de": "Überschussfonds"
+                  },
+                  "pfad": "art/91",
+                  "kinder": [
+                    {
+                      "id": "091.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/91/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "091.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/91/abs/2",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "id": "art_92",
+                  "art": "artikel",
+                  "nummer": "92",
+                  "titel": {
+                    "de": "Durchführungsmaßnahmen"
+                  },
+                  "pfad": "art/92",
+                  "kinder": [
+                    {
+                      "id": "092.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/92/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "092.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/92/abs/2",
+                      "text": true
+                    }
+                  ]
                 }
               ]
             },
             {
-              "id": "art_90",
-              "art": "artikel",
-              "nummer": "90",
+              "id": "kap_VI_abschnitt_3_unter_2",
+              "art": "abschnitt",
+              "nummer": "2",
+              "bez": "Unterabschnitt 2",
               "titel": {
-                "de": "Aufsichtliche Genehmigung der ergänzenden Eigenmittel"
+                "de": "Einstufung der eigenmittel"
               },
-              "pfad": "art/90",
+              "pfad": "kap/VI/abschnitt/3/unter/2",
               "kinder": [
                 {
-                  "id": "090.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/90/abs/1",
+                  "id": "art_93",
+                  "art": "artikel",
+                  "nummer": "93",
+                  "titel": {
+                    "de": "Zur Einstufung der Eigenmittel in Klassen („Tiers“) verwendete Merkmale und Eigenschaften"
+                  },
+                  "pfad": "art/93",
+                  "kinder": [
+                    {
+                      "id": "093.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/93/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "093.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/93/abs/2",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "id": "art_94",
+                  "art": "artikel",
+                  "nummer": "94",
+                  "titel": {
+                    "de": "Hauptkriterien für die Einstufung nach Klassen („Tiers“)"
+                  },
+                  "pfad": "art/94",
+                  "kinder": [
+                    {
+                      "id": "094.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/94/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "094.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/94/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "094.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/94/abs/3",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "id": "art_95",
+                  "art": "artikel",
+                  "nummer": "95",
+                  "titel": {
+                    "de": "Einstufung der Eigenmittel nach Klassen („Tiers“)"
+                  },
+                  "pfad": "art/95",
                   "text": true
                 },
                 {
-                  "id": "090.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/90/abs/2",
+                  "id": "art_96",
+                  "art": "artikel",
+                  "nummer": "96",
+                  "titel": {
+                    "de": "Einstufung der für Versicherungen spezifischen Eigenmittelbestandteile"
+                  },
+                  "pfad": "art/96",
                   "text": true
                 },
                 {
-                  "id": "090.003",
-                  "art": "absatz",
-                  "nummer": "3",
-                  "pfad": "art/90/abs/3",
-                  "text": true
-                },
-                {
-                  "id": "090.004",
-                  "art": "absatz",
-                  "nummer": "4",
-                  "pfad": "art/90/abs/4",
-                  "text": true
+                  "id": "art_97",
+                  "art": "artikel",
+                  "nummer": "97",
+                  "titel": {
+                    "de": "Durchführungsmaßnahmen"
+                  },
+                  "pfad": "art/97",
+                  "kinder": [
+                    {
+                      "id": "097.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/97/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "097.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/97/abs/2",
+                      "text": true
+                    }
+                  ]
                 }
               ]
             },
             {
-              "id": "art_91",
-              "art": "artikel",
-              "nummer": "91",
+              "id": "kap_VI_abschnitt_3_unter_3",
+              "art": "abschnitt",
+              "nummer": "3",
+              "bez": "Unterabschnitt 3",
               "titel": {
-                "de": "Überschussfonds"
+                "de": "Anrechnungsfähigkeit der eigenmittel"
               },
-              "pfad": "art/91",
+              "pfad": "kap/VI/abschnitt/3/unter/3",
               "kinder": [
                 {
-                  "id": "091.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/91/abs/1",
-                  "text": true
+                  "id": "art_98",
+                  "art": "artikel",
+                  "nummer": "98",
+                  "titel": {
+                    "de": "Anrechnungsfähigkeit und Begrenzungen für „Tier 1“, „Tier 2“ und „Tier 3“"
+                  },
+                  "pfad": "art/98",
+                  "kinder": [
+                    {
+                      "id": "098.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/98/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "098.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/98/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "098.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/98/abs/3",
+                      "text": true
+                    },
+                    {
+                      "id": "098.004",
+                      "art": "absatz",
+                      "nummer": "4",
+                      "pfad": "art/98/abs/4",
+                      "text": true
+                    }
+                  ]
                 },
                 {
-                  "id": "091.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/91/abs/2",
+                  "id": "art_99",
+                  "art": "artikel",
+                  "nummer": "99",
+                  "titel": {
+                    "de": "Durchführungsmaßnahmen"
+                  },
+                  "pfad": "art/99",
                   "text": true
                 }
               ]
-            },
-            {
-              "id": "art_92",
-              "art": "artikel",
-              "nummer": "92",
-              "titel": {
-                "de": "Durchführungsmaßnahmen"
-              },
-              "pfad": "art/92",
-              "kinder": [
-                {
-                  "id": "092.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/92/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "092.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/92/abs/2",
-                  "text": true
-                }
-              ]
-            },
-            {
-              "id": "art_93",
-              "art": "artikel",
-              "nummer": "93",
-              "titel": {
-                "de": "Zur Einstufung der Eigenmittel in Klassen („Tiers“) verwendete Merkmale und Eigenschaften"
-              },
-              "pfad": "art/93",
-              "kinder": [
-                {
-                  "id": "093.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/93/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "093.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/93/abs/2",
-                  "text": true
-                }
-              ]
-            },
-            {
-              "id": "art_94",
-              "art": "artikel",
-              "nummer": "94",
-              "titel": {
-                "de": "Hauptkriterien für die Einstufung nach Klassen („Tiers“)"
-              },
-              "pfad": "art/94",
-              "kinder": [
-                {
-                  "id": "094.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/94/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "094.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/94/abs/2",
-                  "text": true
-                },
-                {
-                  "id": "094.003",
-                  "art": "absatz",
-                  "nummer": "3",
-                  "pfad": "art/94/abs/3",
-                  "text": true
-                }
-              ]
-            },
-            {
-              "id": "art_95",
-              "art": "artikel",
-              "nummer": "95",
-              "titel": {
-                "de": "Einstufung der Eigenmittel nach Klassen („Tiers“)"
-              },
-              "pfad": "art/95",
-              "text": true
-            },
-            {
-              "id": "art_96",
-              "art": "artikel",
-              "nummer": "96",
-              "titel": {
-                "de": "Einstufung der für Versicherungen spezifischen Eigenmittelbestandteile"
-              },
-              "pfad": "art/96",
-              "text": true
-            },
-            {
-              "id": "art_97",
-              "art": "artikel",
-              "nummer": "97",
-              "titel": {
-                "de": "Durchführungsmaßnahmen"
-              },
-              "pfad": "art/97",
-              "kinder": [
-                {
-                  "id": "097.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/97/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "097.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/97/abs/2",
-                  "text": true
-                }
-              ]
-            },
-            {
-              "id": "art_98",
-              "art": "artikel",
-              "nummer": "98",
-              "titel": {
-                "de": "Anrechnungsfähigkeit und Begrenzungen für „Tier 1“, „Tier 2“ und „Tier 3“"
-              },
-              "pfad": "art/98",
-              "kinder": [
-                {
-                  "id": "098.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/98/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "098.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/98/abs/2",
-                  "text": true
-                },
-                {
-                  "id": "098.003",
-                  "art": "absatz",
-                  "nummer": "3",
-                  "pfad": "art/98/abs/3",
-                  "text": true
-                },
-                {
-                  "id": "098.004",
-                  "art": "absatz",
-                  "nummer": "4",
-                  "pfad": "art/98/abs/4",
-                  "text": true
-                }
-              ]
-            },
-            {
-              "id": "art_99",
-              "art": "artikel",
-              "nummer": "99",
-              "titel": {
-                "de": "Durchführungsmaßnahmen"
-              },
-              "pfad": "art/99",
-              "text": true
             }
           ]
         },
@@ -3789,660 +3873,696 @@
           "pfad": "kap/VI/abschnitt/4",
           "kinder": [
             {
-              "id": "art_100",
-              "art": "artikel",
-              "nummer": "100",
+              "id": "kap_VI_abschnitt_4_unter_1",
+              "art": "abschnitt",
+              "nummer": "1",
+              "bez": "Unterabschnitt 1",
               "titel": {
-                "de": "Allgemeine Bestimmungen"
+                "de": "Allgemeine bestimmungen für die solvenzkapitalanforderung unter verwendung der standardformel oder eines internen modells"
               },
-              "pfad": "art/100",
-              "text": true
-            },
-            {
-              "id": "art_101",
-              "art": "artikel",
-              "nummer": "101",
-              "titel": {
-                "de": "Berechnung der Solvenzkapitalanforderung"
-              },
-              "pfad": "art/101",
+              "pfad": "kap/VI/abschnitt/4/unter/1",
               "kinder": [
                 {
-                  "id": "101.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/101/abs/1",
+                  "id": "art_100",
+                  "art": "artikel",
+                  "nummer": "100",
+                  "titel": {
+                    "de": "Allgemeine Bestimmungen"
+                  },
+                  "pfad": "art/100",
                   "text": true
                 },
                 {
-                  "id": "101.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/101/abs/2",
-                  "text": true
+                  "id": "art_101",
+                  "art": "artikel",
+                  "nummer": "101",
+                  "titel": {
+                    "de": "Berechnung der Solvenzkapitalanforderung"
+                  },
+                  "pfad": "art/101",
+                  "kinder": [
+                    {
+                      "id": "101.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/101/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "101.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/101/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "101.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/101/abs/3",
+                      "text": true
+                    },
+                    {
+                      "id": "101.004",
+                      "art": "absatz",
+                      "nummer": "4",
+                      "pfad": "art/101/abs/4",
+                      "text": true
+                    },
+                    {
+                      "id": "101.005",
+                      "art": "absatz",
+                      "nummer": "5",
+                      "pfad": "art/101/abs/5",
+                      "text": true
+                    }
+                  ]
                 },
                 {
-                  "id": "101.003",
-                  "art": "absatz",
-                  "nummer": "3",
-                  "pfad": "art/101/abs/3",
-                  "text": true
-                },
-                {
-                  "id": "101.004",
-                  "art": "absatz",
-                  "nummer": "4",
-                  "pfad": "art/101/abs/4",
-                  "text": true
-                },
-                {
-                  "id": "101.005",
-                  "art": "absatz",
-                  "nummer": "5",
-                  "pfad": "art/101/abs/5",
-                  "text": true
+                  "id": "art_102",
+                  "art": "artikel",
+                  "nummer": "102",
+                  "titel": {
+                    "de": "Häufigkeit der Berechnung"
+                  },
+                  "pfad": "art/102",
+                  "kinder": [
+                    {
+                      "id": "102.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/102/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "102.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/102/abs/2",
+                      "text": true
+                    }
+                  ]
                 }
               ]
             },
             {
-              "id": "art_102",
-              "art": "artikel",
-              "nummer": "102",
+              "id": "kap_VI_abschnitt_4_unter_2",
+              "art": "abschnitt",
+              "nummer": "2",
+              "bez": "Unterabschnitt 2",
               "titel": {
-                "de": "Häufigkeit der Berechnung"
+                "de": "Solvenzkapitalanforderung standardformel"
               },
-              "pfad": "art/102",
+              "pfad": "kap/VI/abschnitt/4/unter/2",
               "kinder": [
                 {
-                  "id": "102.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/102/abs/1",
+                  "id": "art_103",
+                  "art": "artikel",
+                  "nummer": "103",
+                  "titel": {
+                    "de": "Struktur der Standardformel"
+                  },
+                  "pfad": "art/103",
                   "text": true
                 },
                 {
-                  "id": "102.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/102/abs/2",
+                  "id": "art_104",
+                  "art": "artikel",
+                  "nummer": "104",
+                  "titel": {
+                    "de": "Aufbau der Basissolvenzkapitalanforderung"
+                  },
+                  "pfad": "art/104",
+                  "kinder": [
+                    {
+                      "id": "104.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/104/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "104.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/104/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "104.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/104/abs/3",
+                      "text": true
+                    },
+                    {
+                      "id": "104.004",
+                      "art": "absatz",
+                      "nummer": "4",
+                      "pfad": "art/104/abs/4",
+                      "text": true
+                    },
+                    {
+                      "id": "104.005",
+                      "art": "absatz",
+                      "nummer": "5",
+                      "pfad": "art/104/abs/5",
+                      "text": true
+                    },
+                    {
+                      "id": "104.006",
+                      "art": "absatz",
+                      "nummer": "6",
+                      "pfad": "art/104/abs/6",
+                      "text": true
+                    },
+                    {
+                      "id": "104.007",
+                      "art": "absatz",
+                      "nummer": "7",
+                      "pfad": "art/104/abs/7",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "id": "art_105",
+                  "art": "artikel",
+                  "nummer": "105",
+                  "titel": {
+                    "de": "Berechnung der Basissolvenzkapitalanforderung"
+                  },
+                  "pfad": "art/105",
+                  "kinder": [
+                    {
+                      "id": "105.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/105/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "105.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/105/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "105.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/105/abs/3",
+                      "text": true
+                    },
+                    {
+                      "id": "105.004",
+                      "art": "absatz",
+                      "nummer": "4",
+                      "pfad": "art/105/abs/4",
+                      "text": true
+                    },
+                    {
+                      "id": "105.005",
+                      "art": "absatz",
+                      "nummer": "5",
+                      "pfad": "art/105/abs/5",
+                      "text": true
+                    },
+                    {
+                      "id": "105.006",
+                      "art": "absatz",
+                      "nummer": "6",
+                      "pfad": "art/105/abs/6",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "id": "art_106",
+                  "art": "artikel",
+                  "nummer": "106",
+                  "titel": {
+                    "de": "Berechnung des Aktienrisiko-Untermoduls: symmetrischer Anpassungsmechanismus"
+                  },
+                  "pfad": "art/106",
+                  "kinder": [
+                    {
+                      "id": "106.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/106/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "106.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/106/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "106.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/106/abs/3",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "id": "art_107",
+                  "art": "artikel",
+                  "nummer": "107",
+                  "titel": {
+                    "de": "Kapitalanforderung für das operationelle Risiko"
+                  },
+                  "pfad": "art/107",
+                  "kinder": [
+                    {
+                      "id": "107.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/107/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "107.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/107/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "107.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/107/abs/3",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "id": "art_108",
+                  "art": "artikel",
+                  "nummer": "108",
+                  "titel": {
+                    "de": "Anpassung für die Verlustausgleichsfähigkeit der versicherungstechnischen Rückstellungen und latenten Steuern"
+                  },
+                  "pfad": "art/108",
                   "text": true
+                },
+                {
+                  "id": "art_109",
+                  "art": "artikel",
+                  "nummer": "109",
+                  "titel": {
+                    "de": "Vereinfachungen in der Standardformel"
+                  },
+                  "pfad": "art/109",
+                  "text": true
+                },
+                {
+                  "id": "art_110",
+                  "art": "artikel",
+                  "nummer": "110",
+                  "titel": {
+                    "de": "Wesentliche Abweichungen von den der Berechnung mit der Standardformel zugrunde liegenden Annahmen"
+                  },
+                  "pfad": "art/110",
+                  "text": true
+                },
+                {
+                  "id": "art_111",
+                  "art": "artikel",
+                  "nummer": "111",
+                  "titel": {
+                    "de": "Durchführungsmaßnahmen"
+                  },
+                  "pfad": "art/111",
+                  "kinder": [
+                    {
+                      "id": "111.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/111/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "111.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/111/abs/2",
+                      "text": true
+                    }
+                  ]
                 }
               ]
             },
             {
-              "id": "art_103",
-              "art": "artikel",
-              "nummer": "103",
+              "id": "kap_VI_abschnitt_4_unter_3",
+              "art": "abschnitt",
+              "nummer": "3",
+              "bez": "Unterabschnitt 3",
               "titel": {
-                "de": "Struktur der Standardformel"
+                "de": "Solvenzkapitalanforderung — interne modelle in form von voll- oder partialmodellen"
               },
-              "pfad": "art/103",
-              "text": true
-            },
-            {
-              "id": "art_104",
-              "art": "artikel",
-              "nummer": "104",
-              "titel": {
-                "de": "Aufbau der Basissolvenzkapitalanforderung"
-              },
-              "pfad": "art/104",
+              "pfad": "kap/VI/abschnitt/4/unter/3",
               "kinder": [
                 {
-                  "id": "104.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/104/abs/1",
+                  "id": "art_112",
+                  "art": "artikel",
+                  "nummer": "112",
+                  "titel": {
+                    "de": "Allgemeine Bestimmungen für die Genehmigung von internen Modellen in Form von Voll- oder Partialmodellen"
+                  },
+                  "pfad": "art/112",
+                  "kinder": [
+                    {
+                      "id": "112.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/112/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "112.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/112/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "112.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/112/abs/3",
+                      "text": true
+                    },
+                    {
+                      "id": "112.004",
+                      "art": "absatz",
+                      "nummer": "4",
+                      "pfad": "art/112/abs/4",
+                      "text": true
+                    },
+                    {
+                      "id": "112.005",
+                      "art": "absatz",
+                      "nummer": "5",
+                      "pfad": "art/112/abs/5",
+                      "text": true
+                    },
+                    {
+                      "id": "112.006",
+                      "art": "absatz",
+                      "nummer": "6",
+                      "pfad": "art/112/abs/6",
+                      "text": true
+                    },
+                    {
+                      "id": "112.007",
+                      "art": "absatz",
+                      "nummer": "7",
+                      "pfad": "art/112/abs/7",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "id": "art_113",
+                  "art": "artikel",
+                  "nummer": "113",
+                  "titel": {
+                    "de": "Besondere Bestimmungen für die Genehmigung interner Modelle in Form von Partialmodellen"
+                  },
+                  "pfad": "art/113",
+                  "kinder": [
+                    {
+                      "id": "113.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/113/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "113.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/113/abs/2",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "id": "art_114",
+                  "art": "artikel",
+                  "nummer": "114",
+                  "titel": {
+                    "de": "Durchführungsmaßnahmen"
+                  },
+                  "pfad": "art/114",
                   "text": true
                 },
                 {
-                  "id": "104.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/104/abs/2",
+                  "id": "art_115",
+                  "art": "artikel",
+                  "nummer": "115",
+                  "titel": {
+                    "de": "Leitlinien für Änderungen vollständiger oder partieller interner Modelle"
+                  },
+                  "pfad": "art/115",
                   "text": true
                 },
                 {
-                  "id": "104.003",
-                  "art": "absatz",
-                  "nummer": "3",
-                  "pfad": "art/104/abs/3",
+                  "id": "art_116",
+                  "art": "artikel",
+                  "nummer": "116",
+                  "titel": {
+                    "de": "Zuständigkeit der Verwaltungs-, Management- oder Aufsichtsorgane"
+                  },
+                  "pfad": "art/116",
                   "text": true
                 },
                 {
-                  "id": "104.004",
-                  "art": "absatz",
-                  "nummer": "4",
-                  "pfad": "art/104/abs/4",
+                  "id": "art_117",
+                  "art": "artikel",
+                  "nummer": "117",
+                  "titel": {
+                    "de": "Rückkehr zur Standardformel"
+                  },
+                  "pfad": "art/117",
                   "text": true
                 },
                 {
-                  "id": "104.005",
-                  "art": "absatz",
-                  "nummer": "5",
-                  "pfad": "art/104/abs/5",
+                  "id": "art_118",
+                  "art": "artikel",
+                  "nummer": "118",
+                  "titel": {
+                    "de": "Nichteinhaltung der Anforderungen an das interne Modell"
+                  },
+                  "pfad": "art/118",
+                  "kinder": [
+                    {
+                      "id": "118.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/118/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "118.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/118/abs/2",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "id": "art_119",
+                  "art": "artikel",
+                  "nummer": "119",
+                  "titel": {
+                    "de": "Wesentliche Abweichungen von den Annahmen, die die Basis der Berechnung der Standardformel bilden"
+                  },
+                  "pfad": "art/119",
                   "text": true
                 },
                 {
-                  "id": "104.006",
-                  "art": "absatz",
-                  "nummer": "6",
-                  "pfad": "art/104/abs/6",
+                  "id": "art_120",
+                  "art": "artikel",
+                  "nummer": "120",
+                  "titel": {
+                    "de": "Verwendungstest"
+                  },
+                  "pfad": "art/120",
                   "text": true
                 },
                 {
-                  "id": "104.007",
-                  "art": "absatz",
-                  "nummer": "7",
-                  "pfad": "art/104/abs/7",
+                  "id": "art_121",
+                  "art": "artikel",
+                  "nummer": "121",
+                  "titel": {
+                    "de": "Statistische Qualitätsstandards"
+                  },
+                  "pfad": "art/121",
+                  "kinder": [
+                    {
+                      "id": "121.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/121/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "121.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/121/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "121.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/121/abs/3",
+                      "text": true
+                    },
+                    {
+                      "id": "121.004",
+                      "art": "absatz",
+                      "nummer": "4",
+                      "pfad": "art/121/abs/4",
+                      "text": true
+                    },
+                    {
+                      "id": "121.005",
+                      "art": "absatz",
+                      "nummer": "5",
+                      "pfad": "art/121/abs/5",
+                      "text": true
+                    },
+                    {
+                      "id": "121.006",
+                      "art": "absatz",
+                      "nummer": "6",
+                      "pfad": "art/121/abs/6",
+                      "text": true
+                    },
+                    {
+                      "id": "121.007",
+                      "art": "absatz",
+                      "nummer": "7",
+                      "pfad": "art/121/abs/7",
+                      "text": true
+                    },
+                    {
+                      "id": "121.008",
+                      "art": "absatz",
+                      "nummer": "8",
+                      "pfad": "art/121/abs/8",
+                      "text": true
+                    },
+                    {
+                      "id": "121.009",
+                      "art": "absatz",
+                      "nummer": "9",
+                      "pfad": "art/121/abs/9",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "id": "art_122",
+                  "art": "artikel",
+                  "nummer": "122",
+                  "titel": {
+                    "de": "Kalibrierungsstandards"
+                  },
+                  "pfad": "art/122",
+                  "kinder": [
+                    {
+                      "id": "122.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/122/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "122.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/122/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "122.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/122/abs/3",
+                      "text": true
+                    },
+                    {
+                      "id": "122.004",
+                      "art": "absatz",
+                      "nummer": "4",
+                      "pfad": "art/122/abs/4",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "id": "art_123",
+                  "art": "artikel",
+                  "nummer": "123",
+                  "titel": {
+                    "de": "Zuordnung von Gewinnen und Verlusten"
+                  },
+                  "pfad": "art/123",
+                  "text": true
+                },
+                {
+                  "id": "art_124",
+                  "art": "artikel",
+                  "nummer": "124",
+                  "titel": {
+                    "de": "Validierungsstandards"
+                  },
+                  "pfad": "art/124",
+                  "text": true
+                },
+                {
+                  "id": "art_125",
+                  "art": "artikel",
+                  "nummer": "125",
+                  "titel": {
+                    "de": "Dokumentationsstandards"
+                  },
+                  "pfad": "art/125",
+                  "text": true
+                },
+                {
+                  "id": "art_126",
+                  "art": "artikel",
+                  "nummer": "126",
+                  "titel": {
+                    "de": "Externe Modelle und Daten"
+                  },
+                  "pfad": "art/126",
+                  "text": true
+                },
+                {
+                  "id": "art_127",
+                  "art": "artikel",
+                  "nummer": "127",
+                  "titel": {
+                    "de": "Durchführungsmaßnahmen"
+                  },
+                  "pfad": "art/127",
                   "text": true
                 }
               ]
-            },
-            {
-              "id": "art_105",
-              "art": "artikel",
-              "nummer": "105",
-              "titel": {
-                "de": "Berechnung der Basissolvenzkapitalanforderung"
-              },
-              "pfad": "art/105",
-              "kinder": [
-                {
-                  "id": "105.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/105/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "105.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/105/abs/2",
-                  "text": true
-                },
-                {
-                  "id": "105.003",
-                  "art": "absatz",
-                  "nummer": "3",
-                  "pfad": "art/105/abs/3",
-                  "text": true
-                },
-                {
-                  "id": "105.004",
-                  "art": "absatz",
-                  "nummer": "4",
-                  "pfad": "art/105/abs/4",
-                  "text": true
-                },
-                {
-                  "id": "105.005",
-                  "art": "absatz",
-                  "nummer": "5",
-                  "pfad": "art/105/abs/5",
-                  "text": true
-                },
-                {
-                  "id": "105.006",
-                  "art": "absatz",
-                  "nummer": "6",
-                  "pfad": "art/105/abs/6",
-                  "text": true
-                }
-              ]
-            },
-            {
-              "id": "art_106",
-              "art": "artikel",
-              "nummer": "106",
-              "titel": {
-                "de": "Berechnung des Aktienrisiko-Untermoduls: symmetrischer Anpassungsmechanismus"
-              },
-              "pfad": "art/106",
-              "kinder": [
-                {
-                  "id": "106.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/106/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "106.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/106/abs/2",
-                  "text": true
-                },
-                {
-                  "id": "106.003",
-                  "art": "absatz",
-                  "nummer": "3",
-                  "pfad": "art/106/abs/3",
-                  "text": true
-                }
-              ]
-            },
-            {
-              "id": "art_107",
-              "art": "artikel",
-              "nummer": "107",
-              "titel": {
-                "de": "Kapitalanforderung für das operationelle Risiko"
-              },
-              "pfad": "art/107",
-              "kinder": [
-                {
-                  "id": "107.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/107/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "107.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/107/abs/2",
-                  "text": true
-                },
-                {
-                  "id": "107.003",
-                  "art": "absatz",
-                  "nummer": "3",
-                  "pfad": "art/107/abs/3",
-                  "text": true
-                }
-              ]
-            },
-            {
-              "id": "art_108",
-              "art": "artikel",
-              "nummer": "108",
-              "titel": {
-                "de": "Anpassung für die Verlustausgleichsfähigkeit der versicherungstechnischen Rückstellungen und latenten Steuern"
-              },
-              "pfad": "art/108",
-              "text": true
-            },
-            {
-              "id": "art_109",
-              "art": "artikel",
-              "nummer": "109",
-              "titel": {
-                "de": "Vereinfachungen in der Standardformel"
-              },
-              "pfad": "art/109",
-              "text": true
-            },
-            {
-              "id": "art_110",
-              "art": "artikel",
-              "nummer": "110",
-              "titel": {
-                "de": "Wesentliche Abweichungen von den der Berechnung mit der Standardformel zugrunde liegenden Annahmen"
-              },
-              "pfad": "art/110",
-              "text": true
-            },
-            {
-              "id": "art_111",
-              "art": "artikel",
-              "nummer": "111",
-              "titel": {
-                "de": "Durchführungsmaßnahmen"
-              },
-              "pfad": "art/111",
-              "kinder": [
-                {
-                  "id": "111.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/111/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "111.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/111/abs/2",
-                  "text": true
-                }
-              ]
-            },
-            {
-              "id": "art_112",
-              "art": "artikel",
-              "nummer": "112",
-              "titel": {
-                "de": "Allgemeine Bestimmungen für die Genehmigung von internen Modellen in Form von Voll- oder Partialmodellen"
-              },
-              "pfad": "art/112",
-              "kinder": [
-                {
-                  "id": "112.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/112/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "112.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/112/abs/2",
-                  "text": true
-                },
-                {
-                  "id": "112.003",
-                  "art": "absatz",
-                  "nummer": "3",
-                  "pfad": "art/112/abs/3",
-                  "text": true
-                },
-                {
-                  "id": "112.004",
-                  "art": "absatz",
-                  "nummer": "4",
-                  "pfad": "art/112/abs/4",
-                  "text": true
-                },
-                {
-                  "id": "112.005",
-                  "art": "absatz",
-                  "nummer": "5",
-                  "pfad": "art/112/abs/5",
-                  "text": true
-                },
-                {
-                  "id": "112.006",
-                  "art": "absatz",
-                  "nummer": "6",
-                  "pfad": "art/112/abs/6",
-                  "text": true
-                },
-                {
-                  "id": "112.007",
-                  "art": "absatz",
-                  "nummer": "7",
-                  "pfad": "art/112/abs/7",
-                  "text": true
-                }
-              ]
-            },
-            {
-              "id": "art_113",
-              "art": "artikel",
-              "nummer": "113",
-              "titel": {
-                "de": "Besondere Bestimmungen für die Genehmigung interner Modelle in Form von Partialmodellen"
-              },
-              "pfad": "art/113",
-              "kinder": [
-                {
-                  "id": "113.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/113/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "113.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/113/abs/2",
-                  "text": true
-                }
-              ]
-            },
-            {
-              "id": "art_114",
-              "art": "artikel",
-              "nummer": "114",
-              "titel": {
-                "de": "Durchführungsmaßnahmen"
-              },
-              "pfad": "art/114",
-              "text": true
-            },
-            {
-              "id": "art_115",
-              "art": "artikel",
-              "nummer": "115",
-              "titel": {
-                "de": "Leitlinien für Änderungen vollständiger oder partieller interner Modelle"
-              },
-              "pfad": "art/115",
-              "text": true
-            },
-            {
-              "id": "art_116",
-              "art": "artikel",
-              "nummer": "116",
-              "titel": {
-                "de": "Zuständigkeit der Verwaltungs-, Management- oder Aufsichtsorgane"
-              },
-              "pfad": "art/116",
-              "text": true
-            },
-            {
-              "id": "art_117",
-              "art": "artikel",
-              "nummer": "117",
-              "titel": {
-                "de": "Rückkehr zur Standardformel"
-              },
-              "pfad": "art/117",
-              "text": true
-            },
-            {
-              "id": "art_118",
-              "art": "artikel",
-              "nummer": "118",
-              "titel": {
-                "de": "Nichteinhaltung der Anforderungen an das interne Modell"
-              },
-              "pfad": "art/118",
-              "kinder": [
-                {
-                  "id": "118.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/118/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "118.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/118/abs/2",
-                  "text": true
-                }
-              ]
-            },
-            {
-              "id": "art_119",
-              "art": "artikel",
-              "nummer": "119",
-              "titel": {
-                "de": "Wesentliche Abweichungen von den Annahmen, die die Basis der Berechnung der Standardformel bilden"
-              },
-              "pfad": "art/119",
-              "text": true
-            },
-            {
-              "id": "art_120",
-              "art": "artikel",
-              "nummer": "120",
-              "titel": {
-                "de": "Verwendungstest"
-              },
-              "pfad": "art/120",
-              "text": true
-            },
-            {
-              "id": "art_121",
-              "art": "artikel",
-              "nummer": "121",
-              "titel": {
-                "de": "Statistische Qualitätsstandards"
-              },
-              "pfad": "art/121",
-              "kinder": [
-                {
-                  "id": "121.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/121/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "121.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/121/abs/2",
-                  "text": true
-                },
-                {
-                  "id": "121.003",
-                  "art": "absatz",
-                  "nummer": "3",
-                  "pfad": "art/121/abs/3",
-                  "text": true
-                },
-                {
-                  "id": "121.004",
-                  "art": "absatz",
-                  "nummer": "4",
-                  "pfad": "art/121/abs/4",
-                  "text": true
-                },
-                {
-                  "id": "121.005",
-                  "art": "absatz",
-                  "nummer": "5",
-                  "pfad": "art/121/abs/5",
-                  "text": true
-                },
-                {
-                  "id": "121.006",
-                  "art": "absatz",
-                  "nummer": "6",
-                  "pfad": "art/121/abs/6",
-                  "text": true
-                },
-                {
-                  "id": "121.007",
-                  "art": "absatz",
-                  "nummer": "7",
-                  "pfad": "art/121/abs/7",
-                  "text": true
-                },
-                {
-                  "id": "121.008",
-                  "art": "absatz",
-                  "nummer": "8",
-                  "pfad": "art/121/abs/8",
-                  "text": true
-                },
-                {
-                  "id": "121.009",
-                  "art": "absatz",
-                  "nummer": "9",
-                  "pfad": "art/121/abs/9",
-                  "text": true
-                }
-              ]
-            },
-            {
-              "id": "art_122",
-              "art": "artikel",
-              "nummer": "122",
-              "titel": {
-                "de": "Kalibrierungsstandards"
-              },
-              "pfad": "art/122",
-              "kinder": [
-                {
-                  "id": "122.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/122/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "122.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/122/abs/2",
-                  "text": true
-                },
-                {
-                  "id": "122.003",
-                  "art": "absatz",
-                  "nummer": "3",
-                  "pfad": "art/122/abs/3",
-                  "text": true
-                },
-                {
-                  "id": "122.004",
-                  "art": "absatz",
-                  "nummer": "4",
-                  "pfad": "art/122/abs/4",
-                  "text": true
-                }
-              ]
-            },
-            {
-              "id": "art_123",
-              "art": "artikel",
-              "nummer": "123",
-              "titel": {
-                "de": "Zuordnung von Gewinnen und Verlusten"
-              },
-              "pfad": "art/123",
-              "text": true
-            },
-            {
-              "id": "art_124",
-              "art": "artikel",
-              "nummer": "124",
-              "titel": {
-                "de": "Validierungsstandards"
-              },
-              "pfad": "art/124",
-              "text": true
-            },
-            {
-              "id": "art_125",
-              "art": "artikel",
-              "nummer": "125",
-              "titel": {
-                "de": "Dokumentationsstandards"
-              },
-              "pfad": "art/125",
-              "text": true
-            },
-            {
-              "id": "art_126",
-              "art": "artikel",
-              "nummer": "126",
-              "titel": {
-                "de": "Externe Modelle und Daten"
-              },
-              "pfad": "art/126",
-              "text": true
-            },
-            {
-              "id": "art_127",
-              "art": "artikel",
-              "nummer": "127",
-              "titel": {
-                "de": "Durchführungsmaßnahmen"
-              },
-              "pfad": "art/127",
-              "text": true
             }
           ]
         },
@@ -4971,142 +5091,166 @@
           "pfad": "kap/VIII/abschnitt/2",
           "kinder": [
             {
-              "id": "art_147",
-              "art": "artikel",
-              "nummer": "147",
+              "id": "kap_VIII_abschnitt_2_unter_1",
+              "art": "abschnitt",
+              "nummer": "1",
+              "bez": "Unterabschnitt 1",
               "titel": {
-                "de": "Vorherige Unterrichtung des Herkunftsmitgliedstaats"
+                "de": "Allgemeine bestimmungen"
               },
-              "pfad": "art/147",
-              "text": true
-            },
-            {
-              "id": "art_148",
-              "art": "artikel",
-              "nummer": "148",
-              "titel": {
-                "de": "Unterrichtung durch den Herkunftsmitgliedstaat"
-              },
-              "pfad": "art/148",
+              "pfad": "kap/VIII/abschnitt/2/unter/1",
               "kinder": [
                 {
-                  "id": "148.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/148/abs/1",
+                  "id": "art_147",
+                  "art": "artikel",
+                  "nummer": "147",
+                  "titel": {
+                    "de": "Vorherige Unterrichtung des Herkunftsmitgliedstaats"
+                  },
+                  "pfad": "art/147",
                   "text": true
                 },
                 {
-                  "id": "148.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/148/abs/2",
-                  "text": true
+                  "id": "art_148",
+                  "art": "artikel",
+                  "nummer": "148",
+                  "titel": {
+                    "de": "Unterrichtung durch den Herkunftsmitgliedstaat"
+                  },
+                  "pfad": "art/148",
+                  "kinder": [
+                    {
+                      "id": "148.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/148/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "148.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/148/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "148.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/148/abs/3",
+                      "text": true
+                    },
+                    {
+                      "id": "148.004",
+                      "art": "absatz",
+                      "nummer": "4",
+                      "pfad": "art/148/abs/4",
+                      "text": true
+                    }
+                  ]
                 },
                 {
-                  "id": "148.003",
-                  "art": "absatz",
-                  "nummer": "3",
-                  "pfad": "art/148/abs/3",
-                  "text": true
-                },
-                {
-                  "id": "148.004",
-                  "art": "absatz",
-                  "nummer": "4",
-                  "pfad": "art/148/abs/4",
+                  "id": "art_149",
+                  "art": "artikel",
+                  "nummer": "149",
+                  "titel": {
+                    "de": "Änderung der Art der Risiken oder Verpflichtungen"
+                  },
+                  "pfad": "art/149",
                   "text": true
                 }
               ]
             },
             {
-              "id": "art_149",
-              "art": "artikel",
-              "nummer": "149",
+              "id": "kap_VIII_abschnitt_2_unter_2",
+              "art": "abschnitt",
+              "nummer": "2",
+              "bez": "Unterabschnitt 2",
               "titel": {
-                "de": "Änderung der Art der Risiken oder Verpflichtungen"
+                "de": "Kraftfahrzeug-haftpflichtversicherung"
               },
-              "pfad": "art/149",
-              "text": true
-            },
-            {
-              "id": "art_150",
-              "art": "artikel",
-              "nummer": "150",
-              "titel": {
-                "de": "Kraftfahrzeug-Haftpflichtversicherung"
-              },
-              "pfad": "art/150",
+              "pfad": "kap/VIII/abschnitt/2/unter/2",
               "kinder": [
                 {
-                  "id": "150.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/150/abs/1",
+                  "id": "art_150",
+                  "art": "artikel",
+                  "nummer": "150",
+                  "titel": {
+                    "de": "Kraftfahrzeug-Haftpflichtversicherung"
+                  },
+                  "pfad": "art/150",
+                  "kinder": [
+                    {
+                      "id": "150.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/150/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "150.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/150/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "150.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/150/abs/3",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "id": "art_151",
+                  "art": "artikel",
+                  "nummer": "151",
+                  "titel": {
+                    "de": "Nichtdiskriminierung von Personen, die Ansprüche geltend machen"
+                  },
+                  "pfad": "art/151",
                   "text": true
                 },
                 {
-                  "id": "150.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/150/abs/2",
-                  "text": true
-                },
-                {
-                  "id": "150.003",
-                  "art": "absatz",
-                  "nummer": "3",
-                  "pfad": "art/150/abs/3",
-                  "text": true
-                }
-              ]
-            },
-            {
-              "id": "art_151",
-              "art": "artikel",
-              "nummer": "151",
-              "titel": {
-                "de": "Nichtdiskriminierung von Personen, die Ansprüche geltend machen"
-              },
-              "pfad": "art/151",
-              "text": true
-            },
-            {
-              "id": "art_152",
-              "art": "artikel",
-              "nummer": "152",
-              "titel": {
-                "de": "Vertreter"
-              },
-              "pfad": "art/152",
-              "kinder": [
-                {
-                  "id": "152.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/152/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "152.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/152/abs/2",
-                  "text": true
-                },
-                {
-                  "id": "152.003",
-                  "art": "absatz",
-                  "nummer": "3",
-                  "pfad": "art/152/abs/3",
-                  "text": true
-                },
-                {
-                  "id": "152.004",
-                  "art": "absatz",
-                  "nummer": "4",
-                  "pfad": "art/152/abs/4",
-                  "text": true
+                  "id": "art_152",
+                  "art": "artikel",
+                  "nummer": "152",
+                  "titel": {
+                    "de": "Vertreter"
+                  },
+                  "pfad": "art/152",
+                  "kinder": [
+                    {
+                      "id": "152.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/152/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "152.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/152/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "152.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/152/abs/3",
+                      "text": true
+                    },
+                    {
+                      "id": "152.004",
+                      "art": "absatz",
+                      "nummer": "4",
+                      "pfad": "art/152/abs/4",
+                      "text": true
+                    }
+                  ]
                 }
               ]
             }
@@ -5122,192 +5266,216 @@
           "pfad": "kap/VIII/abschnitt/3",
           "kinder": [
             {
-              "id": "art_153",
-              "art": "artikel",
-              "nummer": "153",
+              "id": "kap_VIII_abschnitt_3_unter_1",
+              "art": "abschnitt",
+              "nummer": "1",
+              "bez": "Unterabschnitt 1",
               "titel": {
-                "de": "Sprache"
+                "de": "Versicherung"
               },
-              "pfad": "art/153",
-              "text": true
-            },
-            {
-              "id": "art_154",
-              "art": "artikel",
-              "nummer": "154",
-              "titel": {
-                "de": "Vorherige Mitteilung und Genehmigung"
-              },
-              "pfad": "art/154",
+              "pfad": "kap/VIII/abschnitt/3/unter/1",
               "kinder": [
                 {
-                  "id": "154.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/154/abs/1",
+                  "id": "art_153",
+                  "art": "artikel",
+                  "nummer": "153",
+                  "titel": {
+                    "de": "Sprache"
+                  },
+                  "pfad": "art/153",
                   "text": true
                 },
                 {
-                  "id": "154.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/154/abs/2",
+                  "id": "art_154",
+                  "art": "artikel",
+                  "nummer": "154",
+                  "titel": {
+                    "de": "Vorherige Mitteilung und Genehmigung"
+                  },
+                  "pfad": "art/154",
+                  "kinder": [
+                    {
+                      "id": "154.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/154/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "154.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/154/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "154.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/154/abs/3",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "id": "art_155",
+                  "art": "artikel",
+                  "nummer": "155",
+                  "titel": {
+                    "de": "Versicherungsunternehmen, die nicht den rechtlichen Bedingungen entsprechen"
+                  },
+                  "pfad": "art/155",
+                  "kinder": [
+                    {
+                      "id": "155.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/155/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "155.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/155/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "155.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/155/abs/3",
+                      "text": true
+                    },
+                    {
+                      "id": "155.004",
+                      "art": "absatz",
+                      "nummer": "4",
+                      "pfad": "art/155/abs/4",
+                      "text": true
+                    },
+                    {
+                      "id": "155.005",
+                      "art": "absatz",
+                      "nummer": "5",
+                      "pfad": "art/155/abs/5",
+                      "text": true
+                    },
+                    {
+                      "id": "155.006",
+                      "art": "absatz",
+                      "nummer": "6",
+                      "pfad": "art/155/abs/6",
+                      "text": true
+                    },
+                    {
+                      "id": "155.007",
+                      "art": "absatz",
+                      "nummer": "7",
+                      "pfad": "art/155/abs/7",
+                      "text": true
+                    },
+                    {
+                      "id": "155.008",
+                      "art": "absatz",
+                      "nummer": "8",
+                      "pfad": "art/155/abs/8",
+                      "text": true
+                    },
+                    {
+                      "id": "155.009",
+                      "art": "absatz",
+                      "nummer": "9",
+                      "pfad": "art/155/abs/9",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "id": "art_156",
+                  "art": "artikel",
+                  "nummer": "156",
+                  "titel": {
+                    "de": "Werbung"
+                  },
+                  "pfad": "art/156",
                   "text": true
                 },
                 {
-                  "id": "154.003",
-                  "art": "absatz",
-                  "nummer": "3",
-                  "pfad": "art/154/abs/3",
-                  "text": true
+                  "id": "art_157",
+                  "art": "artikel",
+                  "nummer": "157",
+                  "titel": {
+                    "de": "Besteuerung von Prämien"
+                  },
+                  "pfad": "art/157",
+                  "kinder": [
+                    {
+                      "id": "157.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/157/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "157.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/157/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "157.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/157/abs/3",
+                      "text": true
+                    }
+                  ]
                 }
               ]
             },
             {
-              "id": "art_155",
-              "art": "artikel",
-              "nummer": "155",
+              "id": "kap_VIII_abschnitt_3_unter_2",
+              "art": "abschnitt",
+              "nummer": "2",
+              "bez": "Unterabschnitt 2",
               "titel": {
-                "de": "Versicherungsunternehmen, die nicht den rechtlichen Bedingungen entsprechen"
+                "de": "Rückversicherung"
               },
-              "pfad": "art/155",
+              "pfad": "kap/VIII/abschnitt/3/unter/2",
               "kinder": [
                 {
-                  "id": "155.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/155/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "155.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/155/abs/2",
-                  "text": true
-                },
-                {
-                  "id": "155.003",
-                  "art": "absatz",
-                  "nummer": "3",
-                  "pfad": "art/155/abs/3",
-                  "text": true
-                },
-                {
-                  "id": "155.004",
-                  "art": "absatz",
-                  "nummer": "4",
-                  "pfad": "art/155/abs/4",
-                  "text": true
-                },
-                {
-                  "id": "155.005",
-                  "art": "absatz",
-                  "nummer": "5",
-                  "pfad": "art/155/abs/5",
-                  "text": true
-                },
-                {
-                  "id": "155.006",
-                  "art": "absatz",
-                  "nummer": "6",
-                  "pfad": "art/155/abs/6",
-                  "text": true
-                },
-                {
-                  "id": "155.007",
-                  "art": "absatz",
-                  "nummer": "7",
-                  "pfad": "art/155/abs/7",
-                  "text": true
-                },
-                {
-                  "id": "155.008",
-                  "art": "absatz",
-                  "nummer": "8",
-                  "pfad": "art/155/abs/8",
-                  "text": true
-                },
-                {
-                  "id": "155.009",
-                  "art": "absatz",
-                  "nummer": "9",
-                  "pfad": "art/155/abs/9",
-                  "text": true
-                }
-              ]
-            },
-            {
-              "id": "art_156",
-              "art": "artikel",
-              "nummer": "156",
-              "titel": {
-                "de": "Werbung"
-              },
-              "pfad": "art/156",
-              "text": true
-            },
-            {
-              "id": "art_157",
-              "art": "artikel",
-              "nummer": "157",
-              "titel": {
-                "de": "Besteuerung von Prämien"
-              },
-              "pfad": "art/157",
-              "kinder": [
-                {
-                  "id": "157.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/157/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "157.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/157/abs/2",
-                  "text": true
-                },
-                {
-                  "id": "157.003",
-                  "art": "absatz",
-                  "nummer": "3",
-                  "pfad": "art/157/abs/3",
-                  "text": true
-                }
-              ]
-            },
-            {
-              "id": "art_158",
-              "art": "artikel",
-              "nummer": "158",
-              "titel": {
-                "de": "Rückversicherungsunternehmen, die nicht den Rechtsvorschriften entsprechen"
-              },
-              "pfad": "art/158",
-              "kinder": [
-                {
-                  "id": "158.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/158/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "158.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/158/abs/2",
-                  "text": true
-                },
-                {
-                  "id": "158.003",
-                  "art": "absatz",
-                  "nummer": "3",
-                  "pfad": "art/158/abs/3",
-                  "text": true
+                  "id": "art_158",
+                  "art": "artikel",
+                  "nummer": "158",
+                  "titel": {
+                    "de": "Rückversicherungsunternehmen, die nicht den Rechtsvorschriften entsprechen"
+                  },
+                  "pfad": "art/158",
+                  "kinder": [
+                    {
+                      "id": "158.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/158/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "158.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/158/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "158.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/158/abs/3",
+                      "text": true
+                    }
+                  ]
                 }
               ]
             }
@@ -5970,151 +6138,175 @@
           "pfad": "kap/I/abschnitt/5",
           "kinder": [
             {
-              "id": "art_183",
-              "art": "artikel",
-              "nummer": "183",
+              "id": "kap_I_abschnitt_5_unter_1",
+              "art": "abschnitt",
+              "nummer": "1",
+              "bez": "Unterabschnitt 1",
               "titel": {
-                "de": "Allgemeine Informationen für die Versicherungsnehmer"
+                "de": "Nichtlebensversicherung"
               },
-              "pfad": "art/183",
+              "pfad": "kap/I/abschnitt/5/unter/1",
               "kinder": [
                 {
-                  "id": "183.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/183/abs/1",
-                  "text": true
+                  "id": "art_183",
+                  "art": "artikel",
+                  "nummer": "183",
+                  "titel": {
+                    "de": "Allgemeine Informationen für die Versicherungsnehmer"
+                  },
+                  "pfad": "art/183",
+                  "kinder": [
+                    {
+                      "id": "183.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/183/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "183.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/183/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "183.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/183/abs/3",
+                      "text": true
+                    }
+                  ]
                 },
                 {
-                  "id": "183.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/183/abs/2",
-                  "text": true
-                },
-                {
-                  "id": "183.003",
-                  "art": "absatz",
-                  "nummer": "3",
-                  "pfad": "art/183/abs/3",
-                  "text": true
+                  "id": "art_184",
+                  "art": "artikel",
+                  "nummer": "184",
+                  "titel": {
+                    "de": "Zusätzliche Informationen zu Nichtlebensversicherungen, die im Rahmen der Niederlassungs- oder Dienstleistungsfreiheit angeboten werden"
+                  },
+                  "pfad": "art/184",
+                  "kinder": [
+                    {
+                      "id": "184.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/184/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "184.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/184/abs/2",
+                      "text": true
+                    }
+                  ]
                 }
               ]
             },
             {
-              "id": "art_184",
-              "art": "artikel",
-              "nummer": "184",
+              "id": "kap_I_abschnitt_5_unter_2",
+              "art": "abschnitt",
+              "nummer": "2",
+              "bez": "Unterabschnitt 2",
               "titel": {
-                "de": "Zusätzliche Informationen zu Nichtlebensversicherungen, die im Rahmen der Niederlassungs- oder Dienstleistungsfreiheit angeboten werden"
+                "de": "Lebensversicherung"
               },
-              "pfad": "art/184",
+              "pfad": "kap/I/abschnitt/5/unter/2",
               "kinder": [
                 {
-                  "id": "184.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/184/abs/1",
-                  "text": true
+                  "id": "art_185",
+                  "art": "artikel",
+                  "nummer": "185",
+                  "titel": {
+                    "de": "Informationen für die Versicherungsnehmer"
+                  },
+                  "pfad": "art/185",
+                  "kinder": [
+                    {
+                      "id": "185.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/185/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "185.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/185/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "185.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/185/abs/3",
+                      "text": true
+                    },
+                    {
+                      "id": "185.004",
+                      "art": "absatz",
+                      "nummer": "4",
+                      "pfad": "art/185/abs/4",
+                      "text": true
+                    },
+                    {
+                      "id": "185.005",
+                      "art": "absatz",
+                      "nummer": "5",
+                      "pfad": "art/185/abs/5",
+                      "text": true
+                    },
+                    {
+                      "id": "185.006",
+                      "art": "absatz",
+                      "nummer": "6",
+                      "pfad": "art/185/abs/6",
+                      "text": true
+                    },
+                    {
+                      "id": "185.007",
+                      "art": "absatz",
+                      "nummer": "7",
+                      "pfad": "art/185/abs/7",
+                      "text": true
+                    },
+                    {
+                      "id": "185.008",
+                      "art": "absatz",
+                      "nummer": "8",
+                      "pfad": "art/185/abs/8",
+                      "text": true
+                    }
+                  ]
                 },
                 {
-                  "id": "184.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/184/abs/2",
-                  "text": true
-                }
-              ]
-            },
-            {
-              "id": "art_185",
-              "art": "artikel",
-              "nummer": "185",
-              "titel": {
-                "de": "Informationen für die Versicherungsnehmer"
-              },
-              "pfad": "art/185",
-              "kinder": [
-                {
-                  "id": "185.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/185/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "185.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/185/abs/2",
-                  "text": true
-                },
-                {
-                  "id": "185.003",
-                  "art": "absatz",
-                  "nummer": "3",
-                  "pfad": "art/185/abs/3",
-                  "text": true
-                },
-                {
-                  "id": "185.004",
-                  "art": "absatz",
-                  "nummer": "4",
-                  "pfad": "art/185/abs/4",
-                  "text": true
-                },
-                {
-                  "id": "185.005",
-                  "art": "absatz",
-                  "nummer": "5",
-                  "pfad": "art/185/abs/5",
-                  "text": true
-                },
-                {
-                  "id": "185.006",
-                  "art": "absatz",
-                  "nummer": "6",
-                  "pfad": "art/185/abs/6",
-                  "text": true
-                },
-                {
-                  "id": "185.007",
-                  "art": "absatz",
-                  "nummer": "7",
-                  "pfad": "art/185/abs/7",
-                  "text": true
-                },
-                {
-                  "id": "185.008",
-                  "art": "absatz",
-                  "nummer": "8",
-                  "pfad": "art/185/abs/8",
-                  "text": true
-                }
-              ]
-            },
-            {
-              "id": "art_186",
-              "art": "artikel",
-              "nummer": "186",
-              "titel": {
-                "de": "Rücktrittszeitraum"
-              },
-              "pfad": "art/186",
-              "kinder": [
-                {
-                  "id": "186.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/186/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "186.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/186/abs/2",
-                  "text": true
+                  "id": "art_186",
+                  "art": "artikel",
+                  "nummer": "186",
+                  "titel": {
+                    "de": "Rücktrittszeitraum"
+                  },
+                  "pfad": "art/186",
+                  "kinder": [
+                    {
+                      "id": "186.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/186/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "186.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/186/abs/2",
+                      "text": true
+                    }
+                  ]
                 }
               ]
             }
@@ -6897,686 +7089,758 @@
           "pfad": "kap/II/abschnitt/1",
           "kinder": [
             {
-              "id": "art_218",
-              "art": "artikel",
-              "nummer": "218",
+              "id": "kap_II_abschnitt_1_unter_1",
+              "art": "abschnitt",
+              "nummer": "1",
+              "bez": "Unterabschnitt 1",
               "titel": {
-                "de": "Überwachung der Solvabilität auf Gruppenebene"
+                "de": "Allgemeine bestimmungen"
               },
-              "pfad": "art/218",
+              "pfad": "kap/II/abschnitt/1/unter/1",
               "kinder": [
                 {
-                  "id": "218.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/218/abs/1",
-                  "text": true
+                  "id": "art_218",
+                  "art": "artikel",
+                  "nummer": "218",
+                  "titel": {
+                    "de": "Überwachung der Solvabilität auf Gruppenebene"
+                  },
+                  "pfad": "art/218",
+                  "kinder": [
+                    {
+                      "id": "218.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/218/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "218.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/218/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "218.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/218/abs/3",
+                      "text": true
+                    },
+                    {
+                      "id": "218.004",
+                      "art": "absatz",
+                      "nummer": "4",
+                      "pfad": "art/218/abs/4",
+                      "text": true
+                    },
+                    {
+                      "id": "218.005",
+                      "art": "absatz",
+                      "nummer": "5",
+                      "pfad": "art/218/abs/5",
+                      "text": true
+                    }
+                  ]
                 },
                 {
-                  "id": "218.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/218/abs/2",
-                  "text": true
+                  "id": "art_219",
+                  "art": "artikel",
+                  "nummer": "219",
+                  "titel": {
+                    "de": "Häufigkeit der Berechnung"
+                  },
+                  "pfad": "art/219",
+                  "kinder": [
+                    {
+                      "id": "219.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/219/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "219.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/219/abs/2",
+                      "text": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "kap_II_abschnitt_1_unter_2",
+              "art": "abschnitt",
+              "nummer": "2",
+              "bez": "Unterabschnitt 2",
+              "titel": {
+                "de": "Wahl der berechnungsmethode und allgemeine grundsätze"
+              },
+              "pfad": "kap/II/abschnitt/1/unter/2",
+              "kinder": [
+                {
+                  "id": "art_220",
+                  "art": "artikel",
+                  "nummer": "220",
+                  "titel": {
+                    "de": "Wahl der Methode"
+                  },
+                  "pfad": "art/220",
+                  "kinder": [
+                    {
+                      "id": "220.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/220/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "220.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/220/abs/2",
+                      "text": true
+                    }
+                  ]
                 },
                 {
-                  "id": "218.003",
-                  "art": "absatz",
-                  "nummer": "3",
-                  "pfad": "art/218/abs/3",
-                  "text": true
+                  "id": "art_221",
+                  "art": "artikel",
+                  "nummer": "221",
+                  "titel": {
+                    "de": "Berücksichtigung des verhältnismäßigen Anteils"
+                  },
+                  "pfad": "art/221",
+                  "kinder": [
+                    {
+                      "id": "221.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/221/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "221.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/221/abs/2",
+                      "text": true
+                    }
+                  ]
                 },
                 {
-                  "id": "218.004",
-                  "art": "absatz",
-                  "nummer": "4",
-                  "pfad": "art/218/abs/4",
-                  "text": true
+                  "id": "art_222",
+                  "art": "artikel",
+                  "nummer": "222",
+                  "titel": {
+                    "de": "Ausschluss der Mehrfachberücksichtigung anrechnungsfähiger Eigenmittel"
+                  },
+                  "pfad": "art/222",
+                  "kinder": [
+                    {
+                      "id": "222.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/222/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "222.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/222/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "222.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/222/abs/3",
+                      "text": true
+                    },
+                    {
+                      "id": "222.004",
+                      "art": "absatz",
+                      "nummer": "4",
+                      "pfad": "art/222/abs/4",
+                      "text": true
+                    },
+                    {
+                      "id": "222.005",
+                      "art": "absatz",
+                      "nummer": "5",
+                      "pfad": "art/222/abs/5",
+                      "text": true
+                    }
+                  ]
                 },
                 {
-                  "id": "218.005",
-                  "art": "absatz",
-                  "nummer": "5",
-                  "pfad": "art/218/abs/5",
+                  "id": "art_223",
+                  "art": "artikel",
+                  "nummer": "223",
+                  "titel": {
+                    "de": "Ausschluss der gruppeninternen Kapitalschöpfung"
+                  },
+                  "pfad": "art/223",
+                  "kinder": [
+                    {
+                      "id": "223.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/223/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "223.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/223/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "223.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/223/abs/3",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "id": "art_224",
+                  "art": "artikel",
+                  "nummer": "224",
+                  "titel": {
+                    "de": "Bewertung"
+                  },
+                  "pfad": "art/224",
                   "text": true
                 }
               ]
             },
             {
-              "id": "art_219",
-              "art": "artikel",
-              "nummer": "219",
+              "id": "kap_II_abschnitt_1_unter_3",
+              "art": "abschnitt",
+              "nummer": "3",
+              "bez": "Unterabschnitt 3",
               "titel": {
-                "de": "Häufigkeit der Berechnung"
+                "de": "Anwendung der berechnungsmethoden"
               },
-              "pfad": "art/219",
+              "pfad": "kap/II/abschnitt/1/unter/3",
               "kinder": [
                 {
-                  "id": "219.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/219/abs/1",
+                  "id": "art_225",
+                  "art": "artikel",
+                  "nummer": "225",
+                  "titel": {
+                    "de": "Verbundene Versicherungs- und Rückversicherungsunternehmen"
+                  },
+                  "pfad": "art/225",
                   "text": true
                 },
                 {
-                  "id": "219.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/219/abs/2",
+                  "id": "art_226",
+                  "art": "artikel",
+                  "nummer": "226",
+                  "titel": {
+                    "de": "Zwischengeschaltete Versicherungsholdinggesellschaften"
+                  },
+                  "pfad": "art/226",
+                  "kinder": [
+                    {
+                      "id": "226.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/226/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "226.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/226/abs/2",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "id": "art_227",
+                  "art": "artikel",
+                  "nummer": "227",
+                  "titel": {
+                    "de": "Verbundene Drittlandsversicherungs- und -rückversicherungsunternehmen"
+                  },
+                  "pfad": "art/227",
+                  "kinder": [
+                    {
+                      "id": "227.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/227/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "227.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/227/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "227.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/227/abs/3",
+                      "text": true
+                    },
+                    {
+                      "id": "227.004",
+                      "art": "absatz",
+                      "nummer": "4",
+                      "pfad": "art/227/abs/4",
+                      "text": true
+                    },
+                    {
+                      "id": "227.005",
+                      "art": "absatz",
+                      "nummer": "5",
+                      "pfad": "art/227/abs/5",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "id": "art_228",
+                  "art": "artikel",
+                  "nummer": "228",
+                  "titel": {
+                    "de": "Verbundene Kreditinstitute, Wertpapierfirmen und Finanzinstitute"
+                  },
+                  "pfad": "art/228",
+                  "text": true
+                },
+                {
+                  "id": "art_229",
+                  "art": "artikel",
+                  "nummer": "229",
+                  "titel": {
+                    "de": "Nichtverfügbarkeit der notwendigen Informationen"
+                  },
+                  "pfad": "art/229",
                   "text": true
                 }
               ]
             },
             {
-              "id": "art_220",
-              "art": "artikel",
-              "nummer": "220",
+              "id": "kap_II_abschnitt_1_unter_4",
+              "art": "abschnitt",
+              "nummer": "4",
+              "bez": "Unterabschnitt 4",
               "titel": {
-                "de": "Wahl der Methode"
+                "de": "Berechnungsmethoden"
               },
-              "pfad": "art/220",
+              "pfad": "kap/II/abschnitt/1/unter/4",
               "kinder": [
                 {
-                  "id": "220.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/220/abs/1",
+                  "id": "art_230",
+                  "art": "artikel",
+                  "nummer": "230",
+                  "titel": {
+                    "de": "Methode 1 (Standardmethode): Berechnung auf der Grundlage des konsolidierten Abschlusses"
+                  },
+                  "pfad": "art/230",
+                  "kinder": [
+                    {
+                      "id": "230.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/230/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "230.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/230/abs/2",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "id": "art_231",
+                  "art": "artikel",
+                  "nummer": "231",
+                  "titel": {
+                    "de": "Internes Modell für die Gruppe"
+                  },
+                  "pfad": "art/231",
+                  "kinder": [
+                    {
+                      "id": "231.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/231/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "231.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/231/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "231.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/231/abs/3",
+                      "text": true
+                    },
+                    {
+                      "id": "231.004",
+                      "art": "absatz",
+                      "nummer": "4",
+                      "pfad": "art/231/abs/4",
+                      "text": true
+                    },
+                    {
+                      "id": "231.005",
+                      "art": "absatz",
+                      "nummer": "5",
+                      "pfad": "art/231/abs/5",
+                      "text": true
+                    },
+                    {
+                      "id": "231.006",
+                      "art": "absatz",
+                      "nummer": "6",
+                      "pfad": "art/231/abs/6",
+                      "text": true
+                    },
+                    {
+                      "id": "231.007",
+                      "art": "absatz",
+                      "nummer": "7",
+                      "pfad": "art/231/abs/7",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "id": "art_232",
+                  "art": "artikel",
+                  "nummer": "232",
+                  "titel": {
+                    "de": "Kapitalaufschlag für die Gruppe"
+                  },
+                  "pfad": "art/232",
                   "text": true
                 },
                 {
-                  "id": "220.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/220/abs/2",
+                  "id": "art_233",
+                  "art": "artikel",
+                  "nummer": "233",
+                  "titel": {
+                    "de": "Methode 2 (Alternativmethode): Abzugs- und Aggregationsmethode"
+                  },
+                  "pfad": "art/233",
+                  "kinder": [
+                    {
+                      "id": "233.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/233/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "233.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/233/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "233.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/233/abs/3",
+                      "text": true
+                    },
+                    {
+                      "id": "233.004",
+                      "art": "absatz",
+                      "nummer": "4",
+                      "pfad": "art/233/abs/4",
+                      "text": true
+                    },
+                    {
+                      "id": "233.005",
+                      "art": "absatz",
+                      "nummer": "5",
+                      "pfad": "art/233/abs/5",
+                      "text": true
+                    },
+                    {
+                      "id": "233.006",
+                      "art": "absatz",
+                      "nummer": "6",
+                      "pfad": "art/233/abs/6",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "id": "art_234",
+                  "art": "artikel",
+                  "nummer": "234",
+                  "titel": {
+                    "de": "Durchführungsmaßnahmen"
+                  },
+                  "pfad": "art/234",
                   "text": true
                 }
               ]
             },
             {
-              "id": "art_221",
-              "art": "artikel",
-              "nummer": "221",
+              "id": "kap_II_abschnitt_1_unter_5",
+              "art": "abschnitt",
+              "nummer": "5",
+              "bez": "Unterabschnitt 5",
               "titel": {
-                "de": "Berücksichtigung des verhältnismäßigen Anteils"
+                "de": "Überwachung der gruppensolvabilität bei versicherungs- und rückversicherungsunternehmen, die tochterunternehmen einer versicherungsholdinggesellschaft sind"
               },
-              "pfad": "art/221",
+              "pfad": "kap/II/abschnitt/1/unter/5",
               "kinder": [
                 {
-                  "id": "221.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/221/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "221.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/221/abs/2",
+                  "id": "art_235",
+                  "art": "artikel",
+                  "nummer": "235",
+                  "titel": {
+                    "de": "Gruppensolvabilität bei einer Versicherungsholdinggesellschaft"
+                  },
+                  "pfad": "art/235",
                   "text": true
                 }
               ]
             },
             {
-              "id": "art_222",
-              "art": "artikel",
-              "nummer": "222",
+              "id": "kap_II_abschnitt_1_unter_6",
+              "art": "abschnitt",
+              "nummer": "6",
+              "bez": "Unterabschnitt 6",
               "titel": {
-                "de": "Ausschluss der Mehrfachberücksichtigung anrechnungsfähiger Eigenmittel"
+                "de": "Überwachung der gruppensolvabilität bei gruppen mit zentralisiertem risikomanagement"
               },
-              "pfad": "art/222",
+              "pfad": "kap/II/abschnitt/1/unter/6",
               "kinder": [
                 {
-                  "id": "222.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/222/abs/1",
+                  "id": "art_236",
+                  "art": "artikel",
+                  "nummer": "236",
+                  "titel": {
+                    "de": "Tochterunternehmen eines Versicherungs- oder Rückversicherungsunternehmens: Bedingungen"
+                  },
+                  "pfad": "art/236",
                   "text": true
                 },
                 {
-                  "id": "222.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/222/abs/2",
+                  "id": "art_237",
+                  "art": "artikel",
+                  "nummer": "237",
+                  "titel": {
+                    "de": "Tochterunternehmen eines Versicherungs- oder Rückversicherungsunternehmens: Entscheidung über den Antrag"
+                  },
+                  "pfad": "art/237",
+                  "kinder": [
+                    {
+                      "id": "237.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/237/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "237.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/237/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "237.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/237/abs/3",
+                      "text": true
+                    },
+                    {
+                      "id": "237.004",
+                      "art": "absatz",
+                      "nummer": "4",
+                      "pfad": "art/237/abs/4",
+                      "text": true
+                    },
+                    {
+                      "id": "237.005",
+                      "art": "absatz",
+                      "nummer": "5",
+                      "pfad": "art/237/abs/5",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "id": "art_238",
+                  "art": "artikel",
+                  "nummer": "238",
+                  "titel": {
+                    "de": "Tochterunternehmen eines Versicherungs- oder Rückversicherungsunternehmens: Bestimmung der Solvenzkapitalanforderung"
+                  },
+                  "pfad": "art/238",
+                  "kinder": [
+                    {
+                      "id": "238.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/238/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "238.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/238/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "238.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/238/abs/3",
+                      "text": true
+                    },
+                    {
+                      "id": "238.004",
+                      "art": "absatz",
+                      "nummer": "4",
+                      "pfad": "art/238/abs/4",
+                      "text": true
+                    },
+                    {
+                      "id": "238.005",
+                      "art": "absatz",
+                      "nummer": "5",
+                      "pfad": "art/238/abs/5",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "id": "art_239",
+                  "art": "artikel",
+                  "nummer": "239",
+                  "titel": {
+                    "de": "Tochterunternehmen eines Versicherungs- oder Rückversicherungsunternehmens: Nichtbedeckung der Solvenzkapitalanforderung und der Mindestkapitalanforderung"
+                  },
+                  "pfad": "art/239",
+                  "kinder": [
+                    {
+                      "id": "239.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/239/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "239.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/239/abs/2",
+                      "text": true
+                    },
+                    {
+                      "id": "239.003",
+                      "art": "absatz",
+                      "nummer": "3",
+                      "pfad": "art/239/abs/3",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "id": "art_240",
+                  "art": "artikel",
+                  "nummer": "240",
+                  "titel": {
+                    "de": "Tochterunternehmen eines Versicherungs- oder Rückversicherungsunternehmens: Ende der Ausnahmeregelung für ein Tochterunternehmen"
+                  },
+                  "pfad": "art/240",
+                  "kinder": [
+                    {
+                      "id": "240.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/240/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "240.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/240/abs/2",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "id": "art_241",
+                  "art": "artikel",
+                  "nummer": "241",
+                  "titel": {
+                    "de": "Tochterunternehmen eines Versicherungs- oder Rückversicherungsunternehmens: Durchführungsmaßnahmen"
+                  },
+                  "pfad": "art/241",
                   "text": true
                 },
                 {
-                  "id": "222.003",
-                  "art": "absatz",
-                  "nummer": "3",
-                  "pfad": "art/222/abs/3",
-                  "text": true
+                  "id": "art_242",
+                  "art": "artikel",
+                  "nummer": "242",
+                  "titel": {
+                    "de": "Überprüfung"
+                  },
+                  "pfad": "art/242",
+                  "kinder": [
+                    {
+                      "id": "242.001",
+                      "art": "absatz",
+                      "nummer": "1",
+                      "pfad": "art/242/abs/1",
+                      "text": true
+                    },
+                    {
+                      "id": "242.002",
+                      "art": "absatz",
+                      "nummer": "2",
+                      "pfad": "art/242/abs/2",
+                      "text": true
+                    }
+                  ]
                 },
                 {
-                  "id": "222.004",
-                  "art": "absatz",
-                  "nummer": "4",
-                  "pfad": "art/222/abs/4",
-                  "text": true
-                },
-                {
-                  "id": "222.005",
-                  "art": "absatz",
-                  "nummer": "5",
-                  "pfad": "art/222/abs/5",
+                  "id": "art_243",
+                  "art": "artikel",
+                  "nummer": "243",
+                  "titel": {
+                    "de": "Tochterunternehmen einer Versicherungsholdinggesellschaft"
+                  },
+                  "pfad": "art/243",
                   "text": true
                 }
               ]
-            },
-            {
-              "id": "art_223",
-              "art": "artikel",
-              "nummer": "223",
-              "titel": {
-                "de": "Ausschluss der gruppeninternen Kapitalschöpfung"
-              },
-              "pfad": "art/223",
-              "kinder": [
-                {
-                  "id": "223.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/223/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "223.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/223/abs/2",
-                  "text": true
-                },
-                {
-                  "id": "223.003",
-                  "art": "absatz",
-                  "nummer": "3",
-                  "pfad": "art/223/abs/3",
-                  "text": true
-                }
-              ]
-            },
-            {
-              "id": "art_224",
-              "art": "artikel",
-              "nummer": "224",
-              "titel": {
-                "de": "Bewertung"
-              },
-              "pfad": "art/224",
-              "text": true
-            },
-            {
-              "id": "art_225",
-              "art": "artikel",
-              "nummer": "225",
-              "titel": {
-                "de": "Verbundene Versicherungs- und Rückversicherungsunternehmen"
-              },
-              "pfad": "art/225",
-              "text": true
-            },
-            {
-              "id": "art_226",
-              "art": "artikel",
-              "nummer": "226",
-              "titel": {
-                "de": "Zwischengeschaltete Versicherungsholdinggesellschaften"
-              },
-              "pfad": "art/226",
-              "kinder": [
-                {
-                  "id": "226.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/226/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "226.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/226/abs/2",
-                  "text": true
-                }
-              ]
-            },
-            {
-              "id": "art_227",
-              "art": "artikel",
-              "nummer": "227",
-              "titel": {
-                "de": "Verbundene Drittlandsversicherungs- und -rückversicherungsunternehmen"
-              },
-              "pfad": "art/227",
-              "kinder": [
-                {
-                  "id": "227.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/227/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "227.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/227/abs/2",
-                  "text": true
-                },
-                {
-                  "id": "227.003",
-                  "art": "absatz",
-                  "nummer": "3",
-                  "pfad": "art/227/abs/3",
-                  "text": true
-                },
-                {
-                  "id": "227.004",
-                  "art": "absatz",
-                  "nummer": "4",
-                  "pfad": "art/227/abs/4",
-                  "text": true
-                },
-                {
-                  "id": "227.005",
-                  "art": "absatz",
-                  "nummer": "5",
-                  "pfad": "art/227/abs/5",
-                  "text": true
-                }
-              ]
-            },
-            {
-              "id": "art_228",
-              "art": "artikel",
-              "nummer": "228",
-              "titel": {
-                "de": "Verbundene Kreditinstitute, Wertpapierfirmen und Finanzinstitute"
-              },
-              "pfad": "art/228",
-              "text": true
-            },
-            {
-              "id": "art_229",
-              "art": "artikel",
-              "nummer": "229",
-              "titel": {
-                "de": "Nichtverfügbarkeit der notwendigen Informationen"
-              },
-              "pfad": "art/229",
-              "text": true
-            },
-            {
-              "id": "art_230",
-              "art": "artikel",
-              "nummer": "230",
-              "titel": {
-                "de": "Methode 1 (Standardmethode): Berechnung auf der Grundlage des konsolidierten Abschlusses"
-              },
-              "pfad": "art/230",
-              "kinder": [
-                {
-                  "id": "230.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/230/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "230.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/230/abs/2",
-                  "text": true
-                }
-              ]
-            },
-            {
-              "id": "art_231",
-              "art": "artikel",
-              "nummer": "231",
-              "titel": {
-                "de": "Internes Modell für die Gruppe"
-              },
-              "pfad": "art/231",
-              "kinder": [
-                {
-                  "id": "231.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/231/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "231.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/231/abs/2",
-                  "text": true
-                },
-                {
-                  "id": "231.003",
-                  "art": "absatz",
-                  "nummer": "3",
-                  "pfad": "art/231/abs/3",
-                  "text": true
-                },
-                {
-                  "id": "231.004",
-                  "art": "absatz",
-                  "nummer": "4",
-                  "pfad": "art/231/abs/4",
-                  "text": true
-                },
-                {
-                  "id": "231.005",
-                  "art": "absatz",
-                  "nummer": "5",
-                  "pfad": "art/231/abs/5",
-                  "text": true
-                },
-                {
-                  "id": "231.006",
-                  "art": "absatz",
-                  "nummer": "6",
-                  "pfad": "art/231/abs/6",
-                  "text": true
-                },
-                {
-                  "id": "231.007",
-                  "art": "absatz",
-                  "nummer": "7",
-                  "pfad": "art/231/abs/7",
-                  "text": true
-                }
-              ]
-            },
-            {
-              "id": "art_232",
-              "art": "artikel",
-              "nummer": "232",
-              "titel": {
-                "de": "Kapitalaufschlag für die Gruppe"
-              },
-              "pfad": "art/232",
-              "text": true
-            },
-            {
-              "id": "art_233",
-              "art": "artikel",
-              "nummer": "233",
-              "titel": {
-                "de": "Methode 2 (Alternativmethode): Abzugs- und Aggregationsmethode"
-              },
-              "pfad": "art/233",
-              "kinder": [
-                {
-                  "id": "233.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/233/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "233.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/233/abs/2",
-                  "text": true
-                },
-                {
-                  "id": "233.003",
-                  "art": "absatz",
-                  "nummer": "3",
-                  "pfad": "art/233/abs/3",
-                  "text": true
-                },
-                {
-                  "id": "233.004",
-                  "art": "absatz",
-                  "nummer": "4",
-                  "pfad": "art/233/abs/4",
-                  "text": true
-                },
-                {
-                  "id": "233.005",
-                  "art": "absatz",
-                  "nummer": "5",
-                  "pfad": "art/233/abs/5",
-                  "text": true
-                },
-                {
-                  "id": "233.006",
-                  "art": "absatz",
-                  "nummer": "6",
-                  "pfad": "art/233/abs/6",
-                  "text": true
-                }
-              ]
-            },
-            {
-              "id": "art_234",
-              "art": "artikel",
-              "nummer": "234",
-              "titel": {
-                "de": "Durchführungsmaßnahmen"
-              },
-              "pfad": "art/234",
-              "text": true
-            },
-            {
-              "id": "art_235",
-              "art": "artikel",
-              "nummer": "235",
-              "titel": {
-                "de": "Gruppensolvabilität bei einer Versicherungsholdinggesellschaft"
-              },
-              "pfad": "art/235",
-              "text": true
-            },
-            {
-              "id": "art_236",
-              "art": "artikel",
-              "nummer": "236",
-              "titel": {
-                "de": "Tochterunternehmen eines Versicherungs- oder Rückversicherungsunternehmens: Bedingungen"
-              },
-              "pfad": "art/236",
-              "text": true
-            },
-            {
-              "id": "art_237",
-              "art": "artikel",
-              "nummer": "237",
-              "titel": {
-                "de": "Tochterunternehmen eines Versicherungs- oder Rückversicherungsunternehmens: Entscheidung über den Antrag"
-              },
-              "pfad": "art/237",
-              "kinder": [
-                {
-                  "id": "237.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/237/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "237.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/237/abs/2",
-                  "text": true
-                },
-                {
-                  "id": "237.003",
-                  "art": "absatz",
-                  "nummer": "3",
-                  "pfad": "art/237/abs/3",
-                  "text": true
-                },
-                {
-                  "id": "237.004",
-                  "art": "absatz",
-                  "nummer": "4",
-                  "pfad": "art/237/abs/4",
-                  "text": true
-                },
-                {
-                  "id": "237.005",
-                  "art": "absatz",
-                  "nummer": "5",
-                  "pfad": "art/237/abs/5",
-                  "text": true
-                }
-              ]
-            },
-            {
-              "id": "art_238",
-              "art": "artikel",
-              "nummer": "238",
-              "titel": {
-                "de": "Tochterunternehmen eines Versicherungs- oder Rückversicherungsunternehmens: Bestimmung der Solvenzkapitalanforderung"
-              },
-              "pfad": "art/238",
-              "kinder": [
-                {
-                  "id": "238.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/238/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "238.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/238/abs/2",
-                  "text": true
-                },
-                {
-                  "id": "238.003",
-                  "art": "absatz",
-                  "nummer": "3",
-                  "pfad": "art/238/abs/3",
-                  "text": true
-                },
-                {
-                  "id": "238.004",
-                  "art": "absatz",
-                  "nummer": "4",
-                  "pfad": "art/238/abs/4",
-                  "text": true
-                },
-                {
-                  "id": "238.005",
-                  "art": "absatz",
-                  "nummer": "5",
-                  "pfad": "art/238/abs/5",
-                  "text": true
-                }
-              ]
-            },
-            {
-              "id": "art_239",
-              "art": "artikel",
-              "nummer": "239",
-              "titel": {
-                "de": "Tochterunternehmen eines Versicherungs- oder Rückversicherungsunternehmens: Nichtbedeckung der Solvenzkapitalanforderung und der Mindestkapitalanforderung"
-              },
-              "pfad": "art/239",
-              "kinder": [
-                {
-                  "id": "239.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/239/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "239.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/239/abs/2",
-                  "text": true
-                },
-                {
-                  "id": "239.003",
-                  "art": "absatz",
-                  "nummer": "3",
-                  "pfad": "art/239/abs/3",
-                  "text": true
-                }
-              ]
-            },
-            {
-              "id": "art_240",
-              "art": "artikel",
-              "nummer": "240",
-              "titel": {
-                "de": "Tochterunternehmen eines Versicherungs- oder Rückversicherungsunternehmens: Ende der Ausnahmeregelung für ein Tochterunternehmen"
-              },
-              "pfad": "art/240",
-              "kinder": [
-                {
-                  "id": "240.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/240/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "240.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/240/abs/2",
-                  "text": true
-                }
-              ]
-            },
-            {
-              "id": "art_241",
-              "art": "artikel",
-              "nummer": "241",
-              "titel": {
-                "de": "Tochterunternehmen eines Versicherungs- oder Rückversicherungsunternehmens: Durchführungsmaßnahmen"
-              },
-              "pfad": "art/241",
-              "text": true
-            },
-            {
-              "id": "art_242",
-              "art": "artikel",
-              "nummer": "242",
-              "titel": {
-                "de": "Überprüfung"
-              },
-              "pfad": "art/242",
-              "kinder": [
-                {
-                  "id": "242.001",
-                  "art": "absatz",
-                  "nummer": "1",
-                  "pfad": "art/242/abs/1",
-                  "text": true
-                },
-                {
-                  "id": "242.002",
-                  "art": "absatz",
-                  "nummer": "2",
-                  "pfad": "art/242/abs/2",
-                  "text": true
-                }
-              ]
-            },
-            {
-              "id": "art_243",
-              "art": "artikel",
-              "nummer": "243",
-              "titel": {
-                "de": "Tochterunternehmen einer Versicherungsholdinggesellschaft"
-              },
-              "pfad": "art/243",
-              "text": true
             }
           ]
         },
