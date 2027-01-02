@@ -1147,7 +1147,7 @@
       "themen": [
         "drittparteien-auslagerung"
       ],
-      "begruendung": "Der Kriterienbereich zur Steuerung eigener Unterauftragnehmer liefert den Nachweis für die Anforderungen, die Artikel 30 DORA und die Delegierte Verordnung (EU) 2025/532 für die Untervergabe bei kritischen oder wichtigen Funktionen stellen.",
+      "begruendung": "Der Kriterienbereich zur Steuerung eigener Dienstleister (C5:2026, SSO) stützt den Nachweis zu den Anforderungen, die Artikel 30 DORA und die Delegierte Verordnung (EU) 2025/532 für die Untervergabe bei kritischen oder wichtigen Funktionen stellen. Er ersetzt die vertragliche Regelung nicht: Die namentliche Nennung der Subunternehmer ist nur Zusatzkriterium.",
       "quelle": "eigene Analyse",
       "konfidenz": "mittel",
       "geprueft": false
@@ -1167,7 +1167,7 @@
         "drittparteien-auslagerung",
         "iks"
       ],
-      "begruendung": "Ein Prüfungsbericht nach C5 kann die Überwachung des Dienstleisters stützen, ersetzt aber weder die eigene Risikobewertung nach Artikel 28 DORA noch die vertraglichen Prüfungsrechte nach Artikel 30 Absatz 3 DORA.",
+      "begruendung": "Ein Prüfungsbericht nach C5 kann die Überwachung des Dienstleisters stützen, ersetzt aber weder die eigene Risikobewertung nach Artikel 28 DORA noch die vertraglichen Prüfungsrechte nach Artikel 30 Absatz 3 DORA. In C5:2026 sind Informations- und Auditrechte der Kunden nur Zusatzkriterium (COM-02).",
       "quelle": "eigene Analyse",
       "konfidenz": "mittel",
       "geprueft": false
@@ -1186,7 +1186,7 @@
       "themen": [
         "bcm-backup"
       ],
-      "begruendung": "Der Kriterienbereich zur Fortführung des Geschäftsbetriebs zeigt, welche Wiederherstellungsziele der Anbieter zusagt. Artikel 12 DORA verlangt, dass diese Ziele zu den eigenen Vorgaben passen und die Wiederherstellung überprüft wird.",
+      "begruendung": "Der Kriterienbereich zur Fortführung des Geschäftsbetriebs belegt, dass der Anbieter Wiederherstellungsziele festlegt und seine Pläne testet; zugesagt sind die Werte erst im Vertrag. Artikel 12 DORA verlangt, dass diese Ziele zu den eigenen Vorgaben passen und die Wiederherstellung überprüft wird.",
       "quelle": "eigene Analyse",
       "konfidenz": "mittel",
       "geprueft": false

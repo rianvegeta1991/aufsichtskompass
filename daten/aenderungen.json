@@ -508,6 +508,44 @@
       "fassung": "2026-02-18",
       "art": "Erstaufnahme",
       "quelle": "https://publications.europa.eu/resource/celex/32026R0269"
+    },
+    {
+      "zeitpunkt": "2027-01-02T13:38:27Z",
+      "regelwerk": "bsi-c5",
+      "fassung": "2027-01-02",
+      "vorherige": "2026-10-01",
+      "art": "neue Fassung",
+      "neu": [
+        "z_gc",
+        "z_iam",
+        "z_inq",
+        "z_l1",
+        "z_l2",
+        "z_l3",
+        "z_pss"
+      ],
+      "geaendert": [
+        "z_am",
+        "z_bcm",
+        "z_com",
+        "z_cos",
+        "z_cry",
+        "z_dev",
+        "z_hr",
+        "z_ois",
+        "z_ops",
+        "z_pi",
+        "z_ps",
+        "z_sim",
+        "z_sp",
+        "z_sso"
+      ],
+      "entfallen": [
+        "z_idm",
+        "z_inv",
+        "z_up"
+      ],
+      "quelle": "https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/CloudComputing/Anforderungskatalog/2026/C5_2026.html"
     }
   ]
 }
