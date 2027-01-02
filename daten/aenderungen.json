@@ -854,6 +854,40 @@
         "z_k12"
       ],
       "quelle": "https://www.gdv.de/gdv/service/datenschutzkodex"
+    },
+    {
+      "zeitpunkt": "2027-01-02T13:53:01Z",
+      "regelwerk": "bsig",
+      "fassung": "2026-12-30",
+      "vorherige": "2026-12-28",
+      "art": "neue Fassung",
+      "geaendert": [
+        "par_8.6",
+        "par_8.7"
+      ],
+      "quelle": "https://www.gesetze-im-internet.de/bsig_2025/"
+    },
+    {
+      "zeitpunkt": "2027-01-02T13:53:03Z",
+      "regelwerk": "hgb",
+      "fassung": "2026-12-31",
+      "vorherige": "2026-07-09",
+      "art": "neue Fassung",
+      "geaendert": [
+        "par_257.3"
+      ],
+      "quelle": "https://www.gesetze-im-internet.de/hgb/"
+    },
+    {
+      "zeitpunkt": "2027-01-02T13:53:04Z",
+      "regelwerk": "ao",
+      "fassung": "2026-12-31",
+      "vorherige": "2026-08-31",
+      "art": "neue Fassung",
+      "geaendert": [
+        "par_147a.1"
+      ],
+      "quelle": "https://www.gesetze-im-internet.de/ao_1977/"
     }
   ]
 }

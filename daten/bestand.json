@@ -1,5 +1,5 @@
 {
-  "gebaut": "2027-01-02T13:51:04Z",
+  "gebaut": "2027-01-02T13:53:05Z",
   "bestand": {
     "ai-act": {
       "fassung": {
@@ -43,22 +43,22 @@
     },
     "ao": {
       "fassung": {
-        "id": "2026-08-31",
-        "stand": "Mon, 31 Aug 2026 19:55:08 GMT",
-        "abgerufen": "2026-12-29T17:24:48Z",
+        "id": "2026-12-31",
+        "stand": "Thu, 31 Dec 2026 21:00:42 GMT",
+        "abgerufen": "2027-01-02T13:53:04Z",
         "quelle": {
           "name": "gesetze-im-internet.de (AO 1977)",
           "url": "https://www.gesetze-im-internet.de/ao_1977/",
           "hinweis": "Auszug: nur die IT-relevanten Vorschriften (§§ 146, 146a, 146b, 147, 147a, 147b). Amtliches Werk (§ 5 UrhG). Rechtsverbindlich ist nur die amtlich veröffentlichte Fassung."
         },
-        "etag": "\"3390a-663b7e39cb53a\"",
-        "hash": "0933c39989c08de371f127a730ab0157475db21949e7e44191d70597f8c216b7",
+        "etag": "\"33834-663f451051977\"",
+        "hash": "6f48000fe7d2859e9a843603649dcfe321c2a98052b595bc4865c27dee4816bf",
         "fundstellen": 26
       },
       "sprachen": [
         "de"
       ],
-      "fassungen": 1
+      "fassungen": 2
     },
     "bafin-art16-hinweise": {
       "fassung": {
@@ -153,22 +153,22 @@
     },
     "bsig": {
       "fassung": {
-        "id": "2026-12-28",
-        "stand": "Mon, 28 Dec 2026 20:55:38 GMT",
-        "abgerufen": "2026-12-29T17:24:45Z",
+        "id": "2026-12-30",
+        "stand": "Wed, 30 Dec 2026 20:55:55 GMT",
+        "abgerufen": "2027-01-02T13:53:01Z",
         "quelle": {
           "name": "gesetze-im-internet.de (BSIG 2025)",
           "url": "https://www.gesetze-im-internet.de/bsig_2025/",
           "hinweis": "Amtliches Werk (§ 5 UrhG). Rechtsverbindlich ist nur die amtlich veröffentlichte Fassung."
         },
-        "etag": "\"d742-663b7e55ef9d6\"",
-        "hash": "ade6b55eb8e26b1cfb3173960a9a0b6de75914d2487e3ee235cc1b172bed6901",
+        "etag": "\"d6c6-663e02209547b\"",
+        "hash": "446b06ecefc7a43f271ae0ad228509a2d01be6dcfcc704ea31338a3da9b8340e",
         "fundstellen": 293
       },
       "sprachen": [
         "de"
       ],
-      "fassungen": 2
+      "fassungen": 3
     },
     "cobit2019": {
       "fassung": {
@@ -619,22 +619,22 @@
     },
     "hgb": {
       "fassung": {
-        "id": "2026-07-09",
-        "stand": "Thu, 09 Jul 2026 19:55:15 GMT",
-        "abgerufen": "2026-12-29T17:24:48Z",
+        "id": "2026-12-31",
+        "stand": "Thu, 31 Dec 2026 21:00:22 GMT",
+        "abgerufen": "2027-01-02T13:53:03Z",
         "quelle": {
           "name": "gesetze-im-internet.de (HGB)",
           "url": "https://www.gesetze-im-internet.de/hgb/",
           "hinweis": "Auszug: nur die IT-relevanten Vorschriften (§§ 238, 239, 257). Amtliches Werk (§ 5 UrhG). Rechtsverbindlich ist nur die amtlich veröffentlichte Fassung."
         },
-        "etag": "\"357b1-6633f31242eb8\"",
-        "hash": "257029941b930016514cd88c5a0f88f15c4638da1469be6b9b5798ec28922522",
+        "etag": "\"35805-663f44fd1c790\"",
+        "hash": "2c2c81a29c7dba8f4bf435a3c63b5b15e2e254a7ac51154674aeca7b1dac6a34",
         "fundstellen": 11
       },
       "sprachen": [
         "de"
       ],
-      "fassungen": 1
+      "fassungen": 2
     },
     "idw-ps330": {
       "fassung": {
@@ -1053,7 +1053,7 @@
           "url": "https://www.gesetze-im-internet.de/vag_2016/",
           "hinweis": "Amtliches Werk (§ 5 UrhG). Rechtsverbindlich ist nur die amtlich veröffentlichte Fassung."
         },
-        "etag": "\"37049-66134287f877f\"",
+        "etag": "\"37066-663e0210b4b92\"",
         "hash": "9ee767d26071a477e232aa12c25678007a48b7b0c7fd86f16ee54f291da149a5",
         "fundstellen": 1280
       },

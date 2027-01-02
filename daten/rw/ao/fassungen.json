@@ -12,6 +12,20 @@
       },
       "etag": "\"3390a-663b7e39cb53a\"",
       "hash": "0933c39989c08de371f127a730ab0157475db21949e7e44191d70597f8c216b7",
+      "gueltig_bis": "Thu, 31 Dec 2026 21:00:42 GMT",
+      "fundstellen": 26
+    },
+    {
+      "id": "2026-12-31",
+      "stand": "Thu, 31 Dec 2026 21:00:42 GMT",
+      "abgerufen": "2027-01-02T13:53:04Z",
+      "quelle": {
+        "name": "gesetze-im-internet.de (AO 1977)",
+        "url": "https://www.gesetze-im-internet.de/ao_1977/",
+        "hinweis": "Auszug: nur die IT-relevanten Vorschriften (§§ 146, 146a, 146b, 147, 147a, 147b). Amtliches Werk (§ 5 UrhG). Rechtsverbindlich ist nur die amtlich veröffentlichte Fassung."
+      },
+      "etag": "\"33834-663f451051977\"",
+      "hash": "6f48000fe7d2859e9a843603649dcfe321c2a98052b595bc4865c27dee4816bf",
       "fundstellen": 26
     }
   ]

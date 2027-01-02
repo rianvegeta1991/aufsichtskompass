@@ -12,6 +12,20 @@
       },
       "etag": "\"357b1-6633f31242eb8\"",
       "hash": "257029941b930016514cd88c5a0f88f15c4638da1469be6b9b5798ec28922522",
+      "gueltig_bis": "Thu, 31 Dec 2026 21:00:22 GMT",
+      "fundstellen": 11
+    },
+    {
+      "id": "2026-12-31",
+      "stand": "Thu, 31 Dec 2026 21:00:22 GMT",
+      "abgerufen": "2027-01-02T13:53:03Z",
+      "quelle": {
+        "name": "gesetze-im-internet.de (HGB)",
+        "url": "https://www.gesetze-im-internet.de/hgb/",
+        "hinweis": "Auszug: nur die IT-relevanten Vorschriften (§§ 238, 239, 257). Amtliches Werk (§ 5 UrhG). Rechtsverbindlich ist nur die amtlich veröffentlichte Fassung."
+      },
+      "etag": "\"35805-663f44fd1c790\"",
+      "hash": "2c2c81a29c7dba8f4bf435a3c63b5b15e2e254a7ac51154674aeca7b1dac6a34",
       "fundstellen": 11
     }
   ]
