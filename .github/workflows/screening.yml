@@ -27,8 +27,9 @@ permissions:
   contents: write
   actions: write   # um den Veroeffentlichungs-Auftrag anzustossen
 
+# Gemeinsame Gruppe mit abruf.yml: beide schreiben nach daten/ und pushen auf main.
 concurrency:
-  group: screening
+  group: daten-schreiben
   cancel-in-progress: false
 
 jobs:
@@ -36,6 +37,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Der Zweig, nicht der Stand beim Ausloesen: Wer in der Warteschlange stand,
+          # haette sonst den Commit seines Vorgaengers nicht, und der Push schluege fehl.
+          ref: main
 
       # Nur eine Abkuerzung, um das Bauen zu sparen. Massgeblich bleibt `lauf_faellig`
       # im Werkzeug; hier wird nur dann uebersprungen, wenn der heutige Lauf feststeht.
