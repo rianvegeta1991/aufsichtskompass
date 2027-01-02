@@ -18,7 +18,7 @@ import * as analyse from './analyse.js';
 import * as news from './news.js';
 import * as lernen from './lernen.js';
 
-export const APP_VERSION = '1.14';
+export const APP_VERSION = '1.15';
 
 const seite = document.getElementById('seite');
 
