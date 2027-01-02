@@ -1,7 +1,7 @@
 // Regelwerks-Bibliothek: Katalog mit Filtern. Der Katalog selbst ist eine Datei
 // (daten/regelwerke.json) – ein neues Regelwerk erscheint hier ohne Code-Änderung.
 
-import { el, leere, chip, datum, zahl, titel, externURL, VERBINDLICHKEIT, MODUS, TIEFE, kurz } from './ui.js';
+import { el, leere, chip, datum, zahl, titel, externURL, VERBINDLICHKEIT, MODUS, TIEFE, kurz, warnchip } from './ui.js';
 import * as daten from './daten.js';
 import * as nutzer from './nutzer.js';
 
@@ -29,7 +29,7 @@ export async function zeigen(wurzel) {
     el('div.kopfzeile',
       el('div.wachs',
         el('h1', 'Regelwerks-Bibliothek'),
-        el('p.unterzeile', `${bestand.length} Regelwerke im Katalog, ${bestand.filter((r) => r._fassung).length} davon mit abgerufenem Volltext. Stand des Katalogs: ${datum(k.stand)}.`)),
+        el('p.unterzeile', `${bestand.length} Regelwerke im Katalog, ${bestand.filter((r) => r._fassung && r.modus === 'original').length} im Originaltext, ${bestand.filter((r) => r._fassung && r.modus !== 'original').length} als eigene Zusammenfassung. Stand des Katalogs: ${datum(k.stand)}.`)),
     ),
     el('div.hinweis.recht',
       el('div', el('strong', 'Prüfstatus: '),
@@ -136,6 +136,7 @@ function karte(r, th) {
       chip(m[1], m[0], m[2]),
       chip(TIEFE[r.tiefe] || r.tiefe),
       r.status !== 'in Kraft' ? chip(r.status, 'warn') : null,
+      warnchip(r),
       !r.geprueft ? chip('ungeprüft', 'warn', 'Noch nicht gegen die amtliche Quelle abgeglichen') : null,
     ),
     el('h3', ziel ? el('a', { href: ziel }, r.kurzname) : r.kurzname),
@@ -147,7 +148,7 @@ function karte(r, th) {
     })),
     el('div.fuss',
       el('span', r.herausgeber),
-      r._fassung ? el('span', `Fassung ${datum(r._fassung.id)} · ${zahl(r._fassung.fundstellen)} Fundstellen`) : el('span', 'noch kein Volltext'),
+      r._fassung ? el('span', `${zahl(r._fassung.fundstellen)} Fundstellen · ${r.modus === 'zusammenfassung' ? 'Stand' : 'Quelldatei vom'} ${datum(r._fassung.id)}`) : el('span', 'noch kein Text'),
       externURL(r.quelle && r.quelle.url)
         ? el('a', { href: externURL(r.quelle.url), target: '_blank', rel: 'noopener' }, 'amtliche Quelle ↗')
         : null,

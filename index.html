@@ -273,6 +273,10 @@ code, kbd { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; fon
   font-size: .88rem;
 }
 .hinweis.recht { border-left: 4px solid var(--color-secondary); }
+/* Warnungen zur Verlaesslichkeit: dicker Rahmen ringsum UND Zeichen im Text - nicht nur Farbe. */
+.hinweis.warnung { border: 2px solid var(--color-danger); border-left-width: 6px; background: var(--color-danger-soft); font-size: .92rem; margin: 0 0 16px; }
+.warnzeile { margin: 10px 0 6px; scroll-margin-top: calc(var(--kopf-h) + 76px); }
+.laufstand { margin: 0 0 14px; font-size: .84rem; color: var(--color-text-muted); }
 .hinweis.eigen { border-left: 4px solid var(--color-warning); background: var(--color-warning-soft); }
 .hinweis.phase { border-left: 4px solid var(--color-info); background: var(--color-info-soft); }
 

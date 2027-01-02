@@ -2,7 +2,7 @@
 // Jede Fundstelle ist über einen stabilen Deep-Link erreichbar, z. B.
 // #/rw/dora/art/28/abs/4 oder #/rw/dora/eg/47.
 
-import { el, leere, chip, datum, zahl, kurz, titel, ton, tabelle, externURL, VERBINDLICHKEIT, MODUS, fehlerkarte } from './ui.js';
+import { el, leere, chip, datum, zahl, kurz, titel, ton, tabelle, externURL, VERBINDLICHKEIT, MODUS, fehlerkarte, warnkasten, warnchip, standText, WARNSTUFE } from './ui.js';
 import * as daten from './daten.js';
 import * as nutzer from './nutzer.js';
 import * as analyse from './analyse.js';
@@ -14,6 +14,7 @@ export async function zeigen(wurzel, rwId, pfad) {
     return;
   }
   titel(rw.kurzname);
+  const ersatz = rw.warnung && rw.warnung.ersatz ? await daten.regelwerk(rw.warnung.ersatz) : null;
 
   const geladen = await daten.fassungLaden(rwId, nutzer.hol('sprache'));
   if (!geladen) {
@@ -59,6 +60,8 @@ export async function zeigen(wurzel, rwId, pfad) {
     leere(lesen);
     lesen.append(werkzeugzeile(rw, fassung, struktur, ziel, sprache, glossar, begriffeAn));
 
+    const warnung = warnkasten(rw, ersatz && ersatz.kurzname);
+    if (warnung) lesen.append(warnung);
     if (rw.modus === 'zusammenfassung') lesen.append(zusammenfassungshinweis(rw, fassung));
 
     if (!ziel) {
@@ -67,7 +70,7 @@ export async function zeigen(wurzel, rwId, pfad) {
       const { kopf, knoten } = wahl(ziel, karten);
       if (kopf) lesen.append(kopf);
       for (const k of knoten) lesen.append(...knotenZeichnen(k, text, sprache, rwId, karten));
-      hervorhebenUndSpringen(lesen, ziel, glossar, begriffeAn);
+      hervorhebenUndSpringen(lesen, ziel, glossar, begriffeAn, rw);
       lesen.append(blaettern(ziel, karten, rwId, sprache));
     }
     leere(kontext).append(...kontextTeile(rw, fassung, struktur, ziel, sprache, karten, text));
@@ -285,7 +288,7 @@ function werkzeugzeile(rw, fassung, struktur, ziel, sprache, glossar, begriffeAn
   }
 
   zeile.append(el('span.punktzahl', { style: 'margin-left:auto' },
-    `Fassung ${datum(fassung.id)} · abgerufen ${datum(fassung.abgerufen)}`));
+    standText(rw, fassung)));
   return zeile;
 }
 
@@ -306,7 +309,9 @@ async function zitatKopieren(rw, fassung, ziel, sprache) {
     teile.join('\n\n'),
     '',
     `Quelle: ${rw.langtitel}`,
-    `${fassung.quelle.name}, Fassung vom ${datum(fassung.id)}, abgerufen am ${datum(fassung.abgerufen)}.`,
+    `${fassung.quelle.name}. ${standText(rw, fassung)}.`,
+    ...(rw.warnung ? [`ACHTUNG – ${WARNSTUFE[rw.warnung.stufe] || 'Hinweis'}: ${rw.warnung.text}`] : []),
+    ...(rw.modus === 'zusammenfassung' ? ['Eigene Zusammenfassung, kein Wortlaut des Originals.'] : []),
     'Rechtsverbindlich ist nur die amtlich veröffentlichte Fassung.',
     url,
   ].join('\n');
@@ -340,15 +345,16 @@ function kontextTeile(rw, fassung, struktur, ziel, sprache, karten, text) {
       el('dt', 'Typ'), el('dd', rw.typ),
       el('dt', 'Status'), el('dd', rw.status),
       rw.gueltigAb ? el('dt', 'Gültig ab') : null, rw.gueltigAb ? el('dd', datum(rw.gueltigAb)) : null,
-      el('dt', 'Fassung'), el('dd', `${datum(fassung.id)} (${zahl(fassung.fundstellen)} Fundstellen)`),
-      el('dt', 'Abgerufen'), el('dd', datum(fassung.abgerufen)),
+      el('dt', 'Stand'), el('dd', standText(rw, fassung)),
+      el('dt', 'Umfang'), el('dd', `${zahl(fassung.fundstellen)} Fundstellen`),
     ));
 
   teile.push(el('h3', 'Quelle'),
     el('p', { style: 'margin:0 0 4px' }, fassung.quelle.name),
     el('p', { style: 'margin:0 0 6px' }, el('a', { href: externURL(rw.quelle.url), target: '_blank', rel: 'noopener' },
       rw.quelle.celex ? `CELEX ${rw.quelle.celex} ↗` : 'amtliche Quelle ↗')),
-    el('div.hinweis.recht', { style: 'font-size:.8rem' }, fassung.quelle.hinweis));
+    el('div.hinweis.recht', { style: 'font-size:.8rem' }, fassung.quelle.hinweis),
+    rw.hinweis ? el('p', { style: 'margin:8px 0 0;font-size:.84rem' }, el('strong', 'Zum Bestand: '), rw.hinweis) : null);
 
   // Relevanz
   const relWahl = el('select', { 'aria-label': 'Relevanz dieses Regelwerks', style: 'width:100%' });
@@ -576,12 +582,19 @@ function begriffeSammeln(knoten, text, sprache) {
 }
 
 /** Zielmarke setzen, dorthin springen, optional Begriffe auszeichnen. */
-function hervorhebenUndSpringen(wurzel, ziel, glossar, begriffeAn) {
+function hervorhebenUndSpringen(wurzel, ziel, glossar, begriffeAn, rw) {
   if (begriffeAn && glossar.length) begriffeAuszeichnen(wurzel, glossar);
   const marke = wurzel.querySelector(`[data-fs="${CSS.escape(ziel.id)}"]`);
   if (!marke) return;
-  if (ziel.art === 'absatz') marke.classList.add('ziel');
-  requestAnimationFrame(() => marke.scrollIntoView({ block: 'start', behavior: 'auto' }));
+  // Nur zu einem Absatz wird gesprungen. Ein ganzer Artikel steht ohnehin oben - der
+  // Sprung dorthin schob die Warnung (und die Werkzeugzeile) aus dem Bild.
+  if (ziel.art !== 'absatz') return;
+  marke.classList.add('ziel');
+  const zeichen = warnchip(rw);   // der Warnkasten liegt beim Absatz ausserhalb des Bildes
+  // Als eigene Zeile DAVOR: der Absatz ist ein Raster aus Marke und Text.
+  const zeile = zeichen ? el('div.warnzeile', zeichen) : null;
+  if (zeile) marke.before(zeile);
+  requestAnimationFrame(() => (zeile || marke).scrollIntoView({ block: 'start', behavior: 'auto' }));
 }
 
 function begriffeAuszeichnen(wurzel, glossar) {

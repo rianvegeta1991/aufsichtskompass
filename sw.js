@@ -5,7 +5,7 @@
 // EINZELN gecacht (cache.add statt addAll): sonst legt eine einzige fehlende Datei
 // den ganzen Offline-Betrieb lahm.
 
-const CACHE = 'aufsichtskompass-v17';
+const CACHE = 'aufsichtskompass-v18';
 
 const GERUEST = [
   './',
@@ -34,6 +34,7 @@ const GERUEST = [
   'daten/meldepflichten.json',
   'daten/rollen.json',
   'daten/taxonomie.json',
+  'daten/screening-laeufe.json',
   'daten/news/index.json',
   'daten/lernen/lektionen.json',
   'daten/lernen/quizzes.json',

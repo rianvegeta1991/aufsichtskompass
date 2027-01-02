@@ -66,6 +66,43 @@ export const MODUS = {
 
 export const TIEFE = { voll: 'volle Tiefe', mittel: 'mittlere Tiefe', grob: 'grobe Übersicht' };
 
+/** Verlässlichkeitswarnungen aus dem Katalog (`warnung.stufe`). */
+export const WARNSTUFE = {
+  unvollstaendig: 'Text unvollständig',
+  ursprungsfassung: 'Ursprungsfassung ohne Änderungen',
+  'ausser-anwendung': 'Nicht mehr in Anwendung',
+  veraltet: 'Neuere Fassung erschienen',
+};
+
+/** Chip für Listen; ohne Warnung `null`. */
+export function warnchip(rw) {
+  const w = rw && rw.warnung;
+  return w ? chip('⚠ ' + (WARNSTUFE[w.stufe] || 'Achtung'), 'warn', w.text) : null;
+}
+
+/** Kasten über dem Text: dort, wo gelesen wird, nicht nur im Katalog. */
+export function warnkasten(rw, ersatzName) {
+  const w = rw && rw.warnung;
+  if (!w) return null;
+  return el('div.hinweis.warnung', { role: 'note' },
+    el('div',
+      el('strong', `⚠ ${WARNSTUFE[w.stufe] || 'Achtung'}. `), w.text,
+      w.ersatz ? el('span', ' ', el('a', { href: `#/rw/${w.ersatz}` }, `→ ${ersatzName || w.ersatz}`)) : null,
+      externURL(rw.quelle && rw.quelle.url)
+        ? el('span', ' ', el('a', { href: externURL(rw.quelle.url), target: '_blank', rel: 'noopener' }, 'Zum Original ↗')) : null));
+}
+
+/**
+ * Welcher Stand liegt vor? Bei Abrufen ist `fassung.id` der Zeitstempel der Quelldatei,
+ * NICHT das Datum der Rechtsänderung: DORA hieße sonst „Fassung vom 15.10.2024". Das
+ * amtliche Datum steht, wo bekannt, im Katalog unter `amtlicheFassung`.
+ */
+export function standText(rw, fassung) {
+  if (rw.modus === 'zusammenfassung') return `Zusammenfassung, Stand ${datum(fassung.id)}`;
+  const amtlich = rw.amtlicheFassung ? rw.amtlicheFassung + ' · ' : '';
+  return `${amtlich}Quelldatei vom ${datum(fassung.id)}, abgerufen am ${datum(fassung.abgerufen)}`;
+}
+
 /** Datum "2024-10-15" oder ISO-Zeitpunkt deutsch ausgeben. */
 export function datum(s) {
   if (!s) return '–';

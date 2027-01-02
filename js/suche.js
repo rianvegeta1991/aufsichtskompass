@@ -163,6 +163,7 @@ export async function suchen(frage, optionen = {}) {
         regelwerk: idx.regelwerk,
         kurzname: rw ? rw.kurzname : idx.regelwerk,
         modus: rw ? rw.modus : 'original',
+        rw,
         id: dok.id,
         pfad: dok.pfad,
         bezeichnung: dok.b,

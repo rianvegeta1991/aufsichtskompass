@@ -7,7 +7,7 @@
 //   #/themen  ·  #/themen/iks  ·  #/aenderungen  ·  #/quellen  ·  #/lesezeichen
 // 404.html rechnet zusätzlich Pfad-Adressen (…/dora/art/28) in diese Hash-Form um.
 
-import { el, leere, chip, datum, zahl, titel, kurz, tabelle, fehlerkarte, ton, externURL, textLaden, VERBINDLICHKEIT, MODUS } from './ui.js';
+import { el, leere, chip, datum, zahl, titel, kurz, tabelle, fehlerkarte, ton, externURL, textLaden, warnchip, VERBINDLICHKEIT, MODUS } from './ui.js';
 import * as daten from './daten.js';
 import * as nutzer from './nutzer.js';
 import * as bibliothek from './bibliothek.js';
@@ -18,7 +18,7 @@ import * as analyse from './analyse.js';
 import * as news from './news.js';
 import * as lernen from './lernen.js';
 
-export const APP_VERSION = '1.15';
+export const APP_VERSION = '1.16';
 
 const seite = document.getElementById('seite');
 
@@ -130,7 +130,34 @@ function adresse() {
   return { roh, teile };
 }
 
+// Scrollposition: Ein neuer Aufruf beginnt oben, Zurück/Vor kehrt an die alte Stelle
+// zurück. Ohne das öffnete sich jede Seite auf der Höhe der vorigen. Jeder Eintrag im
+// Verlauf bekommt eine Nummer; trägt er beim Ankommen schon eine, war es Zurück oder Vor.
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+const hoehen = new Map();
+let verlaufNr = 0;
+let hierNr = null;
+addEventListener('scroll', () => { if (hierNr !== null) hoehen.set(hierNr, scrollY); }, { passive: true });
+
+function scrollVorbereiten() {
+  hierNr = null;
+  const alt = history.state && history.state.nr;
+  const nr = alt || `${Date.now()}-${++verlaufNr}`;
+  if (!alt) history.replaceState({ ...(history.state || {}), nr }, '');
+  scrollTo(0, 0);
+  return { nr, ziel: alt ? hoehen.get(alt) : undefined };
+}
+
+function scrollAbschliessen({ nr, ziel }) {
+  // Zwei Bilder warten: der Viewer springt im ersten selbst zur Fundstelle.
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    if (ziel !== undefined) scrollTo(0, ziel);
+    hierNr = nr;
+  }));
+}
+
 async function leiten() {
+  const verlauf = scrollVorbereiten();
   const { teile } = adresse();
   const wurzel = teile[0] || '';
   await navZeichnen(wurzel);
@@ -159,6 +186,7 @@ async function leiten() {
     leere(seite).append(fehlerkarte('Beim Laden der Daten ist etwas schiefgegangen.', e.message));
   }
   document.getElementById('inhalt').focus({ preventScroll: true });
+  scrollAbschliessen(verlauf);
 }
 
 // ------------------------------------------------------------------- Startseite
@@ -176,9 +204,10 @@ async function start(wurzel) {
     el('div.kopfzeile', el('div.wachs',
       el('h1', 'Aufsichtskompass'),
       el('p.unterzeile', 'IT-Compliance und IT-Governance für deutsche Versicherungsunternehmen unter Solvency II – Wissensbasis, Analysewerkzeug, Frühwarnsystem und Lernplattform.'))),
+    await news.laufstand(),
     el('div.gitter.drei',
       kennzahl(zahl(k.regelwerke.length), 'Regelwerke im Katalog', '#/bibliothek'),
-      kennzahl(zahl(volltexte.length), 'davon mit Volltext', '#/bibliothek'),
+      kennzahl(zahl(volltexte.filter((x) => x.r.modus === 'original').length), 'davon im Originaltext', '#/bibliothek'),
       kennzahl(zahl(fundstellen), 'adressierbare Fundstellen', '#/suche/Informationsregister'),
       kennzahl(zahl(level2), 'DORA-Level-2-Rechtsakte', '#/rw/dora')),
   );
@@ -332,6 +361,7 @@ async function suchseite(wurzel, frage) {
       el('div.zeile',
         el('a.chip', { href: `#/rw/${t.regelwerk}`, style: 'text-decoration:none' }, t.kurzname),
         chip(t.modus === 'original' ? 'Originaltext' : 'Zusammenfassung', t.modus === 'original' ? 'original' : 'zusammenfassung'),
+        warnchip(t.rw),
         el('span.punktzahl', `Punkte ${t.punkte.toFixed(2)} · ${t.gefunden.length}/${begriffe.length} Begriffe`)),
       el('h3', el('a', { href: `#/rw/${t.regelwerk}/${t.pfad}` }, t.bezeichnung)),
       el('p.ausschnitt', ...suche.hervorheben(t.ausschnitt, begriffe))));
@@ -381,7 +411,7 @@ async function themenseite(wurzel, id) {
               const m = MODUS[r.modus] || ['', r.modus || '', ''];
               return [
                 el('a', { href: `#/rw/${s.rw}/${s.pfad}` }, bez.get(`${s.rw}|${s.pfad}`) || s.pfad),
-                el('a', { href: `#/rw/${s.rw}` }, name(s.rw)),
+                el('span', el('a', { href: `#/rw/${s.rw}` }, name(s.rw)), ' ', warnchip(r)),
                 chip(v[1], v[0]),
                 chip(m[1], m[0]),
               ];

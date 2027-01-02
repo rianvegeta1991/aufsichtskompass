@@ -83,6 +83,8 @@ export async function zeigen(wurzel, unterseite = '') {
       el('div', el('a.knopf', { href: '#/newsfeed/protokoll' }, 'Protokoll der Läufe'))),
   );
 
+  wurzel.append(await laufstand());
+
   const filter = { text: '', kategorie: '', quelle: '', monat: v.monate[0].monat, nurUngelesen: false, nurGemerkt: false };
   const leiste = el('div.filterleiste');
   const liste = el('div');
@@ -233,12 +235,41 @@ function karte(m) {
   return k;
 }
 
+// --------------------------------------------------------- Lebenszeichen
+
+const laeufe = () => fetch('daten/screening-laeufe.json', { cache: 'no-cache' })
+  .then((a) => (a.ok ? a.json() : null)).catch(() => null);
+
+/**
+ * Lebenszeichen des Screenings. Gerechnet wird im Browser: Im Dezember 2026 stand der
+ * Auftrag 25 Tage still, jeder Lauf war grün und die App zeigte nichts davon.
+ */
+export async function laufstand() {
+  const d = await laeufe();
+  const l = d && d.laeufe && d.laeufe[0];
+  if (!l) return el('div.hinweis.warnung', { role: 'status' }, el('div', el('strong', '⚠ Kein Screening-Lauf protokolliert. '), 'Ob es neue Meldungen gibt, ist unbekannt.'));
+  const stunden = (Date.now() - new Date(l.start).getTime()) / 3600000;
+  const wann = new Date(l.start).toLocaleString('de-DE', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+  const ausfall = (l.quellen || []).filter((q) => q.status === 'Fehler' || q.status === 'Warnung').map((q) => q.name);
+  const protokollLink = el('a', { href: '#/newsfeed/protokoll' }, 'Protokoll');
+  if (stunden > 36) {
+    return el('div.hinweis.warnung', { role: 'status' }, el('div',
+      el('strong', `⚠ Seit ${Math.floor(stunden / 24)} ${Math.floor(stunden / 24) === 1 ? 'Tag' : 'Tagen'} kein Screening-Lauf. `),
+      `Der letzte war am ${wann} Uhr. Die Meldungen sind unvollständig, bitte bei BaFin, EIOPA und BSI direkt nachsehen. `, protokollLink));
+  }
+  if (ausfall.length) {
+    return el('div.hinweis.warnung', { role: 'status' }, el('div',
+      el('strong', '⚠ Letztes Screening mit Ausfällen. '), `${wann} Uhr, nicht erreichbar oder auffällig: ${ausfall.join(', ')}. `, protokollLink));
+  }
+  return el('p.laufstand', { role: 'status' }, el('span', { 'aria-hidden': 'true' }, '✓ '), `Letztes Screening: ${wann} Uhr, alle Quellen erreichbar. `, protokollLink);
+}
+
 // ------------------------------------------------------------------ Protokoll
 
 async function protokoll(wurzel) {
   titel('Screening-Protokoll');
   leere(wurzel);
-  const d = await fetch('daten/screening-laeufe.json').then((a) => a.json()).catch(() => null);
+  const d = await laeufe();
   wurzel.append(
     el('div.kopfzeile', el('div.wachs',
       el('p.brotkrumen', el('a', { href: '#/newsfeed' }, 'Screening'), ' › Protokoll'),
