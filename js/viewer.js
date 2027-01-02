@@ -7,6 +7,8 @@ import * as daten from './daten.js';
 import * as nutzer from './nutzer.js';
 import * as analyse from './analyse.js';
 
+const themenNamen = new Map();
+
 export async function zeigen(wurzel, rwId, pfad) {
   const rw = await daten.regelwerk(rwId);
   if (!rw) {
@@ -15,6 +17,8 @@ export async function zeigen(wurzel, rwId, pfad) {
   }
   titel(rw.kurzname);
   const ersatz = rw.warnung && rw.warnung.ersatz ? await daten.regelwerk(rw.warnung.ersatz) : null;
+
+  for (const t of (await daten.themen()).themen) themenNamen.set(t.id, t.name);
 
   const geladen = await daten.fassungLaden(rwId, nutzer.hol('sprache'));
   if (!geladen) {
@@ -295,9 +299,12 @@ function werkzeugzeile(rw, fassung, struktur, ziel, sprache, glossar, begriffeAn
 async function zitatKopieren(rw, fassung, ziel, sprache) {
   const geladen = await daten.fassungLaden(rw.id, sprache);
   const teile = [];
+  // Listen sind verschachtelt (`u`); ohne den Abstieg fehlten dem Zitat die Unterpunkte.
+  const punkte = (l, tiefe = 0) => l.map((p) => '  '.repeat(tiefe) + `${p.m} ${p.t || ''}`.trim()
+    + (p.u && p.u.length ? '\n' + punkte(p.u, tiefe + 1) : '')).join('\n');
   const sammle = (id) => {
     const t = geladen.text[id];
-    if (t) teile.push(t.b.map((b) => b.art === 'p' ? b.t : b.p.map((p) => `${p.m} ${p.t}`).join('\n')).join('\n'));
+    if (t) teile.push(t.b.map((b) => (b.art === 'liste' ? punkte(b.p) : b.t || '')).filter(Boolean).join('\n'));
   };
   sammle(ziel.id);
   for (const k of ziel.kinder || []) sammle(k.id);
@@ -375,7 +382,7 @@ function kontextTeile(rw, fassung, struktur, ziel, sprache, karten, text) {
   if (rw.themen && rw.themen.length) {
     teile.push(el('h3', 'Themen'),
       el('div', { style: 'display:flex;flex-wrap:wrap;gap:6px' },
-        rw.themen.map((t) => el('a.chip', { href: `#/themen/${t}`, style: 'text-decoration:none' }, t))));
+        rw.themen.map((t) => el('a.chip', { href: `#/themen/${t}`, style: 'text-decoration:none' }, themenNamen.get(t) || t))));
   }
 
   const fussBox = el('div');

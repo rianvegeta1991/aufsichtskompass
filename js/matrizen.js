@@ -1,4 +1,4 @@
-// Interdependenzen: Mapping-Matrix, Heatmap, Meldepflichten, Rollen, Graph, Zeitstrahl.
+// Zusammenhänge: Mapping-Matrix, Heatmap, Meldepflichten, Rollen, Graph.
 //
 // Grundsatz der Darstellung: In jeder Zelle steht die Zahl oder ein Zeichen - Farbe ist
 // immer nur Zugabe, nie der einzige Träger der Aussage. Die Heatmap arbeitet deshalb mit
@@ -8,6 +8,7 @@ import { el, leere, chip, datum, zahl, kurz, titel, tabelle, exportknoepfe, fehl
 import * as daten from './daten.js';
 import * as analyse from './analyse.js';
 import * as nutzer from './nutzer.js';
+import * as termine from './termine.js';
 
 const ANSICHTEN = [
   ['', 'Mapping-Matrix'],
@@ -15,15 +16,16 @@ const ANSICHTEN = [
   ['meldepflichten', 'Meldepflichten'],
   ['rollen', 'Rollen & Three Lines'],
   ['graph', 'Graph'],
-  ['zeitstrahl', 'Zeitstrahl'],
 ];
 
 export async function zeigen(wurzel, ansicht = '') {
-  titel('Interdependenzen');
+  // Alte Adresse: Der Zeitstrahl ist seit v1.17 die Termine-Seite.
+  if (ansicht === 'zeitstrahl') return termine.zeigen(wurzel);
+  titel('Zusammenhänge');
   leere(wurzel);
   wurzel.append(
     el('div.kopfzeile', el('div.wachs',
-      el('h1', 'Interdependenzen'),
+      el('h1', { meldepflichten: 'Meldepflichten', rollen: 'Rollen & drei Verteidigungslinien' }[ansicht] || 'Zusammenhänge'),
       el('p.unterzeile', 'Wie die Vorgaben zusammenhängen: fachliche Beziehungen mit Begründung, dazu die Verweise, die in den Texten selbst stehen.'))),
     el('div.reiter.reiter-breit', { role: 'tablist' },
       ANSICHTEN.map(([pfad, name]) => el('a', {
@@ -42,7 +44,6 @@ export async function zeigen(wurzel, ansicht = '') {
       case 'meldepflichten': await meldeMatrix(raum); break;
       case 'rollen': await rollenMatrix(raum); break;
       case 'graph': await graph(raum); break;
-      case 'zeitstrahl': await zeitstrahl(raum); break;
       default: raum.append(fehlerkarte(`Die Ansicht „${ansicht}" gibt es nicht.`));
     }
   } catch (e) {
@@ -408,39 +409,5 @@ async function graph(raum) {
           el('a', { href: `#/rw/${id}` }, name(id)),
           String([...paare.entries()].filter(([s]) => s.split('|').includes(id)).reduce((n, [, e]) => n + e.anzahl, 0)),
         ]).sort((a, z) => Number(z[1]) - Number(a[1])))),
-  );
-}
-
-// ------------------------------------------------------------------- Zeitstrahl
-
-async function zeitstrahl(raum) {
-  const [k, b] = await Promise.all([daten.katalog(), daten.bestand()]);
-  const punkte = [];
-  for (const r of k.regelwerke) {
-    if (r.gueltigAb) {
-      punkte.push({ zeit: r.gueltigAb, rw: r.id, name: r.kurzname, was: 'gilt seit', art: 'recht' });
-    }
-    const e = b.bestand && b.bestand[r.id];
-    if (e) {
-      punkte.push({ zeit: e.fassung.id, rw: r.id, name: r.kurzname, was: 'Fassung im Bestand', art: 'fassung' });
-    }
-  }
-  punkte.sort((a, z) => String(z.zeit).localeCompare(String(a.zeit)));
-
-  const jahre = [...new Set(punkte.map((p) => String(p.zeit).slice(0, 4)))];
-  raum.append(
-    el('div.hinweis.recht', { style: 'margin:14px 0' },
-      el('div', el('strong', 'Zwei Sorten Einträge: '),
-        '„gilt seit" stammt aus dem Katalog und ist dort teils noch ungeprüft. „Fassung im Bestand" ist der Stand der Fassung, die die App abgerufen hat – nicht das Datum der Rechtsänderung.')),
-    el('div.karte.zeitstrahl',
-      jahre.map((j) => el('div.jahr',
-        el('div.jahr-marke', j),
-        el('div.jahr-liste', punkte.filter((p) => String(p.zeit).startsWith(j)).map((p) => el('div.zeitpunkt',
-          el('span.chip' + (p.art === 'recht' ? '.bindend' : ''), p.was),
-          el('a', { href: `#/rw/${p.rw}` }, p.name),
-          el('span.punktzahl', datum(p.zeit))))))),
-    ),
-    exportknoepfe('zeitstrahl', ['Datum', 'Regelwerk', 'Ereignis'],
-      () => punkte.map((p) => [p.zeit, p.name, p.was])),
   );
 }

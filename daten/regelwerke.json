@@ -39,7 +39,10 @@
       ],
       "geprueft": true,
       "hinweis": "Schwerpunkt der Anwendung. Anwendbar seit 17.01.2025.",
-      "amtlicheFassung": "ABl. L 333 vom 27.12.2022"
+      "amtlicheFassung": "ABl. L 333 vom 27.12.2022",
+      "kuerzel": [
+        "DORA"
+      ]
     },
     {
       "id": "dora-rts-1774",
@@ -73,7 +76,11 @@
         "bcm-backup"
       ],
       "geprueft": true,
-      "hinweis": null
+      "hinweis": null,
+      "kuerzel": [
+        "RTS 2024/1774",
+        "2024/1774"
+      ]
     },
     {
       "id": "dora-rts-1772",
@@ -99,7 +106,11 @@
         "ikt-risikomanagement"
       ],
       "geprueft": true,
-      "hinweis": null
+      "hinweis": null,
+      "kuerzel": [
+        "RTS 2024/1772",
+        "2024/1772"
+      ]
     },
     {
       "id": "dora-rts-1773",
@@ -126,7 +137,11 @@
         "leitungsorgan"
       ],
       "geprueft": true,
-      "hinweis": null
+      "hinweis": null,
+      "kuerzel": [
+        "RTS 2024/1773",
+        "2024/1773"
+      ]
     },
     {
       "id": "dora-its-2956",
@@ -153,7 +168,11 @@
         "asset-konfiguration"
       ],
       "geprueft": true,
-      "hinweis": null
+      "hinweis": null,
+      "kuerzel": [
+        "ITS 2024/2956",
+        "2024/2956"
+      ]
     },
     {
       "id": "dora-rts-301",
@@ -178,7 +197,11 @@
         "incident-meldewesen"
       ],
       "geprueft": true,
-      "hinweis": null
+      "hinweis": null,
+      "kuerzel": [
+        "RTS 2025/301",
+        "2025/301"
+      ]
     },
     {
       "id": "dora-its-302",
@@ -203,7 +226,11 @@
         "incident-meldewesen"
       ],
       "geprueft": true,
-      "hinweis": null
+      "hinweis": null,
+      "kuerzel": [
+        "ITS 2025/302",
+        "2025/302"
+      ]
     },
     {
       "id": "dora-rts-1190",
@@ -228,7 +255,11 @@
         "resilienztests"
       ],
       "geprueft": true,
-      "hinweis": "Langtitel hier gekürzt; der vollständige amtliche Titel steht in der Fassung selbst."
+      "hinweis": "Langtitel hier gekürzt; der vollständige amtliche Titel steht in der Fassung selbst.",
+      "kuerzel": [
+        "RTS 2025/1190",
+        "2025/1190"
+      ]
     },
     {
       "id": "dora-rts-532",
@@ -253,7 +284,11 @@
         "drittparteien-auslagerung"
       ],
       "geprueft": true,
-      "hinweis": null
+      "hinweis": null,
+      "kuerzel": [
+        "RTS 2025/532",
+        "2025/532"
+      ]
     },
     {
       "id": "dora-dv-1502",
@@ -363,7 +398,7 @@
       "herausgeber": "BaFin",
       "verbindlichkeit": "auslegung",
       "status": "in Kraft",
-      "gueltigAb": "2025-07-14",
+      "gueltigAb": "2025-10-14",
       "gueltigBis": null,
       "quelle": {
         "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Rundschreiben/2025/rs_rundschreiben_09_25_va.html",
@@ -383,7 +418,10 @@
         "funktionstrennung"
       ],
       "geprueft": true,
-      "hinweis": "Rundschreiben 09/2025 (VA) vom 14.07.2025, Volltext über bafin.de. Zitiert wird nach Randziffern – die Deep-Links folgen dem (rz/31 für Rz. 31). Volltext ist nach den Nutzungsbedingungen der BaFin zulässig: unverändert und mit Quellenangabe."
+      "hinweis": "Rundschreiben 09/2025 (VA) vom 14.07.2025, in Kraft seit 14.10.2025 (Rz. 12), Volltext über bafin.de. Zitiert wird nach Randziffern – die Deep-Links folgen dem (rz/31 für Rz. 31). Volltext ist nach den Nutzungsbedingungen der BaFin zulässig: unverändert und mit Quellenangabe.",
+      "kuerzel": [
+        "MaGo"
+      ]
     },
     {
       "id": "mago-kleine-vu",
@@ -413,7 +451,10 @@
         "funktionstrennung"
       ],
       "geprueft": true,
-      "hinweis": "Rundschreiben 01/2020 (VA) vom 06.03.2020, in Kraft seit 01.04.2020 (Rz. 8), Volltext über bafin.de (abgerufen am 02.01.2027, ohne Aufhebungsvermerk). Gilt für Erstversicherungsunternehmen unter Aufsicht der BaFin, die die Voraussetzungen des § 211 VAG erfüllen (Rz. 3). Die Neufassung der MaGo für SII-VU hebt nur das Rundschreiben 02/2017 (VA) auf und nimmt kleine Unternehmen ausdrücklich aus (dort Rz. 2). DORA gilt nach Artikel 2 Absatz 3 Buchstabe b nicht für Versicherer im Sinne von Artikel 4 der Solvabilität-II-Richtlinie, also im Regelfall nicht für Unternehmen nach § 211 VAG – anders, wenn ein Unternehmen auf Antrag nicht als kleines behandelt wird (§ 211 Absatz 4 VAG). Ab 30.01.2027 hebt die Richtlinie (EU) 2025/2 die Schwellen des Artikels 4 an, der Kreis der Ausgenommenen wird also größer. Achtung: Rz. 7 und 58 verweisen noch auf die VAIT, die mit Ablauf des 16.01.2025 aufgehoben sind. Nach dem BaFin-Schreiben vom 19.12.2024 müssen auch Unternehmen außerhalb von DORA IKT- und Cyberrisiken im Rahmen der ordnungsgemäßen Geschäftsorganisation angemessen behandeln."
+      "hinweis": "Rundschreiben 01/2020 (VA) vom 06.03.2020, in Kraft seit 01.04.2020 (Rz. 8), Volltext über bafin.de (abgerufen am 02.01.2027, ohne Aufhebungsvermerk). Gilt für Erstversicherungsunternehmen unter Aufsicht der BaFin, die die Voraussetzungen des § 211 VAG erfüllen (Rz. 3). Die Neufassung der MaGo für SII-VU hebt nur das Rundschreiben 02/2017 (VA) auf und nimmt kleine Unternehmen ausdrücklich aus (dort Rz. 2). DORA gilt nach Artikel 2 Absatz 3 Buchstabe b nicht für Versicherer im Sinne von Artikel 4 der Solvabilität-II-Richtlinie, also im Regelfall nicht für Unternehmen nach § 211 VAG – anders, wenn ein Unternehmen auf Antrag nicht als kleines behandelt wird (§ 211 Absatz 4 VAG). Ab 30.01.2027 hebt die Richtlinie (EU) 2025/2 die Schwellen des Artikels 4 an, der Kreis der Ausgenommenen wird also größer. Achtung: Rz. 7 und 58 verweisen noch auf die VAIT, die mit Ablauf des 16.01.2025 aufgehoben sind. Nach dem BaFin-Schreiben vom 19.12.2024 müssen auch Unternehmen außerhalb von DORA IKT- und Cyberrisiken im Rahmen der ordnungsgemäßen Geschäftsorganisation angemessen behandeln.",
+      "kuerzel": [
+        "MaGo kleine VU"
+      ]
     },
     {
       "id": "bafin-dora-mitteilung",
@@ -547,7 +588,10 @@
         "funktionstrennung"
       ],
       "geprueft": true,
-      "hinweis": "Vollständig aufgenommen. Fachlicher Schwerpunkt: §§ 23–32 (Geschäftsorganisation, Ausgliederung) und § 35 (Prüfung durch den Abschlussprüfer). Amtliches Werk, § 5 UrhG."
+      "hinweis": "Vollständig aufgenommen. Fachlicher Schwerpunkt: §§ 23–32 (Geschäftsorganisation, Ausgliederung) und § 35 (Prüfung durch den Abschlussprüfer). Amtliches Werk, § 5 UrhG.",
+      "kuerzel": [
+        "VAG"
+      ]
     },
     {
       "id": "bsig",
@@ -574,7 +618,10 @@
         "leitungsorgan"
       ],
       "geprueft": true,
-      "hinweis": "Verhältnis zu DORA (lex specialis, Ausnahmen, Meldewege) ist über Mappings abzubilden. Inkrafttreten laut Auftrag 06.12.2025 – noch gegen das Verkündungsblatt abzugleichen."
+      "hinweis": "Verhältnis zu DORA (lex specialis, Ausnahmen, Meldewege) ist über Mappings abzubilden. Inkrafttreten laut Auftrag 06.12.2025 – noch gegen das Verkündungsblatt abzugleichen.",
+      "kuerzel": [
+        "BSIG"
+      ]
     },
     {
       "id": "nis2",
@@ -600,7 +647,11 @@
         "ikt-risikomanagement"
       ],
       "geprueft": true,
-      "hinweis": null
+      "hinweis": null,
+      "kuerzel": [
+        "NIS2",
+        "NIS-2"
+      ]
     },
     {
       "id": "sii-rl",
@@ -634,7 +685,11 @@
         "text": "Spätere Änderungen sind nicht eingearbeitet. Ab 30.01.2027 gelten zusätzlich die Änderungen der Richtlinie (EU) 2025/2.",
         "ersatz": "sii-review-rl"
       },
-      "amtlicheFassung": "ABl. L 335 vom 17.12.2009"
+      "amtlicheFassung": "ABl. L 335 vom 17.12.2009",
+      "kuerzel": [
+        "Solvency II",
+        "SII-RL"
+      ]
     },
     {
       "id": "sii-dvo",
@@ -668,7 +723,11 @@
         "text": "Spätere Änderungen sind nicht eingearbeitet. Ab 30.01.2027 gelten zusätzlich die Änderungen der Delegierten Verordnung (EU) 2026/269.",
         "ersatz": "sii-dvo-2026-269"
       },
-      "amtlicheFassung": "ABl. L 12 vom 17.01.2015"
+      "amtlicheFassung": "ABl. L 12 vom 17.01.2015",
+      "kuerzel": [
+        "DVO 2015/35",
+        "Solvency II DVO"
+      ]
     },
     {
       "id": "dsgvo",
@@ -695,7 +754,11 @@
         "drittparteien-auslagerung"
       ],
       "geprueft": true,
-      "hinweis": "IT-relevante Teile: Art. 5, 24, 25, 28, 30, 32–36."
+      "hinweis": "IT-relevante Teile: Art. 5, 24, 25, 28, 30, 32–36.",
+      "kuerzel": [
+        "DSGVO",
+        "GDPR"
+      ]
     },
     {
       "id": "bdsg",
@@ -719,7 +782,10 @@
         "datenschutz"
       ],
       "geprueft": true,
-      "hinweis": null
+      "hinweis": null,
+      "kuerzel": [
+        "BDSG"
+      ]
     },
     {
       "id": "ai-act",
@@ -750,7 +816,12 @@
         "stufe": "ursprungsfassung",
         "text": "Die Änderungen durch die Verordnung (EU) 2026/1744 sind nicht eingearbeitet. Die Hochrisiko-Pflichten gelten erst ab 02.12.2027 (Anhang III) bzw. 02.08.2028 (Anhang I); der hier gezeigte Artikel 113 nennt noch die alten Daten.",
         "ersatz": "ai-omnibus"
-      }
+      },
+      "kuerzel": [
+        "AI Act",
+        "KI-VO",
+        "KI-Verordnung"
+      ]
     },
     {
       "id": "ai-omnibus",
@@ -866,7 +937,10 @@
         "drittparteien-auslagerung"
       ],
       "geprueft": true,
-      "hinweis": "Meldepflichten für ausgenutzte Schwachstellen und schwerwiegende Sicherheitsvorfälle gelten seit 11.09.2026, die übrigen Hauptpflichten gelten ab 11.12.2027 (nach Angaben der Kommission, nicht am Amtsblatt-Text nachgerechnet)."
+      "hinweis": "Meldepflichten nach Artikel 14 gelten seit 11.09.2026, die übrigen Pflichten ab 11.12.2027 (Artikel 71 Absatz 2, am Wortlaut geprüft).",
+      "kuerzel": [
+        "CRA"
+      ]
     },
     {
       "id": "data-act",
@@ -891,7 +965,10 @@
         "datenschutz"
       ],
       "geprueft": true,
-      "hinweis": "Relevant vor allem für Cloud-Wechsel und Datenportabilität."
+      "hinweis": "Relevant vor allem für Cloud-Wechsel und Datenportabilität.",
+      "kuerzel": [
+        "Data Act"
+      ]
     },
     {
       "id": "eiopa-governance",
@@ -997,7 +1074,10 @@
         "asset-konfiguration"
       ],
       "geprueft": true,
-      "hinweis": "Als Auszug aufgenommen: nur §§ 238, 239 und 257 (Buchführung, Aufbewahrung). Das übrige HGB ist für die IT-Compliance ohne Belang."
+      "hinweis": "Als Auszug aufgenommen: nur §§ 238, 239 und 257 (Buchführung, Aufbewahrung). Das übrige HGB ist für die IT-Compliance ohne Belang.",
+      "kuerzel": [
+        "HGB"
+      ]
     },
     {
       "id": "ao",
@@ -1022,7 +1102,10 @@
         "logging-monitoring"
       ],
       "geprueft": true,
-      "hinweis": "Als Auszug aufgenommen: nur §§ 146, 146a, 146b, 147, 147a und 147b (Ordnungsvorschriften, elektronische Aufzeichnungen, Aufbewahrung, Datenzugriff)."
+      "hinweis": "Als Auszug aufgenommen: nur §§ 146, 146a, 146b, 147, 147a und 147b (Ordnungsvorschriften, elektronische Aufzeichnungen, Aufbewahrung, Datenzugriff).",
+      "kuerzel": [
+        "AO"
+      ]
     },
     {
       "id": "gobd",
@@ -1165,7 +1248,11 @@
         "awareness"
       ],
       "geprueft": true,
-      "hinweis": "Kostenpflichtige Norm, kein Volltext. Aufgenommen als eigene Zusammenfassung: Klauseln 4 bis 10 und alle 93 Annex-A-Controls, je mit Zweck, Kernanforderungen, typischen Nachweisen und Bezügen. Kennungen und Titel sind noch gegen die Norm abzugleichen."
+      "hinweis": "Kostenpflichtige Norm, kein Volltext. Aufgenommen als eigene Zusammenfassung: Klauseln 4 bis 10 und alle 93 Annex-A-Controls, je mit Zweck, Kernanforderungen, typischen Nachweisen und Bezügen. Kennungen und Titel sind noch gegen die Norm abzugleichen.",
+      "kuerzel": [
+        "ISO 27001",
+        "ISO27001"
+      ]
     },
     {
       "id": "iso27002",
@@ -1193,7 +1280,11 @@
         "logging-monitoring"
       ],
       "geprueft": false,
-      "hinweis": "Kein zulässiger Volltext. Die 93 Controls der Ausgabe 2022 als eigene Zusammenfassung, nach Zweck, Umsetzungshinweisen und Nachweisen; entsprechen eins zu eins Annex A der ISO/IEC 27001:2022. Aus dem Gedächtnis, gegen die Norm abzugleichen."
+      "hinweis": "Kein zulässiger Volltext. Die 93 Controls der Ausgabe 2022 als eigene Zusammenfassung, nach Zweck, Umsetzungshinweisen und Nachweisen; entsprechen eins zu eins Annex A der ISO/IEC 27001:2022. Aus dem Gedächtnis, gegen die Norm abzugleichen.",
+      "kuerzel": [
+        "ISO 27002",
+        "ISO27002"
+      ]
     },
     {
       "id": "iso27005",

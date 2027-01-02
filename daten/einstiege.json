@@ -1,0 +1,64 @@
+{
+  "stand": "2027-01-02",
+  "einstiege": [
+    {
+      "titel": "IKT-Vorfall melden",
+      "kurz": "Wem, bis wann, in welcher Form: DORA, BSIG und DSGVO nebeneinander.",
+      "ziel": "#/matrizen/meldepflichten",
+      "stichworte": [
+        "Meldefrist",
+        "Meldepflicht",
+        "Vorfall melden",
+        "Erstmeldung",
+        "Zwischenmeldung",
+        "Abschlussmeldung",
+        "Datenpanne",
+        "Sicherheitsvorfall"
+      ]
+    },
+    {
+      "titel": "IKT-Vertrag prüfen",
+      "kurz": "Pflichtinhalte, Ausstieg, Unterauftragnehmer: alle Fundstellen zum Drittparteienrisiko.",
+      "ziel": "#/themen/drittparteien-auslagerung",
+      "stichworte": [
+        "Cloud-Vertrag",
+        "Vertragsprüfung",
+        "Vertragsklauseln",
+        "Outsourcing",
+        "Auslagerung",
+        "Ausgliederung",
+        "Dienstleister"
+      ]
+    },
+    {
+      "titel": "Fundstelle suchen",
+      "kurz": "Direkt „Art. 28 DORA“ oder „§ 32 VAG“ eingeben, oder ein Stichwort.",
+      "ziel": "#/suche",
+      "stichworte": []
+    },
+    {
+      "titel": "Zuständigkeit klären",
+      "kurz": "Wer verantwortet was: Rollen und drei Verteidigungslinien.",
+      "ziel": "#/matrizen/rollen",
+      "stichworte": [
+        "Rollen",
+        "Zuständigkeit",
+        "RACI",
+        "Verteidigungslinien",
+        "Three Lines",
+        "Verantwortlich"
+      ]
+    },
+    {
+      "titel": "Neu hier",
+      "kurz": "Der Lernpfad beginnt mit DORA in Grundzügen.",
+      "ziel": "#/lernen",
+      "stichworte": [
+        "Schulung",
+        "Einführung",
+        "Lernen",
+        "Grundlagen"
+      ]
+    }
+  ]
+}

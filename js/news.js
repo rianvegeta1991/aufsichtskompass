@@ -64,7 +64,7 @@ export async function zeigen(wurzel, unterseite = '') {
   titel('Screening');
   leere(wurzel);
 
-  const v = await verzeichnis();
+  const [v] = await Promise.all([verzeichnis(), namenLaden()]);
   if (!v.monate || !v.monate.length) {
     wurzel.append(
       el('div.kopfzeile', el('div.wachs', el('h1', 'Markt- & Compliance-Screening'))),
@@ -165,6 +165,15 @@ function schalter(beschriftung, an, beiWechsel) {
     el('span', beschriftung));
 }
 
+/** Kennung -> Anzeigename für Regelwerke und Themen, vor dem Zeichnen gefüllt. */
+const namen = new Map();
+
+async function namenLaden() {
+  const [k, t] = await Promise.all([daten.katalog(), daten.themen()]);
+  for (const r of k.regelwerke) namen.set(r.id, r.kurzname);
+  for (const x of t.themen) namen.set(x.id, x.name);
+}
+
 function karte(m) {
   const gelesen = nutzer.istGelesen(m.id);
   const gemerkt = nutzer.istGemerktNews(m.id);
@@ -175,7 +184,7 @@ function karte(m) {
     el('div.reihe', { style: 'display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:6px' },
       chip(m.kategorie, KATEGORIE_KLASSE[m.kategorie] ?? ''),
       chip(m.quelle_name),
-      el('span.punktzahl', datum(m.datum)),
+      el('span.punktzahl', zeitangabe(m)),
       el('span.punktzahl', { title: (m.begruendung || []).join(' · ') }, `Relevanz ${m.punkte}`)),
     el('h2', { style: 'font-size:1.03rem;margin:0 0 5px' },
       aussenlink(m.url, m.titel, ' ↗')),
@@ -190,8 +199,8 @@ function karte(m) {
   }
 
   const bezuege = [
-    ...(m.regelwerke || []).map((r) => el('a.chip', { href: `#/rw/${r}`, style: 'text-decoration:none' }, r)),
-    ...(m.themen || []).map((t) => el('a.chip', { href: `#/themen/${t}`, style: 'text-decoration:none' }, t)),
+    ...(m.regelwerke || []).map((r) => el('a.chip', { href: `#/rw/${r}`, style: 'text-decoration:none' }, namen.get(r) || r)),
+    ...(m.themen || []).map((t) => el('a.chip', { href: `#/themen/${t}`, style: 'text-decoration:none' }, namen.get(t) || t)),
   ];
   if (bezuege.length) {
     k.append(el('div', { style: 'display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px' }, bezuege));
@@ -234,6 +243,9 @@ function karte(m) {
     knopfGelesen, knopfMerken, rueckKnoepfe));
   return k;
 }
+
+/** Feeds ohne Datum bekommen beim Einsammeln die Laufzeit - das ist kein Meldungsdatum. */
+export const zeitangabe = (m) => (m.datum === m.gefunden ? `erfasst am ${datum(m.gefunden)}` : datum(m.datum));
 
 // --------------------------------------------------------- Lebenszeichen
 
@@ -296,14 +308,4 @@ async function protokoll(wurzel) {
           q.name, q.status, String(q.gefunden), String(q.uebernommen), q.fehler || '',
         ]))));
   }
-}
-
-// -------------------------------------------------------------------- Digest
-
-/** Tages-Digest für die Startseite: das Neueste aus den letzten sieben Tagen. */
-export async function digest(anzahl = 6) {
-  const liste = await neueste(40);
-  const grenze = Date.now() - 7 * 24 * 3600 * 1000;
-  const frisch = liste.filter((m) => new Date(m.datum).getTime() >= grenze);
-  return (frisch.length ? frisch : liste).slice(0, anzahl);
 }

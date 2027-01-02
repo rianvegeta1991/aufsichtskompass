@@ -10,6 +10,7 @@ const STANDARD = {
   lesezeichen: [],        // { rw, pfad, bez, zeit }
   notizen: {},            // "rw#fundstellenId" -> Text
   begriffe: false,        // Begriffsbestimmungen im Text auszeichnen
+  besuch: {},             // { vorher, zuletzt } - ISO-Zeiten, fuer "Neu seit"
   gelesen: {},            // Meldungs-Id -> true
   newsGemerkt: [],        // { id, titel, url, zeit }
   rueckmeldungen: {},     // Meldungs-Id -> { wert, begriffe, zeit }
@@ -41,6 +42,21 @@ function sichern() {
     /* privates Fenster oder voller Speicher: die App läuft ohne Gedächtnis weiter */
   }
 }
+
+/**
+ * Besuch festhalten. `vorher` rueckt erst nach vier Stunden Pause nach - sonst waere nach
+ * jedem Neuladen nichts mehr "neu".
+ */
+export function besuchMerken() {
+  const jetzt = new Date();
+  const b = zustand.besuch || {};
+  if (b.zuletzt && jetzt - new Date(b.zuletzt) > 4 * 3600000) b.vorher = b.zuletzt;
+  b.zuletzt = jetzt.toISOString();
+  zustand.besuch = b;
+  sichern();
+}
+
+export function besuchVorher() { return (zustand.besuch || {}).vorher || null; }
 
 export function alles() { return zustand; }
 

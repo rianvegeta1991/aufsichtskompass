@@ -416,8 +416,19 @@ fn reintext(el: ElementRef) -> String {
 }
 
 fn titel_von(dok: &Html) -> Option<String> {
-    let wahl = Selector::parse("h1").unwrap();
-    dok.select(&wahl).map(reintext).find(|t| !t.is_empty())
+    // Die erste h1 der Seite gehoert dem Cookie-Banner. Bis Januar 2027 stand deshalb
+    // "Hinweis zur Verwendung von Cookies" als Quelle an der MaGo und in jedem Zitat daraus.
+    for wahl in ["main h1", "h1"] {
+        let wahl = Selector::parse(wahl).unwrap();
+        let gefunden = dok
+            .select(&wahl)
+            .map(reintext)
+            .find(|t| !t.is_empty() && !t.to_lowercase().contains("cookie"));
+        if gefunden.is_some() {
+            return gefunden;
+        }
+    }
+    None
 }
 
 /// Erstes Datum der Form TT.MM.JJJJ auf der Seite, als ISO-Zeitpunkt.
@@ -570,6 +581,19 @@ mod tests {
     fn fremder_seitenaufbau_bricht_ab() {
         assert!(parse("<html><body><p>Zugriff verweigert</p></body></html>", "rundschreiben").is_err());
         assert!(parse(RUNDSCHREIBEN, "etwas-anderes").is_err());
+    }
+
+    #[test]
+    fn titel_ist_nicht_das_cookie_banner() {
+        let dok = Html::parse_document(
+            r#"<html><body><div><h1>Hinweis zur Verwendung von Cookies</h1></div>
+               <main><h1>Rundschreiben 09/2025 (VA)</h1></main></body></html>"#,
+        );
+        assert_eq!(titel_von(&dok).as_deref(), Some("Rundschreiben 09/2025 (VA)"));
+        let ohne_main = Html::parse_document(
+            "<html><body><h1>Hinweis zur Verwendung von Cookies</h1><h1>FAQ</h1></body></html>",
+        );
+        assert_eq!(titel_von(&ohne_main).as_deref(), Some("FAQ"));
     }
 
     #[test]

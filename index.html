@@ -275,6 +275,30 @@ code, kbd { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; fon
 .hinweis.recht { border-left: 4px solid var(--color-secondary); }
 /* Warnungen zur Verlaesslichkeit: dicker Rahmen ringsum UND Zeichen im Text - nicht nur Farbe. */
 .hinweis.warnung { border: 2px solid var(--color-danger); border-left-width: 6px; background: var(--color-danger-soft); font-size: .92rem; margin: 0 0 16px; }
+.gruppe { margin-top: 12px; }
+.gruppe > summary { cursor: pointer; display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; min-height: 32px; }
+.gruppe > summary::before { content: '▸'; color: var(--color-text-muted); }
+.gruppe[open] > summary::before { content: '▾'; }
+.gruppe[open] > summary { margin-bottom: 10px; }
+.direkt { border-left: 5px solid var(--color-primary); margin: 4px 0 14px; }
+.direkt h2 { font-size: 1rem; margin: 0 0 4px; }
+.einstiege { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(205px, 1fr)); }
+.einstieg { display: flex; flex-direction: column; gap: 4px; text-decoration: none; color: inherit; border-top: 4px solid var(--color-primary); }
+.einstieg strong { font-size: 1.02rem; }
+.einstieg span { font-size: .86rem; color: var(--color-text-muted); }
+.einstieg:hover { border-color: var(--color-primary); color: inherit; }
+.kartenkopf { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; justify-content: space-between; margin-bottom: 8px; }
+.kartenkopf h2 { margin: 0; }
+.kartenkopf a { font-size: .86rem; }
+.schlicht { list-style: none; margin: 0 0 12px; padding: 0; }
+.schlicht li { padding: 5px 0; }
+.termine { list-style: none; margin: 0; padding: 0; }
+.termin { display: grid; grid-template-columns: 118px 1fr; gap: 4px 14px; padding: 9px 0; border-top: 1px solid var(--color-border); }
+.termin:first-child { border-top: 0; }
+.termin-zeit { display: flex; flex-direction: column; font-variant-numeric: tabular-nums; }
+.termin-zeit span { font-size: .8rem; color: var(--color-text-muted); }
+.termin[data-nah="ja"] .termin-zeit span { color: var(--color-text); font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.termin-text p { margin: 3px 0 0; font-size: .9rem; }
 .warnzeile { margin: 10px 0 6px; scroll-margin-top: calc(var(--kopf-h) + 76px); }
 .laufstand { margin: 0 0 14px; font-size: .84rem; color: var(--color-text-muted); }
 .hinweis.eigen { border-left: 4px solid var(--color-warning); background: var(--color-warning-soft); }

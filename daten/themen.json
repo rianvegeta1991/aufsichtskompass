@@ -14,7 +14,18 @@
         "Wie wird die Wirksamkeit der Steuerung gemessen und berichtet?",
         "Passt der Detailgrad zur Größe des Unternehmens (Verhältnismäßigkeit nach Artikel 4 DORA)?"
       ],
-      "nachweise": ["IKT-Strategie mit Beschlussvermerk", "Organigramm und Funktionsbeschreibungen", "Berichte an das Leitungsorgan", "Leitlinien- und Richtlinienverzeichnis"]
+      "nachweise": [
+        "IKT-Strategie mit Beschlussvermerk",
+        "Organigramm und Funktionsbeschreibungen",
+        "Berichte an das Leitungsorgan",
+        "Leitlinien- und Richtlinienverzeichnis"
+      ],
+      "werkzeuge": [
+        {
+          "name": "Rollen und Verteidigungslinien",
+          "ziel": "#/matrizen/rollen"
+        }
+      ]
     },
     {
       "id": "ikt-risikomanagement",
@@ -27,7 +38,12 @@
         "Wird der Rahmen jährlich und anlassbezogen überprüft und die Überprüfung dokumentiert?",
         "Sind IKT-Risiken im Risikoinventar und in der Risikoberichterstattung wiederzufinden?"
       ],
-      "nachweise": ["IKT-Risikomanagementrahmen", "Risikoinventar mit IKT-Risiken", "Protokolle der jährlichen Überprüfung", "Revisionsberichte zum Rahmen"]
+      "nachweise": [
+        "IKT-Risikomanagementrahmen",
+        "Risikoinventar mit IKT-Risiken",
+        "Protokolle der jährlichen Überprüfung",
+        "Revisionsberichte zum Rahmen"
+      ]
     },
     {
       "id": "iks",
@@ -40,7 +56,12 @@
         "Werden Kontrollschwächen nachverfolgt, bis sie behoben sind?",
         "Sind die IT-gestützten Kontrollen (automatisierte Kontrollen) einbezogen?"
       ],
-      "nachweise": ["Kontrollmatrix", "Wirksamkeitsnachweise je Schlüsselkontrolle", "Maßnahmenverfolgung", "Berichte der Compliance-Funktion"]
+      "nachweise": [
+        "Kontrollmatrix",
+        "Wirksamkeitsnachweise je Schlüsselkontrolle",
+        "Maßnahmenverfolgung",
+        "Berichte der Compliance-Funktion"
+      ]
     },
     {
       "id": "infosec",
@@ -53,7 +74,12 @@
         "Werden Restrisiken bewusst und dokumentiert getragen?",
         "Wie wird die Wirksamkeit gemessen (Kennzahlen, Tests, Audits)?"
       ],
-      "nachweise": ["Informationssicherheitsleitlinie", "Schutzbedarfsfeststellung", "Maßnahmenplan mit Umsetzungsstand", "Auditberichte"]
+      "nachweise": [
+        "Informationssicherheitsleitlinie",
+        "Schutzbedarfsfeststellung",
+        "Maßnahmenplan mit Umsetzungsstand",
+        "Auditberichte"
+      ]
     },
     {
       "id": "opsec",
@@ -66,7 +92,12 @@
         "Ist die Netzsegmentierung dokumentiert und wird sie überprüft?",
         "Werden privilegierte Zugriffe gesondert abgesichert?"
       ],
-      "nachweise": ["Härtungsvorgaben", "Schwachstellenberichte mit Behebungsfristen", "Patch-Berichte", "Netzplan mit Zonen"]
+      "nachweise": [
+        "Härtungsvorgaben",
+        "Schwachstellenberichte mit Behebungsfristen",
+        "Patch-Berichte",
+        "Netzplan mit Zonen"
+      ]
     },
     {
       "id": "change-management",
@@ -79,7 +110,12 @@
         "Gibt es zu jeder Änderung einen Rückfallplan?",
         "Sind Änderungen an Konfigurationen ebenso erfasst wie an Anwendungen?"
       ],
-      "nachweise": ["Change-Verzeichnis", "Freigabeprotokolle", "Testnachweise", "Auswertung der Notfall-Changes"]
+      "nachweise": [
+        "Change-Verzeichnis",
+        "Freigabeprotokolle",
+        "Testnachweise",
+        "Auswertung der Notfall-Changes"
+      ]
     },
     {
       "id": "incident-meldewesen",
@@ -92,7 +128,18 @@
         "Wird die DSGVO-Meldung parallel geprüft, wenn personenbezogene Daten betroffen sind?",
         "Werden Erkenntnisse aus Vorfällen in den IKT-Rahmen zurückgespielt (Artikel 13 DORA)?"
       ],
-      "nachweise": ["Meldeprozess mit Fristenübersicht", "Vorfallregister", "abgesetzte Meldungen samt Zeitstempeln", "Auswertungen und Lessons Learned"]
+      "nachweise": [
+        "Meldeprozess mit Fristenübersicht",
+        "Vorfallregister",
+        "abgesetzte Meldungen samt Zeitstempeln",
+        "Auswertungen und Lessons Learned"
+      ],
+      "werkzeuge": [
+        {
+          "name": "Meldepflichten im Vergleich",
+          "ziel": "#/matrizen/meldepflichten"
+        }
+      ]
     },
     {
       "id": "bcm-backup",
@@ -105,7 +152,12 @@
         "Sind Sicherungen vom Produktivnetz getrennt und gegen Verschlüsselung geschützt?",
         "Decken die Pläne auch den Ausfall eines IKT-Drittdienstleisters ab?"
       ],
-      "nachweise": ["Business-Impact-Analyse", "Notfallpläne", "Testberichte zu Wiederanlauf und Rücksicherung", "Nachweise über Aufbewahrungsorte"]
+      "nachweise": [
+        "Business-Impact-Analyse",
+        "Notfallpläne",
+        "Testberichte zu Wiederanlauf und Rücksicherung",
+        "Nachweise über Aufbewahrungsorte"
+      ]
     },
     {
       "id": "drittparteien-auslagerung",
@@ -118,7 +170,13 @@
         "Gibt es erprobte Ausstiegsstrategien für kritische oder wichtige Funktionen?",
         "Ist die Unterauftragsvergabe transparent und vertraglich begrenzt?"
       ],
-      "nachweise": ["Informationsregister", "Risikoanalysen vor Vertragsschluss", "Verträge und Nachträge", "Ausstiegsstrategien", "Dienstleistersteuerungsberichte"]
+      "nachweise": [
+        "Informationsregister",
+        "Risikoanalysen vor Vertragsschluss",
+        "Verträge und Nachträge",
+        "Ausstiegsstrategien",
+        "Dienstleistersteuerungsberichte"
+      ]
     },
     {
       "id": "informationsregister",
@@ -131,7 +189,11 @@
         "Sind Funktionen korrekt als kritisch oder wichtig gekennzeichnet?",
         "Wer pflegt das Register, und wie wird die Aktualität sichergestellt?"
       ],
-      "nachweise": ["Registerauszug in der amtlichen Vorlage", "Abstimmung Register gegen Vertragsakte", "Pflegeprozess mit Verantwortlichen"]
+      "nachweise": [
+        "Registerauszug in der amtlichen Vorlage",
+        "Abstimmung Register gegen Vertragsakte",
+        "Pflegeprozess mit Verantwortlichen"
+      ]
     },
     {
       "id": "resilienztests",
@@ -144,7 +206,11 @@
         "Sind Unabhängigkeit und Qualifikation der Tester belegt?",
         "Werden Dienstleister in die Tests einbezogen?"
       ],
-      "nachweise": ["Testplan und Testberichte", "Maßnahmenverfolgung zu Befunden", "Nachweise zur Qualifikation der Tester"]
+      "nachweise": [
+        "Testplan und Testberichte",
+        "Maßnahmenverfolgung zu Befunden",
+        "Nachweise zur Qualifikation der Tester"
+      ]
     },
     {
       "id": "iam",
@@ -157,7 +223,12 @@
         "Sind privilegierte Konten benannt, begrenzt und überwacht?",
         "Gibt es Sammel- und Notfallkonten, und wie werden sie kontrolliert?"
       ],
-      "nachweise": ["Rollen- und Berechtigungskonzept", "Rezertifizierungsprotokolle", "Auswertung privilegierter Zugriffe", "Austrittsprozess"]
+      "nachweise": [
+        "Rollen- und Berechtigungskonzept",
+        "Rezertifizierungsprotokolle",
+        "Auswertung privilegierter Zugriffe",
+        "Austrittsprozess"
+      ]
     },
     {
       "id": "sdlc",
@@ -170,7 +241,12 @@
         "Gibt es Sicherheitsprüfungen im Entwicklungsprozess (Code, Abhängigkeiten)?",
         "Wie werden von Fachbereichen entwickelte Anwendungen erfasst und kontrolliert?"
       ],
-      "nachweise": ["Entwicklungsrichtlinie", "Freigabedokumentation", "Nachweise zur Umgebungstrennung", "Testkonzepte"]
+      "nachweise": [
+        "Entwicklungsrichtlinie",
+        "Freigabedokumentation",
+        "Nachweise zur Umgebungstrennung",
+        "Testkonzepte"
+      ]
     },
     {
       "id": "asset-konfiguration",
@@ -183,7 +259,12 @@
         "Wie werden Altsysteme erkannt und behandelt?",
         "Stimmen Assetverzeichnis und Informationsregister überein?"
       ],
-      "nachweise": ["Assetverzeichnis", "Kritikalitätsbewertungen", "Lebenszyklusplanung", "Abgleichprotokolle"]
+      "nachweise": [
+        "Assetverzeichnis",
+        "Kritikalitätsbewertungen",
+        "Lebenszyklusplanung",
+        "Abgleichprotokolle"
+      ]
     },
     {
       "id": "kryptografie",
@@ -196,7 +277,11 @@
         "Gibt es einen Plan für den Wechsel auf neue Verfahren?",
         "Sind Ausnahmen dokumentiert und befristet?"
       ],
-      "nachweise": ["Kryptografierichtlinie", "Schlüsselverwaltungskonzept", "Ausnahmeverzeichnis"]
+      "nachweise": [
+        "Kryptografierichtlinie",
+        "Schlüsselverwaltungskonzept",
+        "Ausnahmeverzeichnis"
+      ]
     },
     {
       "id": "logging-monitoring",
@@ -209,7 +294,12 @@
         "Wie lange werden sie aufbewahrt, und passt das zu den steuerlichen und handelsrechtlichen Fristen?",
         "Wer wertet aus, und wie ist die Reaktion geregelt?"
       ],
-      "nachweise": ["Protokollierungskonzept", "Aufbewahrungsfristen", "Auswertungsberichte", "Alarmierungsregeln"]
+      "nachweise": [
+        "Protokollierungskonzept",
+        "Aufbewahrungsfristen",
+        "Auswertungsberichte",
+        "Alarmierungsregeln"
+      ]
     },
     {
       "id": "datenschutz",
@@ -222,7 +312,12 @@
         "Greift die Meldekette bei einer Datenschutzverletzung auch am Wochenende?",
         "Werden Datenschutz-Folgenabschätzungen dort durchgeführt, wo sie nötig sind?"
       ],
-      "nachweise": ["Verarbeitungsverzeichnis", "Auftragsverarbeitungsverträge", "Meldeprozess mit Fristen", "Folgenabschätzungen"]
+      "nachweise": [
+        "Verarbeitungsverzeichnis",
+        "Auftragsverarbeitungsverträge",
+        "Meldeprozess mit Fristen",
+        "Folgenabschätzungen"
+      ]
     },
     {
       "id": "ki-governance",
@@ -235,7 +330,12 @@
         "Wie wird die menschliche Aufsicht sichergestellt?",
         "Sind KI-gestützte Verarbeitungen datenschutzrechtlich bewertet?"
       ],
-      "nachweise": ["KI-Verzeichnis", "Einstufungen", "Freigabeentscheidungen", "Überwachungsberichte"]
+      "nachweise": [
+        "KI-Verzeichnis",
+        "Einstufungen",
+        "Freigabeentscheidungen",
+        "Überwachungsberichte"
+      ]
     },
     {
       "id": "awareness",
@@ -248,7 +348,12 @@
         "Wird die Wirksamkeit gemessen, etwa durch Phishing-Simulationen?",
         "Werden auch Dienstleister und Externe erreicht, wo nötig?"
       ],
-      "nachweise": ["Schulungskonzept", "Teilnahmenachweise", "Auswertungen von Simulationen", "Schulungsnachweise des Leitungsorgans"]
+      "nachweise": [
+        "Schulungskonzept",
+        "Teilnahmenachweise",
+        "Auswertungen von Simulationen",
+        "Schulungsnachweise des Leitungsorgans"
+      ]
     },
     {
       "id": "leitungsorgan",
@@ -261,7 +366,18 @@
         "Ist die Verantwortungsverteilung innerhalb des Leitungsorgans geregelt?",
         "Wird die eigene Fortbildung nachgewiesen?"
       ],
-      "nachweise": ["Sitzungsprotokolle", "Berichtswesen an das Leitungsorgan", "Geschäftsverteilungsplan", "Fortbildungsnachweise"]
+      "nachweise": [
+        "Sitzungsprotokolle",
+        "Berichtswesen an das Leitungsorgan",
+        "Geschäftsverteilungsplan",
+        "Fortbildungsnachweise"
+      ],
+      "werkzeuge": [
+        {
+          "name": "Rollen und Verteidigungslinien",
+          "ziel": "#/matrizen/rollen"
+        }
+      ]
     },
     {
       "id": "funktionstrennung",
@@ -274,7 +390,17 @@
         "Sind Doppelrollen dokumentiert und kompensiert?",
         "Greift die Trennung auch bei Vertretungsregelungen?"
       ],
-      "nachweise": ["Funktionstrennungsmatrix", "Berechtigungsauswertungen", "Begründungen für Doppelrollen"]
+      "nachweise": [
+        "Funktionstrennungsmatrix",
+        "Berechtigungsauswertungen",
+        "Begründungen für Doppelrollen"
+      ],
+      "werkzeuge": [
+        {
+          "name": "Rollen und Verteidigungslinien",
+          "ziel": "#/matrizen/rollen"
+        }
+      ]
     },
     {
       "id": "test-anforderungsmanagement",
@@ -287,7 +413,12 @@
         "Wer nimmt ab, und wird die Abnahme dokumentiert?",
         "Werden negative Testfälle und Sicherheitsanforderungen berücksichtigt?"
       ],
-      "nachweise": ["Anforderungsdokumentation", "Testkonzept und Testfälle", "Abnahmeprotokolle", "Nachverfolgbarkeitsmatrix"]
+      "nachweise": [
+        "Anforderungsdokumentation",
+        "Testkonzept und Testfälle",
+        "Abnahmeprotokolle",
+        "Nachverfolgbarkeitsmatrix"
+      ]
     }
   ]
 }

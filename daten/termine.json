@@ -1,0 +1,141 @@
+{
+  "stand": "2027-01-02",
+  "hinweis": "Anwendungs- und Stichtage, die ein Versicherungsunternehmen betreffen können. „geprüft“ heißt: am amtlichen Wortlaut nachgelesen.",
+  "termine": [
+    {
+      "datum": "2025-01-17",
+      "titel": "DORA gilt",
+      "folge": "Die Verordnung ist seitdem unmittelbar anzuwenden.",
+      "rw": "dora",
+      "pfad": "art/64",
+      "themen": [
+        "ikt-risikomanagement"
+      ],
+      "beleg": "Artikel 64 DORA",
+      "geprueft": true
+    },
+    {
+      "datum": "2025-09-12",
+      "titel": "Data Act gilt",
+      "folge": "Unter anderem Regeln zu Wechsel und Kündigung von Cloud-Diensten.",
+      "rw": "data-act",
+      "pfad": "art/50",
+      "themen": [
+        "drittparteien-auslagerung"
+      ],
+      "beleg": "Artikel 50 Data Act",
+      "geprueft": true
+    },
+    {
+      "datum": "2025-10-14",
+      "titel": "MaGo für SII-VU in Kraft",
+      "folge": "Rundschreiben 09/2025 (VA) löst 02/2017 (VA) ab.",
+      "rw": "mago-va",
+      "pfad": "rz/12",
+      "themen": [
+        "it-governance"
+      ],
+      "beleg": "Rz. 12 MaGo",
+      "geprueft": true
+    },
+    {
+      "datum": "2026-09-11",
+      "titel": "CRA: Meldepflichten gelten",
+      "folge": "Hersteller müssen ausgenutzte Schwachstellen und schwerwiegende Vorfälle melden.",
+      "rw": "cra",
+      "pfad": "art/14",
+      "themen": [
+        "infosec",
+        "sdlc"
+      ],
+      "beleg": "Artikel 71 Absatz 2 CRA",
+      "geprueft": true
+    },
+    {
+      "datum": "2026-12-02",
+      "titel": "AI Act: neue Verbote gelten",
+      "folge": "Artikel 5 Absatz 1 Buchstaben ba und bb sowie Absätze 1a und 1b, eingefügt durch den KI-Omnibus.",
+      "rw": "ai-omnibus",
+      "pfad": "art/1",
+      "themen": [
+        "ki-governance"
+      ],
+      "beleg": "Verordnung (EU) 2026/1744, Artikel 1 (Änderung von Artikel 113 AI Act)",
+      "geprueft": true
+    },
+    {
+      "datum": "2027-01-30",
+      "titel": "Solvency-II-Überarbeitung gilt",
+      "folge": "Die Richtlinie (EU) 2025/2 ist anzuwenden, zugleich gilt die Delegierte Verordnung (EU) 2026/269. Betrifft vor allem Kapital, Berichterstattung und Verhältnismäßigkeit; Umsetzung in Deutschland im VAG.",
+      "rw": "sii-review-rl",
+      "pfad": "art/1",
+      "themen": [
+        "it-governance"
+      ],
+      "beleg": "Artikel 4 RL (EU) 2025/2; Artikel 2 DelVO (EU) 2026/269",
+      "geprueft": true
+    },
+    {
+      "datum": "2027-09-12",
+      "titel": "Data Act: Kapitel IV auch für Altverträge",
+      "folge": "Regeln zu missbräuchlichen Vertragsklauseln beim Datenzugang erfassen dann unter Bedingungen auch Verträge, die bis zum 12.09.2025 geschlossen wurden.",
+      "rw": "data-act",
+      "pfad": "art/50",
+      "themen": [
+        "drittparteien-auslagerung"
+      ],
+      "beleg": "Artikel 50 Data Act",
+      "geprueft": true
+    },
+    {
+      "datum": "2027-12-02",
+      "titel": "AI Act: Hochrisiko-Pflichten (Anhang III)",
+      "folge": "Für Versicherer wichtig: Risikobewertung und Preisbildung in der Lebens- und Krankenversicherung stehen in Anhang III. Verschoben durch den KI-Omnibus.",
+      "rw": "ai-omnibus",
+      "pfad": "art/1",
+      "themen": [
+        "ki-governance"
+      ],
+      "beleg": "Verordnung (EU) 2026/1744, Artikel 1 (Änderung von Artikel 113 AI Act)",
+      "geprueft": true
+    },
+    {
+      "datum": "2027-12-11",
+      "titel": "CRA: Hauptpflichten gelten",
+      "folge": "Produkte mit digitalen Elementen müssen die Anforderungen erfüllen. Relevant für Beschaffung und für eigene Apps.",
+      "rw": "cra",
+      "pfad": "art/71",
+      "themen": [
+        "infosec",
+        "sdlc",
+        "drittparteien-auslagerung"
+      ],
+      "beleg": "Artikel 71 Absatz 2 CRA",
+      "geprueft": true
+    },
+    {
+      "datum": "2028-01-17",
+      "titel": "DORA: Überprüfung durch die Kommission",
+      "folge": "Bis dahin legt die Kommission ihren Bericht vor, gegebenenfalls mit Änderungsvorschlag.",
+      "rw": "dora",
+      "pfad": "art/58",
+      "themen": [
+        "ikt-risikomanagement"
+      ],
+      "beleg": "Artikel 58 Absatz 1 DORA",
+      "geprueft": true
+    },
+    {
+      "datum": "2028-08-02",
+      "titel": "AI Act: Hochrisiko-Pflichten (Anhang I)",
+      "folge": "KI als Sicherheitsbauteil regulierter Produkte.",
+      "rw": "ai-omnibus",
+      "pfad": "art/1",
+      "themen": [
+        "ki-governance"
+      ],
+      "beleg": "Verordnung (EU) 2026/1744, Artikel 1 (Änderung von Artikel 113 AI Act)",
+      "geprueft": true
+    }
+  ]
+}

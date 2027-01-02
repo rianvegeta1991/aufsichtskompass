@@ -7,7 +7,7 @@
 //   #/themen  ·  #/themen/iks  ·  #/aenderungen  ·  #/quellen  ·  #/lesezeichen
 // 404.html rechnet zusätzlich Pfad-Adressen (…/dora/art/28) in diese Hash-Form um.
 
-import { el, leere, chip, datum, zahl, titel, kurz, tabelle, fehlerkarte, ton, externURL, textLaden, warnchip, VERBINDLICHKEIT, MODUS } from './ui.js';
+import { el, leere, chip, datum, zahl, titel, kurz, tabelle, fehlerkarte, ton, externURL, textLaden, warnchip, exportknoepfe, VERBINDLICHKEIT, MODUS } from './ui.js';
 import * as daten from './daten.js';
 import * as nutzer from './nutzer.js';
 import * as bibliothek from './bibliothek.js';
@@ -17,8 +17,11 @@ import * as matrizen from './matrizen.js';
 import * as analyse from './analyse.js';
 import * as news from './news.js';
 import * as lernen from './lernen.js';
+import * as start from './start.js';
+import * as termine from './termine.js';
+import { umfang } from './start.js';
 
-export const APP_VERSION = '1.16';
+export const APP_VERSION = '1.17';
 
 const seite = document.getElementById('seite');
 
@@ -48,21 +51,36 @@ function themaEinrichten() {
 
 // ------------------------------------------------------------------ Navigation
 
+// Gruppiert nach dem, was man tun will, nicht nach dem Bau der App. Die Adressen sind die
+// alten - Meldepflichten und Rollen liegen weiter unter #/matrizen/....
 const MENUE = [
   { pfad: '', name: 'Start', zeichen: '⌂' },
+  { trenner: 'Nachschlagen' },
   { pfad: 'bibliothek', name: 'Bibliothek', zeichen: '▤', zahl: 'regelwerke' },
   { pfad: 'themen', name: 'Themen', zeichen: '◈', zahl: 'themen' },
   { pfad: 'suche', name: 'Suche', zeichen: '⌕' },
-  { trenner: 'Aktualität' },
-  { pfad: 'aenderungen', name: 'Änderungen & Archiv', zeichen: '⟳', zahl: 'aenderungen' },
-  { pfad: 'newsfeed', name: 'Screening', zeichen: '◎' },
-  { trenner: 'Analyse' },
-  { pfad: 'matrizen', name: 'Interdependenzen', zeichen: '⊞' },
+  { trenner: 'Arbeiten' },
+  { pfad: 'matrizen/meldepflichten', name: 'Meldepflichten', zeichen: '⚑' },
+  { pfad: 'matrizen/rollen', name: 'Rollen & Linien', zeichen: '☷' },
+  { pfad: 'matrizen', name: 'Zusammenhänge', zeichen: '⊞' },
+  { trenner: 'Aktuell' },
+  { pfad: 'termine', name: 'Termine', zeichen: '◷', zahl: 'termine' },
+  { pfad: 'newsfeed', name: 'Meldungen', zeichen: '◎' },
+  { pfad: 'aenderungen', name: 'Textänderungen', zeichen: '⟳' },
+  { trenner: 'Lernen' },
   { pfad: 'lernen', name: 'Lernbereich', zeichen: '✎' },
   { trenner: 'Eigenes' },
   { pfad: 'lesezeichen', name: 'Lesezeichen & Notizen', zeichen: '★' },
+  { trenner: 'Über die Daten' },
   { pfad: 'quellen', name: 'Quellen & Betrieb', zeichen: '⚙' },
 ];
+
+/** Welcher Menüpunkt gehört zur Adresse? Meldepflichten und Rollen haben einen eigenen. */
+function menuepunkt(teile) {
+  const zwei = teile.slice(0, 2).join('/');
+  if (zwei === 'matrizen/zeitstrahl') return 'termine';
+  return MENUE.some((m) => m.pfad === zwei) ? zwei : teile[0] || '';
+}
 
 // Untere Leiste im mobilen Format: die vier Hauptwege, dazu "Mehr" fuer die Schublade.
 const TABBAR = [
@@ -100,11 +118,11 @@ function schubladeSchliessen() {
 
 async function navZeichnen(aktiv) {
   const nav = document.getElementById('nav');
-  const [k, th, ae] = await Promise.all([daten.katalog(), daten.themen(), daten.aenderungen()]);
+  const [k, th, te] = await Promise.all([daten.katalog(), daten.themen(), termine.liste()]);
   const zahlen = {
     regelwerke: k.regelwerke.length,
     themen: th.themen.length,
-    aenderungen: (ae.ereignisse || []).length,
+    termine: te.kommend.length,
   };
   leere(nav);
   for (const m of MENUE) {
@@ -160,14 +178,15 @@ async function leiten() {
   const verlauf = scrollVorbereiten();
   const { teile } = adresse();
   const wurzel = teile[0] || '';
-  await navZeichnen(wurzel);
+  await navZeichnen(menuepunkt(teile));
   tabbarZeichnen(wurzel);
   leere(seite).append(el('p.leer', el('span.lade', { 'aria-hidden': 'true' }), ' lädt …'));
   schubladeSchliessen();
 
   try {
     switch (wurzel) {
-      case '': await start(seite); break;
+      case '': await start.zeigen(seite); break;
+      case 'termine': await termine.zeigen(seite); break;
       case 'bibliothek': await bibliothek.zeigen(seite); break;
       case 'rw': await viewer.zeigen(seite, teile[1], teile.slice(2).join('/')); break;
       case 'suche': await suchseite(seite, teile.slice(1).join('/')); break;
@@ -189,101 +208,35 @@ async function leiten() {
   scrollAbschliessen(verlauf);
 }
 
-// ------------------------------------------------------------------- Startseite
+// -------------------------------------------------------- Bestand und Ausbaustand
 
-async function start(wurzel) {
-  titel(null);
-  const [k, ae] = await Promise.all([daten.katalog(), daten.aenderungen()]);
-  const mitText = await Promise.all(k.regelwerke.map(async (r) => ({ r, f: await daten.aktuelleFassung(r.id) })));
-  const volltexte = mitText.filter((x) => x.f);
-  const fundstellen = volltexte.reduce((s, x) => s + x.f.fundstellen, 0);
-  const level2 = k.regelwerke.filter((r) => r.gruppe === 'dora-level2').length;
-
-  leere(wurzel);
-  wurzel.append(
-    el('div.kopfzeile', el('div.wachs',
-      el('h1', 'Aufsichtskompass'),
-      el('p.unterzeile', 'IT-Compliance und IT-Governance für deutsche Versicherungsunternehmen unter Solvency II – Wissensbasis, Analysewerkzeug, Frühwarnsystem und Lernplattform.'))),
-    await news.laufstand(),
-    el('div.gitter.drei',
+async function bestandsblock() {
+  const k = await daten.katalog();
+  const mitText = (await Promise.all(k.regelwerke.map(async (r) => ({ r, f: await daten.aktuelleFassung(r.id) })))).filter((x) => x.f);
+  const original = mitText.filter((x) => x.r.modus === 'original');
+  return [
+    el('div.gitter.drei', { style: 'margin-bottom:18px' },
       kennzahl(zahl(k.regelwerke.length), 'Regelwerke im Katalog', '#/bibliothek'),
-      kennzahl(zahl(volltexte.filter((x) => x.r.modus === 'original').length), 'davon im Originaltext', '#/bibliothek'),
-      kennzahl(zahl(fundstellen), 'adressierbare Fundstellen', '#/suche/Informationsregister'),
-      kennzahl(zahl(level2), 'DORA-Level-2-Rechtsakte', '#/rw/dora')),
-  );
-
-  const schnell = [
-    ['DORA – Artikel 28: Allgemeine Prinzipien (Drittparteienrisiko)', '#/rw/dora/art/28'],
-    ['DORA – Artikel 6: IKT-Risikomanagementrahmen', '#/rw/dora/art/6'],
-    ['DORA – Artikel 3: Begriffsbestimmungen (65 Begriffe)', '#/rw/dora/art/3'],
-    ['DORA – Artikel 19: Meldung schwerwiegender IKT-Vorfälle', '#/rw/dora/art/19'],
-    ['RTS 2024/1774 – IKT-Risikomanagement im Detail', '#/rw/dora-rts-1774'],
-    ['ITS 2024/2956 – Informationsregister', '#/rw/dora-its-2956'],
-    ['VAG – § 23: Anforderungen an die Geschäftsorganisation', '#/rw/vag/par/23'],
-    ['VAG – § 32: Ausgliederung', '#/rw/vag/par/32'],
-    ['BSIG – Meldepflichten und Verhältnis zu DORA', '#/rw/bsig'],
-    ['Meldepflichten im Vergleich: DORA, BSIG, DSGVO', '#/matrizen/meldepflichten'],
-    ['Wer macht was: Rollen und drei Verteidigungslinien', '#/matrizen/rollen'],
-    ['Lernbereich: DORA in Grundzügen', '#/lernen/lektion/dora-grundzuege'],
-    ['ISO/IEC 27001 – A.5.19: Informationssicherheit in Lieferantenbeziehungen', '#/rw/iso27001/a/5.19'],
+      kennzahl(zahl(original.length), 'davon im Originaltext'),
+      kennzahl(zahl(mitText.length - original.length), 'davon eigene Zusammenfassungen'),
+      kennzahl(zahl(mitText.reduce((s, x) => s + x.f.fundstellen, 0)), 'adressierbare Fundstellen')),
   ];
+}
 
-  wurzel.append(el('div.gitter.zwei', { style: 'margin-top:18px' },
-    el('div.karte',
-      el('h2', 'Schnellzugriff'),
-      el('ul', { style: 'margin:0;padding-left:1.1em' }, schnell.map(([t, h]) => el('li', { style: 'margin:5px 0' }, el('a', { href: h }, t))))),
-    el('div.karte',
-      el('h2', 'Zuletzt übernommen'),
-      (ae.ereignisse || []).length
-        ? tabelle(['Regelwerk', 'Art', 'Zeitpunkt'], [...ae.ereignisse].reverse().slice(0, 6).map((e) => [
-            el('a', { href: `#/rw/${e.regelwerk}` }, kurzname(k, e.regelwerk)),
-            e.art,
-            datum(e.zeitpunkt)]))
-        : el('p.unterzeile', 'Noch keine Änderung protokolliert.'),
-      el('p', { style: 'margin:10px 0 0' }, el('a', { href: '#/aenderungen' }, 'Alle Änderungen ansehen →'))),
-  ));
-
-  const digestKarte = el('div.karte', { style: 'margin-top:18px' },
-    el('h2', 'Tages-Digest'),
-    el('p.unterzeile', { style: 'margin:0' }, 'wird geladen …'));
-  wurzel.append(digestKarte);
-  news.digest(6).then((liste) => {
-    leere(digestKarte).append(
-      el('div', { style: 'display:flex;flex-wrap:wrap;gap:10px;align-items:baseline' },
-        el('h2', { style: 'margin:0' }, 'Tages-Digest'),
-        el('a', { href: '#/newsfeed', style: 'margin-left:auto' }, 'Alle Meldungen →')),
-      liste.length
-        ? el('ul', { style: 'margin:10px 0 0;padding-left:1.1em' }, liste.map((m) => el('li', { style: 'margin:6px 0' },
-            meldungslink(m, m.titel),
-            el('span.punktzahl', ` · ${m.quelle_name} · ${datum(m.datum)}`))))
-        : el('p.unterzeile', { style: 'margin:10px 0 0' }, 'Noch keine Meldungen – der erste Lauf steht aus.'));
-  }).catch(() => {
-    leere(digestKarte).append(el('h2', 'Tages-Digest'),
-      el('p.unterzeile', { style: 'margin:0' }, 'Die Meldungen ließen sich nicht laden.'));
-  });
-
-  const lz = nutzer.lesezeichen();
-  if (lz.length) {
-    wurzel.append(el('div.karte', { style: 'margin-top:18px' },
-      el('h2', 'Deine Lesezeichen'),
-      el('ul', { style: 'margin:0;padding-left:1.1em' },
-        lz.slice(0, 6).map((l) => el('li', el('a', { href: `#/rw/${l.rw}/${l.pfad}` }, l.bez))))));
-  }
-
-  wurzel.append(el('div.karte', { style: 'margin-top:18px' },
-    el('h2', 'Ausbaustand'),
+function ausbaustand() {
+  return [el('h2', { style: 'margin-top:22px' }, 'Ausbaustand'), el('div.karte', { style: 'padding:12px' },
     tabelle(['Phase', 'Inhalt', 'Stand'], [
       phasenzeile('1', 'Fundament: Datenmodell, Design-Tokens hell/dunkel, Gerüst, Werkzeugkette', 'fertig'),
       phasenzeile('2', 'Bibliothek und Viewer: CELLAR-Konnektor, DORA (DE/EN) und Level-2-Rechtsakte, Solvency II (Richtlinie und DVO), AI Act, CRA, Data Act, Anhänge, Deep-Links, Suche, NIST SP 800-53 (1.196 Controls im Originaltext), KI-Omnibus und die beiden Solvency-II-Änderungsakte als eigene Einträge', 'fertig (Solvency II und AI Act in der Ursprungsfassung, die Änderungen daneben, noch ohne Konsolidierung)'),
       phasenzeile('2b', 'Konnektor für gesetze-im-internet.de: VAG, BSIG, BDSG vollständig, HGB und AO als Auszug', 'fertig'),
-      phasenzeile('2c', 'BaFin: MaGo für SII-VU im Volltext (256 Randziffern) und DORA-FAQ (44 Fragen) – Nutzungsbedingungen geprüft und dokumentiert', 'fertig (PDF-Werke wie MaRisk bleiben Zusammenfassung; MaGo für kleine VU nicht auffindbar)'),
+      phasenzeile('2c', 'BaFin: MaGo für SII-VU und für kleine VU im Volltext, dazu die DORA-FAQ – Nutzungsbedingungen geprüft und dokumentiert', 'fertig (PDF-Werke wie MaRisk bleiben Zusammenfassung)'),
       phasenzeile('3', 'Eigene Zusammenfassungen zu 24 Werken ohne zulässigen Volltext: ISO-Normen (27001, 27002, 27005, 27017, 27018, 22301), COBIT 2019, ITIL 4, BSI C5, CSA CCM, NIST CSF 2.0, MaRisk, BaFin-Aufsichtsmitteilungen, EIOPA-Leitlinien, TIBER-DE, GoBD, COSO, IDW, ISAE 3402', 'fertig, aber ungeprüft: Kennungen und viele Inhalte stammen aus dem Gedächtnis'),
       phasenzeile('4', 'Themenseiten mit Fundstellen, Beziehungsmodell, Matrizen, Heatmap, Meldepflichten, Rollen, Graph, Zeitstrahl, CSV-Export', 'fertig'),
       phasenzeile('5', 'Tägliches Screening: 14 Feeds, Seitenüberwachung, neue Rechtsakte über SPARQL, Newsfeed, Digest, Protokoll', 'fertig'),
       phasenzeile('6', 'Change Detection, Archiv, Diff-Ansicht, Benachrichtigung', 'Grundlage steht (Hashes, Änderungslog)'),
       phasenzeile('7', 'Lernbereich: Lektionen, sechs Quiz-Arten, Fallstudie mit Entscheidungsbaum, Karteikarten, Cheat Sheets, Bestätigung', 'fertig'),
       phasenzeile('8', 'Härtung: ASVS-L2-Prüfung, CSP, SSRF-Leine, Löschfunktion, 81 Tests (Kernlogik 90 %), Betriebsdoku', 'fertig (cargo audit offen)'),
-    ])));
+    ]))];
 }
 
 function phasenzeile(nr, inhalt, stand) {
@@ -326,14 +279,16 @@ async function suchseite(wurzel, frage) {
 
   const feld = el('input', {
     type: 'search', value: frage || '', style: 'width:100%;max-width:560px;padding:10px 12px',
-    'aria-label': 'Suchbegriff', placeholder: 'z. B. Informationsregister, Ausstiegsstrategie, TLPT',
+    'aria-label': 'Suchbegriff', placeholder: 'z. B. Art. 28 DORA, § 32 VAG, Informationsregister',
   });
   const form = el('form', { onsubmit: (e) => { e.preventDefault(); location.hash = '#/suche/' + encodeURIComponent(feld.value); } },
     el('div.filterleiste', feld, el('button.knopf.haupt', { type: 'submit' }, 'Suchen')));
   const raum = el('div');
   wurzel.append(form, raum);
   if (!frage) {
-    raum.append(el('p.leer', 'Begriff eingeben. Beispiele: ',
+    raum.append(el('p.leer', 'Begriff oder Fundstelle eingeben. Beispiele: ',
+      el('a', { href: '#/suche/' + encodeURIComponent('Art. 28 DORA') }, 'Art. 28 DORA'), ' · ',
+      el('a', { href: '#/suche/' + encodeURIComponent('§ 32 VAG') }, '§ 32 VAG'), ' · ',
       el('a', { href: '#/suche/Informationsregister' }, 'Informationsregister'), ' · ',
       el('a', { href: '#/suche/Ausstiegsstrategie' }, 'Ausstiegsstrategie'), ' · ',
       el('a', { href: '#/suche/Notfall' }, 'Notfall')));
@@ -343,10 +298,22 @@ async function suchseite(wurzel, frage) {
 
   raum.append(el('p.leer', el('span.lade', { 'aria-hidden': 'true' }), ' sucht …'));
   const t0 = performance.now();
-  const { treffer, begriffe, durchsucht, dokumente } = await suche.suchen(frage, { sprache: nutzer.hol('sprache') });
+  const [{ treffer, begriffe, durchsucht, dokumente }, direkt, wege] = await Promise.all([
+    suche.suchen(frage, { sprache: nutzer.hol('sprache') }), suche.direkttreffer(frage), suche.wegweiser(frage)]);
   const dauer = Math.round(performance.now() - t0);
 
   leere(raum);
+  if (direkt.length || wege.length) {
+    raum.append(el('section.karte.direkt', { 'aria-label': 'Direkt dorthin' },
+      el('h2', 'Direkt dorthin'),
+      el('ul.schlicht', { style: 'margin:0' },
+        direkt.map((d) => el('li',
+          el('a', { href: `#/rw/${d.rw.id}${d.pfad ? '/' + d.pfad : ''}` }, el('strong', d.rw.kurzname), d.pfad ? ` · ${d.bezeichnung}` : ''),
+          ' ', warnchip(d.rw),
+          d.pfad ? null : el('span.punktzahl', ' ' + kurz(d.bezeichnung, 110)),
+          d.fehlt ? el('span.punktzahl', ' ' + d.fehlt) : null)),
+        wege.map((w) => el('li', el('a', { href: w.ziel }, el('strong', w.name)), el('span.punktzahl', ' ' + w.kurz))))));
+  }
   raum.append(el('p.unterzeile', { style: 'margin:6px 0 10px' },
     `${zahl(treffer.length)} Treffer in ${zahl(dokumente)} Fundstellen aus ${durchsucht} Indexdateien · ${dauer} ms · Stämme: `,
     ...begriffe.map((b) => chip(b))));
@@ -400,23 +367,61 @@ async function themenseite(wurzel, id) {
     const passende = b.beziehungen.filter((x) => (x.themen || []).includes(id));
 
     leere(raum);
+    const termineHier = (await termine.liste()).kommend.filter((x) => (x.themen || []).includes(id));
+    if (t.pruefschwerpunkte || t.nachweise) {
+      raum.append(el('div.gitter.zwei', { style: 'margin-top:14px' },
+        t.pruefschwerpunkte ? el('div.karte',
+          el('h2', 'Typische Prüfungsschwerpunkte'),
+          el('ul', { style: 'margin:0;padding-left:1.1em' }, t.pruefschwerpunkte.map((p) => el('li', { style: 'margin:6px 0' }, p)))) : null,
+        t.nachweise ? el('div.karte',
+          el('h2', 'Typische Nachweise'),
+          el('div', { style: 'display:flex;flex-wrap:wrap;gap:6px' }, t.nachweise.map((n) => chip(n)))) : null));
+    }
+    if (t.werkzeuge) {
+      raum.append(el('div', { style: 'display:flex;flex-wrap:wrap;gap:8px;margin-top:14px' },
+        t.werkzeuge.map((w) => el('a.knopf.haupt', { href: w.ziel }, w.name + ' →'))));
+    }
+    if (termineHier.length) {
+      raum.append(el('section.karte', { style: 'margin-top:14px' }, el('h2', 'Kommende Termine'),
+        el('ol.termine', termineHier.map((x) => termine.zeile(x, name, true)))));
+    }
+
+    // Erst was bindet, dann wie die Aufsicht es auslegt, dann Standards. Nicht mehr
+    // angewandte Werke standen frueher unmarkiert dazwischen.
+    const rwVon = (s) => k.regelwerke.find((x) => x.id === s.rw) || {};
+    const ausser = (s) => (rwVon(s).warnung || {}).stufe === 'ausser-anwendung';
+    const gruppen = [
+      ['Verbindlich', (s) => rwVon(s).verbindlichkeit === 'bindend', true],
+      ['Aufsichtspraxis und Leitlinien', (s) => ['auslegung', 'leitlinie'].includes(rwVon(s).verbindlichkeit), false],
+      ['Freiwillige Standards', () => true, false],
+    ];
+    let offen = stellen.filter((s) => !ausser(s));
+    const bloecke = [];
+    for (const [g, passt, auf] of gruppen) {
+      bloecke.push([g, offen.filter(passt), auf]);
+      offen = offen.filter((s) => !passt(s));
+    }
+    bloecke.push(['Nicht mehr in Anwendung', stellen.filter(ausser), false]);
+    const nachKatalog = (a, b2) => k.regelwerke.indexOf(rwVon(a)) - k.regelwerke.indexOf(rwVon(b2));
+    const bezText = (s) => bez.get(`${s.rw}|${s.pfad}`) || s.pfad;
+
     raum.append(
-      el('h2', { style: 'margin-top:22px' }, `Fundstellen zu diesem Thema (${stellen.length})`),
-      stellen.length
-        ? el('div.karte', { style: 'padding:12px' }, tabelle(
-            ['Fundstelle', 'Regelwerk', 'Verbindlichkeit', 'Darstellung'],
-            stellen.map((s) => {
-              const r = k.regelwerke.find((x) => x.id === s.rw) || {};
-              const v = VERBINDLICHKEIT[r.verbindlichkeit] || ['', r.verbindlichkeit || '', ''];
-              const m = MODUS[r.modus] || ['', r.modus || '', ''];
-              return [
-                el('a', { href: `#/rw/${s.rw}/${s.pfad}` }, bez.get(`${s.rw}|${s.pfad}`) || s.pfad),
-                el('span', el('a', { href: `#/rw/${s.rw}` }, name(s.rw)), ' ', warnchip(r)),
-                chip(v[1], v[0]),
-                chip(m[1], m[0]),
-              ];
-            })))
-        : el('p.leer', 'Für dieses Thema sind noch keine einzelnen Fundstellen zugeordnet.'),
+      el('div.kartenkopf', { style: 'margin-top:22px' },
+        el('h2', `Fundstellen zu diesem Thema (${stellen.length})`),
+        stellen.length ? exportknoepfe(`thema-${id}`, ['Gruppe', 'Regelwerk', 'Fundstelle', 'Verbindlichkeit', 'Darstellung', 'Achtung', 'Adresse'],
+          () => bloecke.flatMap(([g, l]) => l.map((s) => [g, name(s.rw), bezText(s),
+            (VERBINDLICHKEIT[rwVon(s).verbindlichkeit] || [])[1] || '', (MODUS[rwVon(s).modus] || [])[1] || '',
+            (rwVon(s).warnung || {}).text || '', location.href.split('#')[0] + `#/rw/${s.rw}/${s.pfad}`]))) : null),
+      ...(stellen.length ? bloecke.filter(([, l]) => l.length).map(([g, l, auf]) => el('details.karte.gruppe', { open: auf || null },
+        el('summary', el('strong', g), el('span.chip', String(l.length))),
+        tabelle(['Fundstelle', 'Regelwerk', 'Darstellung'], [...l].sort(nachKatalog).map((s) => {
+          const r = rwVon(s);
+          const m = MODUS[r.modus] || ['', r.modus || '', ''];
+          return [
+            el('a', { href: `#/rw/${s.rw}/${s.pfad}` }, bezText(s)),
+            el('span', el('a', { href: `#/rw/${s.rw}` }, name(s.rw)), ' ', warnchip(r)),
+            chip(m[1], m[0])];
+        })))) : [el('p.leer', 'Für dieses Thema sind noch keine einzelnen Fundstellen zugeordnet.')]),
 
       el('h2', { style: 'margin-top:22px' }, `Regelwerke, die das Thema berühren (${regelwerke.length})`),
       el('div.gitter.drei', regelwerke.map((r) => el('a.karte', { href: `#/rw/${r.id}`, style: 'text-decoration:none;color:inherit' },
@@ -433,16 +438,6 @@ async function themenseite(wurzel, id) {
           el('a', { href: `#/rw/${x.nach.rw}${x.nach.pfad ? '/' + x.nach.pfad : ''}` }, `${name(x.nach.rw)}${x.nach.pfad ? ' · ' + x.nach.pfad : ''}`),
           el('span', { style: 'display:block;font-size:.87rem;color:var(--color-text-muted);margin-top:3px' }, x.begruendung)))),
       );
-    }
-
-    if (t.pruefschwerpunkte || t.nachweise) {
-      raum.append(el('div.gitter.zwei', { style: 'margin-top:22px' },
-        t.pruefschwerpunkte ? el('div.karte',
-          el('h2', 'Typische Prüfungsschwerpunkte'),
-          el('ul', { style: 'margin:0;padding-left:1.1em' }, t.pruefschwerpunkte.map((p) => el('li', { style: 'margin:6px 0' }, p)))) : null,
-        t.nachweise ? el('div.karte',
-          el('h2', 'Typische Nachweise'),
-          el('div', { style: 'display:flex;flex-wrap:wrap;gap:6px' }, t.nachweise.map((n) => chip(n)))) : null));
     }
 
     raum.append(el('div.hinweis.phase', { style: 'margin-top:20px' },
@@ -471,30 +466,60 @@ async function themenseite(wurzel, id) {
 // -------------------------------------------------------------- Änderungsseite
 
 async function aenderungsseite(wurzel) {
-  titel('Änderungen & Archiv');
+  titel('Textänderungen');
   const [ae, k] = await Promise.all([daten.aenderungen(), daten.katalog()]);
-  const ereignisse = [...(ae.ereignisse || [])].reverse();
-  leere(wurzel);
-  wurzel.append(
+  const alle = [...(ae.ereignisse || [])].reverse();
+  const echte = alle.filter((e) => e.art !== 'Erstaufnahme');
+  const erste = alle.filter((e) => e.art === 'Erstaufnahme');
+  leere(wurzel).append(
     el('div.kopfzeile', el('div.wachs',
-      el('h1', 'Änderungen & Archiv'),
-      el('p.unterzeile', 'Jede übernommene Fassung bleibt unverändert liegen. Grundlage sind SHA-256-Hashes je Fundstelle.'))),
-    el('div.hinweis.phase', el('div', el('strong', 'Noch offen: '),
-      'Die Erfassung läuft (Hash je Fundstelle, Änderungslog, unveränderliche Fassungsordner), und Lerninhalte, deren Fundstelle sich ändert, werden zur Prüfung markiert. Es fehlen noch die Wort-Diff-Ansicht zweier Fassungen und ein Benachrichtigungszentrum.')),
-    el('h2', { style: 'margin-top:20px' }, `Protokoll (${ereignisse.length})`),
-    ereignisse.length
-      ? el('div.karte', { style: 'padding:12px' },
-          tabelle(['Regelwerk', 'Fassung', 'Art', 'neu', 'geändert', 'entfallen', 'Zeitpunkt'],
-            ereignisse.map((e) => [
-              el('a', { href: `#/rw/${e.regelwerk}` }, kurzname(k, e.regelwerk)),
-              datum(e.fassung),
-              e.art,
-              String((e.neu || []).length),
-              String((e.geaendert || []).length),
-              String((e.entfallen || []).length),
-              datum(e.zeitpunkt)])))
-      : el('p.leer', 'Noch kein Ereignis protokolliert.'),
+      el('h1', 'Textänderungen'),
+      el('p.unterzeile', 'Welche Fundstellen sich gegenüber der vorigen abgerufenen Fassung geändert haben. Die Gegenüberstellung alt gegen neu fehlt noch.'))),
+    ...(echte.length ? echte.map((e) => aenderungskarte(e, k)) : [el('p.leer', 'Noch keine Änderung festgestellt.')]),
+    el('details.karte.gruppe', { style: 'margin-top:18px' },
+      el('summary', el('strong', 'Erstmals aufgenommen'), el('span.chip', String(erste.length))),
+      tabelle(['Regelwerk', 'aufgenommen am'], erste.map((e) => [
+        el('a', { href: `#/rw/${e.regelwerk}` }, kurzname(k, e.regelwerk)), datum(e.zeitpunkt)]))),
   );
+}
+
+function aenderungskarte(e, k) {
+  const rw = k.regelwerke.find((r) => r.id === e.regelwerk);
+  const inhalt = el('div', el('p.unterzeile', 'lädt …'));
+  const box = el('details.karte.gruppe',
+    el('summary', el('strong', kurzname(k, e.regelwerk)), el('span', umfang(e)),
+      el('span.punktzahl', { style: 'margin-left:auto' }, `festgestellt am ${datum(e.zeitpunkt)}`)),
+    inhalt);
+  let geladen = false;
+  box.addEventListener('toggle', async () => {
+    if (!box.open || geladen) return;
+    geladen = true;
+    try {
+      // Neue und geänderte Fundstellen stehen in der neuen Fassung, entfallene nur in der alten.
+      const neu = daten.knotenkarten((await daten.struktur(e.regelwerk, e.fassung)).knoten);
+      const alt = (e.entfallen || []).length && e.vorherige
+        ? daten.knotenkarten((await daten.struktur(e.regelwerk, e.vorherige)).knoten) : null;
+      const benennen = (karten, id) => {
+        const kn = karten && karten.nachId.get(id);
+        if (!kn) return { text: id };
+        const vater = kn.art === 'absatz' ? karten.eltern.get(kn.id) : null;
+        return { text: (vater ? daten.bezeichnung(vater) + ', ' : '') + daten.bezeichnung(kn), pfad: kn.pfad };
+      };
+      const block = (wort, ids, karten, verlinken) => (ids && ids.length ? [el('h3', `${wort} (${ids.length})`),
+        el('ul.schlicht', ids.map((id) => {
+          const b = benennen(karten, id);
+          return el('li', verlinken && b.pfad ? el('a', { href: `#/rw/${e.regelwerk}/${b.pfad}` }, b.text) : b.text);
+        }))] : []);
+      leere(inhalt).append(
+        el('p.punktzahl', `Quelldatei vom ${datum(e.fassung)}, vorher ${datum(e.vorherige)}.`,
+          rw && rw.relevanz ? ` Einstufung: ${{ relevant: 'relevant', referenz: 'Referenz', nichtrelevant: 'nicht relevant' }[nutzer.relevanz(rw)]}.` : ''),
+        ...block('Neu', e.neu, neu, true), ...block('Geändert', e.geaendert, neu, true), ...block('Entfallen', e.entfallen, alt, false));
+    } catch (fehler) {
+      geladen = false;
+      leere(inhalt).append(el('p', 'Die Fundstellen ließen sich nicht laden.'));
+    }
+  });
+  return box;
 }
 
 // ------------------------------------------------------------ Lesezeichenseite
@@ -609,11 +634,13 @@ async function quellenseite(wurzel) {
   titel('Quellen & Betrieb');
   const q = await daten.quellen();
   const k = await daten.katalog();
+  const bestand = await bestandsblock();
   leere(wurzel);
   wurzel.append(
     el('div.kopfzeile', el('div.wachs',
       el('h1', 'Quellen & Betrieb'),
       el('p.unterzeile', 'Je Quelle: Abrufweg, Format, Nutzungsbedingung, Kosten. Alles hier ist kostenlos und ohne Anmeldung nutzbar.'))),
+    ...bestand,
     el('div.karte', { style: 'padding:12px' },
       tabelle(['Regelwerk', 'Abrufweg', 'Kennung', 'Sprachen', 'Nutzung', 'Kosten', 'Aktiv'],
         q.konnektoren.map((c) => [
@@ -649,6 +676,7 @@ async function quellenseite(wurzel) {
       el('p', { style: 'margin:0' }, el('strong', 'Nachzulesen: '),
         'Die Prüfung nach OWASP ASVS Level 2 steht als ', el('code', 'SICHERHEIT.md'),
         ' im Repository, der Betrieb samt Sicherung und Wiederherstellung als ', el('code', 'BETRIEB.md'), '.')),
+    ...ausbaustand(),
   );
 }
 
@@ -694,6 +722,7 @@ function serviceWorker() {
   navigator.serviceWorker.register('sw.js').catch(() => { /* ohne Offline-Kopie läuft die App auch */ });
 }
 
+nutzer.besuchMerken();
 themaEinrichten();
 suchfeldEinrichten();
 navKnopfEinrichten();

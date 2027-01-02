@@ -19,6 +19,8 @@ function hole(pfad) {
 
 export const katalog = () => hole('regelwerke.json');
 export const themen = () => hole('themen.json');
+export const termine = () => hole('termine.json').catch(() => ({ termine: [] }));
+export const einstiege = () => hole('einstiege.json').catch(() => ({ einstiege: [] }));
 export const quellen = () => hole('quellen.json');
 export const fussnoten = () => hole('fussnoten.json');
 export const aenderungen = () => hole('aenderungen.json').catch(() => ({ ereignisse: [] }));

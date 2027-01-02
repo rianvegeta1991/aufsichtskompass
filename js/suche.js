@@ -192,3 +192,75 @@ export function hervorheben(text, begriffe) {
     return document.createTextNode(s);
   });
 }
+
+// ------------------------------------------------------------- Direkttreffer
+
+/**
+ * Versteht Zitate: „Art. 28 Abs. 4 DORA", „§ 32 VAG", „MaGo Rz. 31", „ISO 27001 A.5.19".
+ * BM25 kann das nicht - Nummern stehen in jedem Text, „Art. 28 DORA" fand Artikel 28 nicht.
+ * Gibt nur Fundstellen zurück, die es im Bestand wirklich gibt.
+ */
+export async function direkttreffer(frage) {
+  const roh = String(frage).replace(/\s+/g, ' ').trim();
+  const abs = '(?:\\s*(?:abs(?:atz|\\.)?\\s*|\\()(\\d+[a-z]?)\\)?)?';
+  const formen = [
+    [new RegExp(`\\b(?:artikel|art\\.?)\\s*(\\d+[a-z]?)${abs}`, 'i'), (m) => [`art/${m[1]}`, m[2]]],
+    [new RegExp(`(?:§+|\\bparagraph\\b|\\bparagraf\\b)\\s*(\\d+[a-z]?)${abs}`, 'i'), (m) => [`par/${m[1].toLowerCase()}`, m[2]]],
+    [/\b(?:rz\.?|rn\.?|randziffer|randnummer)\s*(\d+)/i, (m) => [`rz/${m[1]}`]],
+    [/\b(?:erwägungsgrund|erwg\.?|eg)\s*(\d+)/i, (m) => [`eg/${m[1]}`]],
+    [/\bA\.?\s?(\d+\.\d+)\b/i, (m) => [`a/${m[1]}`]],
+  ];
+  const k = await daten.katalog();
+  let pfad = null;
+  let absatz = null;
+  let uebrig = roh;
+  for (const [muster, bau] of formen) {
+    const m = roh.match(muster);
+    if (!m) continue;
+    [pfad, absatz] = bau(m);
+    uebrig = roh.replace(m[0], ' ').replace(/[,;]/g, ' ').replace(/\b(?:der|des|die|in|im|nach)\b/gi, ' ').replace(/\s+/g, ' ').trim();
+    break;
+  }
+  const norm = (t) => t.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+  const nennt = (r) => [...(r.kuerzel || []), r.kurzname].some((x) => norm(x) === norm(uebrig));
+  const genannt = uebrig ? k.regelwerke.filter(nennt) : [];
+
+  if (!pfad) {
+    return genannt.map((r) => ({ rw: r, pfad: '', bezeichnung: r.langtitel }));
+  }
+  // Ohne Regelwerk: die als relevant eingestuften, Katalogreihenfolge (DORA zuerst).
+  // Ist etwas genannt, das niemand kennt, wird nicht geraten.
+  const kandidaten = genannt.length ? genannt
+    : uebrig ? [] : k.regelwerke.filter((r) => nutzer.relevanz(r) === 'relevant');
+  const aus = [];
+  for (const r of kandidaten) {
+    const f = await daten.aktuelleFassung(r.id);
+    if (!f) continue;
+    const st = await daten.struktur(r.id, f.id).catch(() => null);
+    if (!st) continue;
+    const { nachPfad } = daten.knotenkarten(st.knoten);
+    const haupt = nachPfad.get(pfad);
+    if (!haupt) continue;
+    const genau = absatz ? nachPfad.get(`${pfad}/abs/${absatz.toLowerCase()}`) : null;
+    aus.push({
+      rw: r, pfad: genau ? genau.pfad : pfad,
+      bezeichnung: daten.bezeichnung(haupt) + (genau ? `, Absatz ${absatz}` : ''),
+      fehlt: absatz && !genau ? `Absatz ${absatz} gibt es dort nicht.` : '',
+    });
+    if (aus.length === 5) break;
+  }
+  return aus;
+}
+
+/** Aufgaben und Themen, deren Stichworte zur Frage passen („Meldefrist" -> Meldepflichten). */
+export async function wegweiser(frage) {
+  const gesucht = new Set(worte(frage));
+  if (!gesucht.size) return [];
+  const [e, t] = await Promise.all([daten.einstiege(), daten.themen()]);
+  // Ein Stichwort passt, wenn jeder seiner Stämme in der Frage vorkommt.
+  const trifft = (liste) => liste.some((x) => { const w = worte(x); return w.length && w.every((y) => gesucht.has(y)); });
+  return [
+    ...(e.einstiege || []).filter((x) => trifft(x.stichworte || [])).map((x) => ({ name: x.titel, kurz: x.kurz, ziel: x.ziel })),
+    ...t.themen.filter((x) => trifft([x.name, ...x.name.split(/[,&/]| und /)])).map((x) => ({ name: 'Thema: ' + x.name, kurz: x.kurz, ziel: `#/themen/${x.id}` })),
+  ].slice(0, 4);
+}
