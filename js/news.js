@@ -276,6 +276,30 @@ export async function laufstand() {
   return el('p.laufstand', { role: 'status' }, el('span', { 'aria-hidden': 'true' }, '✓ '), `Letztes Screening: ${wann} Uhr, alle Quellen erreichbar. `, protokollLink);
 }
 
+/**
+ * Lebenszeichen des wöchentlichen Textabrufs (`daten/abruf-laeufe.json`). Mit `nurWarnen`
+ * kommt nur etwas zurück, wenn etwas nicht stimmt - so belegt es auf der Startseite keinen Platz.
+ */
+export async function abrufstand(nurWarnen = false) {
+  const d = await fetch('daten/abruf-laeufe.json', { cache: 'no-cache' }).then((a) => (a.ok ? a.json() : null)).catch(() => null);
+  const l = d && d.laeufe && d.laeufe.find((x) => x.umfang === 'alle');
+  if (!l) return nurWarnen ? null : el('p.laufstand', 'Der automatische Textabruf ist noch nicht gelaufen.');
+  const k = await daten.katalog();
+  const name = (id) => (k.regelwerke.find((r) => r.id === id) || {}).kurzname || id;
+  const tage = Math.floor((Date.now() - new Date(l.start).getTime()) / 86400000);
+  // Offen ist, was seit dem letzten Lauf nicht von Hand nachgeholt wurde.
+  const offen = Object.entries(d.regelwerke || {}).filter(([, r]) => ['zu pruefen', 'Fehler'].includes(r.status)).map(([id]) => name(id));
+  if (tage > 10 || offen.length || l.verworfen) {
+    return el('div.hinweis.warnung', { role: 'status' }, el('div',
+      el('strong', tage > 10 ? `⚠ Texte seit ${tage} Tagen nicht mit den Quellen abgeglichen. ` : '⚠ Textabruf braucht eine Durchsicht. '),
+      `Letzter Lauf am ${datum(l.start)}. `,
+      offen.length ? `Nicht übernommen und deshalb womöglich veraltet: ${offen.join(', ')}. ` : '',
+      l.verworfen ? 'Der Lauf wurde nach der Schlussprüfung verworfen.' : ''));
+  }
+  return nurWarnen ? null : el('p.laufstand', { role: 'status' }, el('span', { 'aria-hidden': 'true' }, '✓ '),
+    `Texte zuletzt am ${datum(l.start)} mit den Quellen abgeglichen: ${l.geprueft} geprüft, ${l.geaendert} geändert. Der Abgleich läuft wöchentlich.`);
+}
+
 // ------------------------------------------------------------------ Protokoll
 
 async function protokoll(wurzel) {

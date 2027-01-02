@@ -9,7 +9,7 @@ import * as termine from './termine.js';
 
 export async function zeigen(wurzel) {
   titel(null);
-  const [k, ein, t, stand] = await Promise.all([daten.katalog(), daten.einstiege(), termine.liste(), news.laufstand()]);
+  const [k, ein, t, stand, texte] = await Promise.all([daten.katalog(), daten.einstiege(), termine.liste(), news.laufstand(), news.abrufstand(true)]);
   const nachId = new Map(k.regelwerke.map((r) => [r.id, r]));
   const name = (id) => (nachId.get(id) || {}).kurzname || id;
 
@@ -20,7 +20,7 @@ export async function zeigen(wurzel) {
     el('div.kopfzeile', el('div.wachs',
       el('h1', 'Was steht an?'),
       el('p.unterzeile', 'IT-Compliance für Versicherer unter Solvency II: Vorgaben finden, Fristen kennen, Änderungen mitbekommen.'))),
-    stand,
+    stand, texte,
     el('nav.einstiege', { 'aria-label': 'Häufige Aufgaben' },
       (ein.einstiege || []).map((e) => el('a.karte.einstieg', { href: e.ziel },
         el('strong', e.titel), el('span', e.kurz)))),

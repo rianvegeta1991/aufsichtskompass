@@ -21,7 +21,7 @@ import * as start from './start.js';
 import * as termine from './termine.js';
 import { umfang } from './start.js';
 
-export const APP_VERSION = '1.17';
+export const APP_VERSION = '1.18';
 
 const seite = document.getElementById('seite');
 
@@ -471,7 +471,7 @@ async function themenseite(wurzel, id) {
 
 async function aenderungsseite(wurzel) {
   titel('Textänderungen');
-  const [ae, k] = await Promise.all([daten.aenderungen(), daten.katalog()]);
+  const [ae, k, stand] = await Promise.all([daten.aenderungen(), daten.katalog(), news.abrufstand()]);
   const alle = [...(ae.ereignisse || [])].reverse();
   const echte = alle.filter((e) => e.art !== 'Erstaufnahme');
   const erste = alle.filter((e) => e.art === 'Erstaufnahme');
@@ -479,6 +479,7 @@ async function aenderungsseite(wurzel) {
     el('div.kopfzeile', el('div.wachs',
       el('h1', 'Textänderungen'),
       el('p.unterzeile', 'Welche Fundstellen sich gegenüber der vorigen abgerufenen Fassung geändert haben. Die Gegenüberstellung alt gegen neu fehlt noch.'))),
+    stand,
     ...(echte.length ? echte.map((e) => aenderungskarte(e, k)) : [el('p.leer', 'Noch keine Änderung festgestellt.')]),
     el('details.karte.gruppe', { style: 'margin-top:18px' },
       el('summary', el('strong', 'Erstmals aufgenommen'), el('span.chip', String(erste.length))),
@@ -637,12 +638,13 @@ async function quellenseite(wurzel) {
   titel('Quellen & Betrieb');
   const q = await daten.quellen();
   const k = await daten.katalog();
-  const bestand = await bestandsblock();
+  const [bestand, stand] = await Promise.all([bestandsblock(), news.abrufstand()]);
   leere(wurzel);
   wurzel.append(
     el('div.kopfzeile', el('div.wachs',
       el('h1', 'Quellen & Betrieb'),
       el('p.unterzeile', 'Je Quelle: Abrufweg, Format, Nutzungsbedingung, Kosten. Alles hier ist kostenlos und ohne Anmeldung nutzbar.'))),
+    stand,
     ...bestand,
     el('div.karte', { style: 'padding:12px' },
       tabelle(['Regelwerk', 'Abrufweg', 'Kennung', 'Sprachen', 'Nutzung', 'Kosten', 'Aktiv'],
@@ -664,7 +666,7 @@ async function quellenseite(wurzel) {
         ' und baut die Suchindizes. Befehle: ', el('code', 'kompass abruf'), ', ', el('code', 'kompass index'), ', ', el('code', 'kompass pruefen'), '.'),
       el('p', el('strong', 'Warum nicht direkt EUR-Lex: '), 'Die Weboberfläche von EUR-Lex weist automatisierte Abrufe über eine WAF ab (HTTP 202, leerer Körper). Der amtliche Dienst CELLAR liefert dieselben Fassungen mit ETag und Last-Modified.'),
       el('p', el('strong', 'Level-2-Rechtsakte: '), 'Die zwölf Rechtsakte zu DORA wurden nicht von Hand gepflegt, sondern über den SPARQL-Dienst des Amts für Veröffentlichungen ermittelt (Rechtsgrundlage CELEX 32022R2554).'),
-      el('p', { style: 'margin:0' }, el('strong', 'Diese Seite ist statisch: '), 'Sie liest nur JSON-Dateien. Der tägliche Lauf um 06:30 Europe/Berlin ist ein GitHub-Actions-Auftrag und schreibt die Daten ins Repository.')),
+      el('p', { style: 'margin:0' }, el('strong', 'Diese Seite ist statisch: '), 'Sie liest nur JSON-Dateien. Zwei GitHub-Actions-Aufträge schreiben die Daten ins Repository: täglich das Screening der Meldungen, wöchentlich der Abgleich der Regelwerkstexte.')),
     el('h2', { style: 'margin-top:22px' }, 'Sicherheit & Datenschutz'),
     el('div.karte',
       el('p', el('strong', 'Keine Konten, keine Übertragung: '),
