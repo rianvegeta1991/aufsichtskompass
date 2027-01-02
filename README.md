@@ -13,19 +13,25 @@ amtlich veröffentlichte Fassung.
 - **Regelwerks-Bibliothek** mit 56 Katalogeinträgen – Gesetze, Verordnungen, Rundschreiben,
   Leitlinien, Normen und Frameworks, jeweils mit Typ, Herausgeber, Verbindlichkeit, Status,
   Darstellungsmodus, Tiefe und Prüfstatus.
-- **Originaltext-Viewer** für 31 Regelwerke: DORA (deutsch und englisch), die zwölf
+- **Originaltext-Viewer** für 32 Regelwerke: DORA (deutsch und englisch), die zwölf
   Level-2-Rechtsakte (RTS/ITS), NIS2, DSGVO, Solvency II (Richtlinie und Delegierte
   Verordnung), AI Act, Cyber Resilience Act, Data Act, dazu VAG, BSIG, BDSG vollständig
   und HGB und AO als IT-relevanter Auszug – und von der BaFin die **MaGo für SII-VU**
-  (Rundschreiben 09/2025 (VA), adressierbar je Randziffer: `rz/31`) sowie die
+  (Rundschreiben 09/2025 (VA), adressierbar je Randziffer: `rz/31`), die **MaGo für
+  kleine VU** (Rundschreiben 01/2020 (VA)) sowie die
   **FAQs zu DORA** (44 Fragen) und **NIST SP 800-53 Rev. 5** (1.196 Controls, englisch) sowie die Änderungsakte zum AI Act (KI-Omnibus 2026/1744) und zu Solvency II (Richtlinie 2025/2, Delegierte Verordnung 2026/269).
-  Dazu 24 Werke als eigene Zusammenfassung –
-  zusammen **55 Regelwerke mit 9.744 Fundstellen**.
+  Dazu 24 Werke als eigene Zusammenfassung. Die aktuellen Zahlen stehen in der App unter
+  „Quellen & Betrieb“. Unvollständige, überholte oder nicht mehr angewandte Werke tragen dort,
+  wo man liest und zitiert, eine Warnung.
+- **Startseite nach Aufgaben** (Vorfall melden, Vertrag prüfen, Fundstelle suchen …) mit den
+  nächsten **Terminen** und allem, was seit dem letzten Besuch neu ist.
+- **Fundstellensuche**: „Art. 28 Abs. 4 DORA“, „§ 32 VAG“ oder „MaGo Rz. 31“ führt direkt hin.
+- **Wöchentlicher Abgleich** der Regelwerkstexte mit den Quellen, mit Bremse gegen Textverlust.
   Gliederungsbaum, Deep-Link auf jeden Absatz bzw. Paragrafen, Glossar aus den
   Begriffsbestimmungen, Zitat-Export mit Quellenangabe, Lesezeichen und Notizen.
 - **Volltextsuche** über alle Fundstellen (BM25, deutsche Stammbildung), clientseitig.
-- **Interdependenzen**: Mapping-Matrix, Heatmap Thema × Regelwerk, Meldepflichten-Matrix
-  (DORA / BSIG / DSGVO), Rollen- und Three-Lines-Sicht, Netzwerkgraph und Zeitstrahl –
+- **Zusammenhänge**: Mapping-Matrix, Heatmap Thema × Regelwerk, Meldepflichten-Matrix
+  (DORA / BSIG / DSGVO), Rollen- und Three-Lines-Sicht, Netzwerkgraph –
   jeweils mit CSV-Export. Dazu rund 2.700 Verweise, die das Werkzeug aus dem Wortlaut der
   Texte selbst gewonnen hat, jeder mit seiner Belegstelle.
 - **Themenseiten** zu 22 Themen mit Zielbild, Fundstellen über alle Regelwerke hinweg,
@@ -33,7 +39,7 @@ amtlich veröffentlichte Fassung.
 - **Tägliches Screening** (der erste Lauf ab 06:30 Uhr, verspätete Läufe werden nachgeholt): 14 geprüfte Feeds von BaFin, BSI, CERT-Bund,
   EBA, ESMA, Kommission, GDV und anderen, Seitenüberwachung für EIOPA und ENISA,
   neue DORA-Rechtsakte über den SPARQL-Dienst. Jede Meldung nennt die Begriffe, die
-  ihre Relevanz begründen; dazu Newsfeed, Tages-Digest und ein Protokoll jedes Laufs.
+  ihre Relevanz begründen; dazu Newsfeed und ein Protokoll jedes Laufs.
 - **Lernbereich**: drei Lektionen mit Lernpfad, drei Quizzes mit sechs Fragearten,
   eine Fallstudie mit Entscheidungsbaum, 24 Karteikarten mit verteilter Wiederholung,
   Cheat Sheets und eine druckbare Teilnahmebestätigung. Jede Erläuterung verlinkt die
@@ -99,10 +105,10 @@ CELLAR), 2b (deutsche Gesetze), 2c (BaFin), 3 (eigene Zusammenfassungen), 4 (The
 Beziehungen, Matrizen), 5 (tägliches Screening), 6 (Versionierung und Änderungserkennung,
 Diff-Ansicht offen), 7 (Lernbereich) und 8 (Härtung nach ASVS Level 2).
 
-Offen bleiben: der fachliche Abgleich der Zusammenfassungen – ISO, COBIT, ITIL, COSO, IDW, ISAE
-und GoBD stammen aus dem Gedächtnis und stehen überall als „ungeprüft" da; MaRisk und die
-BaFin-Mitteilungen sind nach dem Original zusammengefasst, aber nur als PDF verfügbar
-(dafür fehlt ein PDF-Textextraktor). Die MaGo für kleine Versicherungsunternehmen ließ sich
-nicht auffinden. Solvency II liegt in der Ursprungsfassung vor, nicht konsolidiert.
+Offen bleiben: Von den 24 Zusammenfassungen sind sieben am Original abgeglichen (GoBD, NIST CSF,
+GDV, ISAE 3402, IDW PS 860, CSA CCM und – Katalog 2026 – BSI C5). Bei ISO, COBIT, ITIL, COSO und
+zwei IDW-Standards sind nur Ausgabe, Aufbau und Titel geprüft, die Inhalte stehen im
+kostenpflichtigen Original und tragen „ungeprüft“. Kein Abgleich ersetzt die Durchsicht durch
+einen Menschen. MaRisk und die BaFin-Mitteilungen gibt es nur als PDF. Solvency II liegt in der Ursprungsfassung vor, nicht konsolidiert.
 Außerdem offen: ein regelmäßiger `cargo audit`, die Diff-Ansicht sowie XLSX- und PDF-Export. Der Ausbaustand steht auch
-in der App auf der Startseite.
+in der App unter „Quellen & Betrieb“.

@@ -100,8 +100,8 @@ Indexbau. Ein weiterer Konnektor braucht deshalb nur Abruf und Parser.
   schema.org-Auszeichnungen gehen, die man im Browser sieht – die setzt erst das Skript
   der Seite, im Quelltext stehen sie nicht.
 - Die FAQ wird laufend fortgeschrieben und steht deshalb **zusätzlich** in der
-  Seitenüberwachung des Screenings: der tägliche Lauf meldet eine Änderung, der Abruf
-  bleibt redaktionell. Die Seite nennt kein Datum, die Fassungskennung ist deshalb das
+  Seitenüberwachung des Screenings: der tägliche Lauf meldet eine Änderung, der Text
+  kommt mit dem wöchentlichen Abruf. Die Seite nennt kein Datum, die Fassungskennung ist deshalb das
   Abrufdatum.
 - Eine neue BaFin-Veröffentlichung braucht: Katalogeintrag, Konnektor mit `url` und
   `bauart`, den Host `www.bafin.de` steht schon in `erlaubte_hosts` – und die Prüfung,
@@ -163,8 +163,8 @@ Weitere redaktionelle Dateien: `themenzuordnung.json` (Fundstelle → Thema),
 jedes Thema und jeder Beziehungstyp bekannt sein, jede Beziehung eine Begründung tragen.
 Ein Tippfehler in `par/29` fällt damit beim Lauf auf und nicht erst als leere Stelle in der App.
 
-Darstellung: `#/matrizen` mit sechs Ansichten (Mapping-Matrix, Heatmap, Meldepflichten,
-Rollen, Graph, Zeitstrahl), jeweils mit CSV-Export. **In jeder Zelle steht eine Zahl oder
+Darstellung: `#/matrizen` mit fünf Ansichten (Mapping-Matrix, Heatmap, Meldepflichten,
+Rollen, Graph), jeweils mit CSV-Export; der frühere Zeitstrahl ist `#/termine`. **In jeder Zelle steht eine Zahl oder
 ein Zeichen** – Farbe ist immer nur Zugabe. Die Heatmap stuft deshalb die Helligkeit eines
 Farbtons statt einen Ampelverlauf zu nutzen, und die Matrixzellen tragen die Typzeichen
 (`=`, `⊂`, `∩`, `>`, `≠`, `§`) neben der Zahl.
@@ -283,8 +283,9 @@ IDW PS 330/860/951, ISAE 3402, GoBD, MaRisk (06/2026), die beiden BaFin-Mitteilu
 TIBER-DE. **Unterschiedliche Verlässlichkeit, steht in `herkunft`/`geprueft` und im
 Katalog-Hinweis:** MaRisk, die BaFin-Mitteilungen, die EIOPA-Leitlinien und TIBER-DE sind nach
 dem Wortlaut der Quelle (PDF bzw. Seite) zusammengefasst; ISO, COSO, IDW, ISAE und GoBD stammen
-**aus dem Gedächtnis** und sind gegen das Original abzugleichen. Nicht vorhanden ist die MaGo für
-kleine Versicherungsunternehmen (kein Dokument auffindbar, Katalog: „zu prüfen").
+**aus dem Gedächtnis** und sind gegen das Original abzugleichen. Seit v1.19 sind 17 Werke am Original bzw. an
+frei zugänglichen Quellen durchgesehen: `geprueft: true` heißt „am Original abgeglichen“ (durch KI, nicht
+durch einen Menschen), die Felder `herkunft`/`hinweis` sagen je Werk, was offen ist.
 
 **Wichtig zur Sorgfalt:** Der Normtext darf nicht wiedergegeben werden – die Texte sind
 durchweg selbst formuliert. Kennungen und Titel stammen aus dem Gedächtnis und sind
@@ -315,11 +316,12 @@ Drei Schwellen, alle gemessen und nicht geraten:
 
 | Breite | Verhalten |
 |---|---|
-| ab 1181 px | Seitenmenü links, Viewer dreispaltig (Baum · Text · Kontext) |
-| 901–1180 px | Viewer zweispaltig, Kontext-Panel darunter |
-| bis 900 px | Seitenmenü wird zur Schublade, **untere Navigationsleiste** (`#tabbar`) mit Start, Bibliothek, Suche, Themen und „Mehr"; Kopf ohne Suchfeld (dafür ein Lupen-Knopf) und ohne Wort am Erscheinungsbild-Knopf; Filter der Bibliothek in einem zugeklappten Block |
+| ab 1400 px | Seitenmenü links, Viewer dreispaltig (Baum · Text · Kontext) – darunter blieben dem Text 13–24 Zeichen je Zeile |
+| 761–1399 px | Viewer zweispaltig, Kontext-Panel darunter; gemessen 47–76 Zeichen je Zeile |
+| bis 1100 px | Seitenmenü wird zur Schublade, **untere Navigationsleiste** (`#tabbar`) mit Start, Bibliothek, Suche, Themen und „Mehr"; Kopf ohne Suchfeld (dafür ein Lupen-Knopf) und ohne Wort am Erscheinungsbild-Knopf; Filter der Bibliothek in einem zugeklappten Block |
 | bis 760 px | Viewer bekommt **Reiter** Text · Gliederung · Kontext (`.viewer[data-ansicht]`) |
-| bis 700 px | breite Tabellen werden zu gestapelten Karten (`table.stapel`, Spaltenname aus `data-spalte`), Karten einspaltig |
+| bis 900 px | breite Tabellen werden zu gestapelten Karten (`table.stapel`, Spaltenname aus `data-spalte`) |
+| bis 700 px | Karten einspaltig, Graph ausgeblendet (die Tabelle darunter sagt dasselbe) |
 
 Warum die Reiter sein müssen: vorher lag der Gliederungsbaum mit 193 Einträgen **vor** dem
 Text – auf 375 px begann der Artikel erst bei 924 px Scrolltiefe, das Kontext-Panel bei 8.325 px.
@@ -331,6 +333,29 @@ Mit Reitern beginnt der Text bei 341 px.
   (Notch und Gestenbalken) und mit `--kopf-h` / `--tabbar-h`. Wer den Kopf ändert, ändert
   `--kopf-h` mit – daran hängen Baum, Kontext, Reiterleiste und die klebenden Tabellenköpfe.
 - Tap-Ziele in Navigation, Reitern, Baum und Werkzeugzeile sind auf mindestens 44 px gesetzt.
+
+## Aufbau der Oberfläche (seit v1.17)
+
+Ergebnis einer Durchsicht von Konzept und Gestaltung im Januar 2027. Das soll so bleiben:
+
+- **Menü nach Tätigkeit:** Nachschlagen · Arbeiten · Aktuell · Lernen · Eigenes · Über die Daten (`MENUE` in
+  `js/app.js`). Alte Adressen gelten weiter; `#/matrizen/zeitstrahl` leitet auf `#/termine` um.
+- **Start** (`js/start.js`): Aufgaben aus `daten/einstiege.json`, Termine, Neues seit dem letzten Besuch. Keine
+  Bestandszahlen – die stehen unter `#/quellen`. Überarbeitete eigene Zusammenfassungen zählen dort nicht als Rechtsänderung.
+- **Termine** (`daten/termine.json`): nur Daten, die am Rechtstext oder an der Quelle geprüft sind, sonst `geprueft: false`.
+- **Warnungen** (`warnung: {stufe, text, ersatz?}` im Katalog): erscheinen im Viewer, im Zitat, in Suche, Themen und
+  Bibliothek. Eine Einschränkung nur im `hinweis` zu nennen reicht nicht, der ist in der Bibliothek gekürzt (v1.15).
+- **Rot nur für Warnungen.** „bindend“ ist petrolgrau gefüllt; in Karmin stand es ununterscheidbar neben den Warnungen.
+- **Direkttreffer** der Suche nutzen `kuerzel[]` im Katalog. Ein neues Regelwerk braucht dort seine üblichen Namen.
+- **Kinder immer über `el()` oder `haenge()` anhängen.** `append(null)` schreibt das Wort „null“ auf die Seite – so stand
+  es bis v1.16 in der Kontextspalte von elf Regelwerken.
+- **Druck:** immer hell, mit Fassungsangabe und Rechtshinweis; Matrizen quer.
+
+## Wöchentlicher Textabruf (seit v1.18)
+
+`.github/workflows/abruf.yml`, Einzelheiten in `BETRIEB.md`. Bremse bei mehr als 5 % Verlust, Protokoll in
+`daten/abruf-laeufe.json`, Anzeige über `abrufstand()` in `js/news.js`. Nach einer Parseränderung die betroffenen
+Werke mit `--erzwingen` neu schreiben, sonst entsteht beim nächsten Abruf eine Fassung, die es nie gab.
 
 ## Konventionen
 
@@ -415,7 +440,7 @@ auslesen. Die Kontrastprüfung läuft über die gerenderten Elemente – Verhäl
 `getComputedStyle(color)` und der ersten deckenden Hintergrundfarbe gegen 4.5:1 (bzw. 3:1 für große
 Schrift), in **beiden** Erscheinungsbildern.
 
-Für das Werkzeug: `cargo test` (81 Tests: Einheitstests je Modul plus zehn
+Für das Werkzeug: `cargo test` (Einheitstests je Modul plus
 Ablauftests in `werkzeug/tests/ablauf.rs`, die das fertige Programm gegen einen
 Datenordner im Temp-Verzeichnis laufen lassen), `cargo clippy --all-targets -- -D warnings`
 und `kompass pruefen` (Katalogfelder, Konnektorbezüge, Zuordnungen, Beziehungen,
@@ -438,7 +463,7 @@ NIS2, DSGVO, Solvency II (Richtlinie und DVO, Ursprungsfassung), AI Act, CRA, Da
 VAG, BSIG und BDSG vollständig, HGB und AO als IT-relevanter Auszug, von der BaFin die
 MaGo für SII-VU (256 Randziffern) und die FAQs zu DORA (44 Fragen) sowie NIST SP 800-53
 (1.196 Controls). Die übrigen 24 Werke sind eigene Zusammenfassungen (490 Fundstellen).
-Offen ist nur die MaGo für kleine VU. **Bis v1.11 (Anfang Oktober 2026) wurde „alle Phasen fertig"
+Die MaGo für kleine VU liegt seit v1.17 im Volltext vor. **Bis v1.11 (Anfang Oktober 2026) wurde „alle Phasen fertig"
 zu früh gemeldet:** 24 Katalogeinträge hatten damals gar keinen Text – das ist jetzt behoben,
 aber ein Hinweis darauf, Zahlen im Bestand (`bestand.json`) statt aus dem Kopf zu nennen. Viewer mit Gliederungsbaum, Deep-Links,
 Glossar aus den Begriffsbestimmungen, Zitat-Export, Lesezeichen und Notizen, BM25-Suche

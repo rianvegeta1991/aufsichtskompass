@@ -123,7 +123,7 @@ Standard-Token (`contents: write`, `actions: write`), kein eigenes Geheimnis.
 
 ## Testabdeckung
 
-Gemessen mit `cargo llvm-cov` (Stand 08.10.2026, 75 Tests; seitdem kamen sechs Tests zur Zeitsteuerung hinzu):
+Gemessen mit `cargo llvm-cov` (Stand 08.10.2026, 75 Tests; seitdem kamen Tests zu Zeitsteuerung, Textabruf und Parsern hinzu, die Abdeckung ist nicht neu gemessen):
 
 | Teil | Zeilen abgedeckt |
 |---|---|

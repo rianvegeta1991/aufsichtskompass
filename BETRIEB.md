@@ -20,7 +20,7 @@ bei einem Lauf pro Tag, und ein verspäteter Lauf wird nachgeholt.
 
 **Gesundheitsprüfung:** Ein grüner Lauf heißt nicht, dass gearbeitet wurde. Die letzten
 Läufe stehen in `daten/screening-laeufe.json`; liegt der neueste Start mehr als zwei Tage
-zurück, stimmt etwas nicht. (Das Alter des Protokolls zeigt die App noch nicht an.)
+zurück, stimmt etwas nicht. Die App warnt ab 36 Stunden auf der Startseite und bei den Meldungen.
 
 **Wichtig:** Ein Commit mit dem Standard-Token löst keine weiteren Aufträge aus
 (GitHub verhindert so Endlosschleifen). Darum stoßen `screening.yml` und `abruf.yml`
