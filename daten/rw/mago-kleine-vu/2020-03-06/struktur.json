@@ -1,0 +1,1559 @@
+{
+  "regelwerk": "mago-kleine-vu",
+  "fassung": "2020-03-06",
+  "abgerufen": "2027-01-02T13:30:35Z",
+  "quelle": {
+    "name": "Rundschreiben 01/2020 (VA) Aufsichtsrechtliche Mindestanforderungen an die Geschäftsorganisation von kleinen Versicherungsunternehmen nach § 211 VAG (MaGo für kleine VU)",
+    "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Rundschreiben/2020/rs_2020_01_mindestanforderungen_geschaeftsorganisation_vu_va.html",
+    "hinweis": "© Bundesanstalt für Finanzdienstleistungsaufsicht / www.bafin.de – Wiedergabe unverändert und mit Quellenangabe, wie es die Nutzungsbedingungen der BaFin vorsehen. Rechtsverbindlich ist allein die von der BaFin veröffentlichte Fassung."
+  },
+  "sprachen": [
+    "de"
+  ],
+  "knoten": [
+    {
+      "id": "nr_1",
+      "art": "kapitel",
+      "nummer": "1",
+      "bez": "1",
+      "titel": {
+        "de": "Ziel des Rundschreibens"
+      },
+      "pfad": "nr/1",
+      "kinder": [
+        {
+          "id": "rz_1",
+          "art": "absatz",
+          "nummer": "1",
+          "bez": "Rz. 1",
+          "pfad": "rz/1",
+          "text": true
+        },
+        {
+          "id": "rz_2",
+          "art": "absatz",
+          "nummer": "2",
+          "bez": "Rz. 2",
+          "pfad": "rz/2",
+          "text": true
+        }
+      ]
+    },
+    {
+      "id": "nr_2",
+      "art": "kapitel",
+      "nummer": "2",
+      "bez": "2",
+      "titel": {
+        "de": "Anwendungsbereich und Begriffsdefinitionen"
+      },
+      "pfad": "nr/2",
+      "kinder": [
+        {
+          "id": "rz_3",
+          "art": "absatz",
+          "nummer": "3",
+          "bez": "Rz. 3",
+          "pfad": "rz/3",
+          "text": true
+        },
+        {
+          "id": "rz_4",
+          "art": "absatz",
+          "nummer": "4",
+          "bez": "Rz. 4",
+          "pfad": "rz/4",
+          "text": true
+        },
+        {
+          "id": "rz_5",
+          "art": "absatz",
+          "nummer": "5",
+          "bez": "Rz. 5",
+          "pfad": "rz/5",
+          "text": true
+        }
+      ]
+    },
+    {
+      "id": "nr_3",
+      "art": "kapitel",
+      "nummer": "3",
+      "bez": "3",
+      "titel": {
+        "de": "Verhältnis des Rundschreibens zu anderen BaFin-Veröffentlichungen / Inkrafttreten"
+      },
+      "pfad": "nr/3",
+      "kinder": [
+        {
+          "id": "rz_6",
+          "art": "absatz",
+          "nummer": "6",
+          "bez": "Rz. 6",
+          "pfad": "rz/6",
+          "text": true
+        },
+        {
+          "id": "rz_7",
+          "art": "absatz",
+          "nummer": "7",
+          "bez": "Rz. 7",
+          "pfad": "rz/7",
+          "text": true
+        },
+        {
+          "id": "rz_8",
+          "art": "absatz",
+          "nummer": "8",
+          "bez": "Rz. 8",
+          "pfad": "rz/8",
+          "text": true
+        }
+      ]
+    },
+    {
+      "id": "nr_4",
+      "art": "kapitel",
+      "nummer": "4",
+      "bez": "4",
+      "titel": {
+        "de": "Proportionalitätsprinzip"
+      },
+      "pfad": "nr/4",
+      "kinder": [
+        {
+          "id": "rz_9",
+          "art": "absatz",
+          "nummer": "9",
+          "bez": "Rz. 9",
+          "pfad": "rz/9",
+          "text": true
+        },
+        {
+          "id": "rz_10",
+          "art": "absatz",
+          "nummer": "10",
+          "bez": "Rz. 10",
+          "pfad": "rz/10",
+          "text": true
+        },
+        {
+          "id": "rz_11",
+          "art": "absatz",
+          "nummer": "11",
+          "bez": "Rz. 11",
+          "pfad": "rz/11",
+          "text": true
+        },
+        {
+          "id": "rz_12",
+          "art": "absatz",
+          "nummer": "12",
+          "bez": "Rz. 12",
+          "pfad": "rz/12",
+          "text": true
+        },
+        {
+          "id": "rz_13",
+          "art": "absatz",
+          "nummer": "13",
+          "bez": "Rz. 13",
+          "pfad": "rz/13",
+          "text": true
+        }
+      ]
+    },
+    {
+      "id": "nr_5",
+      "art": "kapitel",
+      "nummer": "5",
+      "bez": "5",
+      "titel": {
+        "de": "Gesamtverantwortung der Geschäftsleitung"
+      },
+      "pfad": "nr/5",
+      "kinder": [
+        {
+          "id": "rz_14",
+          "art": "absatz",
+          "nummer": "14",
+          "bez": "Rz. 14",
+          "pfad": "rz/14",
+          "text": true
+        }
+      ]
+    },
+    {
+      "id": "nr_6",
+      "art": "kapitel",
+      "nummer": "6",
+      "bez": "6",
+      "titel": {
+        "de": "Wesentliche Risiken"
+      },
+      "pfad": "nr/6",
+      "kinder": [
+        {
+          "id": "rz_15",
+          "art": "absatz",
+          "nummer": "15",
+          "bez": "Rz. 15",
+          "pfad": "rz/15",
+          "text": true
+        },
+        {
+          "id": "rz_16",
+          "art": "absatz",
+          "nummer": "16",
+          "bez": "Rz. 16",
+          "pfad": "rz/16",
+          "text": true
+        },
+        {
+          "id": "rz_17",
+          "art": "absatz",
+          "nummer": "17",
+          "bez": "Rz. 17",
+          "pfad": "rz/17",
+          "text": true
+        },
+        {
+          "id": "rz_18",
+          "art": "absatz",
+          "nummer": "18",
+          "bez": "Rz. 18",
+          "pfad": "rz/18",
+          "text": true
+        }
+      ]
+    },
+    {
+      "id": "nr_7",
+      "art": "kapitel",
+      "nummer": "7",
+      "bez": "7",
+      "titel": {
+        "de": "Risikokultur"
+      },
+      "pfad": "nr/7",
+      "kinder": [
+        {
+          "id": "rz_19",
+          "art": "absatz",
+          "nummer": "19",
+          "bez": "Rz. 19",
+          "pfad": "rz/19",
+          "text": true
+        },
+        {
+          "id": "rz_20",
+          "art": "absatz",
+          "nummer": "20",
+          "bez": "Rz. 20",
+          "pfad": "rz/20",
+          "text": true
+        },
+        {
+          "id": "rz_21",
+          "art": "absatz",
+          "nummer": "21",
+          "bez": "Rz. 21",
+          "pfad": "rz/21",
+          "text": true
+        }
+      ]
+    },
+    {
+      "id": "nr_8",
+      "art": "kapitel",
+      "nummer": "8",
+      "bez": "8",
+      "titel": {
+        "de": "Allgemeine Anforderungen an die Geschäftsorganisation"
+      },
+      "pfad": "nr/8",
+      "kinder": [
+        {
+          "id": "nr_8_1",
+          "art": "abschnitt",
+          "nummer": "8.1",
+          "bez": "8.1",
+          "titel": {
+            "de": "Aufbau- und Ablauforganisation"
+          },
+          "pfad": "nr/8.1",
+          "kinder": [
+            {
+              "id": "nr_8_1_1",
+              "art": "abschnitt",
+              "nummer": "8.1.1",
+              "bez": "8.1.1",
+              "titel": {
+                "de": "Allgemeines"
+              },
+              "pfad": "nr/8.1.1",
+              "kinder": [
+                {
+                  "id": "rz_22",
+                  "art": "absatz",
+                  "nummer": "22",
+                  "bez": "Rz. 22",
+                  "pfad": "rz/22",
+                  "text": true
+                }
+              ]
+            },
+            {
+              "id": "nr_8_1_2",
+              "art": "abschnitt",
+              "nummer": "8.1.2",
+              "bez": "8.1.2",
+              "titel": {
+                "de": "Festlegung von Aufgaben, Verantwortlichkeiten und Berichtslinien"
+              },
+              "pfad": "nr/8.1.2",
+              "kinder": [
+                {
+                  "id": "rz_23",
+                  "art": "absatz",
+                  "nummer": "23",
+                  "bez": "Rz. 23",
+                  "pfad": "rz/23",
+                  "text": true
+                },
+                {
+                  "id": "rz_24",
+                  "art": "absatz",
+                  "nummer": "24",
+                  "bez": "Rz. 24",
+                  "pfad": "rz/24",
+                  "text": true
+                }
+              ]
+            },
+            {
+              "id": "nr_8_1_3",
+              "art": "abschnitt",
+              "nummer": "8.1.3",
+              "bez": "8.1.3",
+              "titel": {
+                "de": "Angemessene Trennung der Zuständigkeiten"
+              },
+              "pfad": "nr/8.1.3",
+              "kinder": [
+                {
+                  "id": "rz_25",
+                  "art": "absatz",
+                  "nummer": "25",
+                  "bez": "Rz. 25",
+                  "pfad": "rz/25",
+                  "text": true
+                },
+                {
+                  "id": "rz_26",
+                  "art": "absatz",
+                  "nummer": "26",
+                  "bez": "Rz. 26",
+                  "pfad": "rz/26",
+                  "text": true
+                }
+              ]
+            },
+            {
+              "id": "nr_8_1_4",
+              "art": "abschnitt",
+              "nummer": "8.1.4",
+              "bez": "8.1.4",
+              "titel": {
+                "de": "Festlegung ablauforganisatorischer Regelungen"
+              },
+              "pfad": "nr/8.1.4",
+              "kinder": [
+                {
+                  "id": "rz_27",
+                  "art": "absatz",
+                  "nummer": "27",
+                  "bez": "Rz. 27",
+                  "pfad": "rz/27",
+                  "text": true
+                },
+                {
+                  "id": "rz_28",
+                  "art": "absatz",
+                  "nummer": "28",
+                  "bez": "Rz. 28",
+                  "pfad": "rz/28",
+                  "text": true
+                },
+                {
+                  "id": "rz_29",
+                  "art": "absatz",
+                  "nummer": "29",
+                  "bez": "Rz. 29",
+                  "pfad": "rz/29",
+                  "text": true
+                }
+              ]
+            },
+            {
+              "id": "nr_8_1_5",
+              "art": "abschnitt",
+              "nummer": "8.1.5",
+              "bez": "8.1.5",
+              "titel": {
+                "de": "Umsetzung ablauforganisatorischer Regelungen"
+              },
+              "pfad": "nr/8.1.5",
+              "kinder": [
+                {
+                  "id": "rz_30",
+                  "art": "absatz",
+                  "nummer": "30",
+                  "bez": "Rz. 30",
+                  "pfad": "rz/30",
+                  "text": true
+                }
+              ]
+            },
+            {
+              "id": "nr_8_1_6",
+              "art": "abschnitt",
+              "nummer": "8.1.6",
+              "bez": "8.1.6",
+              "titel": {
+                "de": "Dokumentation der Aufbau- und Ablauforganisation"
+              },
+              "pfad": "nr/8.1.6",
+              "kinder": [
+                {
+                  "id": "rz_31",
+                  "art": "absatz",
+                  "nummer": "31",
+                  "bez": "Rz. 31",
+                  "pfad": "rz/31",
+                  "text": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nr_8_2",
+          "art": "abschnitt",
+          "nummer": "8.2",
+          "bez": "8.2",
+          "titel": {
+            "de": "Geschäftsleitung und Aufsichtsrat"
+          },
+          "pfad": "nr/8.2",
+          "kinder": [
+            {
+              "id": "rz_32",
+              "art": "absatz",
+              "nummer": "32",
+              "bez": "Rz. 32",
+              "pfad": "rz/32",
+              "text": true
+            },
+            {
+              "id": "rz_33",
+              "art": "absatz",
+              "nummer": "33",
+              "bez": "Rz. 33",
+              "pfad": "rz/33",
+              "text": true
+            },
+            {
+              "id": "nr_8_2_1",
+              "art": "abschnitt",
+              "nummer": "8.2.1",
+              "bez": "8.2.1",
+              "titel": {
+                "de": "Vier-Augen-Prinzip"
+              },
+              "pfad": "nr/8.2.1",
+              "kinder": [
+                {
+                  "id": "rz_34",
+                  "art": "absatz",
+                  "nummer": "34",
+                  "bez": "Rz. 34",
+                  "pfad": "rz/34",
+                  "text": true
+                },
+                {
+                  "id": "rz_35",
+                  "art": "absatz",
+                  "nummer": "35",
+                  "bez": "Rz. 35",
+                  "pfad": "rz/35",
+                  "text": true
+                }
+              ]
+            },
+            {
+              "id": "nr_8_2_2",
+              "art": "abschnitt",
+              "nummer": "8.2.2",
+              "bez": "8.2.2",
+              "titel": {
+                "de": "Dokumentation"
+              },
+              "pfad": "nr/8.2.2",
+              "kinder": [
+                {
+                  "id": "rz_36",
+                  "art": "absatz",
+                  "nummer": "36",
+                  "bez": "Rz. 36",
+                  "pfad": "rz/36",
+                  "text": true
+                },
+                {
+                  "id": "rz_37",
+                  "art": "absatz",
+                  "nummer": "37",
+                  "bez": "Rz. 37",
+                  "pfad": "rz/37",
+                  "text": true
+                },
+                {
+                  "id": "rz_38",
+                  "art": "absatz",
+                  "nummer": "38",
+                  "bez": "Rz. 38",
+                  "pfad": "rz/38",
+                  "text": true
+                },
+                {
+                  "id": "rz_39",
+                  "art": "absatz",
+                  "nummer": "39",
+                  "bez": "Rz. 39",
+                  "pfad": "rz/39",
+                  "text": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nr_8_3",
+          "art": "abschnitt",
+          "nummer": "8.3",
+          "bez": "8.3",
+          "titel": {
+            "de": "Interne Überprüfung der Geschäftsorganisation"
+          },
+          "pfad": "nr/8.3",
+          "kinder": [
+            {
+              "id": "rz_40",
+              "art": "absatz",
+              "nummer": "40",
+              "bez": "Rz. 40",
+              "pfad": "rz/40",
+              "text": true
+            },
+            {
+              "id": "rz_41",
+              "art": "absatz",
+              "nummer": "41",
+              "bez": "Rz. 41",
+              "pfad": "rz/41",
+              "text": true
+            },
+            {
+              "id": "rz_42",
+              "art": "absatz",
+              "nummer": "42",
+              "bez": "Rz. 42",
+              "pfad": "rz/42",
+              "text": true
+            },
+            {
+              "id": "rz_43",
+              "art": "absatz",
+              "nummer": "43",
+              "bez": "Rz. 43",
+              "pfad": "rz/43",
+              "text": true
+            }
+          ]
+        },
+        {
+          "id": "nr_8_4",
+          "art": "abschnitt",
+          "nummer": "8.4",
+          "bez": "8.4",
+          "titel": {
+            "de": "Schriftliche Leitlinien"
+          },
+          "pfad": "nr/8.4",
+          "kinder": [
+            {
+              "id": "rz_44",
+              "art": "absatz",
+              "nummer": "44",
+              "bez": "Rz. 44",
+              "pfad": "rz/44",
+              "text": true
+            },
+            {
+              "id": "nr_8_4_1",
+              "art": "abschnitt",
+              "nummer": "8.4.1",
+              "bez": "8.4.1",
+              "titel": {
+                "de": "Allgemeines"
+              },
+              "pfad": "nr/8.4.1",
+              "kinder": [
+                {
+                  "id": "rz_45",
+                  "art": "absatz",
+                  "nummer": "45",
+                  "bez": "Rz. 45",
+                  "pfad": "rz/45",
+                  "text": true
+                },
+                {
+                  "id": "rz_46",
+                  "art": "absatz",
+                  "nummer": "46",
+                  "bez": "Rz. 46",
+                  "pfad": "rz/46",
+                  "text": true
+                }
+              ]
+            },
+            {
+              "id": "nr_8_4_2",
+              "art": "abschnitt",
+              "nummer": "8.4.2",
+              "bez": "8.4.2",
+              "titel": {
+                "de": "Inhalte der schriftlichen Leitlinien"
+              },
+              "pfad": "nr/8.4.2",
+              "kinder": [
+                {
+                  "id": "rz_47",
+                  "art": "absatz",
+                  "nummer": "47",
+                  "bez": "Rz. 47",
+                  "pfad": "rz/47",
+                  "text": true
+                },
+                {
+                  "id": "rz_48",
+                  "art": "absatz",
+                  "nummer": "48",
+                  "bez": "Rz. 48",
+                  "pfad": "rz/48",
+                  "text": true
+                },
+                {
+                  "id": "rz_49",
+                  "art": "absatz",
+                  "nummer": "49",
+                  "bez": "Rz. 49",
+                  "pfad": "rz/49",
+                  "text": true
+                }
+              ]
+            },
+            {
+              "id": "nr_8_4_3",
+              "art": "abschnitt",
+              "nummer": "8.4.3",
+              "bez": "8.4.3",
+              "titel": {
+                "de": "Verabschiedung und Überprüfung der schriftlichen Leitlinien"
+              },
+              "pfad": "nr/8.4.3",
+              "kinder": [
+                {
+                  "id": "rz_50",
+                  "art": "absatz",
+                  "nummer": "50",
+                  "bez": "Rz. 50",
+                  "pfad": "rz/50",
+                  "text": true
+                },
+                {
+                  "id": "rz_51",
+                  "art": "absatz",
+                  "nummer": "51",
+                  "bez": "Rz. 51",
+                  "pfad": "rz/51",
+                  "text": true
+                },
+                {
+                  "id": "rz_52",
+                  "art": "absatz",
+                  "nummer": "52",
+                  "bez": "Rz. 52",
+                  "pfad": "rz/52",
+                  "text": true
+                },
+                {
+                  "id": "rz_53",
+                  "art": "absatz",
+                  "nummer": "53",
+                  "bez": "Rz. 53",
+                  "pfad": "rz/53",
+                  "text": true
+                },
+                {
+                  "id": "rz_54",
+                  "art": "absatz",
+                  "nummer": "54",
+                  "bez": "Rz. 54",
+                  "pfad": "rz/54",
+                  "text": true
+                },
+                {
+                  "id": "rz_55",
+                  "art": "absatz",
+                  "nummer": "55",
+                  "bez": "Rz. 55",
+                  "pfad": "rz/55",
+                  "text": true
+                }
+              ]
+            },
+            {
+              "id": "nr_8_4_4",
+              "art": "abschnitt",
+              "nummer": "8.4.4",
+              "bez": "8.4.4",
+              "titel": {
+                "de": "Kenntnis und Einhaltung schriftlicher Leitlinien"
+              },
+              "pfad": "nr/8.4.4",
+              "kinder": [
+                {
+                  "id": "rz_56",
+                  "art": "absatz",
+                  "nummer": "56",
+                  "bez": "Rz. 56",
+                  "pfad": "rz/56",
+                  "text": true
+                },
+                {
+                  "id": "rz_57",
+                  "art": "absatz",
+                  "nummer": "57",
+                  "bez": "Rz. 57",
+                  "pfad": "rz/57",
+                  "text": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nr_8_5",
+          "art": "abschnitt",
+          "nummer": "8.5",
+          "bez": "8.5",
+          "titel": {
+            "de": "Automatisierte Geschäftsabläufe"
+          },
+          "pfad": "nr/8.5",
+          "kinder": [
+            {
+              "id": "rz_58",
+              "art": "absatz",
+              "nummer": "58",
+              "bez": "Rz. 58",
+              "pfad": "rz/58",
+              "text": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nr_9",
+      "art": "kapitel",
+      "nummer": "9",
+      "bez": "9",
+      "titel": {
+        "de": "Risikomanagementsystem"
+      },
+      "pfad": "nr/9",
+      "kinder": [
+        {
+          "id": "nr_9_1",
+          "art": "abschnitt",
+          "nummer": "9.1",
+          "bez": "9.1",
+          "titel": {
+            "de": "Rolle der Geschäftsleitung im Risikomanagementsystem"
+          },
+          "pfad": "nr/9.1",
+          "kinder": [
+            {
+              "id": "rz_59",
+              "art": "absatz",
+              "nummer": "59",
+              "bez": "Rz. 59",
+              "pfad": "rz/59",
+              "text": true
+            },
+            {
+              "id": "rz_60",
+              "art": "absatz",
+              "nummer": "60",
+              "bez": "Rz. 60",
+              "pfad": "rz/60",
+              "text": true
+            },
+            {
+              "id": "rz_61",
+              "art": "absatz",
+              "nummer": "61",
+              "bez": "Rz. 61",
+              "pfad": "rz/61",
+              "text": true
+            },
+            {
+              "id": "rz_62",
+              "art": "absatz",
+              "nummer": "62",
+              "bez": "Rz. 62",
+              "pfad": "rz/62",
+              "text": true
+            },
+            {
+              "id": "rz_63",
+              "art": "absatz",
+              "nummer": "63",
+              "bez": "Rz. 63",
+              "pfad": "rz/63",
+              "text": true
+            },
+            {
+              "id": "rz_64",
+              "art": "absatz",
+              "nummer": "64",
+              "bez": "Rz. 64",
+              "pfad": "rz/64",
+              "text": true
+            }
+          ]
+        },
+        {
+          "id": "nr_9_2",
+          "art": "abschnitt",
+          "nummer": "9.2",
+          "bez": "9.2",
+          "titel": {
+            "de": "Risikomanagementleitlinien"
+          },
+          "pfad": "nr/9.2",
+          "kinder": [
+            {
+              "id": "rz_65",
+              "art": "absatz",
+              "nummer": "65",
+              "bez": "Rz. 65",
+              "pfad": "rz/65",
+              "text": true
+            },
+            {
+              "id": "nr_9_2_1",
+              "art": "abschnitt",
+              "nummer": "9.2.1",
+              "bez": "9.2.1",
+              "titel": {
+                "de": "Risikomanagementleitlinien für das operationelle Risiko"
+              },
+              "pfad": "nr/9.2.1",
+              "kinder": [
+                {
+                  "id": "rz_66",
+                  "art": "absatz",
+                  "nummer": "66",
+                  "bez": "Rz. 66",
+                  "pfad": "rz/66",
+                  "text": true
+                },
+                {
+                  "id": "rz_67",
+                  "art": "absatz",
+                  "nummer": "67",
+                  "bez": "Rz. 67",
+                  "pfad": "rz/67",
+                  "text": true
+                },
+                {
+                  "id": "rz_68",
+                  "art": "absatz",
+                  "nummer": "68",
+                  "bez": "Rz. 68",
+                  "pfad": "rz/68",
+                  "text": true
+                },
+                {
+                  "id": "rz_69",
+                  "art": "absatz",
+                  "nummer": "69",
+                  "bez": "Rz. 69",
+                  "pfad": "rz/69",
+                  "text": true
+                },
+                {
+                  "id": "rz_70",
+                  "art": "absatz",
+                  "nummer": "70",
+                  "bez": "Rz. 70",
+                  "pfad": "rz/70",
+                  "text": true
+                },
+                {
+                  "id": "rz_71",
+                  "art": "absatz",
+                  "nummer": "71",
+                  "bez": "Rz. 71",
+                  "pfad": "rz/71",
+                  "text": true
+                },
+                {
+                  "id": "rz_72",
+                  "art": "absatz",
+                  "nummer": "72",
+                  "bez": "Rz. 72",
+                  "pfad": "rz/72",
+                  "text": true
+                },
+                {
+                  "id": "rz_73",
+                  "art": "absatz",
+                  "nummer": "73",
+                  "bez": "Rz. 73",
+                  "pfad": "rz/73",
+                  "text": true
+                }
+              ]
+            },
+            {
+              "id": "nr_9_2_2",
+              "art": "abschnitt",
+              "nummer": "9.2.2",
+              "bez": "9.2.2",
+              "titel": {
+                "de": "Risikomanagementleitlinien für Rückversicherung und andere Risikominderungstechniken"
+              },
+              "pfad": "nr/9.2.2",
+              "kinder": [
+                {
+                  "id": "rz_74",
+                  "art": "absatz",
+                  "nummer": "74",
+                  "bez": "Rz. 74",
+                  "pfad": "rz/74",
+                  "text": true
+                },
+                {
+                  "id": "rz_75",
+                  "art": "absatz",
+                  "nummer": "75",
+                  "bez": "Rz. 75",
+                  "pfad": "rz/75",
+                  "text": true
+                },
+                {
+                  "id": "rz_76",
+                  "art": "absatz",
+                  "nummer": "76",
+                  "bez": "Rz. 76",
+                  "pfad": "rz/76",
+                  "text": true
+                },
+                {
+                  "id": "rz_77",
+                  "art": "absatz",
+                  "nummer": "77",
+                  "bez": "Rz. 77",
+                  "pfad": "rz/77",
+                  "text": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nr_10",
+      "art": "kapitel",
+      "nummer": "10",
+      "bez": "10",
+      "titel": {
+        "de": "Internes Kontrollsystem"
+      },
+      "pfad": "nr/10",
+      "kinder": [
+        {
+          "id": "nr_10_1",
+          "art": "abschnitt",
+          "nummer": "10.1",
+          "bez": "10.1",
+          "titel": {
+            "de": "Allgemeines"
+          },
+          "pfad": "nr/10.1",
+          "kinder": [
+            {
+              "id": "rz_78",
+              "art": "absatz",
+              "nummer": "78",
+              "bez": "Rz. 78",
+              "pfad": "rz/78",
+              "text": true
+            },
+            {
+              "id": "rz_79",
+              "art": "absatz",
+              "nummer": "79",
+              "bez": "Rz. 79",
+              "pfad": "rz/79",
+              "text": true
+            },
+            {
+              "id": "rz_80",
+              "art": "absatz",
+              "nummer": "80",
+              "bez": "Rz. 80",
+              "pfad": "rz/80",
+              "text": true
+            }
+          ]
+        },
+        {
+          "id": "nr_10_2",
+          "art": "abschnitt",
+          "nummer": "10.2",
+          "bez": "10.2",
+          "titel": {
+            "de": "Interner Kontrollrahmen und Melderegelungen"
+          },
+          "pfad": "nr/10.2",
+          "kinder": [
+            {
+              "id": "rz_81",
+              "art": "absatz",
+              "nummer": "81",
+              "bez": "Rz. 81",
+              "pfad": "rz/81",
+              "text": true
+            },
+            {
+              "id": "rz_82",
+              "art": "absatz",
+              "nummer": "82",
+              "bez": "Rz. 82",
+              "pfad": "rz/82",
+              "text": true
+            },
+            {
+              "id": "rz_83",
+              "art": "absatz",
+              "nummer": "83",
+              "bez": "Rz. 83",
+              "pfad": "rz/83",
+              "text": true
+            },
+            {
+              "id": "rz_84",
+              "art": "absatz",
+              "nummer": "84",
+              "bez": "Rz. 84",
+              "pfad": "rz/84",
+              "text": true
+            },
+            {
+              "id": "rz_85",
+              "art": "absatz",
+              "nummer": "85",
+              "bez": "Rz. 85",
+              "pfad": "rz/85",
+              "text": true
+            }
+          ]
+        },
+        {
+          "id": "nr_10_3",
+          "art": "abschnitt",
+          "nummer": "10.3",
+          "bez": "10.3",
+          "titel": {
+            "de": "Einhaltung der Anforderungen und externer Standards"
+          },
+          "pfad": "nr/10.3",
+          "kinder": [
+            {
+              "id": "rz_86",
+              "art": "absatz",
+              "nummer": "86",
+              "bez": "Rz. 86",
+              "pfad": "rz/86",
+              "text": true
+            },
+            {
+              "id": "rz_87",
+              "art": "absatz",
+              "nummer": "87",
+              "bez": "Rz. 87",
+              "pfad": "rz/87",
+              "text": true
+            },
+            {
+              "id": "rz_88",
+              "art": "absatz",
+              "nummer": "88",
+              "bez": "Rz. 88",
+              "pfad": "rz/88",
+              "text": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nr_11",
+      "art": "kapitel",
+      "nummer": "11",
+      "bez": "11",
+      "titel": {
+        "de": "Ausgliederung"
+      },
+      "pfad": "nr/11",
+      "kinder": [
+        {
+          "id": "nr_11_1",
+          "art": "abschnitt",
+          "nummer": "11.1",
+          "bez": "11.1",
+          "titel": {
+            "de": "Begriff der Ausgliederung"
+          },
+          "pfad": "nr/11.1",
+          "kinder": [
+            {
+              "id": "rz_89",
+              "art": "absatz",
+              "nummer": "89",
+              "bez": "Rz. 89",
+              "pfad": "rz/89",
+              "text": true
+            },
+            {
+              "id": "rz_90",
+              "art": "absatz",
+              "nummer": "90",
+              "bez": "Rz. 90",
+              "pfad": "rz/90",
+              "text": true
+            },
+            {
+              "id": "rz_91",
+              "art": "absatz",
+              "nummer": "91",
+              "bez": "Rz. 91",
+              "pfad": "rz/91",
+              "text": true
+            },
+            {
+              "id": "rz_92",
+              "art": "absatz",
+              "nummer": "92",
+              "bez": "Rz. 92",
+              "pfad": "rz/92",
+              "text": true
+            },
+            {
+              "id": "rz_93",
+              "art": "absatz",
+              "nummer": "93",
+              "bez": "Rz. 93",
+              "pfad": "rz/93",
+              "text": true
+            },
+            {
+              "id": "rz_94",
+              "art": "absatz",
+              "nummer": "94",
+              "bez": "Rz. 94",
+              "pfad": "rz/94",
+              "text": true
+            }
+          ]
+        },
+        {
+          "id": "nr_11_2",
+          "art": "abschnitt",
+          "nummer": "11.2",
+          "bez": "11.2",
+          "titel": {
+            "de": "Zulässiger Umfang"
+          },
+          "pfad": "nr/11.2",
+          "kinder": [
+            {
+              "id": "rz_95",
+              "art": "absatz",
+              "nummer": "95",
+              "bez": "Rz. 95",
+              "pfad": "rz/95",
+              "text": true
+            },
+            {
+              "id": "rz_96",
+              "art": "absatz",
+              "nummer": "96",
+              "bez": "Rz. 96",
+              "pfad": "rz/96",
+              "text": true
+            },
+            {
+              "id": "rz_97",
+              "art": "absatz",
+              "nummer": "97",
+              "bez": "Rz. 97",
+              "pfad": "rz/97",
+              "text": true
+            },
+            {
+              "id": "rz_98",
+              "art": "absatz",
+              "nummer": "98",
+              "bez": "Rz. 98",
+              "pfad": "rz/98",
+              "text": true
+            }
+          ]
+        },
+        {
+          "id": "nr_11_3",
+          "art": "abschnitt",
+          "nummer": "11.3",
+          "bez": "11.3",
+          "titel": {
+            "de": "Risikoanalyse im Kontext von Ausgliederungen"
+          },
+          "pfad": "nr/11.3",
+          "kinder": [
+            {
+              "id": "rz_99",
+              "art": "absatz",
+              "nummer": "99",
+              "bez": "Rz. 99",
+              "pfad": "rz/99",
+              "text": true
+            },
+            {
+              "id": "rz_100",
+              "art": "absatz",
+              "nummer": "100",
+              "bez": "Rz. 100",
+              "pfad": "rz/100",
+              "text": true
+            },
+            {
+              "id": "rz_101",
+              "art": "absatz",
+              "nummer": "101",
+              "bez": "Rz. 101",
+              "pfad": "rz/101",
+              "text": true
+            },
+            {
+              "id": "rz_102",
+              "art": "absatz",
+              "nummer": "102",
+              "bez": "Rz. 102",
+              "pfad": "rz/102",
+              "text": true
+            },
+            {
+              "id": "rz_103",
+              "art": "absatz",
+              "nummer": "103",
+              "bez": "Rz. 103",
+              "pfad": "rz/103",
+              "text": true
+            }
+          ]
+        },
+        {
+          "id": "nr_11_4",
+          "art": "abschnitt",
+          "nummer": "11.4",
+          "bez": "11.4",
+          "titel": {
+            "de": "Ausgliederung wichtiger Funktionen und Versicherungstätigkeiten"
+          },
+          "pfad": "nr/11.4",
+          "kinder": [
+            {
+              "id": "rz_104",
+              "art": "absatz",
+              "nummer": "104",
+              "bez": "Rz. 104",
+              "pfad": "rz/104",
+              "text": true
+            },
+            {
+              "id": "rz_105",
+              "art": "absatz",
+              "nummer": "105",
+              "bez": "Rz. 105",
+              "pfad": "rz/105",
+              "text": true
+            },
+            {
+              "id": "rz_106",
+              "art": "absatz",
+              "nummer": "106",
+              "bez": "Rz. 106",
+              "pfad": "rz/106",
+              "text": true
+            },
+            {
+              "id": "rz_107",
+              "art": "absatz",
+              "nummer": "107",
+              "bez": "Rz. 107",
+              "pfad": "rz/107",
+              "text": true
+            },
+            {
+              "id": "rz_108",
+              "art": "absatz",
+              "nummer": "108",
+              "bez": "Rz. 108",
+              "pfad": "rz/108",
+              "text": true
+            },
+            {
+              "id": "rz_109",
+              "art": "absatz",
+              "nummer": "109",
+              "bez": "Rz. 109",
+              "pfad": "rz/109",
+              "text": true
+            },
+            {
+              "id": "rz_110",
+              "art": "absatz",
+              "nummer": "110",
+              "bez": "Rz. 110",
+              "pfad": "rz/110",
+              "text": true
+            },
+            {
+              "id": "rz_111",
+              "art": "absatz",
+              "nummer": "111",
+              "bez": "Rz. 111",
+              "pfad": "rz/111",
+              "text": true
+            },
+            {
+              "id": "rz_112",
+              "art": "absatz",
+              "nummer": "112",
+              "bez": "Rz. 112",
+              "pfad": "rz/112",
+              "text": true
+            },
+            {
+              "id": "rz_113",
+              "art": "absatz",
+              "nummer": "113",
+              "bez": "Rz. 113",
+              "pfad": "rz/113",
+              "text": true
+            },
+            {
+              "id": "rz_114",
+              "art": "absatz",
+              "nummer": "114",
+              "bez": "Rz. 114",
+              "pfad": "rz/114",
+              "text": true
+            }
+          ]
+        },
+        {
+          "id": "nr_11_5",
+          "art": "abschnitt",
+          "nummer": "11.5",
+          "bez": "11.5",
+          "titel": {
+            "de": "Ausgliederung auf Versicherungsvermittler"
+          },
+          "pfad": "nr/11.5",
+          "kinder": [
+            {
+              "id": "rz_115",
+              "art": "absatz",
+              "nummer": "115",
+              "bez": "Rz. 115",
+              "pfad": "rz/115",
+              "text": true
+            },
+            {
+              "id": "rz_116",
+              "art": "absatz",
+              "nummer": "116",
+              "bez": "Rz. 116",
+              "pfad": "rz/116",
+              "text": true
+            },
+            {
+              "id": "rz_117",
+              "art": "absatz",
+              "nummer": "117",
+              "bez": "Rz. 117",
+              "pfad": "rz/117",
+              "text": true
+            }
+          ]
+        },
+        {
+          "id": "nr_11_6",
+          "art": "abschnitt",
+          "nummer": "11.6",
+          "bez": "11.6",
+          "titel": {
+            "de": "Ausgliederungsleitlinien"
+          },
+          "pfad": "nr/11.6",
+          "kinder": [
+            {
+              "id": "rz_118",
+              "art": "absatz",
+              "nummer": "118",
+              "bez": "Rz. 118",
+              "pfad": "rz/118",
+              "text": true
+            },
+            {
+              "id": "rz_119",
+              "art": "absatz",
+              "nummer": "119",
+              "bez": "Rz. 119",
+              "pfad": "rz/119",
+              "text": true
+            },
+            {
+              "id": "rz_120",
+              "art": "absatz",
+              "nummer": "120",
+              "bez": "Rz. 120",
+              "pfad": "rz/120",
+              "text": true
+            },
+            {
+              "id": "rz_121",
+              "art": "absatz",
+              "nummer": "121",
+              "bez": "Rz. 121",
+              "pfad": "rz/121",
+              "text": true
+            },
+            {
+              "id": "rz_122",
+              "art": "absatz",
+              "nummer": "122",
+              "bez": "Rz. 122",
+              "pfad": "rz/122",
+              "text": true
+            },
+            {
+              "id": "rz_123",
+              "art": "absatz",
+              "nummer": "123",
+              "bez": "Rz. 123",
+              "pfad": "rz/123",
+              "text": true
+            },
+            {
+              "id": "rz_124",
+              "art": "absatz",
+              "nummer": "124",
+              "bez": "Rz. 124",
+              "pfad": "rz/124",
+              "text": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nr_12",
+      "art": "kapitel",
+      "nummer": "12",
+      "bez": "12",
+      "titel": {
+        "de": "Notfallmanagement"
+      },
+      "pfad": "nr/12",
+      "kinder": [
+        {
+          "id": "rz_125",
+          "art": "absatz",
+          "nummer": "125",
+          "bez": "Rz. 125",
+          "pfad": "rz/125",
+          "text": true
+        },
+        {
+          "id": "rz_126",
+          "art": "absatz",
+          "nummer": "126",
+          "bez": "Rz. 126",
+          "pfad": "rz/126",
+          "text": true
+        },
+        {
+          "id": "rz_127",
+          "art": "absatz",
+          "nummer": "127",
+          "bez": "Rz. 127",
+          "pfad": "rz/127",
+          "text": true
+        },
+        {
+          "id": "rz_128",
+          "art": "absatz",
+          "nummer": "128",
+          "bez": "Rz. 128",
+          "pfad": "rz/128",
+          "text": true
+        },
+        {
+          "id": "rz_129",
+          "art": "absatz",
+          "nummer": "129",
+          "bez": "Rz. 129",
+          "pfad": "rz/129",
+          "text": true
+        },
+        {
+          "id": "rz_130",
+          "art": "absatz",
+          "nummer": "130",
+          "bez": "Rz. 130",
+          "pfad": "rz/130",
+          "text": true
+        }
+      ]
+    }
+  ]
+}

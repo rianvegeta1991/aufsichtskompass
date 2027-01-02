@@ -1,0 +1,1318 @@
+{
+  "rz_1": {
+    "h": "cc159f56a2da8cc37e9a53a657e78201",
+    "b": [
+      {
+        "art": "p",
+        "t": "Dieses Rundschreiben gibt Hinweise zur Auslegung der Vorschriften über die Geschäftsorganisation im Versicherungsaufsichtsgesetz (VAG). Es legt diese Vorschriften für die BaFin verbindlich aus und gewährleistet hierdurch eine konsistente Anwendung gegenüber allen kleinen Versicherungsunternehmen."
+      }
+    ]
+  },
+  "rz_10": {
+    "h": "6748b756d4bdd232233dde4a25e636a1",
+    "b": [
+      {
+        "art": "p",
+        "t": "Proportionalität wirkt sich darauf aus, wie Anforderungen erfüllt werden können. So können bei Unternehmen mit schwächer ausgeprägtem Risikoprofil einfachere Strukturen und Prozesse ausreichend sein. Für die vom Anwendungsbereich dieses Rundschreibens erfassten Unternehmen ist die Umsetzung der festgelegten Mindestanforderungen regelmäßig ausreichend. Gehen jedoch einzelne Bereiche mit überdurchschnittlich hohen Risiken einher, erfordert das Proportionalitätsprinzip auch von diesen Unternehmen insoweit aufwändigere Strukturen und Prozesse."
+      }
+    ]
+  },
+  "rz_100": {
+    "h": "fc5f16056d1be63531e88dba6cd5314c",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Unternehmen müssen zunächst eigenverantwortlich feststellen, ob die Herausgabe einer Aktivität von der Definition der Ausgliederung erfasst ist. Die weitere Bewertung, ob es sich um eine wichtige Funktion oder Versicherungstätigkeit handelt, die ausgegliedert werden soll, ist ebenfalls ein Teilbereich der Risikoanalyse, die vor jeder Ausgliederung erfolgen muss."
+      }
+    ]
+  },
+  "rz_101": {
+    "h": "b2e8df333cbd4834e0c816d299bb484c",
+    "b": [
+      {
+        "art": "p",
+        "t": "Bei der Grundentscheidung für oder gegen Ausgliederung müssen neben strategischen Motiven, ökonomischen und operativen Argumenten sowie quantitativen und qualitativen Aspekten auch Risikogesichtspunkte eine angemessene Rolle spielen. Einschlägige Risikokategorien sind regelmäßig das strategische, das operationelle und das Reputationsrisiko. Bei der Inanspruchnahme eines Mehrmandantendienstleisters ist zudem besonderes Augenmerk auf Konzentrationsrisiken zu legen."
+      }
+    ]
+  },
+  "rz_102": {
+    "h": "9bf02d452829948ca86913cf763fc833",
+    "b": [
+      {
+        "art": "p",
+        "t": "Bei wesentlichen Änderungen des Risikoprofils in Bezug auf Ausgliederungssachverhalte muss erneut eine Risikoanalyse erfolgen und über die Fortführung oder Beendigung der Ausgliederung entschieden werden."
+      }
+    ]
+  },
+  "rz_103": {
+    "h": "f9bbdaf564037f7419e5c72a9d52ebd3",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die maßgeblichen Organisationseinheiten müssen bei der Erstellung der Risikoanalyse einbezogen werden. Wie intensiv die Risikoanalyse und die Einbeziehung der maßgeblichen Organisationseinheiten zu erfolgen hat, ist unter Proportionalitätsaspekten zu entscheiden. Die Ergebnisse der Risikoanalyse sind zu dokumentieren."
+      }
+    ]
+  },
+  "rz_104": {
+    "h": "c701b54c460dde242d6c2dba9b62ef14",
+    "b": [
+      {
+        "art": "p",
+        "t": "Unter den Funktionen und Versicherungstätigkeiten sind wichtige und sonstige Aktivitäten zu unterscheiden."
+      }
+    ]
+  },
+  "rz_105": {
+    "h": "41b11b8c7a97325d291cf25e55d1121f",
+    "b": [
+      {
+        "art": "p",
+        "t": "Im Fall von Teilausgliederungen wichtiger Funktionen oder Versicherungstätigkeiten ist entscheidend, ob der für die Ausgliederung vorgesehene Teilbereich auch für sich gesehen wichtig ist."
+      }
+    ]
+  },
+  "rz_106": {
+    "h": "b01fbf4304e9479d2a523d64a7003487",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die gesamte Geschäftsleitung muss alle Ausgliederungen wichtiger Funktionen oder Versicherungstätigkeiten vorab genehmigen. Die Sub-Delegation einer wichtigen Funktion oder Versicherungstätigkeit muss zumindest vom zuständigen Geschäftsleiter vorab genehmigt werden."
+      }
+    ]
+  },
+  "rz_107": {
+    "h": "5a7f8ede995194fa0230963b944b095a",
+    "b": [
+      {
+        "art": "p",
+        "t": "In der Regel sind folgende Bereiche wichtige Funktionen oder Versicherungstätigkeiten:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "",
+            "t": "Vertrieb,"
+          },
+          {
+            "m": "",
+            "t": "Bestandsverwaltung,"
+          },
+          {
+            "m": "",
+            "t": "Leistungsbearbeitung,"
+          },
+          {
+            "m": "",
+            "t": "Reservierung nach HGB,"
+          },
+          {
+            "m": "",
+            "t": "Rechnungswesen,"
+          },
+          {
+            "m": "",
+            "t": "Vermögensanlage und -verwaltung und"
+          },
+          {
+            "m": "",
+            "t": "elektronische Datenverarbeitung im Hinblick auf ihrerseits wichtige Funktionen oder Versicherungstätigkeiten."
+          },
+          {
+            "m": "",
+            "t": "Im Fall von Teilausgliederungen gilt das in Rn. 105 Gesagte."
+          }
+        ]
+      }
+    ]
+  },
+  "rz_108": {
+    "h": "e9d810a0139ae770facd1655e1712341",
+    "b": [
+      {
+        "art": "p",
+        "t": "Im Übrigen müssen die Unternehmen eigenverantwortlich feststellen, ob die jeweilige Funktion oder Versicherungstätigkeit wichtig ist und dies im Rahmen der Risikoanalyse (s.o. 11.3) dokumentieren. Ob eine Funktion oder Versicherungstätigkeit wichtig ist, kann nur einzelfallbezogen bewertet werden."
+      }
+    ]
+  },
+  "rz_109": {
+    "h": "739e3ebf73892f3fe9a9061059dc3833",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Bewertung, ob eine Funktion oder Versicherungstätigkeit wichtig oder nicht wichtig ist, muss wiederholt und gegebenenfalls geändert werden, wenn sich die zugrundeliegenden Umstände wesentlich geändert haben."
+      }
+    ]
+  },
+  "rz_11": {
+    "h": "7050928709d2dca11940cc729df9ee47",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Fragen, welche konkreten Strukturen und Prozesse einem bestimmten Risikoprofil angemessen sind sowie ob und gegebenenfalls welche begleitenden Maßnahmen erforderlich sind, können nur im jeweiligen Kontext beantwortet werden."
+      }
+    ]
+  },
+  "rz_110": {
+    "h": "29e2de585e49ce5e4bf0099860673f67",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Kriterien und der Prozess für die Einordnung einer Funktion oder Versicherungstätigkeit als wichtig sind in der schriftlichen Leitlinie für die Ausgliederung festzulegen und ihrerseits sich ändernden Umständen anzupassen."
+      }
+    ]
+  },
+  "rz_111": {
+    "h": "05a077428cf7038592788bb30c923111",
+    "b": [
+      {
+        "art": "p",
+        "t": "Für die Absicht, wichtige Funktionen oder Versicherungstätigkeiten auszugliedern, gilt gemäß § 47 Nr. 8 VAG eine unverzügliche Anzeigepflicht unter Vorlage des Vertragsentwurfs."
+      }
+    ]
+  },
+  "rz_112": {
+    "h": "b8735ad75226d7c4c636c359ff69e3d7",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Anzeige sowie alle beizufügenden Unterlagen sind in der Regel in deutscher Sprache einzureichen. Sie können nach Rücksprache mit der Aufsichtsbehörde auch in englischer Sprache vorgelegt werden. Falls erforderlich, kann die Aufsichtsbehörde auch zu einem späteren Zeitpunkt von dem Unternehmen eine autorisierte Übersetzung anfordern."
+      }
+    ]
+  },
+  "rz_113": {
+    "h": "e89ad0fcfb8bd9249d6cfc887579418d",
+    "b": [
+      {
+        "art": "p",
+        "t": "Mit der Anzeige ist der Vertragsentwurf vorzulegen."
+      }
+    ]
+  },
+  "rz_114": {
+    "h": "5e9806085402f2109500d74af3f2f0ab",
+    "b": [
+      {
+        "art": "p",
+        "t": "In der Anzeige sind anzugeben:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "",
+            "t": "der Name des Dienstleisters,"
+          },
+          {
+            "m": "",
+            "t": "die Anschrift des Dienstleisters,"
+          },
+          {
+            "m": "",
+            "t": "eine Beschreibung des Umfangs der Ausgliederung,"
+          },
+          {
+            "m": "",
+            "t": "die Gründe für die Ausgliederung und"
+          },
+          {
+            "m": "",
+            "t": "eventuelle Sub-Delegationen."
+          }
+        ]
+      }
+    ]
+  },
+  "rz_115": {
+    "h": "da49c9ad26a2f914b384e719aadffb72",
+    "b": [
+      {
+        "art": "p",
+        "t": "Obwohl üblicherweise auf Dauer angelegt, unterfallen die typischen Vermittlungssachverhalte (ohne Abschluss- oder Schadenregulierungsvollmacht) nicht den Ausgliederungsanforderungen."
+      }
+    ]
+  },
+  "rz_116": {
+    "h": "72eec18dc3ace990f2813a2200170700",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Übertragung des Abschlusses von Versicherungsgeschäften oder der Schadenregulierung auf Versicherungsvermittler stellen immer eine Ausgliederung wichtiger Funktionen oder Versicherungstätigkeiten dar. Die Unternehmen haben insoweit keine Einschätzungsfreiheit. Zu beachten ist, dass nach der Maßgabe der Rechtsprechung des BGH (Urteil vom 14.01.2016, I ZR 107/14) eine Schadenregulierung durch Versicherungsmakler unzulässig ist."
+      }
+    ]
+  },
+  "rz_117": {
+    "h": "81b2c06d111c5283cbfdf8527a7658d6",
+    "b": [
+      {
+        "art": "p",
+        "t": "Im Falle von Teilausgliederungen gilt hinsichtlich der Frage, ob es sich um eine wichtige Ausgliederung handelt, das unter 11.4 Gesagte. Erteilt ein Unternehmen einer Vielzahl von Versicherungsvermittlern Abschluss- oder Schadenregulierungsvollmachten, so kommt es auf die Gesamtbetrachtung an."
+      }
+    ]
+  },
+  "rz_118": {
+    "h": "7f59806dafd7f1cf06d5cf63706735a3",
+    "b": [
+      {
+        "art": "p",
+        "t": "Für den gesamten Bereich der Ausgliederung sind schriftliche Leitlinien zu erstellen. Diese haben die Auswirkungen von Ausgliederungen auf den Geschäftsbetrieb zu berücksichtigen und die bei Ausgliederungen unternehmensindividuell anzuwendenden Verfahrens- und Qualitätsstandards sowie die zu implementierenden Berichts- und Überwachungspflichten vom Beginn bis zum Ende der Ausgliederung festzulegen."
+      }
+    ]
+  },
+  "rz_119": {
+    "h": "6010e043a09de1848bb18cb5361483db",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die schriftlichen Leitlinien müssen konsistent in Bezug auf die Geschäftsstrategie des Unternehmens sein."
+      }
+    ]
+  },
+  "rz_12": {
+    "h": "f565cf0f6df05688e5a4ab071814eee4",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Einschätzung, welche Gestaltung als proportional anzusehen ist, ist in Bezug auf das einzelne Unternehmen nicht statisch, sondern passt sich im Zeitablauf den sich verändernden Gegebenheiten an. In diesem Sinne haben die Unternehmen bei veränderten Gegebenheiten zu prüfen, ob und wie die vorhandenen Strukturen und Prozesse weiterentwickelt werden können und gegebenenfalls müssen."
+      }
+    ]
+  },
+  "rz_120": {
+    "h": "9fd6f25d889828ba018421b3da2df1cb",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die schriftlichen Leitlinien haben einen Überprüfungsprozess für den in Betracht gezogenen Dienstleister zu enthalten. Folgende Aspekte des Prozesses sind in den schriftlichen Leitlinien mindestens abzudecken:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "",
+            "t": "Finanzielle, technische und fachliche Leistungsfähigkeit des Dienstleisters,"
+          },
+          {
+            "m": "",
+            "t": "Kapazität des Dienstleisters, die Ausgliederungs-Leistungen erbringen zu können,"
+          },
+          {
+            "m": "",
+            "t": "Kontrollrahmen und"
+          },
+          {
+            "m": "",
+            "t": "etwaige Interessenkonflikte."
+          }
+        ]
+      }
+    ]
+  },
+  "rz_121": {
+    "h": "158820bc54db2b8ba6444af3bd7553de",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Unternehmen bestimmen darüber hinaus in den schriftlichen Leitlinien eigenständig, ob weitere Aspekte im Rahmen des Überprüfungsprozesses zu berücksichtigen sind. Diese Aspekte sind Änderungen der unternehmensinternen oder externen Umstände anzupassen."
+      }
+    ]
+  },
+  "rz_122": {
+    "h": "7c3130a78f52249ff0bdd033d41f9fdd",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Ausgliederungsleitlinien müssen darlegen, wie die Kontinuität und die ungeminderte Qualität der ausgegliederten Funktionen und Versicherungstätigkeiten auch im Fall der Beendigung der Vertragsbeziehung zu dem Dienstleister sichergestellt werden."
+      }
+    ]
+  },
+  "rz_123": {
+    "h": "9a4eddf1d808b4ae0f9eade837cd98ac",
+    "b": [
+      {
+        "art": "p",
+        "t": "In die schriftlichen Leitlinien ist die Verpflichtung aufzunehmen, für ausgegliederte wichtige Funktionen und Versicherungstätigkeiten Notfallpläne zu entwickeln, die sich mit bei dem Dienstleister auftretenden Störungen befassen. Zudem haben die Leitlinien den Prozess und die Verantwortlichkeiten zur Aufstellung dieser Notfallpläne zu beschreiben. Die Notfallpläne haben insbesondere zu berücksichtigen, wie die ausgegliederten wichtigen Funktionen und Versicherungstätigkeiten notfalls auf einen anderen Dienstleister übertragen oder in den Geschäftsbetrieb des Unternehmens wieder eingegliedert werden können."
+      }
+    ]
+  },
+  "rz_124": {
+    "h": "355ff8d181742f15236d5721aaf2436a",
+    "b": [
+      {
+        "art": "p",
+        "t": "Im Übrigen gelten für die schriftlichen Leitlinien zur Ausgliederung die unter 8.4 genannten Grundsätze."
+      }
+    ]
+  },
+  "rz_125": {
+    "h": "1b1887e5bb756802429ca93716376ee5",
+    "b": [
+      {
+        "art": "p",
+        "t": "Das Notfallmanagement erhöht die Widerstandsfähigkeit von Bereichen und Prozessen im Unternehmen, um in möglichen Krisensituationen die Verfügbarkeit wesentlicher Daten und Funktionen sowie die Fortführung der Geschäftstätigkeit durch im Vorfeld definierte Verfahren zu gewährleisten."
+      }
+    ]
+  },
+  "rz_126": {
+    "h": "dce02bc7eb35db8c0524acc40357b655",
+    "b": [
+      {
+        "art": "p",
+        "t": "Verantwortlich für das operative Notfallmanagement ist die Geschäftsleitung. Die Notfallplanung muss von der gesamten Geschäftsleitung beschlossen werden."
+      }
+    ]
+  },
+  "rz_127": {
+    "h": "15fe6a0ff6079e8b248a00fdc44902e9",
+    "b": [
+      {
+        "art": "p",
+        "t": "Notfallpläne sind für diejenigen Bereiche und Prozesse zu erstellen, bei denen der Eintritt einer unvorhergesehenen Störung die Fortführung der Geschäftstätigkeit gefährden kann. Die ausgegliederten Bereiche und Prozesse sind im Notfallmanagement zu berücksichtigen. Eignung und Wirksamkeit der Notfallpläne sind fortlaufend sicherzustellen. Hierzu sind den Risiken des jeweiligen Bereiches bzw. Prozesses entsprechend regelmäßig Testläufe und Übungen durchzuführen."
+      }
+    ]
+  },
+  "rz_128": {
+    "h": "952fed344b15c66e69fefd33d9a0ca2c",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die den Notfallplänen zugrundeliegenden Notfallszenarien haben dem individuellen Risikoprofil hinreichend Rechnung zu tragen."
+      }
+    ]
+  },
+  "rz_129": {
+    "h": "3daa2ceb102b8f6970703e6e894d146f",
+    "b": [
+      {
+        "art": "p",
+        "t": "Sowohl die Notfallplanung als auch die Bewältigung eines Notfalles müssen adäquat in die Strukturen und Prozesse der Aufbau- und Ablauforganisation eingebunden sein. Aufgaben, Verantwortlichkeiten, Informationspflichten und Eskalationsprozesse sind klar und nachvollziehbar festzulegen und zu dokumentieren."
+      }
+    ]
+  },
+  "rz_13": {
+    "h": "d507a3955fd6b3ba3152a6e58f4a6813",
+    "b": [
+      {
+        "art": "p",
+        "t": "Haben Unternehmen das individuelle Risikoprofil bestimmt, bedarf es erst wieder einer erneuten Feststellung, wenn sich Veränderungen ergeben haben. Bis dahin wirkt die getroffene Feststellung fort."
+      }
+    ]
+  },
+  "rz_130": {
+    "h": "92966144dec294faef8f0c0c984f1aba",
+    "b": [
+      {
+        "art": "p",
+        "t": "Der betroffene Personenkreis muss die Notfallpläne kennen. Die Verfügbarkeit der Notfallpläne muss auch im Notfall sichergestellt sein."
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "",
+            "t": "Anmerkungen"
+          },
+          {
+            "m": "",
+            "t": "Soweit aus Gründen der Lesbarkeit auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen diese sich auf alle Geschlechter."
+          }
+        ]
+      }
+    ]
+  },
+  "rz_14": {
+    "h": "e0f99296b764af417cdd319f12e4d72e",
+    "b": [
+      {
+        "art": "p",
+        "t": "Alle Geschäftsleiter sind für eine ordnungsgemäße und wirksame Geschäftsorganisation verantwortlich. Die gesamte Geschäftsleitung ist damit auch dafür verantwortlich, dass das Unternehmen über ein dem Risikoprofil angemessenes und wirksames Risikomanagement- und internes Kontrollsystem verfügt. Beziehen sich Anforderungen dieses Rundschreibens ausdrücklich auf die gesamte Geschäftsleitung, kann diese ihre Verantwortung nicht delegieren, auch nicht auf einen oder mehrere Geschäftsleiter."
+      }
+    ]
+  },
+  "rz_15": {
+    "h": "6da8d80a3d54192ffbc452ce84270b4e",
+    "b": [
+      {
+        "art": "p",
+        "t": "Einzelne Anforderungen beziehen sich nicht auf sämtliche, sondern nur auf wesentliche Risiken. Die gesamte Geschäftsleitung beschließt zur Bestimmung der entsprechenden wesentlichen Risiken anhand geeigneter und nachvollziehbarer Kriterien dem Risikoprofil angemessene unternehmensindividuelle Wesentlichkeitsgrenzen. Die Angemessenheit der Wesentlichkeitsgrenzen ist fortlaufend sicherzustellen. Hierfür verschafft sich die gesamte Geschäftsleitung sowohl regelmäßig als auch anlassbezogen einen Überblick über alle Risiken, denen das Unternehmen tatsächlich oder möglicherweise ausgesetzt ist."
+      }
+    ]
+  },
+  "rz_16": {
+    "h": "7d2e4d23dd62dc1727631829194d9839",
+    "b": [
+      {
+        "art": "p",
+        "t": "Separate Wesentlichkeitsgrenzen sind mindestens auf Ebene der folgenden Risikokategorien erforderlich: versicherungstechnisches Risiko und Marktrisiko."
+      }
+    ]
+  },
+  "rz_17": {
+    "h": "9c8cc2edd40ec49c010419e4caca8093",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Wesentlichkeitsgrenzen dürfen sich nicht ausschließlich an den Auswirkungen im Rahmen der Rechnungslegung oder den Auswirkungen von Rechtsverstößen orientieren."
+      }
+    ]
+  },
+  "rz_18": {
+    "h": "0a4c0e11abddc94d74cfab2881ddc0c3",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Geschäftsleitung stellt sicher, dass die Wesentlichkeitsgrenzen einheitlich angewandt werden."
+      }
+    ]
+  },
+  "rz_19": {
+    "h": "0082c0588f836f90b047b172e5da77fd",
+    "b": [
+      {
+        "art": "p",
+        "t": "Eine im Unternehmen gelebte Risikokultur bildet die Grundlage für ein dem Risikoprofil angemessenes und wirksames Risikomanagementsystem. Sie umfasst insbesondere:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "",
+            "t": "das Herstellen eines einheitlichen Verständnisses über die eigenen Risiken sowie den Umgang mit diesen, welches auf allen Hierarchieebenen sicherzustellen ist und sich in einer gemeinsamen Risikosprache äußert;"
+          },
+          {
+            "m": "",
+            "t": "das Festlegen der Verantwortlichkeiten beim Umgang mit Risiken zumindest für die Personen, die mit dem Aufbau sowie der Identifikation, Bewertung, Überwachung und Steuerung der wesentlichen Risiken betraut sind;"
+          },
+          {
+            "m": "",
+            "t": "das Prüfen, ob und welche Anreizstrukturen zum Umgang mit Risiken im Unternehmen geeignet sind und eingeführt werden;"
+          },
+          {
+            "m": "",
+            "t": "das Fördern eines offenen Dialoges aller betroffenen Personen im Unternehmen zum Umgang mit Risiken, so dass alle Personen die für sie relevanten Informationen rechtzeitig erhalten."
+          }
+        ]
+      }
+    ]
+  },
+  "rz_2": {
+    "h": "1c8e303841bc7e071342e4218e9d5b98",
+    "b": [
+      {
+        "art": "p",
+        "t": "Das Rundschreiben basiert auf dem Ansatz, dass die Geschäftsleiter (siehe Anmerkungen) eines kleinen Versicherungsunternehmens die Gesamtverantwortung für eine ordnungsgemäße und wirksame Geschäftsorganisation des Unternehmens tragen."
+      }
+    ]
+  },
+  "rz_20": {
+    "h": "3580df26811a87d8a8fcf40da31ffa44",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Risikokultur muss dem Risikoprofil angemessen sein. Sie schlägt sich nieder in den Normen des Unternehmens sowie den Einstellungen und Verhaltensweisen der Mitarbeiter. Sie wirkt sich auf das Risikobewusstsein, den Risikoappetit, die Risikosteuerung sowie die Risikokontrollen des Unternehmens aus und spiegelt sich in dessen Dokumentationen und schriftlichen Leitlinien wider."
+      }
+    ]
+  },
+  "rz_21": {
+    "h": "3e1e4f943315398a97734db9a3cf1365",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die gesamte Geschäftsleitung fördert die Risikokultur. Dabei kommt ihr eine Vorbildfunktion zu („Tone at the Top“). Sie sorgt dafür, dass die Risikokultur innerhalb des Unternehmens kommuniziert, beim Aufbau von Risiken beachtet und mit dem Risikomanagement und den internen Kontrollen verknüpft wird."
+      }
+    ]
+  },
+  "rz_22": {
+    "h": "5b582c39391c9521a8587394579f6645",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Unternehmen entscheiden unter Berücksichtigung ihres Risikoprofils und im Rahmen der einzuhaltenden Anforderungen, welche konkrete Organisationsstruktur für sie angemessen ist."
+      }
+    ]
+  },
+  "rz_23": {
+    "h": "4c1222a35fdc97361c8cb4686e6ef57f",
+    "b": [
+      {
+        "art": "p",
+        "t": "Eine dem Risikoprofil des Unternehmens angemessene transparente Aufbauorganisation erfordert eine klare Definition und Abgrenzung von Aufgaben und Verantwortlichkeiten. Es ist eindeutig zu regeln, wer im Unternehmen für die Aufgaben zuständig ist und für Entscheidungen verantwortlich zeichnet."
+      }
+    ]
+  },
+  "rz_24": {
+    "h": "3194a8a9962b8854e10bba3950224763",
+    "b": [
+      {
+        "art": "p",
+        "t": "Neben den Aufgaben und Verantwortlichkeiten sind auch Vertretungsregelungen und Berichtslinien klar festzulegen. Es ist sicherzustellen, dass alle Personen im Unternehmen die sie betreffenden Informationen unverzüglich erhalten und ihre Bedeutung erkennen können und eine Wahrnehmung der jeweiligen Aufgabe bzw. Verantwortlichkeit stets gewährleistet ist."
+      }
+    ]
+  },
+  "rz_25": {
+    "h": "1cf97b1560fe9dee804f99ffab6a8c85",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Organisationsstruktur eines Unternehmens muss eine dem Risikoprofil angemessene Trennung der Zuständigkeiten vorsehen, und zwar bis auf Ebene der Geschäftsleitung. Der Trennungsgrundsatz besagt unter anderem, dass der Aufbau wesentlicher Risiken einerseits und deren Überwachung und Kontrolle andererseits angemessen zu trennen sind. Wesentliche Risiken werden entsprechend dem Geschäftsmodell der von diesem Rundschreiben erfassten Unternehmen zumindest in den Bereichen Risikozeichnung und Kapitalanlage aufgebaut."
+      }
+    ]
+  },
+  "rz_26": {
+    "h": "0079e957df1f2bcbdb9722dbf27f8bee",
+    "b": [
+      {
+        "art": "p",
+        "t": "Unternehmen, die in den Anwendungsbereich dieses Rundschreibens fallen, weisen in der Regel eine angemessene Trennung der Zuständigkeiten auf, es sei denn, Interessenkonflikten wird nicht begegnet oder Aufgaben werden nicht objektiv oder nicht unabhängig wahrgenommen. Beispiel: Unter den genannten Voraussetzungen kann bei schwächer ausgeprägtem Risikoprofil ein Geschäftsleiter sowohl für die Risikozeichnung als auch – allein oder mit den anderen Geschäftsleitern zusammen – für das Risikomanagement zuständig sein. Bisherige Erfahrungen zeigen, dass unternehmensindividuell sachgerechte Lösungen im Dialog mit der BaFin gefunden wurden."
+      }
+    ]
+  },
+  "rz_27": {
+    "h": "845edbb133e96aa519c33bac21895512",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Ablauforganisation hat sicherzustellen, dass mit Risiken einhergehende Prozesse und deren Schnittstellen angemessen gesteuert und überwacht werden. Dies setzt zunächst voraus, dass alle Prozesse aus Risikosicht beurteilt werden."
+      }
+    ]
+  },
+  "rz_28": {
+    "h": "f2240f57caa613543e774473b6e676b7",
+    "b": [
+      {
+        "art": "p",
+        "t": "Prozesse, die mit Risiken einhergehen, bestehen zumindest in den zuvor genannten Bereichen, die wesentliche Risiken aufbauen (siehe Rn. 25), sowie im Vertrieb, in der Reservierung (nach Handelsgesetzbuch – HGB), im Aktiv-Passiv-Management („Asset-Liability-Management“ – ALM) und im passiven Rückversicherungsmanagement. Um eine angemessene Steuerung und Überwachung der identifizierten, mit Risiken einhergehenden Prozesse zu gewährleisten, sind vor allem die einzelnen Prozessschritte, einschließlich der erforderlichen Kontrollaktivitäten im Sinne des internen Kontrollsystems, und gegebenenfalls die Eskalationsschritte, die prozessspezifischen Zuständigkeiten und Verantwortlichkeiten sowie die Informationsflüsse klar festzulegen."
+      }
+    ]
+  },
+  "rz_29": {
+    "h": "f10997069fd2394cc7cdeeec7421093f",
+    "b": [
+      {
+        "art": "p",
+        "t": "Im Hinblick auf die Kontrollaktivitäten ist es in der Regel nicht erforderlich, nach jedem einzelnen Prozessschritt umfangreiche Kontrollen durchzuführen. In jedem Fall sind jedoch besonders risikobehaftete Prozessschritte zu identifizieren und regelmäßig zu kontrollieren."
+      }
+    ]
+  },
+  "rz_3": {
+    "h": "9f2ab8afa35ff9b3d13dcf08531a4a97",
+    "b": [
+      {
+        "art": "p",
+        "t": "In den Anwendungsbereich dieses Rundschreibens fallen alle von der BaFin beaufsichtigten Erstversicherungsunternehmen, die die in § 211 VAG genannten Voraussetzungen erfüllen (im Folgenden: Unternehmen)."
+      }
+    ]
+  },
+  "rz_30": {
+    "h": "de5ec3dd2f2627023e4943f01d020772",
+    "b": [
+      {
+        "art": "p",
+        "t": "Für die ordnungsgemäße Erfüllung ihrer Aufgaben ist es wichtig, dass alle relevanten Mitarbeiter die sie betreffenden Arbeitsabläufe kennen, das heißt, diesbezüglich informiert und mit diesen inhaltlich vertraut sind."
+      }
+    ]
+  },
+  "rz_31": {
+    "h": "4f33aad7a163da422709524e099c8ea5",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Dokumentation der Aufbau- und Ablauforganisation ist stets auf aktuellem Stand vorzuhalten. Vorgängerversionen sind mindestens sechs Jahre aufzubewahren."
+      }
+    ]
+  },
+  "rz_32": {
+    "h": "36478b1ec71d1958a17672e70233ec69",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Geschäftsorganisation umfasst Prozesse zur regelmäßigen und Ad-hoc-Übermittlung von Informationen und Berichten der Organisationseinheiten und Funktionen an die Geschäftsleitung. Auf dieser Basis sowie aufgrund entsprechender Beratung nimmt die Geschäftsleitung ihre Leitungsaufgaben wahr und trifft Entscheidungen. Ebenso wichtig wie Prozesse zur Übermittlung von Informationen und Berichten an die Geschäftsleitung sind Prozesse, die sicherstellen, dass die bearbeitenden Stellen über die getroffenen Entscheidungen so informiert werden, dass diese vollständig umgesetzt werden können."
+      }
+    ]
+  },
+  "rz_33": {
+    "h": "030925a6b791a91a31d4ff88734cc9f9",
+    "b": [
+      {
+        "art": "p",
+        "t": "Der Aufsichtsrat nimmt die ihm zur Erfüllung seiner Aufgaben eingeräumten Informations-, Einsichts- und Prüfungsrechte aktiv wahr und berät die Geschäftsleitung unter anderem in strategischen Fragen. § 210 VAG bleibt unberührt."
+      }
+    ]
+  },
+  "rz_34": {
+    "h": "ddd605ed099dceb02e4aee0d66c1d685",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Unternehmen haben dafür Sorge zu tragen, dass die tatsächliche Leitung des Unternehmens durch mindestens zwei Personen erfolgt. Dies impliziert, dass an jeder wesentlichen Entscheidung des Unternehmens mindestens zwei Personen, die das Unternehmen tatsächlich leiten, beteiligt sind, bevor die betreffende Entscheidung umgesetzt wird."
+      }
+    ]
+  },
+  "rz_35": {
+    "h": "80a27a95b58841b1123c95736108feaf",
+    "b": [
+      {
+        "art": "p",
+        "t": "Das Unternehmen legt eigenverantwortlich fest, welche Entscheidungen mit Blick auf das Geschäftsmodell und das individuelle Risikoprofil als wesentlich einzustufen sind. Als wesentliche Entscheidungen können solche gewertet werden, die erhebliche Auswirkungen auf das Unternehmen haben beziehungsweise haben können oder gemessen am regulären Geschäftsbetrieb außergewöhnlich sind."
+      }
+    ]
+  },
+  "rz_36": {
+    "h": "044ee4c48a2d10914e5cf67bd9041a4d",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Geschäftsleitung hat die von ihr getroffenen Entscheidungen sowie die Art und Weise, wie Informationen aus dem Risikomanagement berücksichtigt werden (siehe hierzu unter 9.1), zu dokumentieren."
+      }
+    ]
+  },
+  "rz_37": {
+    "h": "34ab4f8cbe43e0420a62f0cdbfbd2337",
+    "b": [
+      {
+        "art": "p",
+        "t": "Ein Mindestniveau der Ausgestaltung der Dokumentation kann nicht pauschal vorgegeben werden. Umfang und Detailtiefe der Dokumentation von Entscheidungen der Geschäftsleitung sind vom Zweck der Dokumentation und von den mit der jeweiligen Entscheidung verbundenen Risiken abhängig. Daher ist die Ausgestaltung der Dokumentation im Einzelfall aufgrund einer ganzheitlichen Betrachtung unter den Gesichtspunkten Selbstkontrolle und Nutzen festzulegen. Ein vollständiger Verzicht auf die Dokumentation kommt jedoch nicht in Betracht."
+      }
+    ]
+  },
+  "rz_38": {
+    "h": "711ea2baf174014963df7e7c03067b23",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Dokumentation ist ausreichend, wenn sie so vollständig und exakt und mit den wesentlichen Hintergrundinformationen (z. B. Formeln, Parameter, Entscheidungen unterhalb der Geschäftsleitung, deren wesentlichen Begründungen) angereichert ist, dass eine fachkundige Person die Entscheidung der Geschäftsleitung inhaltlich nachvollziehen und überprüfen kann."
+      }
+    ]
+  },
+  "rz_39": {
+    "h": "e6296b32974bf21bf03414f92bd764ba",
+    "b": [
+      {
+        "art": "p",
+        "t": "Es ist nicht zwangsläufig erforderlich, insgesamt neue Unterlagen zu schaffen. Verweisungen auf vorhandene Unterlagen und deren Beifügung können genügen, solange und soweit diese nachvollziehbar und verständlich sind."
+      }
+    ]
+  },
+  "rz_4": {
+    "h": "03cef5e540b059354be11a4c569c353e",
+    "b": [
+      {
+        "art": "p",
+        "t": "Im Rahmen dieses Rundschreibens wird einheitlich der Begriff Geschäftsorganisation verwendet. Der Begriff Geschäftsorganisation ist synonym zum Begriff Governance-System."
+      }
+    ]
+  },
+  "rz_40": {
+    "h": "121a693de5a2f37826de25356e0ee083",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die gesamte Geschäftsleitung bewertet die Geschäftsorganisation regelmäßig (§ 23 Abs. 2 VAG), wobei der Turnus der Bewertung entsprechend dem Risikoprofil festzulegen ist, und sorgt für eine kurzfristige Umsetzung der erforderlichen Änderungen. Die Bewertung einzelner Bereiche der Geschäftsorganisation kann durch das hierfür zuständige Mitglied der Geschäftsleitung erfolgen. Die gesamte Geschäftsleitung muss jedoch im Rahmen der Gesamtverantwortung das Ergebnis dieser Bewertung kennen und die resultierende Umsetzung steuern. Daher muss jeder Geschäftsleiter zumindest die wesentlichen Risiken verstehen, denen das Unternehmen ausgesetzt ist. Das Ergebnis der Bewertung sowie die Umsetzung notwendiger Änderungen sind zu dokumentieren."
+      }
+    ]
+  },
+  "rz_41": {
+    "h": "4780dac7d8d2e78a72f6e9e45100559c",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Bewertung bezieht sich gesamthaft auf die Geschäftsorganisation. Die Bewertung baut auf bereits vorhandenen Erkenntnissen auf, die etwa bei der Überprüfung der Leitlinien gewonnen wurden. Die Geschäftsleitung bewertet insbesondere vorausschauend, ob die Geschäftsorganisation die Ziele der Geschäfts- und der Risikostrategie unterstützt."
+      }
+    ]
+  },
+  "rz_42": {
+    "h": "dca60c7940bafd1a9e18dd13fc352ef8",
+    "b": [
+      {
+        "art": "p",
+        "t": "Ein gesonderter Prozess ist nicht erforderlich."
+      }
+    ]
+  },
+  "rz_43": {
+    "h": "59aa51dbcda77bbd43b60b610339b6fb",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die gesamte Geschäftsleitung legt die Anlässe für außerordentliche Bewertungen der Geschäftsorganisation fest."
+      }
+    ]
+  },
+  "rz_44": {
+    "h": "6a1572202423ad6449c2a88a5dcf6341",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die schriftlichen Leitlinien sind ein Instrument der Geschäftsleitung, das unter anderem sicherstellt, dass die Organisationseinheiten entsprechend ihren Aufgaben und Pflichten sowie effektiv und zielgerichtet vorgehen. Schriftliche Leitlinien dienen auch dazu, die prinzipienorientierten gesetzlichen Vorgaben für das Unternehmen operativ umzusetzen."
+      }
+    ]
+  },
+  "rz_45": {
+    "h": "d0d699bf4913c7e8055fb929e9ecb756",
+    "b": [
+      {
+        "art": "p",
+        "t": "In der formalen Ausgestaltung der schriftlichen Leitlinien sind die Unternehmen frei. Enthalten bereits bestehende Dokumente die vorgegebenen Inhalte der Leitlinien, können sie als Leitlinien herangezogen und verwendet werden."
+      }
+    ]
+  },
+  "rz_46": {
+    "h": "06a6df8edaedcdde6408323543e35577",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die praktische Umsetzung der schriftlichen Leitlinien erfolgt durch entsprechende Arbeitsabläufe. Es ist festzulegen, auf welcher Ebene die Verantwortung für diese Arbeitsabläufe liegt."
+      }
+    ]
+  },
+  "rz_47": {
+    "h": "2741d593feff2eaeb282be42cb3208e1",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die schriftlichen Leitlinien müssen die grundlegenden ablauforganisatorischen Regelungen, die Zuständigkeiten, die Befugnisse und die Berichtsverfahren klar darstellen."
+      }
+    ]
+  },
+  "rz_48": {
+    "h": "4cd180ee6edff88f56c266eebbbb1ad3",
+    "b": [
+      {
+        "art": "p",
+        "t": "Um Aufgabenüberschneidungen zu vermeiden, sind auch entsprechende Schnittstellen und Abgrenzungen in den jeweiligen schriftlichen Leitlinien anzugeben."
+      }
+    ]
+  },
+  "rz_49": {
+    "h": "6e9133c763fdc237e6fe5de10a04cbb8",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die schriftlichen Leitlinien müssen aufeinander und auf die Geschäfts- und die Risikostrategie abgestimmt sein."
+      }
+    ]
+  },
+  "rz_5": {
+    "h": "627a6aff7a8367454bb110ccf53bfb0e",
+    "b": [
+      {
+        "art": "p",
+        "t": "Der Begriff Geschäftsleitung bezieht sich auf den Vorstand eines Unternehmens. Soweit Unternehmen, die in den Anwendungsbereich dieses Rundschreibens fallen, kein Organ mit dieser Bezeichnung besitzen, tritt an die Stelle des Vorstandes das entsprechende Geschäftsführungsorgan. An die Stelle des Aufsichtsrates tritt unter denselben Voraussetzungen das entsprechende Überwachungsorgan."
+      }
+    ]
+  },
+  "rz_50": {
+    "h": "6e7f527490ae4fad4f1b28f4059969dc",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Mindestanforderungen dieses Kapitels 8.4.3 gelten für die schriftlichen Leitlinien im Sinne des § 23 Abs. 3 Satz 2 VAG zur Geschäftsorganisation. Die Mindestanforderungen gelten nicht für die die Leitlinien umsetzenden Arbeitsabläufe."
+      }
+    ]
+  },
+  "rz_51": {
+    "h": "11740ae5dabe32e07edb4d7f8a30d423",
+    "b": [
+      {
+        "art": "p",
+        "t": "Zur Unterstützung der von ihr festzulegenden Geschäfts- und Risikostrategie hat die gesamte Geschäftsleitung den schriftlichen Leitlinien bei der Erstverabschiedung sowie bei wesentlichen Änderungen zuzustimmen."
+      }
+    ]
+  },
+  "rz_52": {
+    "h": "814ecc69ce73820fda857670ef609168",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die in § 23 Abs. 3 Satz 2 VAG aufgeführten schriftlichen Leitlinien zum Risikomanagement, zum internen Kontrollsystem und zur Ausgliederung müssen mit dem Risikoprofil angemessenen Methoden mindestens einmal jährlich überprüft werden. Die Überprüfung kann bei schwächer ausgeprägtem Risikoprofil und stabilem Geschäftsmodell sehr einfach und unbürokratisch erfolgen. Die Anlässe für Ad-hoc-Überprüfungen der einzelnen Leitlinien legt die gesamte Geschäftsleitung fest."
+      }
+    ]
+  },
+  "rz_53": {
+    "h": "0cbfc71ffa1beddb99e6bd1134ebf4fe",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die für die Überprüfung der schriftlichen Leitlinien zuständigen Personen oder Organisationseinheiten sind zu benennen. Bei der Überprüfung ist zu berücksichtigen, dass Änderungen einer schriftlichen Leitlinie direkte Auswirkungen auf die anderen schriftlichen Leitlinien haben können."
+      }
+    ]
+  },
+  "rz_54": {
+    "h": "8f5101f9b93b52598856336472c370d2",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Überprüfungen der schriftlichen Leitlinien müssen dokumentiert werden. Die Ergebnisse der Überprüfung und der sich daraus gegebenenfalls ergebende Änderungsbedarf werden an die Geschäftsleitung berichtet."
+      }
+    ]
+  },
+  "rz_55": {
+    "h": "ea3ba0e05ca45cd5c6369f4b100b1636",
+    "b": [
+      {
+        "art": "p",
+        "t": "Im Falle eines festgestellten wesentlichen Änderungsbedarfs einer schriftlichen Leitlinie wird der gesamten Geschäftsleitung berichtet, die ihre entsprechende Entscheidung kurz, aber nachvollziehbar begründet. Die Entscheidung einschließlich der Begründung ist zu dokumentieren. Besteht kein oder kein wesentlicher Änderungsbedarf, reicht eine Kenntnisnahme durch den zuständigen Geschäftsleiter aus, die zu dokumentieren ist."
+      }
+    ]
+  },
+  "rz_56": {
+    "h": "d130bf978a2276c89ea1fa301df54efe",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Mitarbeiter müssen über die sie betreffenden schriftlichen Leitlinien in der jeweils aktuellen Fassung informiert werden."
+      }
+    ]
+  },
+  "rz_57": {
+    "h": "ab362a82d530ff786ff62e064e727981",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Unternehmen führen interne Kontrollen ein, die sicherstellen, dass entsprechend den schriftlichen Leitlinien gehandelt wird bzw. Verstöße zeitnah bekannt werden."
+      }
+    ]
+  },
+  "rz_58": {
+    "h": "560144702118ac3b9906638522befb31",
+    "b": [
+      {
+        "art": "p",
+        "t": "Im Kontext der im Rundschreiben 10/2018 (VA) definierten aufsichtlichen Anforderungen an die IT, die unberührt bleiben, hat die Aufbau- und Ablauforganisation sicherzustellen, dass mit Risiken einhergehende automatisierte Geschäftsabläufe, zu denen auch die automatisierte Risikozeichnung, die automatisierten Einzelfallentscheidungen bei der Bearbeitung von Schadens- und Leistungsfällen sowie die automatisierte Bestandsverwaltung gehören, angemessen gesteuert und überwacht und die Anforderungen an die Geschäftsorganisation erfüllt werden. Dies setzt neben der Beurteilung der automatisierten Geschäftsabläufe aus Risikosicht insbesondere voraus, dass alle automatisierten Geschäftsabläufe identifizierbar und nachvollziehbar sind und sichergestellt wird, dass die gesamte Geschäftsleitung in Grundzügen über die Einrichtung, die Ausgestaltung und die Funktionsfähigkeit der automatisierten Geschäftsabläufe informiert ist."
+      }
+    ]
+  },
+  "rz_59": {
+    "h": "c42ffd2062a601ab6f1f0f56d4701153",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die gesamte Geschäftsleitung ist dafür verantwortlich, dass das Risikomanagementsystem dem Risikoprofil angemessen und wirksam ausgestaltet ist."
+      }
+    ]
+  },
+  "rz_6": {
+    "h": "ffad6a6ced146c07684a11de3b709c92",
+    "b": [
+      {
+        "art": "p",
+        "t": "Bezüglich der Anforderungen an die fachliche Eignung und Zuverlässigkeit von Geschäftsleitern und Aufsichtsräten, wird auf das Merkblatt zur fachlichen Eignung und Zuverlässigkeit von Geschäftsleitern gemäß VAG und das Merkblatt zur fachlichen Eignung und Zuverlässigkeit von Mitgliedern von Verwaltungs- und Aufsichtsorganen gemäß VAG verwiesen."
+      }
+    ]
+  },
+  "rz_60": {
+    "h": "2f5abd9a03d1b7fdb08d3e999b2511ae",
+    "b": [
+      {
+        "art": "p",
+        "t": "Dies schließt angemessene Berichtsverfahren und Prozesse ein, die insbesondere gewährleisten, dass zumindest über alle wesentlichen Risiken informiert, die Wirksamkeit des Risikomanagementsystems aktiv überwacht und analysiert sowie gegebenenfalls verbessert wird."
+      }
+    ]
+  },
+  "rz_61": {
+    "h": "d194f4da0a843cbad06d4f8bee2ddd61",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Verantwortung der gesamten Geschäftsleitung entbindet den Aufsichtsrat nicht von der Pflicht zu überwachen, ob die gesamte Geschäftsleitung ein angemessenes und wirksames Risikomanagementsystem eingerichtet hat."
+      }
+    ]
+  },
+  "rz_62": {
+    "h": "561d388ab72751dab7f8db4bac3dfe66",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Verantwortung der gesamten Geschäftsleitung für das Risikomanagementsystem bezieht sich auf die Leitungsaufgaben. Die Leitungsaufgaben umfassen unter anderem die strategischen Entscheidungen und die Festlegungen zum organisatorischen Rahmen des Risikomanagements, somit insbesondere auch den Eingang und die Handhabe wesentlicher Risiken."
+      }
+    ]
+  },
+  "rz_63": {
+    "h": "c19f20deb9261690f12ed2052d6b8140",
+    "b": [
+      {
+        "art": "p",
+        "t": "Zu den Leitungsaufgaben zählt ebenfalls die Entwicklung einer Risikostrategie. Diese ist mindestens einmal jährlich zu überprüfen und gegebenenfalls anzupassen. Die Risikostrategie, die Überprüfung und etwaige Änderungen sind zu dokumentieren. Die Risikostrategie stellt die sich aus der Geschäftsstrategie ergebenden Risiken dar. Sie enthält zudem eine Aussage zum Risikoappetit, den das Unternehmen sowohl auf aggregierter Ebene als auch auf Ebene der wesentlichen Risiken besitzt, um die strategischen Ziele zu erreichen. Die Risikostrategie ist so auszugestalten, dass sich die operative Steuerung der Risiken daran anknüpfen lässt."
+      }
+    ]
+  },
+  "rz_64": {
+    "h": "99db0b1495147c3bb799baee61753a87",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die gesamte Geschäftsleitung und gegebenenfalls der zuständige Geschäftsleiter muss bei eigenen Entscheidungen die Informationen aus dem Risikomanagementsystem gebührend berücksichtigen."
+      }
+    ]
+  },
+  "rz_65": {
+    "h": "305dba22a92498b8ee980b58af5983e4",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die schriftlichen Leitlinien zum Risikomanagement enthalten mindestens Vorgaben zu den in § 26 Abs. 5 Satz 1 VAG genannten Bereichen. Sie definieren und kategorisieren zumindest die wesentlichen Risiken, falls diese Festlegungen nicht in der Risikostrategie erfolgen. Auch benennen die schriftlichen Leitlinien zum Risikomanagement die Risikotoleranzschwellen zumindest für die wesentlichen Risiken."
+      }
+    ]
+  },
+  "rz_66": {
+    "h": "2bb234f1c0b12add6f5188a439292f43",
+    "b": [
+      {
+        "art": "p",
+        "t": "Operationelle Risiken im Rahmen des Risikomanagements umfassen unter anderem IT-Risiken, unabhängig davon, ob sie aus der IT-Aufbauorganisation, den IT-Systemen oder den IT-Prozessen resultieren."
+      }
+    ]
+  },
+  "rz_67": {
+    "h": "e10a9b91fea38899d307c6800c7637df",
+    "b": [
+      {
+        "art": "p",
+        "t": "Operationelle Risiken im Rahmen des Risikomanagements schließen auch die Rechtsrisiken ein."
+      }
+    ]
+  },
+  "rz_68": {
+    "h": "0aa4217df76b3c785f4904a633ebaddb",
+    "b": [
+      {
+        "art": "p",
+        "t": "Rechtsänderungsrisiken, zumindest diejenigen, die mit in der Vergangenheit abgeschlossenen Geschäften verbunden sind, müssen unter Risikogesichtspunkten adäquat berücksichtigt werden. Rechtsänderungsrisiken bezeichnen dabei Risiken, die sich aufgrund einer Änderung des Rechtsumfeldes einschließlich der aufsichtsbehördlichen Anforderungen ergeben."
+      }
+    ]
+  },
+  "rz_69": {
+    "h": "b7dc7883a46b2a78c8078f7d67a0fd0c",
+    "b": [
+      {
+        "art": "p",
+        "t": "Eine Analyse operationeller Risiken ist auch vor der Einführung oder wesentlichen Änderung von Produkten, Prozessen und Systemen durchzuführen. Die Ergebnisse dieser Analyse sind in die Entscheidungsfindung einzubeziehen."
+      }
+    ]
+  },
+  "rz_7": {
+    "h": "449444b99a213b247136db7cc0a90003",
+    "b": [
+      {
+        "art": "p",
+        "t": "Spezielle Anforderungen, die die BaFin im Rahmen anderer Veröffentlichungen an die Geschäftsorganisation von Unternehmen stellt, bleiben von den Anforderungen dieses Rundschreibens unberührt. Dies gilt insbesondere für die Anforderungen an die Geschäftsorganisation gemäß:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "",
+            "t": "Rundschreiben 11/2018 (VA) – Zusammenarbeit mit Versicherungsvermittlern sowie zum Risikomanagement im Vertrieb,"
+          },
+          {
+            "m": "",
+            "t": "Rundschreiben 10/2018 (VA) – Versicherungsaufsichtliche Anforderungen an die IT (VAIT),"
+          },
+          {
+            "m": "",
+            "t": "Rundschreiben 11/2017 (VA) – Anlage des Sicherungsvermögens,"
+          },
+          {
+            "m": "",
+            "t": "Rundschreiben 8/2017 (VA) – Derivative Finanzinstrumente und strukturierte Produkte,"
+          },
+          {
+            "m": "",
+            "t": "Rundschreiben 7/2016 (VA) – Aufstellung und Führung des Vermögensverzeichnisses, Vorlage des Ausdrucks und Aufbewahrung des Sicherungsvermögens sowie"
+          },
+          {
+            "m": "",
+            "t": "Rundschreiben 3/2016 (VA) – Treuhänder zur Überwachung des Sicherungsvermögens."
+          }
+        ]
+      }
+    ]
+  },
+  "rz_70": {
+    "h": "5f5478883cc787af9218e3a106379900",
+    "b": [
+      {
+        "art": "p",
+        "t": "Zur Identifizierung und Überwachung möglicher operationeller Risiken implementieren die Unternehmen einen geeigneten Prozess, mit dem zumindest die internen Schadenereignisse erfasst und ausgewertet werden. Hierfür sind dem Risikoprofil angemessene Schwellenwerte festzulegen. Die notwendigen Prozessschritte sind ausreichend zu dokumentieren."
+      }
+    ]
+  },
+  "rz_71": {
+    "h": "556192ec06ed7012db23854e54328bfd",
+    "b": [
+      {
+        "art": "p",
+        "t": "Bei der Identifizierung möglicher operationeller Risiken berücksichtigen die Unternehmen darüber hinaus auch bekannte externe Schadenereignisse."
+      }
+    ]
+  },
+  "rz_72": {
+    "h": "703f38d16b8347b701eeb2e580c1a9cf",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Unternehmen prüfen, ob sie als Teil ihres Frühwarnsystems geeignete Risikokennziffern (Key Risk Indikatoren) oder Leistungskennziffern (Key Performance Indikatoren) einführen."
+      }
+    ]
+  },
+  "rz_73": {
+    "h": "a266390edbb2fe80ee010be88587aa41",
+    "b": [
+      {
+        "art": "p",
+        "t": "Wesentliche Schadenereignisse, die aus operationellen Risiken resultieren, sind der gesamten Geschäftsleitung unverzüglich zu berichten und hinsichtlich ihrer Ursachen zu analysieren. Welche Schadenereignisse hierunter fallen, ist unternehmensindividuell festzulegen. Die gesamte Geschäftsleitung entscheidet bei wesentlichen Schadenereignissen, ob und welche zusätzlichen Maßnahmen zu ergreifen sind. Die Umsetzung der Maßnahmen ist zu überwachen."
+      }
+    ]
+  },
+  "rz_74": {
+    "h": "e4b1b0c6cd941016e685e2df18a18b31",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Risikomanagementleitlinien für Rückversicherung und andere Risikominderungstechniken benennen den angestrebten Grad des Risikotransfers. Dieser muss sich an den festgelegten Risikotoleranzschwellen orientieren. Anzugeben ist ferner, welche Art der Rückversicherung oder anderer Risikominderungstechniken vom Unternehmen gewählt wird. Die gewählte Art muss für das eigene Risikoprofil am besten geeignet sein. Auch sind die Kriterien für die Auswahl der Rückversicherung oder anderer Risikominderungstechniken festzulegen."
+      }
+    ]
+  },
+  "rz_75": {
+    "h": "0fb41314019a98a44ea363ddfa7e4bd3",
+    "b": [
+      {
+        "art": "p",
+        "t": "Es sind Grundsätze für die Auswahl der Vertragspartner bei Rückversicherungsverträgen und anderen Risikominderungstechniken zu entwickeln. Diese umfassen auch Verfahren, um die Leistungsfähigkeit und Kreditwürdigkeit von Rückversicherern und anderen Risikominderungspartnern zu bewerten und zu überwachen."
+      }
+    ]
+  },
+  "rz_76": {
+    "h": "f73da4656050a244119d8468551cbefd",
+    "b": [
+      {
+        "art": "p",
+        "t": "Entscheidet sich das Unternehmen für Rückversicherung oder andere Risikominderungstechniken, berücksichtigt das Risikomanagement sämtliche damit verbundenen Risiken, insbesondere auch das mit der Risikominderungstechnik verbundene Kreditrisiko. Dies schließt eine Dokumentation zumindest der wesentlichen Risiken, der daraus resultierenden Maßnahmen sowie der potentiellen Folgen ein. Zudem ermittelt und bewertet das Unternehmen sowohl den Umfang als auch die Wirkung des Risikotransfers."
+      }
+    ]
+  },
+  "rz_77": {
+    "h": "1aacdf2d4392a4218c74988287a8e8c5",
+    "b": [
+      {
+        "art": "p",
+        "t": "In Bezug auf Rückversicherung und andere Risikominderungstechniken berücksichtigt das Liquiditätsmanagement auch mögliche Liquiditätsengpässe infolge eines zeitlichen Auseinanderfallens der zu erbringenden Versicherungsleistung und dem Eingang der Zahlung der von Rückversicherern und anderen Risikominderungspartnern einforderbaren Beträge."
+      }
+    ]
+  },
+  "rz_78": {
+    "h": "077521bedbe7590deb278935afdea87d",
+    "b": [
+      {
+        "art": "p",
+        "t": "Das interne Kontrollsystem gewährleistet insbesondere eine angemessene und wirksame Funktionsweise der Geschäftsorganisation. Des Weiteren stellt es die Verfügbarkeit und Verlässlichkeit der für den Geschäftsbetrieb notwendigen Informationen sicher."
+      }
+    ]
+  },
+  "rz_79": {
+    "h": "0045399e3b2d2b3f6e27a86e398549b2",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Unternehmen gestalten das interne Kontrollsystem in Abhängigkeit von ihrem Risikoprofil aus. Das interne Kontrollsystem ist ein eigenständiges Element der Geschäftsorganisation. Es muss adäquat in die Strukturen und Prozesse der Aufbau- und Ablauforganisation eingebunden sein, damit es seinen Zweck erfüllt."
+      }
+    ]
+  },
+  "rz_8": {
+    "h": "2a70befae5c784bee1bd08fd6c0a2047",
+    "b": [
+      {
+        "art": "p",
+        "t": "Dieses Rundschreiben tritt am 01.04.2020 in Kraft."
+      }
+    ]
+  },
+  "rz_80": {
+    "h": "44922934ee83119076e5d25c9bd4f205",
+    "b": [
+      {
+        "art": "p",
+        "t": "Das interne Kontrollsystem berücksichtigt gegebenenfalls auch ausgegliederte Bereiche und Prozesse."
+      }
+    ]
+  },
+  "rz_81": {
+    "h": "f63ca9f88c6387a56a15eb6a9405505e",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Unternehmen legen im internen Kontrollrahmen die Grundsätze, Verfahren und Maßnahmen zu den internen Kontrollen fest. Der interne Kontrollrahmen muss dem Risikoprofil angemessen sein."
+      }
+    ]
+  },
+  "rz_82": {
+    "h": "5022d810c3e4c7b2b67fe69fe55855c0",
+    "b": [
+      {
+        "art": "p",
+        "t": "Insbesondere Art, Häufigkeit und Umfang der internen Kontrollen orientieren sich an den Risiken der jeweiligen Bereiche und Prozesse."
+      }
+    ]
+  },
+  "rz_83": {
+    "h": "2e7a4e8a2319264cb145d93cc96d91ba",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Unternehmen gewährleisten, dass die mit den internen Kontrollen beauftragten Personen über alle notwendigen Informationen verfügen."
+      }
+    ]
+  },
+  "rz_84": {
+    "h": "9e6661b4bc1bbc01a10a538f79523c27",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Eignung und Wirksamkeit der internen Kontrollen sind mit Hilfe geeigneter Verfahren fortlaufend zu überwachen."
+      }
+    ]
+  },
+  "rz_85": {
+    "h": "671fe7917f5b3c3ce89ce4b44efd93be",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die gesamte Geschäftsleitung lässt sich regelmäßig, mindestens jährlich, über die Ergebnisse der Überwachung berichten. In besonderen Situationen, vor allem bei erheblichen Mängeln der internen Kontrollen, sind außerdem Ad-hoc-Berichte erforderlich. Die Geschäftsleitung stellt sicher, dass die notwendigen Anpassungen zeitnah umgesetzt werden."
+      }
+    ]
+  },
+  "rz_86": {
+    "h": "dcea42227c9c0fd7e57065c89d011737",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Unternehmen haben im Rahmen ihres internen Kontrollsystems die Einhaltung der zu beachtenden Gesetze und Verordnungen, aufsichtsbehördlichen Anforderungen sowie externen Standards sicherzustellen."
+      }
+    ]
+  },
+  "rz_87": {
+    "h": "360d5c591a09155ea35e51e11a2331b5",
+    "b": [
+      {
+        "art": "p",
+        "t": "Zu beachten im Sinne der Rn. 86 sind nur solche externen Standards, die für die Unternehmen von großer Bedeutung sind oder mit wesentlichen Risiken einhergehen und von national oder international anerkannten Akteuren stammen, die in dem Bereich, zu dem sie Standards aufstellen, über die notwendige hohe Fachkompetenz verfügen. Als nicht abschließende Beispiele für anerkannte Standardsetzer seien etwa das Bundesamt für Sicherheit in der Informationstechnik, das Deutsche Institut für Normung oder die Internationale Organisation für Normung genannt. Auf welche externen Standards diese Kriterien zutreffen, ist, auch unter Anwendung des Proportionalitätsprinzips, unternehmensindividuell festzulegen. Die identifizierten externen Standards sind den betreffenden Mitarbeitern mitzuteilen, etwa in den schriftlichen Leitlinien."
+      }
+    ]
+  },
+  "rz_88": {
+    "h": "8f884e9c593f4c4031247d7793e903e4",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Entscheidung, welche externen Standards zu beachten sind sowie welchen Umfang die vorzunehmenden Kontrollhandlungen haben, treffen die Unternehmen eigenverantwortlich, jedoch für Dritte, zum Beispiel die Aufsichtsbehörde, nachvollziehbar."
+      }
+    ]
+  },
+  "rz_89": {
+    "h": "ef977555bf55b4bb2285952d318a2e63",
+    "b": [
+      {
+        "art": "p",
+        "t": "Der Anwendungsbereich von § 32 VAG erfasst die Ausgliederung von Funktionen und Versicherungstätigkeiten. Die Legaldefinition in § 7 Nr. 2 VAG bezieht sich nur auf das Merkmal „Ausgliederung“ und setzt unter anderem voraus, dass der betreffende Prozess, die Dienstleistung oder die Tätigkeit ansonsten vom Unternehmen selbst erbracht werden würde. Diese Voraussetzung ist in der Regel erfüllt, wenn ein Unternehmen den betreffenden Prozess, die Dienstleistung oder die Tätigkeit aufgrund gesetzlicher Vorgaben oder als für den Geschäftsbetrieb notwendig erbringen muss. Sind die Voraussetzungen des § 7 Nr. 2 VAG erfüllt, ist kumulativ zu prüfen, ob eine Funktion oder Versicherungstätigkeit im Sinne des § 32 VAG vorliegt. Damit wird die spezifische Ausgliederungskontrolle sachgerecht begrenzt. Eine Funktion oder Versicherungstätigkeit kann auch vorliegen, wenn der entsprechende Sachverhalt auch bei anderen Unternehmen als Versicherungsunternehmen auftritt (z. B. Vermögensanlage)."
+      }
+    ]
+  },
+  "rz_9": {
+    "h": "a8aad6ec70314609cc79925b9d686cd3",
+    "b": [
+      {
+        "art": "p",
+        "t": "Bei der Umsetzung der Anforderungen an die Geschäftsorganisation spielt das Proportionalitätsprinzip eine erhebliche Rolle. Die Anforderungen sind auf eine Weise zu erfüllen, die der Wesensart, dem Umfang und der Komplexität der mit der Tätigkeit des Unternehmens einhergehenden Risiken gerecht wird (§ 296 Abs. 1 VAG). Das Proportionalitätsprinzip knüpft also an das individuelle Risikoprofil eines jeden Unternehmens an. Geringe Größe kann ein Indikator für ein schwächer ausgeprägtes Risikoprofil sein. Soweit die Mitarbeiterzahl bei der Bestimmung der Größe eine Rolle spielen kann, ist nicht auf die vorhandenen Mitarbeiter abzustellen, sondern auf den tatsächlichen Mitarbeiterbedarf. Demnach sind auch externe Mitarbeiter, die für das Unternehmen im Wege der Ausgliederung Aufgaben übernehmen, in die Betrachtung einzubeziehen."
+      }
+    ]
+  },
+  "rz_90": {
+    "h": "1503eadf33714662c0207d81ea2f45f6",
+    "b": [
+      {
+        "art": "p",
+        "t": "Zu beachten ist, dass die allgemeine Missstandsaufsicht eingreifen kann, obwohl keine Ausgliederung im Sinne des § 7 Nr. 2 VAG vorliegt. Denn die allgemeine Missstandsaufsicht umfasst alle Sachverhalte, welche die Belange der Versicherten gefährden können. Hierzu zählen auch Dienstleistungsbeziehungen, die nicht den Ausgliederungsanforderungen unterliegen. – Beispiel: Der Kantinenbetrieb durch einen externen Dienstleister unterfällt – weil die betreffende Tätigkeit ansonsten nicht unbedingt vom Unternehmen selbst erbracht werden würde – nicht dem Ausgliederungsbegriff und damit auch nicht der spezifischen Ausgliederungskontrolle durch die Aufsichtsbehörde. Kommt es jedoch wiederholt durch hygienische Mängel zu Ausfällen der Mitarbeiterschaft und einer Gefährdung der ordnungsgemäßen Betriebsabläufe, so kann darin ein Missstand liegen, der die Aufsichtsbehörde zum Einschreiten berechtigt."
+      }
+    ]
+  },
+  "rz_91": {
+    "h": "c6a9f17cb4e856eb54ffcc0ef508390e",
+    "b": [
+      {
+        "art": "p",
+        "t": "Kriterien für die Abgrenzung von Ausgliederungen und sonstigen Dienstleistungsbeziehungen sind neben dem Inhalt der betroffenen Tätigkeit vor allem ihr Umfang und ihre Dauer sowie die Häufigkeit der Inanspruchnahme des Dienstleisters. Die Begriffe lassen sich nicht generell quantifizieren, sondern stehen in Abhängigkeit dazu, wie substanziell die jeweilige Tätigkeit für das konkrete Unternehmen ist."
+      }
+    ]
+  },
+  "rz_92": {
+    "h": "fad070820d11e38e9349934e8892c5e7",
+    "b": [
+      {
+        "art": "p",
+        "t": "Je substanzieller oder häufiger eine in Anspruch genommene Dienstleistung durch einen Dritten ist, desto wahrscheinlicher ist das Vorliegen einer Ausgliederung. Die Schwellen für die Annahme einer Dauerhaftigkeit oder Häufigkeit sind umso niedriger anzusetzen, je substanzieller der betroffene Bereich für das Unternehmen ist. Wird der Dienstleister bloß fallweise operativ oder konsultativ herangezogen, liegt in der Regel keine Ausgliederung vor. Eine wiederkehrende Betrauung desselben Dienstleisters oder eine häufige Inanspruchnahme desselben Dienstleisters mit artgleicher Tätigkeit bei Bestehen eines Rahmenvertrages mit diesem können hingegen Indizien für eine Ausgliederung sein. Umgekehrt sind, wenn auch selten, Sachverhaltskonstellationen denkbar, in denen auch die Kriterien der Dauer bzw. Häufigkeit der Inanspruchnahme eines Dienstleisters erfüllt sind, der ausgegliederte Bereich jedoch von ganz untergeordneter Bedeutung für das Unternehmen ist. Solche Umstände können im Einzelfall die Einschätzung rechtfertigen, dass keine Ausgliederung vorliegt."
+      }
+    ]
+  },
+  "rz_93": {
+    "h": "47682d5831323b23502bb993e80ec5d7",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die für eine Ausgliederung erforderliche Vereinbarung zwischen einem ausgliedernden Unternehmen und einem Dienstleister ist zum Zweck der Qualifikation als Ausgliederungsvereinbarung weder an eine bestimmte Form noch an einen bestimmten Vertragstypus oder eine bestimmte Vertragsbezeichnung gebunden."
+      }
+    ]
+  },
+  "rz_94": {
+    "h": "42cd837d84fb35d92a55aff40db61c91",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die in § 32 VAG genannten Anforderungen setzen unter anderem voraus, die Schriftform der Ausgliederungsvereinbarung einzuhalten, die ausgegliederte Funktion oder Versicherungstätigkeit in das Risikomanagement und interne Kontrollsystem einzubeziehen, die gesetzlichen Anforderungen, insbesondere auch die Datenschutzvorschriften, zu beachten. Voraussetzung ist ebenfalls, dass die Mitarbeiter des Dienstleisters zuverlässig und fachlich geeignet sind."
+      }
+    ]
+  },
+  "rz_95": {
+    "h": "ec6100677bbc11d884a466e21afc653a",
+    "b": [
+      {
+        "art": "p",
+        "t": "Im Falle von Ausgliederungen sowie Sub-Delegationen bleibt die Letztverantwortung der gesamten Geschäftsleitung immer bestehen. Originäre Leitungsaufgaben einschließlich der Verantwortung für die Einrichtung und die Weiterentwicklung des Risikomanagementsystems und des internen Kontrollsystems können nicht ausgegliedert werden. Dienstleister können in diesen Bereichen nur unterstützend und beratend eingebunden werden."
+      }
+    ]
+  },
+  "rz_96": {
+    "h": "37117a7c226fac25542ae00e0df2ce4d",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Ausgliederung bestimmter Teilbereiche des Risikomanagementsystems oder des internen Kontrollsystems ist unter sorgfältiger Risikoabwägung denkbar. Hiervon wiederum unberührt bleibt die Pflicht der gesamten Geschäftsleitung, die strategischen sowie die aufbau- und ablauforganisatorischen Rahmenbedingungen festzulegen."
+      }
+    ]
+  },
+  "rz_97": {
+    "h": "96888c1739b8f2feca2fb4f0326a2690",
+    "b": [
+      {
+        "art": "p",
+        "t": "Auch im Falle einer Ausgliederung ist eine angemessene Trennung der Zuständigkeiten zu wahren (§ 23 Abs. 1 Satz 3 VAG), auf Seiten des Dienstleisters ebenso wie auf Seiten des Unternehmens."
+      }
+    ]
+  },
+  "rz_98": {
+    "h": "ea5b7ca9adc902d1a07967a908202c76",
+    "b": [
+      {
+        "art": "p",
+        "t": "Befindet sich der Dienstleister außerhalb des Europäischen Wirtschaftsraums, ist durch das Unternehmen vor allem auf den Kontrollrahmen ein besonderes Augenmerk zu legen. Das Unternehmen muss auch diesen Dienstleister effektiv kontrollieren können, um bei einem Verstoß gegen die Bestimmungen der Ausgliederungs-Vereinbarung durch diesen gegebenenfalls frühzeitig reagieren zu können. Das Unternehmen achtet darauf, dass die lokale Aufsichtsbehörde des Dienstleisters oder die nationalen Regelungen insbesondere den Zugang zu Informationen über die ausgegliederten Funktionen und Versicherungstätigkeiten und zu den Geschäftsräumen des Dienstleisters nicht beschränken."
+      }
+    ]
+  },
+  "rz_99": {
+    "h": "a63e26919c0a250ac77f3a34b954e9a3",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die mit einer Ausgliederung verbundenen Risiken sind sowohl im Vorfeld der Ausgliederung als auch im Anschluss daran zu identifizieren, zu bewerten und angemessen zu überwachen, zu steuern und zu berichten."
+      }
+    ]
+  }
+}

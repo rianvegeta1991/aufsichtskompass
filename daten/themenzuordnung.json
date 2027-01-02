@@ -1,5 +1,5 @@
 {
-  "stand": "2026-10-08",
+  "stand": "2027-01-02",
   "hinweis": "Ordnet einzelne Fundstellen den Themen zu. Von Hand gepflegt und gegen die Überschriften der Quelle geprüft; 'kompass pruefen' schlägt an, wenn ein Pfad im Bestand nicht existiert. Regelwerke ohne Eintrag hier erscheinen auf den Themenseiten über ihre Themen im Katalog (Ebene 'ganzes Regelwerk').",
   "herkunft": "manuell",
   "geprueft": false,
@@ -1123,6 +1123,97 @@
     {
       "rw": "mago-va",
       "pfad": "rz/252",
+      "themen": [
+        "bcm-backup",
+        "resilienztests"
+      ]
+    },
+    {
+      "rw": "mago-kleine-vu",
+      "pfad": "rz/14",
+      "themen": [
+        "leitungsorgan",
+        "it-governance"
+      ]
+    },
+    {
+      "rw": "mago-kleine-vu",
+      "pfad": "rz/25",
+      "themen": [
+        "funktionstrennung",
+        "iks"
+      ]
+    },
+    {
+      "rw": "mago-kleine-vu",
+      "pfad": "rz/26",
+      "themen": [
+        "funktionstrennung"
+      ]
+    },
+    {
+      "rw": "mago-kleine-vu",
+      "pfad": "rz/58",
+      "themen": [
+        "iks",
+        "it-governance"
+      ]
+    },
+    {
+      "rw": "mago-kleine-vu",
+      "pfad": "rz/66",
+      "themen": [
+        "ikt-risikomanagement",
+        "iks"
+      ]
+    },
+    {
+      "rw": "mago-kleine-vu",
+      "pfad": "rz/78",
+      "themen": [
+        "iks"
+      ]
+    },
+    {
+      "rw": "mago-kleine-vu",
+      "pfad": "rz/87",
+      "themen": [
+        "iks",
+        "it-governance"
+      ]
+    },
+    {
+      "rw": "mago-kleine-vu",
+      "pfad": "rz/99",
+      "themen": [
+        "drittparteien-auslagerung"
+      ]
+    },
+    {
+      "rw": "mago-kleine-vu",
+      "pfad": "rz/107",
+      "themen": [
+        "drittparteien-auslagerung"
+      ]
+    },
+    {
+      "rw": "mago-kleine-vu",
+      "pfad": "rz/123",
+      "themen": [
+        "drittparteien-auslagerung",
+        "bcm-backup"
+      ]
+    },
+    {
+      "rw": "mago-kleine-vu",
+      "pfad": "rz/125",
+      "themen": [
+        "bcm-backup"
+      ]
+    },
+    {
+      "rw": "mago-kleine-vu",
+      "pfad": "rz/127",
       "themen": [
         "bcm-backup",
         "resilienztests"
