@@ -33,7 +33,7 @@ export async function zeigen(wurzel) {
     ),
     el('div.hinweis.recht',
       el('div', el('strong', 'Prüfstatus: '),
-        'Einträge mit ', el('span.chip.warn', 'ungeprüft'),
+        'Einträge mit ', el('span.chip.warn', '⚠ ungeprüft'),
         ' sind noch nicht gegen die amtliche Quelle abgeglichen. Die zwölf Level-2-Rechtsakte zu DORA stammen aus einer SPARQL-Abfrage des CELLAR-Dienstes und tragen den amtlichen Titel.')),
   );
 
@@ -42,7 +42,7 @@ export async function zeigen(wurzel) {
   // Auf dem Handy stehen acht Auswahlfelder sonst als Wand vor dem Ergebnis: dort
   // steckt die Leiste in einem zugeklappten Block, auf breiten Schirmen ist sie offen.
   const zahlAnzeige = el('span.chip', '0');
-  const box = el('details.filter-box', { open: innerWidth > 900 ? true : null },
+  const box = el('details.filter-box', { open: innerWidth > 1100 ? true : null },
     el('summary',
       el('span', 'Filter'),
       el('span', { style: 'margin-left:auto;display:flex;gap:6px;align-items:center' }, zahlAnzeige, el('span', 'Treffer'))),
@@ -137,7 +137,7 @@ function karte(r, th) {
       chip(TIEFE[r.tiefe] || r.tiefe),
       r.status !== 'in Kraft' ? chip(r.status, 'warn') : null,
       warnchip(r),
-      !r.geprueft ? chip('ungeprüft', 'warn', 'Noch nicht gegen die amtliche Quelle abgeglichen') : null,
+      !r.geprueft ? chip('⚠ ungeprüft', 'warn', 'Noch nicht gegen die amtliche Quelle abgeglichen') : null,
     ),
     el('h3', ziel ? el('a', { href: ziel }, r.kurzname) : r.kurzname),
     el('p.lang', kurz(r.langtitel, 180)),

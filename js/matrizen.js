@@ -180,7 +180,6 @@ async function heatmap(raum) {
     }),
     el('span', 'Auch Referenz-Regelwerke zeigen'));
   const inhalt = el('div');
-  const rw = auswahl();
   // Wert je Zelle: Fundstellen aus der Themenzuordnung, sonst 0; das Regelwerk selbst
   // zählt über seine Katalogthemen als "grobe" Abdeckung.
   const wert = (themaId, rwId) => {
@@ -188,7 +187,6 @@ async function heatmap(raum) {
     const grob = (k.regelwerke.find((r) => r.id === rwId)?.themen || []).includes(themaId) ? 1 : 0;
     return { fein, grob };
   };
-  const max = Math.max(1, ...th.themen.flatMap((t) => rw.map((r) => wert(t.id, r.id).fein)));
 
   raum.append(
     el('div.hinweis.recht', { style: 'margin:14px 0' },
@@ -208,7 +206,8 @@ async function heatmap(raum) {
       sichtbar.map((r) => {
         const { fein, grob } = wert(t.id, r.id);
         if (!fein && !grob) return el('td', '');
-        const stufe = fein ? Math.min(4, Math.ceil((fein / max) * 4)) : 0;
+        // Feste Grenzen: am Höchstwert gemessen landeten 161 von 167 Zellen in Stufe 1.
+        const stufe = !fein ? 0 : fein === 1 ? 1 : fein <= 3 ? 2 : fein <= 9 ? 3 : 4;
         return el('td.hitze', {
           dataset: { stufe: String(stufe) },
           title: fein
@@ -334,11 +333,11 @@ async function graph(raum) {
   // alles Übrige gleichmäßig auf einen Kreis.
   const mitte = knoten.includes('dora') ? 'dora' : knoten[0];
   const aussen = knoten.filter((x) => x !== mitte);
-  const B = 900, H = 620, cx = B / 2, cy = H / 2, r = Math.min(cx, cy) - 110;
+  const B = 1040, H = 1040, cx = B / 2, cy = H / 2, r = 250;
   const pos = new Map([[mitte, [cx, cy]]]);
   aussen.forEach((id, i) => {
     const w = (i / aussen.length) * 2 * Math.PI - Math.PI / 2;
-    pos.set(id, [cx + r * Math.cos(w), cy + r * Math.sin(w)]);
+    pos.set(id, [cx + r * Math.cos(w), cy + r * Math.sin(w), w]);
   });
 
   const svgNS = 'http://www.w3.org/2000/svg';
@@ -352,7 +351,7 @@ async function graph(raum) {
   const svg = mk('svg', {
     viewBox: `0 0 ${B} ${H}`, role: 'img',
     'aria-label': `Netzwerk aus ${knoten.length} Regelwerken und ${paare.size} Beziehungspaaren`,
-    style: 'width:100%;height:auto;max-height:70vh',
+    style: 'display:block;width:100%;max-width:960px;height:auto;margin:0 auto',
   });
 
   for (const [schluessel, e] of paare) {
@@ -371,10 +370,13 @@ async function graph(raum) {
     }, mk('title', {}, `${name(a)} ↔ ${name(z)}: ${e.anzahl}`)));
   }
 
-  for (const [id, [x, y]] of pos) {
+  for (const [id, [x, y, w]] of pos) {
     const grad = [...paare.entries()].filter(([s]) => s.split('|').includes(id))
       .reduce((n, [, e]) => n + e.anzahl, 0);
-    const rad = id === mitte ? 34 : 10 + Math.min(14, grad * 1.6);
+    const rad = id === mitte ? 34 : 8 + Math.min(11, grad * 1.3);
+    // Namen zeigen strahlenförmig nach außen; links gespiegelt, damit nichts kopfsteht.
+    const links = id !== mitte && Math.cos(w) < -0.001;
+    const grad360 = id === mitte ? 0 : (w * 180) / Math.PI + (links ? 180 : 0);
     const g = mk('g', { style: 'cursor:pointer' });
     g.append(
       mk('circle', {
@@ -384,9 +386,12 @@ async function graph(raum) {
         'stroke-width': 2,
       }, mk('title', {}, `${name(id)}: ${grad} Beziehungen`)),
       mk('text', {
-        x, y: y + rad + 15, 'text-anchor': 'middle',
+        ...(id === mitte ? { x, y: y + rad + 16, 'text-anchor': 'middle' } : {
+          x: x + (links ? -1 : 1) * (rad + 6), y: y + 4, 'text-anchor': links ? 'end' : 'start',
+          transform: `rotate(${grad360.toFixed(1)} ${x.toFixed(1)} ${y.toFixed(1)})`,
+        }),
         fill: 'var(--color-text)', 'font-size': '13', 'font-family': 'var(--schrift)',
-      }, document.createTextNode(kurz(name(id), 26))),
+      }, document.createTextNode(kurz(name(id), 38))),
       id === mitte ? mk('text', {
         x, y: y + 5, 'text-anchor': 'middle',
         fill: 'var(--color-primary-contrast)', 'font-size': '14', 'font-weight': '700',
@@ -402,7 +407,7 @@ async function graph(raum) {
       el('div', el('strong', 'Lesart: '),
         'Linienstärke = Anzahl der Beziehungen. Gestrichelt und dunkelrot = Spannungsfeld, karminrot = lex specialis. ',
         'Ein Klick auf einen Knoten öffnet das Regelwerk. Der Graph zeigt die fachlichen Beziehungen, nicht die belegten Verweise.')),
-    el('div.karte', svg),
+    el('div.karte.netz', svg),
     el('div', { style: 'margin-top:12px' },
       tabelle(['Regelwerk', 'Beziehungen'],
         knoten.map((id) => [

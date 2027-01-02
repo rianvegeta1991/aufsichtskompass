@@ -276,7 +276,7 @@ async function quiz(wurzel, id) {
     feld.append(eingabe.knoten);
 
     const pruefen = el('button.knopf.haupt', { type: 'button' }, 'Antwort prüfen');
-    const rueck = el('div');
+    const rueck = el('div', { role: 'status' });
     pruefen.addEventListener('click', () => {
       const richtig = eingabe.pruefen();
       antworten[nr] = richtig;
@@ -294,7 +294,7 @@ async function quiz(wurzel, id) {
       weiter.focus();
     });
 
-    const weiter = el('button.knopf', { type: 'button', style: 'display:none' },
+    const weiter = el('button.knopf.haupt', { type: 'button', style: 'display:none' },
       nr + 1 < q.fragen.length ? 'Nächste Frage →' : 'Ergebnis ansehen');
     weiter.addEventListener('click', () => {
       nr++;

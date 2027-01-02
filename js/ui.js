@@ -199,7 +199,7 @@ export function ton(text) {
   if (!tonKnoten) {
     tonKnoten = el('div', {
       role: 'status', 'aria-live': 'polite',
-      style: 'position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:60;' +
+      style: 'position:fixed;left:50%;bottom:calc(var(--tabbar-h) + 22px);transform:translateX(-50%);z-index:60;' +
         'background:var(--color-text);color:var(--color-surface);padding:9px 16px;border-radius:8px;' +
         'box-shadow:var(--schatten-stark);font-size:.88rem;opacity:0;transition:opacity .2s',
     });

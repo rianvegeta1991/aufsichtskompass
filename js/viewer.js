@@ -57,7 +57,7 @@ export async function zeigen(wurzel, rwId, pfad) {
     if (pfad && !ziel) {
       leere(lesen).append(fehlerkarte(
         `Die Fundstelle „${pfad}" gibt es in dieser Fassung nicht.`,
-        'Vielleicht ist sie nur in einer älteren Fassung enthalten – unter „Änderungen & Archiv" stehen alle übernommenen Fassungen.'));
+        'Vielleicht ist sie nur in einer älteren Fassung enthalten – unter „Textänderungen" stehen alle übernommenen Fassungen.'));
       haenge(leere(kontext), kontextTeile(rw, fassung, struktur, null, sprache));
       return;
     }
@@ -111,7 +111,8 @@ function zusammenfassungshinweis(rw, fassung) {
       el('span', fassung.quelle.name),
       el('div', { style: 'margin-top:6px;display:flex;flex-wrap:wrap;gap:6px;align-items:center' },
         chip('Zusammenfassung', 'zusammenfassung'),
-        chip(rw.geprueft ? 'Katalogangaben geprüft' : 'Katalogangaben ungeprüft', rw.geprueft ? '' : 'warn'),
+        // „Katalogangaben geprüft" neben „Inhalt ungeprüft" liest sich wie ein Widerspruch.
+        rw.geprueft ? null : chip('⚠ Katalogangaben ungeprüft', 'warn'),
         el('a', { href: externURL(rw.quelle.url), target: '_blank', rel: 'noopener' }, 'Zur Bezugsquelle ↗'))));
 }
 
@@ -213,11 +214,18 @@ function baumZeichnen(wurzel, struktur, sprache, pfad) {
   const liste = el('ul');
   for (const k of struktur.knoten) liste.append(baumEintrag(k, struktur.regelwerk, sprache, pfad));
   wurzel.append(el('p.gruppe', 'Gliederung'), liste);
+  // Nur den Kasten scrollen; scrollIntoView zöge auch die Seite mit.
+  requestAnimationFrame(() => {
+    const a = wurzel.querySelector('[aria-current="true"]');
+    if (a && a.offsetParent) wurzel.scrollTop += a.getBoundingClientRect().top - wurzel.getBoundingClientRect().top - wurzel.clientHeight / 3;
+  });
 }
 
 function baumEintrag(knoten, rwId, sprache, pfad) {
   const bez = knotenKurz(knoten, sprache);
-  const aktiv = pfad === knoten.pfad;
+  // Absätze stehen nicht im Baum: dann ist ihr Artikel der aktive Eintrag.
+  const aktiv = pfad === knoten.pfad
+    || (knoten.kinder || []).some((k) => k.art === 'absatz' && k.pfad === pfad);
   const link = el('a', {
     href: `#/rw/${rwId}/${knoten.pfad || ''}`, 'aria-current': aktiv ? 'true' : null,
   }, bez);

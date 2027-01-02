@@ -202,7 +202,11 @@ async function leiten() {
     }
   } catch (e) {
     console.error(e);
-    leere(seite).append(fehlerkarte('Beim Laden der Daten ist etwas schiefgegangen.', e.message));
+    const netz = e instanceof TypeError && /fetch|load|network/i.test(e.message);
+    leere(seite).append(el('h1', 'Seite nicht geladen'),
+      fehlerkarte(netz ? 'Die Daten sind gerade nicht erreichbar. Prüfe die Verbindung und versuche es noch einmal.'
+        : 'Beim Laden der Daten ist etwas schiefgegangen.', netz ? null : e.message),
+      el('button.knopf.haupt', { type: 'button', style: 'margin-top:12px', onclick: () => leiten() }, 'Erneut versuchen'));
   }
   document.getElementById('inhalt').focus({ preventScroll: true });
   scrollAbschliessen(verlauf);
@@ -720,6 +724,12 @@ function serviceWorker() {
   if (!('serviceWorker' in navigator) || location.protocol === 'file:') return;
   navigator.serviceWorker.register('sw.js').catch(() => { /* ohne Offline-Kopie läuft die App auch */ });
 }
+
+// Der Sprunglink darf den Hash nicht ändern - daran hängt die Adresse der Seite.
+document.querySelector('.sprung').addEventListener('click', (e) => {
+  e.preventDefault();
+  document.getElementById('inhalt').focus();
+});
 
 nutzer.besuchMerken();
 themaEinrichten();

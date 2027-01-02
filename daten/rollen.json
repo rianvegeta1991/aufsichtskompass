@@ -83,7 +83,7 @@
     {
       "name": "Internes Kontrollsystem einrichten und wirksam halten",
       "rw": "vag", "pfad": "par/29",
-      "raci": { "fachbereich": "R", "compliance": "A", "leitungsorgan": "A", "revision": "I" }
+      "raci": { "fachbereich": "R", "compliance": "C", "leitungsorgan": "A", "revision": "I" }
     },
     {
       "name": "Verletzung des Schutzes personenbezogener Daten melden",
