@@ -1,92 +1,333 @@
 {
   "regelwerk": "eiopa-governance",
-  "bezugsfassung": "EIOPA-Leitlinien zum Governance-System (EIOPA-BoS-14/253 DE), deutsche Fassung, 28 Seiten; Bereitstellung auf der EIOPA-Seite zuletzt am 31.01.2023",
-  "stand": "2026-10-08",
-  "herkunft": "KI-erstellt nach Durchsicht des Originaltexts (Gliederung vollständig, einzelne Leitlinien im Wortlaut gelesen)",
+  "bezugsfassung": "EIOPA-BoS-14/253 DE, anzuwenden vom 01.01.2016 bis 29.01.2027; die ab 30.01.2027 anzuwendende gekürzte Fassung EIOPA-BoS-14/253-Rev1 (englisch, Dokument vom 05.11.2026, veröffentlicht am 24.11.2026) ist je Abschnitt gesondert gekennzeichnet",
+  "stand": "2027-01-02",
+  "herkunft": "KI-erstellt; alte und neue Fassung Leitlinie für Leitlinie im englischen Wortlaut verglichen",
   "geprueft": false,
-  "hinweis": "Status: Die EIOPA-Seite nennt kein Ende der Anwendung, im Gegensatz zu den Leitlinien zur Auslagerung an Cloud-Anbieter, die seit 17.01.2025 nicht mehr angewendet werden. Die Governance-Leitlinien beruhen auf der Solvabilität-II-Richtlinie und der Delegierten Verordnung (EU) 2015/35. DORA verdrängt sie nicht, sondern ergänzt sie für IKT-Themen. Die Nummerierung des Originals weist Lücken und eine Doppelung auf (zwei Leitlinien tragen die Nummer 31; einzelne Nummern stehen nur im Fließtext); hier ist nach den zwölf Abschnitten des Originals gegliedert. Die Leitlinien richten sich an die nationalen Aufsichtsbehörden; in Deutschland wirken sie über die Auslegung der BaFin, etwa in der MaGo – wie genau die BaFin sie umgesetzt hat, steht in der Compliance-Tabelle der EIOPA und wurde hier nicht ausgewertet. Hinweis zum Umfang: Die Leitlinien enthalten über 60 Einzelleitlinien; diese Zusammenfassung beschreibt die Abschnitte und hebt die für IKT und Governance einschlägigen Leitlinien einzeln hervor.",
+  "hinweis": "Status, geprüft am 02.01.2027: Die Leitlinien sind nicht aufgehoben, sondern gekürzt worden. Bis 29.01.2027 gilt die Fassung EIOPA-BoS-14/253 (anzuwenden seit 01.01.2016, Randnummer 1.23). Ab 30.01.2027 gilt EIOPA-BoS-14/253-Rev1 (https://www.eiopa.europa.eu/publications/revised-guidelines-system-governance-solvency-ii-review_en), geändert durch den Beschluss EIOPA-BoS-2026-74; Auswertung der Konsultation in EIOPA-BoS-26-473 vom 26.10.2026. Sie erging nicht mit dem Paket vom 15.07.2026 – dort ist das Governance-System nicht enthalten –, sondern aus der gesonderten Konsultation zur Kürzung von 13 Leitlinienwerken (15.04. bis 08.07.2026). 18 der 70 Leitlinien entfallen: 2, 3, 5, 8, 10, 15, 16, 19, 26, 30, 35, 39, 40, 41, 43, 46, 48, 70; die Nummern bleiben. Ein Wortvergleich der englischen Fassungen ergab bei den übrigen 52 nur redaktionelle Abweichungen und eine Ausnahme: Leitlinie 13 nimmt den Inhalt von Leitlinie 15 auf. BaFin: MaGo Randziffer 7 stützt sich auf EIOPA-BoS-14/253 DE, soweit nicht für einzelne Leitlinien abgelehnt; laut BaFin-Übersicht (EIOPA-Blatt Stand 18.11.2026, Seite zuletzt geändert 30.12.2026) ist Leitlinie 14 nicht übernommen. Offen: Die Übersicht führt die Neufassung noch nicht auf, auf der EIOPA-Seite stand nur die englische Fassung, und eine Anpassung der MaGo war nicht zu finden. Nummerierung: In der deutschen Fassung trägt Leitlinie 36 (Kapitalmanagement) irrtümlich die Nummer 31; die englische Fassung zählt durchgehend 1 bis 70.",
   "quelle": {
-    "name": "EIOPA, Guidelines on System of Governance (EIOPA-BoS-14/253)",
+    "name": "EIOPA, Leitlinien zum Governance-System (EIOPA-BoS-14/253, ab 30.01.2027 in der Fassung EIOPA-BoS-14/253-Rev1)",
     "url": "https://www.eiopa.europa.eu/publications/guidelines-system-governance_en"
   },
   "gruppen": [
-    { "kennung": "E", "titel": "Einleitung" },
-    { "kennung": "I", "titel": "Abschnitt I: Governance-System" },
-    { "kennung": "II-III", "titel": "Abschnitte II und III: Vergütung, fachliche Qualifikation und Zuverlässigkeit" },
-    { "kennung": "IV-VI", "titel": "Abschnitte IV bis VI: Risikomanagement, Anlagen, Kapital" },
-    { "kennung": "VII-X", "titel": "Abschnitte VII bis X: Interne Kontrolle, Revision, Versicherungsmathematik, Bewertung" },
-    { "kennung": "XI-XII", "titel": "Abschnitte XI und XII: Outsourcing und Gruppe" }
+    {
+      "kennung": "E",
+      "titel": "Einleitung"
+    },
+    {
+      "kennung": "I",
+      "titel": "Abschnitt I: Governance-System"
+    },
+    {
+      "kennung": "II-III",
+      "titel": "Abschnitte II und III: Vergütung, fachliche Qualifikation und Zuverlässigkeit"
+    },
+    {
+      "kennung": "IV-VI",
+      "titel": "Abschnitte IV bis VI: Risikomanagement, Anlagen, Kapital"
+    },
+    {
+      "kennung": "VII-X",
+      "titel": "Abschnitte VII bis X: Interne Kontrolle, Revision, Versicherungsmathematik, Bewertung"
+    },
+    {
+      "kennung": "XI-XII",
+      "titel": "Abschnitte XI und XII: Outsourcing und Gruppe"
+    }
   ],
   "eintraege": [
-    { "kennung": "1", "titel": "Einleitung: Grundlagen und Leitgedanken", "gruppe": "E", "pfad": "g/einleitung",
+    {
+      "kennung": "1",
+      "titel": "Einleitung: Grundlagen und Leitgedanken",
+      "gruppe": "E",
+      "pfad": "g/einleitung",
       "zweck": "Die Leitlinien konkretisieren die Governance-Anforderungen der Artikel 40 bis 49, 93, 132 und 246 der Richtlinie 2009/138/EG und der Artikel 258 bis 275 der Delegierten Verordnung (EU) 2015/35. Sie sollen ein solides und vorsichtiges Management gewährleisten, ohne die Wahl der Organisationsstruktur über Gebühr einzuschränken, sofern die Aufgabenbereiche hinreichend getrennt sind.",
-      "anforderungen": ["Mindestens vier Funktionen: Risikomanagement, Compliance, versicherungsmathematische Funktion und interne Revision – sie gelten als Schlüsselfunktionen und damit als wichtige oder kritische Funktionen", "Weitere Schlüsselfunktionen bestimmt das Unternehmen selbst; die Aufsicht kann das hinterfragen", "Fachliche Qualifikation und Zuverlässigkeit gelten für alle, die das Unternehmen tatsächlich leiten oder Schlüsselfunktionen innehaben", "Kein einheitliches Risikomanagementsystem passt für alle Unternehmen, es muss angepasst sein", "Beim Outsourcing bleibt das Unternehmen voll verantwortlich; gruppeninternes Outsourcing erfordert nicht automatisch weniger Sorgfalt", "Anwendung auf Einzelunternehmen und sinngemäß auf Gruppenebene"],
-      "nachweise": ["Funktionsübersicht mit Schlüsselfunktionen und zuständigen Personen"],
-      "bezuege": ["In Deutschland §§ 23 bis 32 VAG und die MaGo; Artikel 41 bis 49 der Richtlinie im Bestand."] },
-
-    { "kennung": "L1-L6", "titel": "Leitlinien 1 bis 6: Organ, Organisation, Entscheidungen, Aufgabenverteilung, interne Überprüfung", "gruppe": "I", "pfad": "g/i-organisation",
-      "zweck": "Das Verwaltungs-, Management- oder Aufsichtsorgan steht in angemessener Interaktion mit Ausschüssen, Führungskräften und Schlüsselfunktionen und fordert proaktiv Informationen ein. Die Aufbau- und Ablauforganisation muss die strategischen Ziele tragen und sich in angemessener Zeit an Veränderungen anpassen.",
-      "anforderungen": ["Leitlinie 3: An jeder wesentlichen Entscheidung sind mindestens zwei Personen beteiligt, die das Unternehmen tatsächlich leiten – das Vier-Augen-Prinzip", "Leitlinie 4: Entscheidungen des Organs und die Art, wie Informationen aus dem Risikomanagement einfließen, angemessen dokumentieren", "Leitlinie 5: Aufgaben und Zuständigkeiten zuweisen, abgrenzen und koordinieren; Überschneidungen vermeiden", "Leitlinie 6: Umfang und Häufigkeit der internen Überprüfung des Governance-Systems vom Organ festlegen; Ergebnisse dokumentieren und berichten, mit Rückkopplung zu Folgemaßnahmen", "Auf Gruppenebene angemessene Kenntnis der internen Organisation und der Risiken aus der Gruppenstruktur"],
-      "nachweise": ["Entscheidungsprotokolle", "Aufgaben- und Zuständigkeitsbeschreibungen", "Bericht über die interne Überprüfung des Governance-Systems"],
-      "bezuege": ["Artikel 41 und 46 der Richtlinie, Artikel 258 der Delegierten Verordnung; Randziffern zu Aufbau- und Ablauforganisation in der MaGo (Kapitel 9)."] },
-    { "kennung": "L7", "titel": "Leitlinie 7: Schriftliche Leitlinien", "gruppe": "I", "pfad": "g/l7",
-      "zweck": "Alle als Bestandteil des Governance-Systems erforderlichen Leitlinien sind mit der Geschäftsstrategie und untereinander abzustimmen. Jede Leitlinie muss bestimmte Mindestangaben enthalten, die auch für IKT-Richtlinien gelten.",
-      "anforderungen": ["Ziele der Leitlinie", "Auszuführende Aufgaben und die dafür zuständige Person oder Funktion", "Anzuwendende Prozesse und Berichtsverfahren", "Pflicht der Organisationseinheiten, die Risikomanagement-, Revisions-, Compliance- und versicherungsmathematische Funktion über relevante Sachverhalte zu unterrichten", "Leitlinien zu Schlüsselfunktionen regeln auch deren Stellung, Rechte und Befugnisse", "Auf Gruppenebene kohärente Umsetzung"],
-      "nachweise": ["Leitlinienverzeichnis mit den vier Mindestangaben je Leitlinie"],
-      "bezuege": ["Artikel 41 Absatz 3 der Richtlinie 2009/138/EG; die Richtlinien zur IKT-Sicherheit nach dem RTS zu DORA (Delegierte Verordnung 2024/1774, Artikel 2) knüpfen daran an."] },
-    { "kennung": "L8", "titel": "Leitlinie 8: Notfallpläne", "gruppe": "I", "pfad": "g/l8",
-      "zweck": "Für Bereiche, in denen sich das Unternehmen gefährdet sieht, sind die Risiken zu ermitteln, die durch Notfallpläne abgedeckt werden sollen. Diese Pläne sind regelmäßig zu überprüfen, zu aktualisieren und zu erproben. Es ist die knappe Vorgabe, auf der die weit ausführlicheren Anforderungen von DORA an IKT-Geschäftsfortführung aufbauen.",
-      "anforderungen": ["Gefährdete Bereiche und abzudeckende Risiken ermitteln", "Notfallpläne regelmäßig überprüfen, aktualisieren und erproben"],
-      "nachweise": ["Notfallplanung mit Testnachweisen"],
-      "bezuege": ["Artikel 49 und Artikel 258 Absatz 1 der Delegierten Verordnung; für IKT Artikel 11 und 12 DORA und Kapitel 14 MaGo."] },
-
-    { "kennung": "L9-L16", "titel": "Leitlinien 9 bis 16: Vergütung sowie fachliche Qualifikation und persönliche Zuverlässigkeit", "gruppe": "II-III", "pfad": "g/ii-iii",
-      "zweck": "Abschnitt II legt fest, wie weit die Vergütungsleitlinie reicht und wie ein Vergütungsausschuss zusammenzusetzen ist. Abschnitt III konkretisiert die Eignungsanforderungen an alle, die das Unternehmen tatsächlich leiten oder Schlüsselfunktionen innehaben.",
-      "anforderungen": ["Geltungsbereich der Vergütungsleitlinie (Leitlinie 9) und Vergütungsausschuss (Leitlinie 10)", "Anforderungen an die fachliche Qualifikation (11) und persönliche Zuverlässigkeit (12) sowie Leitlinien und Verfahren dazu (13)", "Outsourcing von Schlüsselfunktionen (14): zuständig bleibt die Person, die das Outsourcing im Unternehmen überwacht", "Mitteilung an die Aufsicht (15) und deren Bewertung (16)"],
-      "nachweise": ["Eignungsnachweise und Verfahren zur Prüfung der Zuverlässigkeit", "Vergütungsleitlinie"],
-      "bezuege": ["Artikel 42 und 43 der Richtlinie, Artikel 273 und 275 der Delegierten Verordnung; Artikel 5 Absatz 4 DORA verlangt zusätzlich IKT-Kenntnisse im Leitungsorgan."] },
-
-    { "kennung": "L17-L26", "titel": "Leitlinien 17 bis 26: Risikomanagement", "gruppe": "IV-VI", "pfad": "g/iv-risikomanagement",
-      "zweck": "Das Verwaltungs-, Management- oder Aufsichtsorgan ist letztlich für die Wirksamkeit des Risikomanagementsystems verantwortlich: Es legt Risikoappetit und allgemeine Risikotoleranzschwellen fest und beschließt die wichtigsten Strategien und Leitlinien. Die Leitlinien fordern Risikomanagementleitlinien für die einzelnen Risikobereiche.",
-      "anforderungen": ["Leitlinie 17: Rolle des Organs – Risikoappetit, Toleranzschwellen, Strategien; auf Gruppenebene auch Erkennung, Messung, Steuerung und Berichterstattung der Gruppenrisiken", "Leitlinie 18 und 19: Risikomanagementleitlinien und Aufgaben der Risikomanagementfunktion", "Eigene Leitlinien für Risikobereiche, darunter Aktiv-Passiv-Management, Strategie- und Reputationsrisiken, Rückversicherung und andere Risikominderungstechniken und Liquiditätsrisiko", "Die Unternehmenseigene Risiko- und Solvabilitätsbeurteilung (ORSA) ist Teil des Risikomanagements, wird aber gesondert behandelt"],
-      "nachweise": ["Risikostrategie mit Risikoappetit", "Risikomanagementleitlinien je Risikobereich"],
-      "bezuege": ["Artikel 44 und 45 der Richtlinie, Artikel 259 bis 262 der Delegierten Verordnung; für IKT-Risiken Artikel 6 DORA."] },
-    { "kennung": "L21", "titel": "Leitlinie 21: Risikomanagementleitlinie für das operationelle Risiko", "gruppe": "IV-VI", "pfad": "g/l21",
-      "zweck": "Die Risikomanagementleitlinie zum operationellen Risiko ist die Stelle, an der die Governance-Leitlinien IT-Risiken aufnehmen: Sie nennt das IT-System zur Unterstützung des Managements operationeller Risiken ausdrücklich und verlangt Szenarien für das Versagen eines Systems.",
-      "anforderungen": ["Ermittlung der operationellen Risiken, denen das Unternehmen ausgesetzt ist, und Einschätzung der Minderungsmöglichkeiten", "Tätigkeiten und interne Prozesse zum Management operationeller Risiken, einschließlich des IT-Systems zu deren Unterstützung", "Risikotoleranzschwellen für die Hauptbereiche operationeller Risiken", "Prozess zur Ermittlung, Analyse und Meldung operationeller Risikoereignisse; Erhebung und Überwachung der Ereignisse", "Szenarien zumindest zum Versagen eines wesentlichen Prozesses, Mitarbeiters oder Systems und zum Eintreten externer Ereignisse"],
-      "nachweise": ["Leitlinie operationelles Risiko", "Ereignisdatenbank", "Szenarioanalysen"],
-      "bezuege": ["Artikel 260 Buchstabe f der Delegierten Verordnung (EU) 2015/35; IKT-Risiken im engeren Sinn regelt Kapitel II DORA."] },
-    { "kennung": "L27-L35", "titel": "Leitlinien 27 bis 35 und Kapitalmanagement: Grundsatz der unternehmerischen Vorsicht und Eigenmittel", "gruppe": "IV-VI", "pfad": "g/v-vi",
-      "zweck": "Abschnitt V konkretisiert die Anlagepolitik nach dem Grundsatz der unternehmerischen Vorsicht (Artikel 132): Management des Anlagerisikos, Bewertung nicht alltäglicher Anlagen, Sicherheit, Qualität, Liquidität und Rentabilität, Interessenkonflikte, fonds- und indexgebundene Verträge, nicht gehandelte Vermögenswerte, Derivate und verbriefte Instrumente. Abschnitt VI behandelt das Kapitalmanagement.",
-      "anforderungen": ["Aktiv-Passiv-Management, Derivate, Liquiditäts- und Konzentrationsrisikomanagement sind bereits in Solvabilität II und der Delegierten Verordnung geregelt und werden hier nicht erneut entwickelt", "Die Leitlinien konzentrieren sich auf die verbleibenden Aspekte der unternehmerischen Vorsicht", "Leitlinien für das Kapitalmanagement"],
-      "nachweise": ["Anlagerichtlinie", "Kapitalmanagementplan"],
-      "bezuege": ["Artikel 132 der Richtlinie; für IT-Themen ohne unmittelbare Bedeutung."] },
-
-    { "kennung": "L38-L39", "titel": "Leitlinien 38 und 39: Interne Kontrollen", "gruppe": "VII-X", "pfad": "g/vii-kontrollen",
-      "zweck": "Das Unternehmen fördert die Bedeutung angemessener interner Kontrollen, indem alle Mitarbeiter ihre Rolle im internen Kontrollsystem kennen. Kontrolltätigkeiten müssen den Risiken der kontrollierten Tätigkeiten angemessen sein.",
-      "anforderungen": ["Überwachungs- und Berichterstattungsmechanismen müssen das Organ mit den für Entscheidungen relevanten Informationen versorgen", "Auf Gruppenebene einheitliche Umsetzung der internen Kontrollsysteme"],
-      "nachweise": ["Kontrollrahmen mit Risikozuordnung", "Berichte des internen Kontrollsystems an das Organ"],
-      "bezuege": ["Artikel 46 der Richtlinie, Artikel 266 bis 268 der Delegierten Verordnung; § 29 VAG."] },
-    { "kennung": "L40-L44", "titel": "Leitlinien 40 bis 44: Interne Revision", "gruppe": "VII-X", "pfad": "g/viii-revision",
-      "zweck": "Die interne Revision ist unabhängig: Sie übt keine operativen Funktionen aus, ist vor ungebührlicher Einflussnahme anderer Funktionen und des Organs geschützt und unterliegt bei Prüfung, Wertung und Berichterstattung keinen Einflüssen, die ihre Unabhängigkeit beeinträchtigen.",
-      "anforderungen": ["Maßnahmen gegen Interessenkonflikte; intern beschäftigte Prüfer prüfen keine Tätigkeiten, die sie im geprüften Zeitraum selbst ausgeübt haben", "Leitlinien für die interne Revision, Revisionsplan und Dokumentation (Leitlinien 42 bis 44)"],
-      "nachweise": ["Revisionsleitlinie und -plan", "Prüfberichte"],
-      "bezuege": ["Artikel 47 der Richtlinie, Artikel 271 der Delegierten Verordnung; § 30 VAG."] },
-    { "kennung": "L46-L59", "titel": "Leitlinien 46 bis 59: Versicherungsmathematische Funktion und Bewertung", "gruppe": "VII-X", "pfad": "g/ix-x",
-      "zweck": "Abschnitt IX legt fest, welche Aufgaben die versicherungsmathematische Funktion erfüllt (weniger, wie): Koordinierung der Berechnung der versicherungstechnischen Rückstellungen, Datenqualität, Stellungnahmen zur Zeichnungspolitik und Rückversicherung. Abschnitt X regelt Bewertung und Datenqualität für Vermögenswerte und Verbindlichkeiten.",
-      "anforderungen": ["Bei zusätzlichen Aufgaben der versicherungsmathematischen Funktion Interessenkonflikte vermeiden", "Leitlinien und Verfahren zur Bewertung mit Methodik, Dokumentation, Datenqualität, unabhängiger Prüfung und Berichterstattung an das Organ (Leitlinie 52)", "Unabhängige externe Bewertung kann die Aufsicht verlangen; Unabhängigkeit des Experten und Informationen an die Aufsicht (Leitlinien 57 bis 59)"],
-      "nachweise": ["Bewertungsleitlinie", "Berichte der versicherungsmathematischen Funktion"],
-      "bezuege": ["Artikel 48 der Richtlinie, Artikel 264, 265 und 272 der Delegierten Verordnung; Datenqualität berührt auch Artikel 8 DORA nur mittelbar."] },
-
-    { "kennung": "L60-L64", "titel": "Leitlinien 60 bis 64: Outsourcing", "gruppe": "XI-XII", "pfad": "g/xi-outsourcing",
-      "zweck": "Das Unternehmen bestimmt und dokumentiert, ob eine ausgelagerte Funktion oder Tätigkeit kritisch oder wichtig ist: Maßstab ist, ob es ohne sie seine Leistungen für die Versicherungsnehmer nicht erbringen könnte. Die Leitlinien zum Outsourcing bilden die allgemeine Grundlage, auf der EIOPA später Leitlinien zur Auslagerung an Cloud-Anbieter aufsetzte (seit 17.01.2025 nicht mehr angewendet).",
-      "anforderungen": ["Leitlinie 60: Einordnung als kritisch oder wichtig dokumentieren", "Leitlinie 61: Versicherungsvermittler mit Abschluss- oder Regulierungsvollmacht unterliegen den Outsourcing-Anforderungen", "Leitlinie 62: Bei gruppeninternem Outsourcing dokumentieren, welche Funktionen welche juristische Einheit betreffen, und sicherstellen, dass die Aufgabenerfüllung nicht beeinträchtigt wird", "Leitlinie 63: Outsourcing-Leitlinie mit Verfahren zur Einordnung, Auswahl und Beurteilung des Dienstleisters, Vertragsinhalten nach der Delegierten Verordnung sowie Notfallplänen und Ausstiegsstrategien für kritische oder wichtige Funktionen", "Leitlinie 64: Schriftliche Mitteilung an die Aufsicht mit Umfang, Gründen und Name des Dienstleisters, bei Schlüsselfunktionen auch der zuständigen Person"],
-      "nachweise": ["Outsourcing-Leitlinie", "Register der Auslagerungen mit Einordnung", "Mitteilungen an die Aufsicht"],
-      "bezuege": ["Artikel 49 der Richtlinie, Artikel 274 der Delegierten Verordnung; § 32 VAG und Kapitel 13 MaGo. Für IKT-Dienstleistungen gilt zusätzlich DORA (Artikel 28 bis 30) – nach den FAQs der BaFin parallel und ergänzend."] },
-    { "kennung": "L65-L66", "titel": "Leitlinien 65 und 66: Gruppenspezifische Governance-Anforderungen", "gruppe": "XI-XII", "pfad": "g/xii-gruppe",
-      "zweck": "Das beteiligte Unternehmen oder die Holdinggesellschaft legt angemessene interne Governance-Anforderungen für die gesamte Gruppe fest, ohne die Zuständigkeiten der Organe der einzelnen Gruppenunternehmen zu beeinträchtigen, und baut ein Governance-System auf Gruppenebene auf.",
-      "anforderungen": ["Eindeutige Zuweisung von Zuständigkeiten in allen Gruppenunternehmen", "Instrumente, Verfahren und Verantwortlichkeitswege, mit denen das Funktionieren von Risikomanagement- und internem Kontrollsystem auf Ebene der einzelnen Unternehmen überwacht und gesteuert wird"],
-      "nachweise": ["Gruppen-Governance-Konzept"],
-      "bezuege": ["Artikel 246 der Richtlinie und die Gruppenvorschriften der Delegierten Verordnung."] }
+      "anforderungen": [
+        "Mindestens vier Funktionen: Risikomanagement, Compliance, versicherungsmathematische Funktion und interne Revision – sie gelten als Schlüsselfunktionen und damit als wichtige oder kritische Funktionen",
+        "Weitere Schlüsselfunktionen bestimmt das Unternehmen selbst; die Aufsicht kann das hinterfragen",
+        "Fachliche Qualifikation und Zuverlässigkeit gelten für alle, die das Unternehmen tatsächlich leiten oder Schlüsselfunktionen innehaben",
+        "Kein einheitliches Risikomanagementsystem passt für alle Unternehmen, es muss angepasst sein",
+        "Beim Outsourcing bleibt das Unternehmen voll verantwortlich; gruppeninternes Outsourcing erfordert nicht automatisch weniger Sorgfalt",
+        "Anwendung auf Einzelunternehmen und sinngemäß auf Gruppenebene",
+        "Stellung in Deutschland: Die BaFin legt die Leitlinien ihrer Auslegung zugrunde (MaGo Randziffer 7), ausgenommen Leitlinie 14, die sie laut ihrer Übersicht nicht übernommen hat"
+      ],
+      "nachweise": [
+        "Funktionsübersicht mit Schlüsselfunktionen und zuständigen Personen"
+      ],
+      "bezuege": [
+        "In Deutschland §§ 23 bis 32 VAG und die MaGo; Artikel 41 bis 49 der Richtlinie im Bestand."
+      ]
+    },
+    {
+      "kennung": "Neufassung 2027",
+      "titel": "Neufassung ab 30.01.2027: 18 Leitlinien entfallen, 52 bleiben",
+      "gruppe": "E",
+      "pfad": "g/neufassung-2027",
+      "zweck": "Noch nicht anzuwenden vor dem 30.01.2027; bis 29.01.2027 gilt die Fassung EIOPA-BoS-14/253 mit allen 70 Leitlinien. Die EIOPA hat am 24.11.2026 eine gekürzte Fassung veröffentlicht (EIOPA-BoS-14/253-Rev1). Die Leitlinien werden damit weder aufgehoben noch inhaltlich neu gefasst: Gestrichen wird, was nach Ansicht der EIOPA schon in der Richtlinie, der Delegierten Verordnung oder einer anderen Leitlinie steht. Die Pflichten dahinter bleiben, und die Erwartungen der Aufsicht sollen nicht sinken. Die Nummern der verbleibenden Leitlinien ändern sich nicht.",
+      "anforderungen": [
+        "Organisation: Es entfallen die Leitlinien 2 (Aufbau- und Ablauforganisation), 3 (wesentliche Entscheidungen), 5 (Aufgabenzuweisung) und 8 (Notfallpläne)",
+        "Vergütung und Eignung: Es entfallen 10 (Vergütungsausschuss), 15 (Mitteilung, geht in Leitlinie 13 auf) und 16 (Bewertung durch die Aufsicht)",
+        "Risikomanagement und Anlagen: Es entfallen 19 (Aufgaben der Risikomanagementfunktion), 26 (Liquiditätsrisiko), 30 (Rentabilität) und 35 (Verbriefungen)",
+        "Kontrolle und Revision: Es entfallen 39 (Überwachung und Berichterstattung), 40 (Unabhängigkeit der Revision), 41 (Interessenkonflikte in der Revision) und 43 (Revisionsplan)",
+        "Versicherungsmathematische Funktion und Gruppe: Es entfallen 46 (Aufgaben), 48 (Datenqualität) und 70 (Risikomanagement auf Gruppenebene)",
+        "Ohne inhaltliche Änderung bleiben insbesondere die IT-nahen Leitlinien 7 (schriftliche Leitlinien), 21 (operationelles Risiko) und 60 bis 64 (Outsourcing)",
+        "Eine Anpassung an DORA fand nicht statt: Auf entsprechende Hinweise antwortete die EIOPA, die Überarbeitung sei auf Kürzungen beschränkt"
+      ],
+      "nachweise": [
+        "Abgleich interner Richtlinien, die entfallende Leitlinien als Quelle nennen, mit der jeweiligen Rechtsvorschrift"
+      ],
+      "bezuege": [
+        "Quellen: EIOPA-BoS-14/253-Rev1, Beschluss EIOPA-BoS-2026-74 und Auswertung der Konsultation EIOPA-BoS-26-473.",
+        "Die Übernahme durch die BaFin war am 02.01.2027 nicht belegt: Ihre Übersicht führte nur die alte Fassung auf, und die MaGo (Rundschreiben 09/2025, Randziffer 7) verweist auf EIOPA-BoS-14/253 DE."
+      ]
+    },
+    {
+      "kennung": "L1-L6",
+      "titel": "Leitlinien 1 bis 6: Organ, Organisation, Entscheidungen, Aufgabenverteilung, interne Überprüfung",
+      "gruppe": "I",
+      "pfad": "g/i-organisation",
+      "zweck": "Das Verwaltungs-, Management- oder Aufsichtsorgan steht in angemessener Interaktion mit Ausschüssen, Führungskräften und Schlüsselfunktionen und fordert proaktiv Informationen ein. Die Aufbau- und Ablauforganisation muss die strategischen Ziele tragen und sich in angemessener Zeit an Veränderungen anpassen. Ab 30.01.2027 entfallen die Leitlinien 2, 3 und 5; die Leitlinien 1, 4 und 6 bleiben.",
+      "anforderungen": [
+        "Leitlinie 3 (bis 29.01.2027): An jeder wesentlichen Entscheidung sind mindestens zwei Personen beteiligt, die das Unternehmen tatsächlich leiten – das Vier-Augen-Prinzip",
+        "Leitlinie 4: Entscheidungen des Organs und die Art, wie Informationen aus dem Risikomanagement einfließen, angemessen dokumentieren",
+        "Leitlinie 5 (bis 29.01.2027): Aufgaben und Zuständigkeiten zuweisen, abgrenzen und koordinieren; Überschneidungen vermeiden",
+        "Leitlinie 6: Umfang und Häufigkeit der internen Überprüfung des Governance-Systems vom Organ festlegen; Ergebnisse dokumentieren und berichten, mit Rückkopplung zu Folgemaßnahmen",
+        "Leitlinie 2 (bis 29.01.2027): auf Gruppenebene angemessene Kenntnis der internen Organisation und der Risiken aus der Gruppenstruktur",
+        "Nach dem Wegfall tragen die Rechtsvorschriften selbst: mindestens zwei tatsächliche Leiter nach Artikel 258 Absatz 4, Organisation und Aufgabenzuweisung nach Artikel 258 Absatz 1 der Delegierten Verordnung; für die Aufgabentrennung verweist die EIOPA auf den überarbeiteten Artikel 41 der Richtlinie"
+      ],
+      "nachweise": [
+        "Entscheidungsprotokolle",
+        "Aufgaben- und Zuständigkeitsbeschreibungen",
+        "Bericht über die interne Überprüfung des Governance-Systems"
+      ],
+      "bezuege": [
+        "Artikel 41 und 46 der Richtlinie, Artikel 258 der Delegierten Verordnung; Randziffern zu Aufbau- und Ablauforganisation in der MaGo (Kapitel 9)."
+      ]
+    },
+    {
+      "kennung": "L7",
+      "titel": "Leitlinie 7: Schriftliche Leitlinien",
+      "gruppe": "I",
+      "pfad": "g/l7",
+      "zweck": "Alle als Bestandteil des Governance-Systems erforderlichen Leitlinien sind mit der Geschäftsstrategie und untereinander abzustimmen. Jede Leitlinie muss bestimmte Mindestangaben enthalten, die auch für IKT-Richtlinien gelten. Die Leitlinie gilt auch ab 30.01.2027 inhaltlich unverändert.",
+      "anforderungen": [
+        "Ziele der Leitlinie",
+        "Auszuführende Aufgaben und die dafür zuständige Person oder Funktion",
+        "Anzuwendende Prozesse und Berichtsverfahren",
+        "Pflicht der Organisationseinheiten, die Risikomanagement-, Revisions-, Compliance- und versicherungsmathematische Funktion über relevante Sachverhalte zu unterrichten",
+        "Leitlinien zu Schlüsselfunktionen regeln auch deren Stellung, Rechte und Befugnisse",
+        "Auf Gruppenebene kohärente Umsetzung"
+      ],
+      "nachweise": [
+        "Leitlinienverzeichnis mit den vier Mindestangaben je Leitlinie"
+      ],
+      "bezuege": [
+        "Artikel 41 Absatz 3 der Richtlinie 2009/138/EG; die Richtlinien zur IKT-Sicherheit nach dem RTS zu DORA (Delegierte Verordnung 2024/1774, Artikel 2) knüpfen daran an."
+      ]
+    },
+    {
+      "kennung": "L8",
+      "titel": "Leitlinie 8: Notfallpläne (entfällt ab 30.01.2027)",
+      "gruppe": "I",
+      "pfad": "g/l8",
+      "zweck": "Für Bereiche, in denen sich das Unternehmen gefährdet sieht, sind die Risiken zu ermitteln, die durch Notfallpläne abgedeckt werden sollen. Diese Pläne sind regelmäßig zu überprüfen, zu aktualisieren und zu erproben. DORA regelt die IKT-Geschäftsfortführung eigenständig und weit ausführlicher. Ab 30.01.2027 entfällt die Leitlinie, weil die EIOPA die Pflicht bereits in Artikel 41 der Richtlinie und Artikel 258 der Delegierten Verordnung geregelt sieht. Notfallpläne bleiben also Pflicht.",
+      "anforderungen": [
+        "Gefährdete Bereiche und abzudeckende Risiken ermitteln (Leitlinie 8, bis 29.01.2027)",
+        "Notfallpläne regelmäßig überprüfen, aktualisieren und erproben (Leitlinie 8, bis 29.01.2027)",
+        "Unabhängig von der Leitlinie: Notfallplanung festlegen, umsetzen und aufrechterhalten, damit wesentliche Daten und Funktionen erhalten bleiben oder zeitnah wiederhergestellt werden (Artikel 258 Absatz 3 der Delegierten Verordnung)"
+      ],
+      "nachweise": [
+        "Notfallplanung mit Testnachweisen"
+      ],
+      "bezuege": [
+        "Artikel 41 der Richtlinie und Artikel 258 Absatz 3 der Delegierten Verordnung; für IKT Artikel 11 und 12 DORA und Kapitel 14 MaGo."
+      ]
+    },
+    {
+      "kennung": "L9-L16",
+      "titel": "Leitlinien 9 bis 16: Vergütung sowie fachliche Qualifikation und persönliche Zuverlässigkeit",
+      "gruppe": "II-III",
+      "pfad": "g/ii-iii",
+      "zweck": "Abschnitt II legt fest, wie weit die Vergütungsleitlinie reicht und wie ein Vergütungsausschuss zusammenzusetzen ist. Abschnitt III konkretisiert die Eignungsanforderungen an alle, die das Unternehmen tatsächlich leiten oder Schlüsselfunktionen innehaben. Ab 30.01.2027 entfallen die Leitlinien 10, 15 und 16; Leitlinie 13 übernimmt den Inhalt von Leitlinie 15.",
+      "anforderungen": [
+        "Geltungsbereich der Vergütungsleitlinie (Leitlinie 9); Zusammensetzung und Unabhängigkeit des Vergütungsausschusses (Leitlinie 10, bis 29.01.2027)",
+        "Anforderungen an die fachliche Qualifikation (11) und persönliche Zuverlässigkeit (12) sowie Leitlinien und Verfahren dazu (13)",
+        "Outsourcing von Schlüsselfunktionen (14): Zuständig bleibt die Person, die das Outsourcing im Unternehmen überwacht. Die BaFin hat diese Leitlinie laut ihrer Übersicht nicht übernommen; in Deutschland sind die Hinweise der MaGo zu Ausgliederungsbeauftragten maßgeblich",
+        "Mitteilung an die Aufsicht mit den Mindestangaben des technischen Anhangs: bis 29.01.2027 Leitlinie 15, danach Teil von Leitlinie 13",
+        "Bewertung durch die Aufsicht (Leitlinie 16, bis 29.01.2027)"
+      ],
+      "nachweise": [
+        "Eignungsnachweise und Verfahren zur Prüfung der Zuverlässigkeit",
+        "Vergütungsleitlinie"
+      ],
+      "bezuege": [
+        "Artikel 42 und 43 der Richtlinie, Artikel 273 und 275 der Delegierten Verordnung; Artikel 5 Absatz 4 DORA verlangt zusätzlich IKT-Kenntnisse im Leitungsorgan.",
+        "Zu Ausgliederungsbeauftragten MaGo Abschnitt 13.5."
+      ]
+    },
+    {
+      "kennung": "L17-L26",
+      "titel": "Leitlinien 17 bis 26: Risikomanagement",
+      "gruppe": "IV-VI",
+      "pfad": "g/iv-risikomanagement",
+      "zweck": "Das Verwaltungs-, Management- oder Aufsichtsorgan ist letztlich für die Wirksamkeit des Risikomanagementsystems verantwortlich: Es legt Risikoappetit und allgemeine Risikotoleranzschwellen fest und beschließt die wichtigsten Strategien und Leitlinien. Die Leitlinien fordern Risikomanagementleitlinien für die einzelnen Risikobereiche. Ab 30.01.2027 entfallen die Leitlinien 19 und 26.",
+      "anforderungen": [
+        "Leitlinie 17: Rolle des Organs – Risikoappetit, Toleranzschwellen, Strategien; auf Gruppenebene auch Erkennung, Messung, Steuerung und Berichterstattung der Gruppenrisiken",
+        "Leitlinie 18: Mindestinhalte der Risikomanagementleitlinien",
+        "Leitlinie 19 (bis 29.01.2027): Berichte der Risikomanagementfunktion an das Organ; die Aufgaben der Funktion stehen in Artikel 269 der Delegierten Verordnung",
+        "Eigene Leitlinien für Risikobereiche, darunter Aktiv-Passiv-Management, Strategie- und Reputationsrisiken, Rückversicherung und andere Risikominderungstechniken",
+        "Leitlinie 26 zum Liquiditätsrisiko (bis 29.01.2027); ab 30.01.2027 verweist die EIOPA auf das Liquiditätsrisikomanagement nach dem neuen Artikel 144a der Richtlinie",
+        "Die Unternehmenseigene Risiko- und Solvabilitätsbeurteilung (ORSA) ist Teil des Risikomanagements, wird aber gesondert behandelt"
+      ],
+      "nachweise": [
+        "Risikostrategie mit Risikoappetit",
+        "Risikomanagementleitlinien je Risikobereich"
+      ],
+      "bezuege": [
+        "Artikel 44 und 45 der Richtlinie, Artikel 259 bis 262 und 269 der Delegierten Verordnung; für IKT-Risiken Artikel 6 DORA."
+      ]
+    },
+    {
+      "kennung": "L21",
+      "titel": "Leitlinie 21: Risikomanagementleitlinie für das operationelle Risiko",
+      "gruppe": "IV-VI",
+      "pfad": "g/l21",
+      "zweck": "Die Risikomanagementleitlinie zum operationellen Risiko ist die Stelle, an der die Governance-Leitlinien IT-Risiken aufnehmen: Sie nennt das IT-System zur Unterstützung des Managements operationeller Risiken ausdrücklich und verlangt Szenarien für das Versagen eines Systems. Die Leitlinie gilt auch ab 30.01.2027 inhaltlich unverändert.",
+      "anforderungen": [
+        "Ermittlung der operationellen Risiken, denen das Unternehmen ausgesetzt ist, und Einschätzung der Minderungsmöglichkeiten",
+        "Tätigkeiten und interne Prozesse zum Management operationeller Risiken, einschließlich des IT-Systems zu deren Unterstützung",
+        "Risikotoleranzschwellen für die Hauptbereiche operationeller Risiken",
+        "Prozess zur Ermittlung, Analyse und Meldung operationeller Risikoereignisse; Erhebung und Überwachung der Ereignisse",
+        "Szenarien zumindest zum Versagen eines wesentlichen Prozesses, Mitarbeiters oder Systems und zum Eintreten externer Ereignisse"
+      ],
+      "nachweise": [
+        "Leitlinie operationelles Risiko",
+        "Ereignisdatenbank",
+        "Szenarioanalysen"
+      ],
+      "bezuege": [
+        "Artikel 260 Buchstabe f der Delegierten Verordnung (EU) 2015/35; IKT-Risiken im engeren Sinn regelt Kapitel II DORA."
+      ]
+    },
+    {
+      "kennung": "L27-L37",
+      "titel": "Leitlinien 27 bis 37: Grundsatz der unternehmerischen Vorsicht und Kapitalmanagement",
+      "gruppe": "IV-VI",
+      "pfad": "g/v-vi",
+      "zweck": "Abschnitt V konkretisiert die Anlagepolitik nach dem Grundsatz der unternehmerischen Vorsicht (Artikel 132): Management des Anlagerisikos, Bewertung nicht alltäglicher Anlagen, Sicherheit, Qualität, Liquidität und Rentabilität, Interessenkonflikte, fonds- und indexgebundene Verträge, nicht gehandelte Vermögenswerte, Derivate und verbriefte Instrumente. Abschnitt VI behandelt das Kapitalmanagement. Ab 30.01.2027 entfallen Leitlinie 30 (Rentabilität, bereits in Leitlinie 29 enthalten) und Leitlinie 35 (Verbriefungen, die zugehörigen Artikel der Delegierten Verordnung sind aufgehoben).",
+      "anforderungen": [
+        "Aktiv-Passiv-Management, Derivate, Liquiditäts- und Konzentrationsrisikomanagement sind bereits in Solvabilität II und der Delegierten Verordnung geregelt und werden hier nicht erneut entwickelt",
+        "Die Leitlinien konzentrieren sich auf die verbleibenden Aspekte der unternehmerischen Vorsicht",
+        "Leitlinie 36: Leitlinien für das Kapitalmanagement; Leitlinie 37: mittelfristiger Kapitalmanagementplan, den das Organ überwacht"
+      ],
+      "nachweise": [
+        "Anlagerichtlinie",
+        "Kapitalmanagementplan"
+      ],
+      "bezuege": [
+        "Artikel 132 der Richtlinie; für IT-Themen ohne unmittelbare Bedeutung."
+      ]
+    },
+    {
+      "kennung": "L38-L39",
+      "titel": "Leitlinien 38 und 39: Interne Kontrollen",
+      "gruppe": "VII-X",
+      "pfad": "g/vii-kontrollen",
+      "zweck": "Das Unternehmen fördert die Bedeutung angemessener interner Kontrollen, indem alle Mitarbeiter ihre Rolle im internen Kontrollsystem kennen. Kontrolltätigkeiten müssen den Risiken der kontrollierten Tätigkeiten angemessen sein. Ab 30.01.2027 entfällt Leitlinie 39; Leitlinie 38 bleibt.",
+      "anforderungen": [
+        "Leitlinie 39 (bis 29.01.2027): Überwachungs- und Berichterstattungsmechanismen müssen das Organ mit den für Entscheidungen relevanten Informationen versorgen",
+        "Leitlinie 38: auf Gruppenebene einheitliche Umsetzung der internen Kontrollsysteme"
+      ],
+      "nachweise": [
+        "Kontrollrahmen mit Risikozuordnung",
+        "Berichte des internen Kontrollsystems an das Organ"
+      ],
+      "bezuege": [
+        "Artikel 46 der Richtlinie, Artikel 266 bis 268 der Delegierten Verordnung; § 29 VAG."
+      ]
+    },
+    {
+      "kennung": "L40-L45",
+      "titel": "Leitlinien 40 bis 45: Interne Revision",
+      "gruppe": "VII-X",
+      "pfad": "g/viii-revision",
+      "zweck": "Die interne Revision ist unabhängig: Sie übt keine operativen Funktionen aus, ist vor ungebührlicher Einflussnahme anderer Funktionen und des Organs geschützt und unterliegt bei Prüfung, Wertung und Berichterstattung keinen Einflüssen, die ihre Unabhängigkeit beeinträchtigen. Ab 30.01.2027 entfallen die Leitlinien 40, 41 und 43. Für die Unabhängigkeit verweist die EIOPA auf den überarbeiteten Artikel 41 der Richtlinie, für Interessenkonflikte und Revisionsplan auf die Delegierte Verordnung.",
+      "anforderungen": [
+        "Leitlinie 40 (bis 29.01.2027): keine operativen Aufgaben, keine unzulässige Einflussnahme",
+        "Leitlinie 41 (bis 29.01.2027): Maßnahmen gegen Interessenkonflikte; intern beschäftigte Prüfer prüfen keine Tätigkeiten, die sie im geprüften Zeitraum selbst ausgeübt haben",
+        "Leitlinie 42: Revisionsleitlinie, unter anderem zu Sonderaufträgen und gegebenenfalls zum Personalwechsel",
+        "Leitlinie 43 (bis 29.01.2027): risikobasierter Revisionsplan, der alle wesentlichen Tätigkeiten in angemessener Zeit abdeckt",
+        "Leitlinie 44: Prüfungen und Feststellungen nachvollziehbar dokumentieren",
+        "Leitlinie 45: Der Bericht an das Organ nennt Fristen zur Mängelbeseitigung und den Stand früherer Empfehlungen"
+      ],
+      "nachweise": [
+        "Revisionsleitlinie und -plan",
+        "Prüfberichte"
+      ],
+      "bezuege": [
+        "Artikel 47 der Richtlinie, Artikel 258 Absatz 5 und Artikel 271 der Delegierten Verordnung; § 30 VAG."
+      ]
+    },
+    {
+      "kennung": "L46-L59",
+      "titel": "Leitlinien 46 bis 59: Versicherungsmathematische Funktion und Bewertung",
+      "gruppe": "VII-X",
+      "pfad": "g/ix-x",
+      "zweck": "Abschnitt IX legt fest, welche Aufgaben die versicherungsmathematische Funktion erfüllt (weniger, wie): Koordinierung der Berechnung der versicherungstechnischen Rückstellungen, Datenqualität, Stellungnahmen zur Zeichnungspolitik und Rückversicherung. Abschnitt X regelt Bewertung und Datenqualität für Vermögenswerte und Verbindlichkeiten. Ab 30.01.2027 entfallen die Leitlinien 46 und 48; die Leitlinien 47 und 49 bis 59 bleiben.",
+      "anforderungen": [
+        "Leitlinie 46 (bis 29.01.2027): bei zusätzlichen Aufgaben der versicherungsmathematischen Funktion Interessenkonflikte vermeiden",
+        "Leitlinie 48 (bis 29.01.2027): Daten für die Rückstellungsberechnung an den Qualitätsstandards von Solvabilität II messen; die Kontrolle der Datenqualität bei der Bewertung (Leitlinie 53) bleibt",
+        "Leitlinien und Verfahren zur Bewertung mit Methodik, Dokumentation, Datenqualität, unabhängiger Prüfung und Berichterstattung an das Organ (Leitlinie 52)",
+        "Unabhängige externe Bewertung kann die Aufsicht verlangen; Unabhängigkeit des Experten und Informationen an die Aufsicht (Leitlinien 57 bis 59)"
+      ],
+      "nachweise": [
+        "Bewertungsleitlinie",
+        "Berichte der versicherungsmathematischen Funktion"
+      ],
+      "bezuege": [
+        "Artikel 48 der Richtlinie, Artikel 264, 265 und 272 der Delegierten Verordnung; Datenqualität berührt auch Artikel 8 DORA nur mittelbar."
+      ]
+    },
+    {
+      "kennung": "L60-L64",
+      "titel": "Leitlinien 60 bis 64: Outsourcing",
+      "gruppe": "XI-XII",
+      "pfad": "g/xi-outsourcing",
+      "zweck": "Das Unternehmen bestimmt und dokumentiert, ob eine ausgelagerte Funktion oder Tätigkeit kritisch oder wichtig ist: Maßstab ist, ob es ohne sie seine Leistungen für die Versicherungsnehmer nicht erbringen könnte. Die Leitlinien zum Outsourcing bilden die allgemeine Grundlage, auf der EIOPA später Leitlinien zur Auslagerung an Cloud-Anbieter aufsetzte (mit Wirkung zum 17.01.2025 zurückgezogen). Die Leitlinien 60 bis 64 gelten auch ab 30.01.2027 inhaltlich unverändert.",
+      "anforderungen": [
+        "Leitlinie 60: Einordnung als kritisch oder wichtig dokumentieren",
+        "Leitlinie 61: Versicherungsvermittler mit Abschluss- oder Regulierungsvollmacht unterliegen den Outsourcing-Anforderungen",
+        "Leitlinie 62: Bei gruppeninternem Outsourcing dokumentieren, welche Funktionen welche juristische Einheit betreffen, und sicherstellen, dass die Aufgabenerfüllung nicht beeinträchtigt wird",
+        "Leitlinie 63: Outsourcing-Leitlinie mit Verfahren zur Einordnung, Auswahl und Beurteilung des Dienstleisters, Vertragsinhalten nach der Delegierten Verordnung sowie Notfallplänen und Ausstiegsstrategien für kritische oder wichtige Funktionen",
+        "Leitlinie 64: Schriftliche Mitteilung an die Aufsicht mit Umfang, Gründen und Name des Dienstleisters, bei Schlüsselfunktionen auch der zuständigen Person"
+      ],
+      "nachweise": [
+        "Outsourcing-Leitlinie",
+        "Register der Auslagerungen mit Einordnung",
+        "Mitteilungen an die Aufsicht"
+      ],
+      "bezuege": [
+        "Artikel 49 der Richtlinie, Artikel 274 der Delegierten Verordnung; § 32 VAG und Kapitel 13 MaGo. Für IKT-Dienstleistungen gilt zusätzlich DORA (Artikel 28 bis 30) – nach den FAQs der BaFin parallel und ergänzend."
+      ]
+    },
+    {
+      "kennung": "L65-L70",
+      "titel": "Leitlinien 65 bis 70: Gruppenspezifische Governance-Anforderungen",
+      "gruppe": "XI-XII",
+      "pfad": "g/xii-gruppe",
+      "zweck": "Das beteiligte Unternehmen oder die Holdinggesellschaft legt angemessene interne Governance-Anforderungen für die gesamte Gruppe fest, ohne die Zuständigkeiten der Organe der einzelnen Gruppenunternehmen zu beeinträchtigen, und baut ein Governance-System auf Gruppenebene auf. Ab 30.01.2027 entfällt Leitlinie 70; die Leitlinien 65 bis 69 bleiben.",
+      "anforderungen": [
+        "Eindeutige Zuweisung von Zuständigkeiten in allen Gruppenunternehmen",
+        "Instrumente, Verfahren und Verantwortlichkeitswege, mit denen das Funktionieren von Risikomanagement- und internem Kontrollsystem auf Ebene der einzelnen Unternehmen überwacht und gesteuert wird",
+        "Leitlinien 67 bis 69: Wechselwirkungen zwischen Einzel- und Gruppenrisiken, Risikokonzentrationen und gruppeninterne Transaktionen erfassen, steuern und melden",
+        "Leitlinie 70 (bis 29.01.2027): Prozesse für das Risikomanagement auf Gruppenebene, ohne die Unternehmen an der Erfüllung eigener Pflichten zu hindern"
+      ],
+      "nachweise": [
+        "Gruppen-Governance-Konzept"
+      ],
+      "bezuege": [
+        "Artikel 246 der Richtlinie und die Gruppenvorschriften der Delegierten Verordnung."
+      ]
+    }
   ]
 }
