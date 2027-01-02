@@ -11,7 +11,20 @@
         "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein EIOPA, Guidelines on System of Governance (EIOPA-BoS-14/253) (EIOPA-Leitlinien zum Governance-System (EIOPA-BoS-14/253 DE), deutsche Fassung, 28 Seiten; Bereitstellung auf der EIOPA-Seite zuletzt am 31.01.2023)."
       },
       "hash": "fc4308e5a1d44e166963f21f3a23f39c7c78ade40a804c1e67436412b27b06d0",
+      "gueltig_bis": "2027-01-02T00:00:00Z",
       "fundstellen": 13
+    },
+    {
+      "id": "2027-01-02",
+      "stand": "2027-01-02T00:00:00Z",
+      "abgerufen": "2027-01-02T13:35:55Z",
+      "quelle": {
+        "name": "Eigene Zusammenfassung (KI-erstellt; alte und neue Fassung Leitlinie für Leitlinie im englischen Wortlaut verglichen, ungeprüft) – Bezugsfassung: EIOPA-BoS-14/253 DE, anzuwenden vom 01.01.2016 bis 29.01.2027; die ab 30.01.2027 anzuwendende gekürzte Fassung EIOPA-BoS-14/253-Rev1 (englisch, Dokument vom 05.11.2026, veröffentlicht am 24.11.2026) ist je Abschnitt gesondert gekennzeichnet",
+        "url": "https://www.eiopa.europa.eu/publications/guidelines-system-governance_en",
+        "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein EIOPA, Leitlinien zum Governance-System (EIOPA-BoS-14/253, ab 30.01.2027 in der Fassung EIOPA-BoS-14/253-Rev1) (EIOPA-BoS-14/253 DE, anzuwenden vom 01.01.2016 bis 29.01.2027; die ab 30.01.2027 anzuwendende gekürzte Fassung EIOPA-BoS-14/253-Rev1 (englisch, Dokument vom 05.11.2026, veröffentlicht am 24.11.2026) ist je Abschnitt gesondert gekennzeichnet)."
+      },
+      "hash": "df55783f4eb26c0a751ed50c807f5c756ebdba8e27e0889c0bcb74c1dea6a62a",
+      "fundstellen": 14
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "gebaut": "2027-01-02T13:31:48Z",
+  "gebaut": "2027-01-02T13:38:12Z",
   "indizes": [
     {
       "regelwerk": "ai-act",
@@ -214,9 +214,9 @@
     {
       "regelwerk": "eiopa-governance",
       "sprache": "de",
-      "fassung": "2026-10-08",
-      "datei": "rw/eiopa-governance/2026-10-08/index-de.json",
-      "dokumente": 13
+      "fassung": "2027-01-02",
+      "datei": "rw/eiopa-governance/2027-01-02/index-de.json",
+      "dokumente": 14
     },
     {
       "regelwerk": "gdv-coc",

@@ -1986,8 +1986,8 @@
       "themen": [
         "drittparteien-auslagerung"
       ],
-      "begruendung": "Die EIOPA-Leitlinien zum Cloud-Outsourcing sind seit dem 17.01.2025 nicht mehr anzuwenden; für IKT-Dienstleistungen tritt das IKT-Drittparteienrisikomanagement nach DORA an ihre Stelle. Die Analyse vor der Auslagerung (Leitlinie 6) findet sich in Artikel 28 Absatz 4 DORA wieder.",
-      "quelle": "EIOPA, Hinweis zum Ende der Anwendung der Leitlinien; eigene Analyse",
+      "begruendung": "Die Leitlinien zum Cloud-Outsourcing hat die EIOPA mit Wirkung zum 17.01.2025 zurückgezogen; für IKT-Dienstleistungen tritt das IKT-Drittparteienrisikomanagement nach DORA an ihre Stelle. Die Analyse vor der Auslagerung (Leitlinie 6) findet sich in Artikel 28 Absatz 4 DORA wieder.",
+      "quelle": "EIOPA, Mitteilung vom 19.12.2024 zur Rücknahme der Leitlinien wegen DORA; Zuordnung der Fundstellen: eigene Analyse",
       "konfidenz": "mittel",
       "geprueft": false
     },
@@ -2006,7 +2006,7 @@
         "drittparteien-auslagerung"
       ],
       "begruendung": "Die vertraglichen Mindestanforderungen aus Leitlinie 10 und die Zugangs- und Prüfungsrechte aus Leitlinie 11 sind für IKT-Dienstleistungen durch Artikel 30 DORA abgelöst.",
-      "quelle": "EIOPA, Hinweis zum Ende der Anwendung; eigene Analyse",
+      "quelle": "EIOPA, Mitteilung vom 19.12.2024 zur Rücknahme der Leitlinien wegen DORA; Zuordnung der Fundstellen: eigene Analyse",
       "konfidenz": "mittel",
       "geprueft": false
     },
@@ -2026,7 +2026,7 @@
         "bcm-backup"
       ],
       "begruendung": "Kündigungsrechte und Ausstiegsstrategien (Leitlinie 15) regelt für IKT-Dienstleistungen jetzt Artikel 28 DORA zusammen mit Artikel 30.",
-      "quelle": "EIOPA, Hinweis zum Ende der Anwendung; eigene Analyse",
+      "quelle": "EIOPA, Mitteilung vom 19.12.2024 zur Rücknahme der Leitlinien wegen DORA; Zuordnung der Fundstellen: eigene Analyse",
       "konfidenz": "mittel",
       "geprueft": false
     },
@@ -2044,8 +2044,8 @@
       "themen": [
         "drittparteien-auslagerung"
       ],
-      "begruendung": "Die Leitlinien 60 bis 64 der EIOPA zum Outsourcing erläutern, wie Versicherer die Auslagerungsvorgaben der Delegierten Verordnung (EU) 2015/35 anwenden. Für IKT-Dienstleistungen kommt DORA hinzu.",
-      "quelle": "EIOPA-BoS-14/253; eigene Analyse",
+      "begruendung": "Die Leitlinien 60 bis 64 der EIOPA zum Outsourcing erläutern, wie Versicherer die Auslagerungsvorgaben der Delegierten Verordnung (EU) 2015/35 anwenden. Für IKT-Dienstleistungen kommt DORA hinzu. Die Leitlinien 60 bis 64 bleiben in der ab 30.01.2027 anzuwendenden Neufassung inhaltlich unverändert.",
+      "quelle": "EIOPA-BoS-14/253 und EIOPA-BoS-14/253-Rev1; eigene Analyse",
       "konfidenz": "mittel",
       "geprueft": false
     },
@@ -2063,8 +2063,8 @@
       "themen": [
         "ikt-risikomanagement"
       ],
-      "begruendung": "Leitlinie 21 verlangt eine Risikomanagementleitlinie für das operationelle Risiko, zu dem auch IKT-Risiken zählen. Artikel 6 DORA verlangt für diesen Teil einen eigenen, detaillierten Rahmen; beide gelten nebeneinander.",
-      "quelle": "EIOPA-BoS-14/253; eigene Analyse",
+      "begruendung": "Leitlinie 21 verlangt eine Risikomanagementleitlinie für das operationelle Risiko, zu dem auch IKT-Risiken zählen. Artikel 6 DORA verlangt für diesen Teil einen eigenen, detaillierten Rahmen; beide gelten nebeneinander. Leitlinie 21 bleibt in der ab 30.01.2027 anzuwendenden Neufassung inhaltlich unverändert.",
+      "quelle": "EIOPA-BoS-14/253 und EIOPA-BoS-14/253-Rev1; eigene Analyse",
       "konfidenz": "mittel",
       "geprueft": false
     },

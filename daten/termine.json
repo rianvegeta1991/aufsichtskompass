@@ -136,6 +136,19 @@
       ],
       "beleg": "Verordnung (EU) 2026/1744, Artikel 1 (Änderung von Artikel 113 AI Act)",
       "geprueft": true
+    },
+    {
+      "datum": "2027-01-30",
+      "titel": "EIOPA-Governance-Leitlinien: gekürzte Fassung gilt",
+      "folge": "18 von 70 Leitlinien entfallen (EIOPA-BoS-14/253-Rev1). Nach Darstellung der EIOPA bleiben die Pflichten über Richtlinie und Delegierte Verordnung bestehen. Die Übernahme durch die BaFin steht noch aus.",
+      "rw": "eiopa-governance",
+      "pfad": "g/neufassung-2027",
+      "themen": [
+        "it-governance",
+        "iks"
+      ],
+      "beleg": "EIOPA-BoS-14/253-Rev1, veröffentlicht am 24.11.2026",
+      "geprueft": true
     }
   ]
 }

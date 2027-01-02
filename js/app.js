@@ -7,7 +7,7 @@
 //   #/themen  ·  #/themen/iks  ·  #/aenderungen  ·  #/quellen  ·  #/lesezeichen
 // 404.html rechnet zusätzlich Pfad-Adressen (…/dora/art/28) in diese Hash-Form um.
 
-import { el, leere, chip, datum, zahl, titel, kurz, tabelle, fehlerkarte, ton, externURL, textLaden, warnchip, exportknoepfe, VERBINDLICHKEIT, MODUS } from './ui.js';
+import { el, leere, haenge, chip, datum, zahl, titel, kurz, tabelle, fehlerkarte, ton, externURL, textLaden, warnchip, exportknoepfe, VERBINDLICHKEIT, MODUS } from './ui.js';
 import * as daten from './daten.js';
 import * as nutzer from './nutzer.js';
 import * as bibliothek from './bibliothek.js';
@@ -532,8 +532,7 @@ async function lesezeichenseite(wurzel) {
   for (const r of k.regelwerke) {
     for (const n of nutzer.notizenZu(r.id)) notizen.push({ rw: r, ...n });
   }
-  leere(wurzel);
-  wurzel.append(
+  haenge(leere(wurzel),
     el('div.kopfzeile', el('div.wachs',
       el('h1', 'Lesezeichen & Notizen'),
       el('p.unterzeile', 'Bleibt ausschließlich auf diesem Gerät (localStorage). Nichts davon wird übertragen.'))),

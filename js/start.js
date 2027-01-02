@@ -1,7 +1,7 @@
 // Startseite: Arbeitsfragen zuerst, dann Termine und Neues. Kennzahlen und Ausbaustand
 // stehen seit v1.17 unter "Quellen & Betrieb".
 
-import { el, leere, datum, titel, externURL } from './ui.js';
+import { el, leere, haenge, datum, titel, externURL } from './ui.js';
 import * as daten from './daten.js';
 import * as nutzer from './nutzer.js';
 import * as news from './news.js';
@@ -16,7 +16,7 @@ export async function zeigen(wurzel) {
   const neues = el('section.karte', { 'aria-label': 'Neu' }, el('h2', 'Neu'), el('p.unterzeile', 'wird geladen …'));
   const lz = nutzer.lesezeichen();
 
-  leere(wurzel).append(
+  haenge(leere(wurzel),
     el('div.kopfzeile', el('div.wachs',
       el('h1', 'Was steht an?'),
       el('p.unterzeile', 'IT-Compliance für Versicherer unter Solvency II: Vorgaben finden, Fristen kennen, Änderungen mitbekommen.'))),
@@ -48,11 +48,13 @@ async function neuesLaden(raum, nachId, name) {
 
   const texte = (ae.ereignisse || [])
     .filter((e) => e.art !== 'Erstaufnahme' && e.zeitpunkt > ab && wichtig(e.regelwerk)).reverse();
-  const frisch = alle.filter((m) => m.gefunden > ab);
+  // ESMA liefert dieselbe Meldung mehrfach; gezeigt wird jede Überschrift einmal.
+  const gesehen = new Set();
+  const frisch = alle.filter((m) => m.gefunden > ab && !gesehen.has(m.titel) && gesehen.add(m.titel));
   const passend = frisch.filter((m) => (m.regelwerke || []).some(wichtig)).sort((a, b) => b.punkte - a.punkte);
   const rest = frisch.length - passend.length;
 
-  leere(raum).append(
+  haenge(leere(raum),
     el('div.kartenkopf', el('h2', vorher ? `Neu seit ${datum(vorher)}` : 'Neu in den letzten 7 Tagen'),
       el('a', { href: '#/newsfeed' }, 'Alle Meldungen →')),
     el('h3', `Geänderte Texte (${texte.length})`),

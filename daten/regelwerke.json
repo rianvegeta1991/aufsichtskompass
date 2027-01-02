@@ -977,8 +977,8 @@
       "typ": "EU-Leitlinie",
       "herausgeber": "EIOPA",
       "verbindlichkeit": "leitlinie",
-      "status": "in Kraft",
-      "gueltigAb": null,
+      "status": "in Kraft (gekürzte Fassung ab 30.01.2027)",
+      "gueltigAb": "2016-01-01",
       "gueltigBis": null,
       "quelle": {
         "url": "https://www.eiopa.europa.eu/publications/guidelines-system-governance_en",
@@ -995,7 +995,7 @@
         "funktionstrennung"
       ],
       "geprueft": true,
-      "hinweis": "Kein Ende der Anwendung genannt; DORA ergänzt die Leitlinien für IKT-Themen. Zusammenfassung nach dem deutschen Originaltext (EIOPA-BoS-14/253), gegliedert nach den zwölf Abschnitten mit hervorgehobenen IKT-Leitlinien."
+      "hinweis": "Bis 29.01.2027 gilt EIOPA-BoS-14/253, ab 30.01.2027 die gekürzte Fassung EIOPA-BoS-14/253-Rev1 (veröffentlicht 24.11.2026): 18 von 70 Leitlinien entfallen, die übrigen bleiben inhaltlich gleich (Leitlinie 13 nimmt Leitlinie 15 auf). Die Zusammenfassung kennzeichnet, was wann gilt. Neufassung: https://www.eiopa.europa.eu/publications/revised-guidelines-system-governance-solvency-ii-review_en (am 02.01.2027 nur englisch). Die BaFin stützt ihre Auslegung auf die alte Fassung (MaGo Randziffer 7) und hat Leitlinie 14 nicht übernommen; eine Übernahme der Neufassung war am 02.01.2027 in ihrer Übersicht noch nicht vermerkt. DORA gilt für IKT-Themen daneben."
     },
     {
       "id": "eiopa-cloud",
@@ -1006,7 +1006,7 @@
       "verbindlichkeit": "leitlinie",
       "status": "außer Anwendung seit 17.01.2025",
       "gueltigAb": null,
-      "gueltigBis": null,
+      "gueltigBis": "2025-01-17",
       "quelle": {
         "url": "https://www.eiopa.europa.eu/publications/guidelines-outsourcing-cloud-service-providers_en",
         "suchbegriff": "Guidelines on outsourcing to cloud service providers"
@@ -1020,7 +1020,7 @@
         "it-governance"
       ],
       "geprueft": true,
-      "hinweis": "Die EIOPA nennt als Ende der Anwendung den 17.01.2025 (DORA). Zusammenfassung der 16 Leitlinien nach dem deutschen Originaltext (EIOPA-BoS-20-002), als Referenz und für den Abgleich mit DORA.",
+      "hinweis": "Von der EIOPA mit Wirkung zum 17.01.2025 zurückgezogen, weil DORA den Inhalt abdeckt (Mitteilung vom 19.12.2024); ebenso die Leitlinien zu Sicherheit und Governance im Bereich IKT (EIOPA-BoS-20/600), die hier nicht enthalten sind. Die BaFin bestätigt beides in ihrer Übersicht. Zusammenfassung der 16 Leitlinien nach dem deutschen Originaltext (EIOPA-BoS-20-002), nur als Referenz und für den Abgleich mit DORA.",
       "warnung": {
         "stufe": "ausser-anwendung",
         "text": "Die EIOPA wendet diese Leitlinien seit dem 17.01.2025 nicht mehr an; seither gilt DORA.",

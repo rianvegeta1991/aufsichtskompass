@@ -2,7 +2,7 @@
 // Jede Fundstelle ist über einen stabilen Deep-Link erreichbar, z. B.
 // #/rw/dora/art/28/abs/4 oder #/rw/dora/eg/47.
 
-import { el, leere, chip, datum, zahl, kurz, titel, ton, tabelle, externURL, VERBINDLICHKEIT, MODUS, fehlerkarte, warnkasten, warnchip, standText, WARNSTUFE } from './ui.js';
+import { el, leere, haenge, chip, datum, zahl, kurz, titel, ton, tabelle, externURL, VERBINDLICHKEIT, MODUS, fehlerkarte, warnkasten, warnchip, standText, WARNSTUFE } from './ui.js';
 import * as daten from './daten.js';
 import * as nutzer from './nutzer.js';
 import * as analyse from './analyse.js';
@@ -58,7 +58,7 @@ export async function zeigen(wurzel, rwId, pfad) {
       leere(lesen).append(fehlerkarte(
         `Die Fundstelle „${pfad}" gibt es in dieser Fassung nicht.`,
         'Vielleicht ist sie nur in einer älteren Fassung enthalten – unter „Änderungen & Archiv" stehen alle übernommenen Fassungen.'));
-      leere(kontext).append(...kontextTeile(rw, fassung, struktur, null, sprache));
+      haenge(leere(kontext), kontextTeile(rw, fassung, struktur, null, sprache));
       return;
     }
     leere(lesen);
@@ -77,7 +77,7 @@ export async function zeigen(wurzel, rwId, pfad) {
       hervorhebenUndSpringen(lesen, ziel, glossar, begriffeAn, rw);
       lesen.append(blaettern(ziel, karten, rwId, sprache));
     }
-    leere(kontext).append(...kontextTeile(rw, fassung, struktur, ziel, sprache, karten, text));
+    haenge(leere(kontext), kontextTeile(rw, fassung, struktur, ziel, sprache, karten, text));
   }
 }
 

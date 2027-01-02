@@ -42,6 +42,15 @@ export function el(spec, attrs, ...kinder) {
   return n;
 }
 
+/**
+ * Kinder anhängen und Leeres überspringen. Das eingebaute `append(null)` schreibt das WORT
+ * „null" auf die Seite - so stand es in v1.16 in der Kontextspalte.
+ */
+export function haenge(knoten, ...kinder) {
+  for (const k of kinder.flat()) if (k !== null && k !== undefined && k !== false) knoten.append(k);
+  return knoten;
+}
+
 export function leere(knoten) {
   while (knoten.firstChild) knoten.removeChild(knoten.firstChild);
   return knoten;
