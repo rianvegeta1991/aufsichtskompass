@@ -21,7 +21,7 @@ import * as start from './start.js';
 import * as termine from './termine.js';
 import { umfang } from './start.js';
 
-export const APP_VERSION = '1.18';
+export const APP_VERSION = '1.19';
 
 const seite = document.getElementById('seite');
 
@@ -493,6 +493,7 @@ function aenderungskarte(e, k) {
   const inhalt = el('div', el('p.unterzeile', 'lädt …'));
   const box = el('details.karte.gruppe',
     el('summary', el('strong', kurzname(k, e.regelwerk)), el('span', umfang(e)),
+      rw && rw.modus === 'zusammenfassung' ? chip('eigene Zusammenfassung überarbeitet', 'zusammenfassung') : null,
       el('span.punktzahl', { style: 'margin-left:auto' }, `festgestellt am ${datum(e.zeitpunkt)}`)),
     inhalt);
   let geladen = false;

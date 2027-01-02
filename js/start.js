@@ -46,8 +46,12 @@ async function neuesLaden(raum, nachId, name) {
   const [ae, alle] = await Promise.all([daten.aenderungen(), news.neueste(400)]);
   const wichtig = (id) => nachId.has(id) && nutzer.relevanz(nachId.get(id)) === 'relevant';
 
-  const texte = (ae.ereignisse || [])
+  const modus = (id) => (nachId.get(id) || {}).modus;
+  const geaendert = (ae.ereignisse || [])
     .filter((e) => e.art !== 'Erstaufnahme' && e.zeitpunkt > ab && wichtig(e.regelwerk)).reverse();
+  // Eine überarbeitete eigene Zusammenfassung ist keine Rechtsänderung.
+  const eigene = geaendert.filter((e) => modus(e.regelwerk) === 'zusammenfassung');
+  const texte = geaendert.filter((e) => modus(e.regelwerk) !== 'zusammenfassung');
   // ESMA liefert dieselbe Meldung mehrfach; gezeigt wird jede Überschrift einmal.
   const gesehen = new Set();
   const frisch = alle.filter((m) => m.gefunden > ab && !gesehen.has(m.titel) && gesehen.add(m.titel));
@@ -62,6 +66,7 @@ async function neuesLaden(raum, nachId, name) {
       el('a', { href: '#/aenderungen' }, name(e.regelwerk)),
       el('span.punktzahl', ` ${umfang(e)}`))))
       : el('p.unterzeile', 'Kein als relevant eingestuftes Regelwerk hat sich geändert.'),
+    eigene.length ? el('p.unterzeile', el('a', { href: '#/aenderungen' }, `${eigene.length} eigene ${eigene.length === 1 ? 'Zusammenfassung' : 'Zusammenfassungen'}`), ' überarbeitet.') : null,
     el('h3', `Meldungen zu deinen Regelwerken (${passend.length})`),
     passend.length ? el('ul.schlicht', passend.slice(0, 5).map((m) => el('li',
       externURL(m.url) ? el('a', { href: externURL(m.url), target: '_blank', rel: 'noopener noreferrer' }, m.titel, ' ↗') : m.titel,
