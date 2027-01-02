@@ -7,9 +7,11 @@
 //!
 //! Befehle:
 //!   kompass abruf [--rw dora] [--erzwingen]   Quellen abrufen, Aenderungen uebernehmen
+//!   kompass abruf-bericht [--kurz]            letzten Lauf aus dem Protokoll zeigen
 //!   kompass index                             Suchindizes neu bauen
 //!   kompass pruefen                           Datenbestand auf Konsistenz pruefen
 
+mod abruflauf;
 mod bafin;
 mod cellar;
 mod gii;
@@ -21,6 +23,7 @@ mod suche;
 mod verweise;
 mod zusammenfassung;
 
+use abruflauf::{Ausgang, Laufbuch, Status};
 use anyhow::{Context, Result, bail};
 use chrono::{DateTime, Timelike, Utc};
 use modell::*;
@@ -48,7 +51,41 @@ fn lauf() -> Result<()> {
     let daten = daten_ordner(wert("--daten"))?;
 
     match befehl {
-        "abruf" => abruf(&daten, wert("--rw").as_deref(), schalter("--erzwingen")),
+        "abruf" => {
+            let nur = wert("--rw");
+            let schalter = schalter_lesen(schalter, nur.as_deref())?;
+            if args.iter().any(|a| a == "--wenn-faellig") && !laufbuch_laden(&daten)?.faellig(Utc::now()) {
+                println!(
+                    "Nicht faellig: In dieser Kalenderwoche steht schon ein vollstaendiger Lauf ohne \
+                     Fehler im Protokoll. Es wurde nichts abgerufen."
+                );
+                return Ok(());
+            }
+            abruf(
+                &daten,
+                nur.as_deref(),
+                schalter,
+                wert("--ausloeser").as_deref().unwrap_or("von Hand"),
+            )
+        }
+        "abruf-bericht" => {
+            let buch = laufbuch_laden(&daten)?;
+            let lauf = buch.laeufe.first().context("noch kein Abruf protokolliert")?;
+            if schalter("--kurz") {
+                println!("{}", lauf.kurz());
+            } else {
+                println!("{}", lauf.bericht());
+            }
+            Ok(())
+        }
+        "abruf-verwerfen" => {
+            let mut buch = laufbuch_laden(&daten)?;
+            let grund = wert("--grund").context("--grund <text> fehlt")?;
+            if !buch.verwerfen(&grund) {
+                bail!("noch kein Abruf protokolliert");
+            }
+            schreib_json(&daten.join(LAUFBUCH), &buch, true)
+        }
         "index" => {
             ableiten(&daten)?;
             Ok(())
@@ -59,7 +96,11 @@ fn lauf() -> Result<()> {
             wert("--ausloeser").as_deref().unwrap_or("von Hand"),
         ),
         "lernstand" => lernstand(&daten, schalter("--bestaetigen")),
-        "zusammenfassungen" => zusammenfassungen(&daten, wert("--rw").as_deref()),
+        "zusammenfassungen" => {
+            let nur = wert("--rw");
+            let schalter = schalter_lesen(schalter, nur.as_deref())?;
+            zusammenfassungen(&daten, nur.as_deref(), schalter.trotz_bremse)
+        }
         "verweise" => {
             let n = verweise_bauen(&daten)?;
             println!("{n} belegte Verweise gefunden.");
@@ -71,6 +112,10 @@ fn lauf() -> Result<()> {
                 "kompass <befehl>\n\
                  \n\
                    abruf [--rw <id>] [--erzwingen]  Quellen abrufen, neue Fassungen uebernehmen\n\
+                     --wenn-faellig                 nur, wenn diese Woche noch kein Lauf ohne Fehler steht\n\
+                     --trotz-bremse                 auffaellige Fassung nach Durchsicht doch uebernehmen (mit --rw)\n\
+                   abruf-bericht [--kurz]           letzten Abruf aus dem Protokoll zeigen\n\
+                   abruf-verwerfen --grund <text>   letzten Abruf im Protokoll als verworfen fuehren\n\
                    index                            Suchindizes und Verweise neu bauen\n\
                    verweise                         nur die Verweise aus den Texten sammeln\n\
                    screening [--nur-um 06:30]       Feeds, Seitenueberwachung und neue Rechtsakte\n\
@@ -107,10 +152,45 @@ fn leine_laden(daten: &Path) -> Result<netz::Leine> {
 
 // ----------------------------------------------------------------------- Abruf
 
-fn abruf(daten: &Path, nur: Option<&str>, erzwingen: bool) -> Result<()> {
+/// Protokoll der Abruflaeufe - Aufbau in `abruflauf.rs`, Erklaerung in `BETRIEB.md`.
+const LAUFBUCH: &str = "abruf-laeufe.json";
+
+fn laufbuch_laden(daten: &Path) -> Result<Laufbuch> {
+    let pfad = daten.join(LAUFBUCH);
+    if pfad.exists() { lies_json(&pfad) } else { Ok(Laufbuch::default()) }
+}
+
+/// Schalter, die bis in die Uebernahme durchgereicht werden.
+#[derive(Debug, Clone, Copy, Default)]
+struct Schalter {
+    /// Vorhandene Fassung mit dem aktuellen Parser neu schreiben.
+    erzwingen: bool,
+    /// Auffaellige Fassung nach Durchsicht trotzdem uebernehmen.
+    trotz_bremse: bool,
+}
+
+/// `--trotz-bremse` gilt nur fuer ein benanntes Regelwerk: Wer es loest, hat genau eine
+/// Fassung durchgesehen und soll nicht nebenbei alle anderen mit durchwinken.
+fn schalter_lesen(schalter: impl Fn(&str) -> bool, nur: Option<&str>) -> Result<Schalter> {
+    let s = Schalter {
+        erzwingen: schalter("--erzwingen"),
+        trotz_bremse: schalter("--trotz-bremse"),
+    };
+    if s.trotz_bremse && nur.is_none() {
+        bail!("--trotz-bremse braucht --rw <id>: uebernommen wird nur, was durchgesehen ist");
+    }
+    Ok(s)
+}
+
+/// Ruft alle aktiven Konnektoren ab. Faellt einer aus, laufen die uebrigen weiter; der
+/// Ausfall steht im Protokoll, und der Lauf endet am Schluss mit Fehler.
+fn abruf(daten: &Path, nur: Option<&str>, schalter: Schalter, ausloeser: &str) -> Result<()> {
     let liste: Quellenliste = lies_json(&daten.join("quellen.json"))?;
     let leine = leine_laden(daten)?;
-    let mut behandelt = 0;
+    // Vorab laden: ein unlesbares Protokoll soll auffallen, bevor etwas uebernommen ist.
+    let mut buch = laufbuch_laden(daten)?;
+    let start = jetzt();
+    let mut ergebnis: Vec<Ausgang> = Vec::new();
     for k in &liste.konnektoren {
         if k.aktiv == Some(false) {
             continue;
@@ -119,19 +199,45 @@ fn abruf(daten: &Path, nur: Option<&str>, erzwingen: bool) -> Result<()> {
             && k.regelwerk != n {
                 continue;
             }
-        behandelt += 1;
-        match k.typ.as_str() {
-            "cellar" => abruf_cellar(daten, &leine, k, erzwingen)?,
-            "gii" => abruf_gii(daten, &leine, k, erzwingen)?,
-            "bafin" => abruf_bafin(daten, &leine, k, erzwingen)?,
-            "oscal" => abruf_oscal(daten, &leine, k, erzwingen)?,
-            sonst => println!("[{}] Konnektortyp '{sonst}' noch nicht umgesetzt - uebersprungen", k.regelwerk),
-        }
+        ergebnis.push(abgesichert(&k.regelwerk, || match k.typ.as_str() {
+            "cellar" => abruf_cellar(daten, &leine, k, schalter),
+            "gii" => abruf_gii(daten, &leine, k, schalter),
+            "bafin" => abruf_bafin(daten, &leine, k, schalter),
+            "oscal" => abruf_oscal(daten, &leine, k, schalter),
+            sonst => bail!("Konnektortyp '{sonst}' ist aktiv, aber nicht umgesetzt"),
+        }));
     }
-    if behandelt == 0 {
-        println!("Kein passender Konnektor in quellen.json gefunden.");
+    // Gruen ohne Arbeit gibt es nicht: ein Tippfehler in --rw soll auffallen.
+    if ergebnis.is_empty() {
+        bail!("kein passender aktiver Konnektor in quellen.json - nichts abgerufen");
+    }
+
+    let lauf = abruflauf::Lauf::neu(start, jetzt(), ausloeser, nur.unwrap_or("alle"), ergebnis);
+    let (kurz, auffaellig) = (lauf.kurz(), lauf.fehler + lauf.zu_pruefen);
+    buch.eintragen(lauf);
+    schreib_json(&daten.join(LAUFBUCH), &buch, true)?;
+    println!("Abruf {kurz}");
+    if auffaellig > 0 {
+        bail!("{auffaellig} Regelwerke brauchen Aufmerksamkeit - Einzelheiten oben und in {LAUFBUCH}");
     }
     Ok(())
+}
+
+/// Fuehrt einen Abruf so aus, dass weder ein Fehler noch ein Absturz im Parser die
+/// uebrigen Regelwerke mitreisst.
+fn abgesichert(rw: &str, arbeit: impl FnOnce() -> Result<Ausgang>) -> Ausgang {
+    let grund = match std::panic::catch_unwind(std::panic::AssertUnwindSafe(arbeit)) {
+        Ok(Ok(a)) => {
+            if let (Status::ZuPruefen, Some(g)) = (a.status, &a.grund) {
+                eprintln!("[{rw}] ZU PRUEFEN, nicht uebernommen: {g}");
+            }
+            return a;
+        }
+        Ok(Err(e)) => format!("{e:#}"),
+        Err(_) => "Absturz beim Auswerten der Quelle (Einzelheiten im Ablaufprotokoll)".to_string(),
+    };
+    eprintln!("[{rw}] FEHLER: {grund}");
+    Ausgang::mit_grund(rw, Status::Fehler, grund)
 }
 
 /// Register eines Regelwerks laden und den ETag des letzten Laufs bestimmen.
@@ -151,7 +257,7 @@ fn register_laden(
     Ok((pfad, register, letzte, etag))
 }
 
-fn abruf_cellar(daten: &Path, leine: &netz::Leine, k: &Konnektor, erzwingen: bool) -> Result<()> {
+fn abruf_cellar(daten: &Path, leine: &netz::Leine, k: &Konnektor, schalter: Schalter) -> Result<Ausgang> {
     let rw = &k.regelwerk;
     let celex = k
         .celex
@@ -163,12 +269,12 @@ fn abruf_cellar(daten: &Path, leine: &netz::Leine, k: &Konnektor, erzwingen: boo
         k.sprachen.clone()
     };
     let leit = sprachen[0].clone();
-    let (_, _, _, etag) = register_laden(daten, rw, erzwingen)?;
+    let (_, _, _, etag) = register_laden(daten, rw, schalter.erzwingen)?;
 
     println!("[{rw}] CELEX {celex}, Sprachen {sprachen:?} - Abruf laeuft ...");
     let Some(haupt) = cellar::hole(leine, celex, &leit, etag.as_deref())? else {
         println!("[{rw}] unveraendert (ETag der Quelle stimmt) - nichts zu tun.");
-        return Ok(());
+        return Ok(Ausgang::neu(rw, Status::Unveraendert));
     };
 
     let geparst = cellar::parse(&haupt.koerper)?;
@@ -210,25 +316,25 @@ fn abruf_cellar(daten: &Path, leine: &netz::Leine, k: &Konnektor, erzwingen: boo
             knoten,
             sprachtexte,
         },
-        erzwingen,
+        schalter,
     )
 }
 
 /// Veroeffentlichungen der BaFin (Phase 2c). Der Volltext ist hier zulaessig -
 /// die Begruendung und der Quellenhinweis stehen in `bafin.rs`.
-fn abruf_bafin(daten: &Path, leine: &netz::Leine, k: &Konnektor, erzwingen: bool) -> Result<()> {
+fn abruf_bafin(daten: &Path, leine: &netz::Leine, k: &Konnektor, schalter: Schalter) -> Result<Ausgang> {
     let rw = &k.regelwerk;
     let url = k
         .url
         .as_deref()
         .with_context(|| format!("[{rw}] Konnektor 'bafin' ohne url"))?;
     let bauart = k.bauart.as_deref().unwrap_or("rundschreiben");
-    let (_, _, _, etag) = register_laden(daten, rw, erzwingen)?;
+    let (_, _, _, etag) = register_laden(daten, rw, schalter.erzwingen)?;
 
     println!("[{rw}] bafin.de ({bauart}) - Abruf laeuft ...");
     let Some(haupt) = bafin::hole(leine, url, etag.as_deref())? else {
         println!("[{rw}] unveraendert (ETag der Quelle stimmt) - nichts zu tun.");
-        return Ok(());
+        return Ok(Ausgang::neu(rw, Status::Unveraendert));
     };
     let geparst = bafin::parse(&haupt.html, bauart)?;
     println!(
@@ -257,23 +363,23 @@ fn abruf_bafin(daten: &Path, leine: &netz::Leine, k: &Konnektor, erzwingen: bool
             knoten: geparst.knoten,
             sprachtexte: vec![("de".to_string(), texte_aus(&geparst.texte))],
         },
-        erzwingen,
+        schalter,
     )
 }
 
 /// OSCAL-Kataloge (NIST SP 800-53). Gemeinfrei, Volltext zulaessig - siehe `oscal.rs`.
-fn abruf_oscal(daten: &Path, leine: &netz::Leine, k: &Konnektor, erzwingen: bool) -> Result<()> {
+fn abruf_oscal(daten: &Path, leine: &netz::Leine, k: &Konnektor, schalter: Schalter) -> Result<Ausgang> {
     let rw = &k.regelwerk;
     let url = k
         .url
         .as_deref()
         .with_context(|| format!("[{rw}] Konnektor 'oscal' ohne url"))?;
-    let (_, _, _, etag) = register_laden(daten, rw, erzwingen)?;
+    let (_, _, _, etag) = register_laden(daten, rw, schalter.erzwingen)?;
 
     println!("[{rw}] OSCAL-Katalog - Abruf laeuft ...");
     let Some(haupt) = oscal::hole(leine, url, etag.as_deref())? else {
         println!("[{rw}] unveraendert (ETag der Quelle stimmt) - nichts zu tun.");
-        return Ok(());
+        return Ok(Ausgang::neu(rw, Status::Unveraendert));
     };
     let geparst = oscal::parse(&haupt.json)?;
     println!(
@@ -302,17 +408,17 @@ fn abruf_oscal(daten: &Path, leine: &netz::Leine, k: &Konnektor, erzwingen: bool
             knoten: geparst.knoten,
             sprachtexte: vec![("en".to_string(), texte_aus(&geparst.texte))],
         },
-        erzwingen,
+        schalter,
     )
 }
 
-fn abruf_gii(daten: &Path, leine: &netz::Leine, k: &Konnektor, erzwingen: bool) -> Result<()> {
+fn abruf_gii(daten: &Path, leine: &netz::Leine, k: &Konnektor, schalter: Schalter) -> Result<Ausgang> {
     let rw = &k.regelwerk;
     let kennung = k
         .kennung
         .as_deref()
         .with_context(|| format!("[{rw}] Konnektor 'gii' ohne kennung"))?;
-    let (_, _, _, etag) = register_laden(daten, rw, erzwingen)?;
+    let (_, _, _, etag) = register_laden(daten, rw, schalter.erzwingen)?;
 
     let auswahl = if k.paragraphen.is_empty() {
         String::from("ganzes Gesetz")
@@ -322,7 +428,7 @@ fn abruf_gii(daten: &Path, leine: &netz::Leine, k: &Konnektor, erzwingen: bool) 
     println!("[{rw}] gesetze-im-internet.de/{kennung} ({auswahl}) - Abruf laeuft ...");
     let Some(haupt) = gii::hole(leine, kennung, etag.as_deref())? else {
         println!("[{rw}] unveraendert (ETag der Quelle stimmt) - nichts zu tun.");
-        return Ok(());
+        return Ok(Ausgang::neu(rw, Status::Unveraendert));
     };
 
     let geparst = gii::parse(&haupt.xml, &k.paragraphen)?;
@@ -365,7 +471,7 @@ fn abruf_gii(daten: &Path, leine: &netz::Leine, k: &Konnektor, erzwingen: bool) 
             knoten: geparst.knoten,
             sprachtexte: vec![("de".to_string(), texte_aus(&geparst.texte))],
         },
-        erzwingen,
+        schalter,
     )
 }
 
@@ -384,7 +490,11 @@ struct Uebernahme {
 /// Vergleicht mit dem Bestand und legt bei Bedarf eine neue Fassung an.
 /// Hier laufen CELLAR und gesetze-im-internet.de zusammen - die Versionslogik
 /// ist fuer beide dieselbe und soll es bleiben.
-fn uebernehmen(daten: &Path, u: Uebernahme, erzwingen: bool) -> Result<()> {
+///
+/// Faellt die neue Fassung durch die Bremse, wird **nichts** geschrieben, auch kein ETag:
+/// So holt der naechste Lauf die Quelle erneut, und der Befund verschwindet nicht von selbst.
+fn uebernehmen(daten: &Path, u: Uebernahme, schalter: Schalter) -> Result<Ausgang> {
+    let erzwingen = schalter.erzwingen;
     let rw = &u.rw;
     let (reg_pfad, mut register, letzte, _) = register_laden(daten, rw, erzwingen)?;
     let (leitsprache, texte) = u
@@ -407,16 +517,22 @@ fn uebernehmen(daten: &Path, u: Uebernahme, erzwingen: bool) -> Result<()> {
 
     if let Some(l) = &letzte {
         if l.hash == gesamt && !neuschreiben {
-            println!(
-                "[{rw}] Text unveraendert (Fassung {}, {} Fundstellen). ETag wird nachgefuehrt.",
-                l.id,
-                texte.len()
-            );
-            let n = register.fassungen.len() - 1;
-            register.fassungen[n].etag = u.etag.clone();
-            register.fassungen[n].abgerufen = jetzt();
-            schreib_json(&reg_pfad, &register, true)?;
-            return Ok(());
+            println!("[{rw}] Text unveraendert (Fassung {}, {} Fundstellen).", l.id, texte.len());
+            // Nur ein neuer ETag wird nachgefuehrt, er spart kuenftige Volltextabrufe. Die
+            // Abrufzeit bleibt die der Fassung: wann zuletzt geprueft wurde, steht im
+            // Laufprotokoll. Sonst schriebe jeder Lauf bei Quellen ohne ETag (BaFin)
+            // eine Datei neu, in der sich nur die Uhrzeit geaendert hat.
+            if l.etag != u.etag {
+                let n = register.fassungen.len() - 1;
+                register.fassungen[n].etag = u.etag.clone();
+                schreib_json(&reg_pfad, &register, true)?;
+            }
+            return Ok(Ausgang::neu(rw, Status::Unveraendert));
+        }
+        if !schalter.trotz_bremse
+            && let Some(grund) = auffaelligkeit(daten, l, &u)?
+        {
+            return Ok(Ausgang::mit_grund(rw, Status::ZuPruefen, grund));
         }
         if neuschreiben && l.hash != gesamt {
             println!(
@@ -470,7 +586,7 @@ fn uebernehmen(daten: &Path, u: Uebernahme, erzwingen: bool) -> Result<()> {
         schreib_json(&reg_pfad, &register, true)?;
         println!("[{rw}] Fassung {fassung_id} neu erzeugt: {} Fundstellen.", texte.len());
         ableiten(daten)?;
-        return Ok(());
+        return Ok(Ausgang { fassung: Some(fassung_id), ..Ausgang::neu(rw, Status::NeuErzeugt) });
     }
 
     // Aenderungsereignis gegen die Vorfassung.
@@ -532,11 +648,70 @@ fn uebernehmen(daten: &Path, u: Uebernahme, erzwingen: bool) -> Result<()> {
         ereignis.geaendert.len(),
         ereignis.entfallen.len()
     );
+    let ausgang = Ausgang {
+        fassung: Some(fassung_id),
+        neu: ereignis.neu.len(),
+        geaendert: ereignis.geaendert.len(),
+        entfallen: ereignis.entfallen.len(),
+        ..Ausgang::neu(rw, Status::Geaendert)
+    };
     log.ereignisse.push(ereignis);
     schreib_json(&log_pfad, &log, true)?;
 
     ableiten(daten)?;
-    Ok(())
+    Ok(ausgang)
+}
+
+/// Plausibilitaetsbremse: Was spricht dagegen, diese Fassung unbesehen zu uebernehmen?
+/// Geprueft wird jede Sprache gegen die Vorfassung (Schwellen in `abruflauf.rs`) und
+/// ob eine entfallende Fundstelle noch redaktionell gebraucht wird.
+fn auffaelligkeit(daten: &Path, alt: &Fassung, u: &Uebernahme) -> Result<Option<String>> {
+    let ordner = daten.join("rw").join(&u.rw).join(&alt.id);
+    let struktur: Struktur = lies_json(&ordner.join("struktur.json"))?;
+    for sprache in &struktur.sprachen {
+        let pfad = ordner.join(format!("text-{sprache}.json"));
+        if !pfad.exists() {
+            continue;
+        }
+        let Some((_, neu)) = u.sprachtexte.iter().find(|(s, _)| s == sprache) else {
+            return Ok(Some(format!("Sprachfassung '{sprache}' fehlt, Vorfassung {} hatte sie", alt.id)));
+        };
+        if let Some(g) = abruflauf::bremse(&lies_json(&pfad)?, neu) {
+            return Ok(Some(format!("{g}, Sprache {sprache}, verglichen mit Fassung {}", alt.id)));
+        }
+    }
+
+    // Themen, Beziehungen und Matrizen nennen einzelne Pfade. Verschwindet einer davon,
+    // schluege `pruefen` erst nach der Uebernahme an - und hielte damit die Aenderungen
+    // aller anderen Regelwerke auf. Deshalb hier, je Regelwerk.
+    let (mut vorher, mut nachher) = (BTreeSet::new(), BTreeSet::new());
+    sammle_alle_pfade(&struktur.knoten, &mut vorher);
+    sammle_alle_pfade(&u.knoten, &mut nachher);
+    let mut verwaist = Vec::new();
+    for datei in ["themenzuordnung.json", "beziehungen.json", "meldepflichten.json", "rollen.json"] {
+        let pfad = daten.join(datei);
+        if !pfad.exists() {
+            continue;
+        }
+        let mut bezuege = BTreeSet::new();
+        abruflauf::bezugspfade(&lies_json(&pfad)?, &u.rw, &mut bezuege);
+        verwaist.extend(
+            bezuege
+                .iter()
+                .filter(|p| vorher.contains(*p) && !nachher.contains(*p))
+                .map(|p| format!("{p} ({datei})")),
+        );
+    }
+    if verwaist.is_empty() {
+        return Ok(None);
+    }
+    let mehr = verwaist.len().saturating_sub(8);
+    verwaist.truncate(8);
+    Ok(Some(format!(
+        "entfallene Fundstellen werden redaktionell noch gebraucht: {}{}",
+        verwaist.join(", "),
+        if mehr > 0 { format!(" und {mehr} weitere") } else { String::new() }
+    )))
 }
 
 /// Bloecke eines Parsers in Fundstellen mit Hash umwandeln.
@@ -553,7 +728,10 @@ fn texte_aus(roh: &BTreeMap<String, Vec<Block>>) -> Textdatei {
 /// Uebernimmt die Zusammenfassungen aus `daten/zusammenfassungen/*.json` in den
 /// Bestand - in derselben Form wie Originaltexte, damit Viewer, Suche und
 /// Mappings ohne Sonderweg damit arbeiten.
-fn zusammenfassungen(daten: &Path, nur: Option<&str>) -> Result<()> {
+///
+/// Was schon wortgleich im Bestand steht, wird uebergangen - der geplante Lauf ruft
+/// diesen Befehl jede Woche auf und soll nicht 24 Werke mit neuer Uhrzeit schreiben.
+fn zusammenfassungen(daten: &Path, nur: Option<&str>, trotz_bremse: bool) -> Result<()> {
     let ordner = daten.join("zusammenfassungen");
     if !ordner.is_dir() {
         println!("Kein Ordner daten/zusammenfassungen - nichts zu tun.");
@@ -565,7 +743,8 @@ fn zusammenfassungen(daten: &Path, nur: Option<&str>) -> Result<()> {
         .collect();
     dateien.sort();
 
-    let mut behandelt = 0;
+    let (mut behandelt, mut unveraendert) = (0, 0);
+    let mut fehler: Vec<String> = Vec::new();
     for pfad in dateien {
         let d = zusammenfassung::lies(&pfad)?;
         if let Some(n) = nur
@@ -573,7 +752,19 @@ fn zusammenfassungen(daten: &Path, nur: Option<&str>) -> Result<()> {
                 continue;
             }
         behandelt += 1;
-        let g = zusammenfassung::bauen(&d)?;
+        let g = match zusammenfassung::bauen(&d) {
+            Ok(g) => g,
+            Err(e) => {
+                fehler.push(format!("{e:#}"));
+                continue;
+            }
+        };
+        let (_, _, letzte, _) = register_laden(daten, &d.regelwerk, false)?;
+        if let Some(l) = &letzte
+            && zusammenfassung_steht(daten, &d.regelwerk, l, &g)? {
+                unveraendert += 1;
+                continue;
+            }
         println!(
             "[{}] {} Eintraege, Bezugsfassung {} - wird uebernommen ...",
             d.regelwerk,
@@ -586,10 +777,8 @@ fn zusammenfassungen(daten: &Path, nur: Option<&str>) -> Result<()> {
         // nennt, welche Eintraege neu, geaendert oder entfallen sind. Sonst waere
         // der Fortschritt einer Zusammenfassung nicht nachvollziehbar - und die
         // Pruefhinweise im Lernbereich bekaemen nie einen Anlass.
-        let (_, register, letzte, _) = register_laden(daten, &d.regelwerk, false)?;
-        let _ = register;
         let gleicher_stand = letzte.as_ref().is_some_and(|l| l.id == g.stand);
-        uebernehmen(
+        let ausgang = uebernehmen(
             daten,
             Uebernahme {
                 rw: d.regelwerk.clone(),
@@ -601,13 +790,51 @@ fn zusammenfassungen(daten: &Path, nur: Option<&str>) -> Result<()> {
                 knoten: g.struktur.knoten,
                 sprachtexte: vec![("de".to_string(), g.texte)],
             },
-            gleicher_stand,
-        )?;
+            Schalter { erzwingen: gleicher_stand, trotz_bremse },
+        );
+        match ausgang {
+            Ok(a) if a.status == Status::ZuPruefen => fehler.push(format!(
+                "[{}] zu pruefen, nicht uebernommen: {} (nach Durchsicht: --rw {} --trotz-bremse)",
+                a.regelwerk,
+                a.grund.unwrap_or_default(),
+                a.regelwerk
+            )),
+            Ok(_) => {}
+            Err(e) => fehler.push(format!("{e:#}")),
+        }
     }
     if behandelt == 0 {
         println!("Keine passende Zusammenfassung gefunden.");
     }
+    if unveraendert > 0 {
+        println!("{unveraendert} Zusammenfassungen stehen schon so im Bestand.");
+    }
+    if !fehler.is_empty() {
+        bail!("{}", fehler.join("\n"));
+    }
     Ok(())
+}
+
+/// Steht diese Zusammenfassung schon genau so im Bestand - Stand, Text, Gliederung, Quelle?
+fn zusammenfassung_steht(
+    daten: &Path,
+    rw: &str,
+    letzte: &Fassung,
+    g: &zusammenfassung::Gebaut,
+) -> Result<bool> {
+    if letzte.id != g.stand || letzte.hash != gesamthash(&g.texte) {
+        return Ok(false);
+    }
+    let pfad = daten.join("rw").join(rw).join(&letzte.id).join("struktur.json");
+    if !pfad.exists() {
+        return Ok(false);
+    }
+    let alt: Struktur = lies_json(&pfad)?;
+    let wert = |k: &[Knoten], q: &Quelle| -> Result<(serde_json::Value, serde_json::Value)> {
+        Ok((serde_json::to_value(k)?, serde_json::to_value(q)?))
+    };
+    Ok(wert(&alt.knoten, &alt.quelle)? == wert(&g.struktur.knoten, &g.quelle)?
+        && serde_json::to_value(&letzte.quelle)? == serde_json::to_value(&g.quelle)?)
 }
 
 // ------------------------------------------------------------------ Lernstand
@@ -673,13 +900,12 @@ fn lernstand(daten: &Path, bestaetigen: bool) -> Result<()> {
     } else {
         serde_json::json!({ "eintraege": [] })
     };
-    let mut bekannt: BTreeMap<String, (String, String)> = BTreeMap::new(); // schluessel -> (hash, seit)
+    // schluessel -> (hash, status, seit)
+    let mut bekannt: BTreeMap<String, (String, String, String)> = BTreeMap::new();
     for e in alt["eintraege"].as_array().unwrap_or(&vec![]) {
         if let (Some(s), Some(h)) = (e["schluessel"].as_str(), e["hash"].as_str()) {
-            bekannt.insert(
-                s.to_string(),
-                (h.to_string(), e["seit"].as_str().unwrap_or("").to_string()),
-            );
+            let feld = |n: &str| e[n].as_str().unwrap_or("").to_string();
+            bekannt.insert(s.to_string(), (h.to_string(), feld("status"), feld("seit")));
         }
     }
 
@@ -697,7 +923,16 @@ fn lernstand(daten: &Path, bestaetigen: bool) -> Result<()> {
                 neu += 1;
                 ("erfasst", h.clone())
             }
-            (Some(h), Some((alt_hash, _))) if h == alt_hash => ("aktuell", h.clone()),
+            // "zu pruefen" bleibt stehen, bis jemand bestaetigt. Der neue Hash ist schon
+            // gemerkt - ohne diese Zeile waere die Markierung beim naechsten Lauf weg,
+            // also nach einer Woche, ohne dass jemand die Lektion angesehen hat.
+            (Some(h), Some((alt_hash, status, _)))
+                if h == alt_hash && status == "zu pruefen" && !bestaetigen =>
+            {
+                geaendert += 1;
+                ("zu pruefen", h.clone())
+            }
+            (Some(h), Some((alt_hash, _, _))) if h == alt_hash => ("aktuell", h.clone()),
             (Some(h), Some(_)) => {
                 geaendert += 1;
                 if bestaetigen {
@@ -707,6 +942,10 @@ fn lernstand(daten: &Path, bestaetigen: bool) -> Result<()> {
                 }
             }
         };
+        let seit = match bekannt.get(&schluessel) {
+            Some((h, s, seit)) if *h == wert && s == status && !seit.is_empty() => seit.clone(),
+            _ => jetzt(),
+        };
         eintraege.push(serde_json::json!({
             "schluessel": schluessel,
             "datei": datei,
@@ -715,11 +954,11 @@ fn lernstand(daten: &Path, bestaetigen: bool) -> Result<()> {
             "pfad": pfad,
             "hash": wert,
             "status": status,
-            "seit": jetzt(),
+            "seit": seit,
         }));
     }
 
-    schreib_json(
+    schreib_abgeleitet(
         &stand_pfad,
         &serde_json::json!({
             "gebaut": jetzt(),
@@ -1342,7 +1581,7 @@ fn verweise_bauen(daten: &Path) -> Result<usize> {
         *paare.entry(format!("{}|{}", v.von.rw, v.nach.rw)).or_insert(0) += 1;
     }
 
-    schreib_json(
+    schreib_abgeleitet(
         &daten.join("verweise.json"),
         &serde_json::json!({
             "gebaut": jetzt(),
@@ -1413,12 +1652,12 @@ fn alle_indizes(daten: &Path) -> Result<usize> {
             gebaut += 1;
         }
     }
-    schreib_json(
+    schreib_abgeleitet(
         &daten.join("suchindex.json"),
         &serde_json::json!({ "gebaut": jetzt(), "indizes": liste }),
         true,
     )?;
-    schreib_json(
+    schreib_abgeleitet(
         &daten.join("bestand.json"),
         &serde_json::json!({ "gebaut": jetzt(), "bestand": bestand }),
         true,
@@ -1810,6 +2049,31 @@ fn schreib_json<T: serde::Serialize>(p: &Path, wert: &T, schoen: bool) -> Result
     Ok(())
 }
 
+/// Schreibt eine abgeleitete Datei nur, wenn sich ausser `gebaut` und dem ETag etwas
+/// geaendert hat. Sonst erzeugte jeder Lauf einen Commit ueber lauter Uhrzeiten - bei
+/// `verweise.json` je zwei Megabyte.
+fn schreib_abgeleitet(p: &Path, wert: &serde_json::Value, schoen: bool) -> Result<()> {
+    fn ohne_fluechtiges(v: &mut serde_json::Value) {
+        match v {
+            serde_json::Value::Object(o) => {
+                o.retain(|k, _| k != "gebaut" && k != "etag");
+                o.values_mut().for_each(ohne_fluechtiges);
+            }
+            serde_json::Value::Array(a) => a.iter_mut().for_each(ohne_fluechtiges),
+            _ => {}
+        }
+    }
+    if let Ok(mut alt) = lies_json::<serde_json::Value>(p) {
+        let mut neu = wert.clone();
+        ohne_fluechtiges(&mut alt);
+        ohne_fluechtiges(&mut neu);
+        if alt == neu {
+            return Ok(());
+        }
+    }
+    schreib_json(p, wert, schoen)
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -1863,5 +2127,182 @@ mod tests {
     fn zeitangabe_wird_gelesen() {
         assert_eq!(minuten_des_tages("06:30").unwrap(), 390);
         assert!(minuten_des_tages("halbsieben").is_err());
+    }
+
+    // ------------------------------------------- Uebernahme, Bremse, Absicherung
+
+    /// Datenordner im Temp-Verzeichnis, der am Ende wieder verschwindet.
+    struct Ordner(PathBuf);
+
+    impl Drop for Ordner {
+        fn drop(&mut self) {
+            let _ = std::fs::remove_dir_all(&self.0);
+        }
+    }
+
+    impl Ordner {
+        fn neu(name: &str) -> Ordner {
+            let p = std::env::temp_dir().join(format!("kompass-unit-{name}-{}", std::process::id()));
+            let _ = std::fs::remove_dir_all(&p);
+            std::fs::create_dir_all(&p).unwrap();
+            std::fs::write(p.join("regelwerke.json"), r#"{"regelwerke":[]}"#).unwrap();
+            Ordner(p)
+        }
+
+        fn register(&self) -> Fassungsregister {
+            lies_json(&self.0.join("rw/probe/fassungen.json")).unwrap()
+        }
+
+        /// Alle Dateien samt Inhalt - um "nichts angefasst" woertlich zu pruefen.
+        fn inhalt(&self) -> BTreeMap<PathBuf, Vec<u8>> {
+            fn rein(p: &Path, aus: &mut BTreeMap<PathBuf, Vec<u8>>) {
+                for e in std::fs::read_dir(p).unwrap() {
+                    let p = e.unwrap().path();
+                    if p.is_dir() {
+                        rein(&p, aus);
+                    } else {
+                        aus.insert(p.clone(), std::fs::read(&p).unwrap());
+                    }
+                }
+            }
+            let mut aus = BTreeMap::new();
+            rein(&self.0, &mut aus);
+            aus
+        }
+    }
+
+    /// Ergebnis eines Abrufs mit den Fragen `von..bis`, wie ihn die DORA-FAQ liefert:
+    /// kein ETag, der Stand ist der Zeitpunkt des Abrufs.
+    fn lieferung(von: usize, bis: usize, stand: &str, sprachen: &[&str]) -> Uebernahme {
+        let roh: BTreeMap<String, Vec<Block>> = (von..bis)
+            .map(|i| (format!("frage_{i}"), vec![Block::P { t: format!("Antwort auf Frage {i}") }]))
+            .collect();
+        Uebernahme {
+            rw: "probe".into(),
+            quelle: Quelle {
+                name: "Probe".into(),
+                url: "https://beispiel.test/faq".into(),
+                celex: None,
+                hinweis: "Test".into(),
+            },
+            etag: None,
+            stand: Some(stand.into()),
+            knoten: (von..bis)
+                .map(|i| Knoten {
+                    id: format!("frage_{i}"),
+                    art: Art::Artikel,
+                    nummer: Some(i.to_string()),
+                    bez: None,
+                    titel: BTreeMap::new(),
+                    pfad: Some(format!("frage/{i}")),
+                    text: true,
+                    kinder: Vec::new(),
+                })
+                .collect(),
+            sprachtexte: sprachen.iter().map(|s| (s.to_string(), texte_aus(&roh))).collect(),
+        }
+    }
+
+    const NORMAL: Schalter = Schalter { erzwingen: false, trotz_bremse: false };
+
+    #[test]
+    fn unveraenderter_abruf_ohne_etag_schreibt_keine_datei() {
+        // Der Fall der DORA-FAQ: Die Fassungskennung kann das Abrufdatum sein. Spaeteres
+        // Datum, gleicher Text - es entsteht weder eine Fassung noch eine neue Uhrzeit.
+        let o = Ordner::neu("faq");
+        let a = uebernehmen(&o.0, lieferung(1, 46, "2026-10-02T05:35:10Z", &["de"]), NORMAL).unwrap();
+        assert_eq!((a.status, a.fassung.as_deref()), (Status::Geaendert, Some("2026-10-02")));
+        let vorher = o.inhalt();
+        for stand in ["2026-10-09T05:35:10Z", "Fri, 16 Oct 2026 05:35:10 GMT"] {
+            let a = uebernehmen(&o.0, lieferung(1, 46, stand, &["de"]), NORMAL).unwrap();
+            assert_eq!(a.status, Status::Unveraendert);
+        }
+        ableiten(&o.0).unwrap();
+        assert!(vorher == o.inhalt(), "kein Byte darf sich geaendert haben");
+    }
+
+    #[test]
+    fn neuer_etag_wird_gemerkt_ohne_neue_fassung() {
+        let o = Ordner::neu("etag");
+        uebernehmen(&o.0, lieferung(1, 11, "2026-10-02T00:00:00Z", &["de"]), NORMAL).unwrap();
+        let abgerufen = o.register().fassungen[0].abgerufen.clone();
+        let mut u = lieferung(1, 11, "2026-10-09T00:00:00Z", &["de"]);
+        u.etag = Some("\"neu\"".into());
+        assert_eq!(uebernehmen(&o.0, u, NORMAL).unwrap().status, Status::Unveraendert);
+        let r = o.register();
+        assert_eq!(r.fassungen.len(), 1);
+        assert_eq!(r.fassungen[0].etag.as_deref(), Some("\"neu\""));
+        assert_eq!(r.fassungen[0].abgerufen, abgerufen);
+    }
+
+    #[test]
+    fn bremse_laesst_den_bestand_unberuehrt_bis_jemand_entscheidet() {
+        let o = Ordner::neu("bremse");
+        uebernehmen(&o.0, lieferung(1, 41, "2026-10-02T00:00:00Z", &["de"]), NORMAL).unwrap();
+        let vorher = o.inhalt();
+        let halb = || lieferung(1, 21, "2026-10-09T00:00:00Z", &["de"]);
+
+        let a = uebernehmen(&o.0, halb(), NORMAL).unwrap();
+        assert_eq!(a.status, Status::ZuPruefen);
+        assert!(a.grund.unwrap().contains("20 von 40"));
+        // Auch --erzwingen ueberschreibt nicht: Parserfehler treffen dort genauso.
+        let erzwungen = Schalter { erzwingen: true, trotz_bremse: false };
+        assert_eq!(uebernehmen(&o.0, halb(), erzwungen).unwrap().status, Status::ZuPruefen);
+        assert!(vorher == o.inhalt(), "nichts geschrieben, auch kein halber Ordner");
+
+        let a = uebernehmen(&o.0, halb(), Schalter { trotz_bremse: true, ..NORMAL }).unwrap();
+        assert_eq!((a.status, a.entfallen), (Status::Geaendert, 20));
+        assert_eq!(o.register().fassungen.len(), 2);
+    }
+
+    #[test]
+    fn bremse_prueft_jede_sprache() {
+        let o = Ordner::neu("sprache");
+        uebernehmen(&o.0, lieferung(1, 41, "2026-10-02T00:00:00Z", &["de", "en"]), NORMAL).unwrap();
+        // Die zweite Sprache fehlt ganz ...
+        let a = uebernehmen(&o.0, lieferung(1, 42, "2026-10-09T00:00:00Z", &["de"]), NORMAL).unwrap();
+        assert!(a.grund.unwrap().contains("Sprachfassung 'en' fehlt"));
+        // ... oder kommt nur zur Haelfte an.
+        let mut u = lieferung(1, 42, "2026-10-09T00:00:00Z", &["de", "en"]);
+        u.sprachtexte[1].1.retain(|id, _| id.len() < "frage_10".len());
+        let a = uebernehmen(&o.0, u, NORMAL).unwrap();
+        assert!(a.grund.unwrap().contains("Sprache en"));
+    }
+
+    #[test]
+    fn bremse_schuetzt_redaktionell_genutzte_fundstellen() {
+        // Eine einzelne entfallene Frage liegt unter jeder Schwelle - aber eine
+        // Themenzuordnung zeigt darauf, und `pruefen` schluege danach an.
+        let o = Ordner::neu("bezug");
+        uebernehmen(&o.0, lieferung(1, 41, "2026-10-02T00:00:00Z", &["de"]), NORMAL).unwrap();
+        let zuordnung = |pfad: &str| {
+            let t = format!(r#"{{"zuordnungen":[{{"rw":"probe","pfad":"{pfad}"}}]}}"#);
+            std::fs::write(o.0.join("themenzuordnung.json"), t).unwrap();
+        };
+        let neu = || lieferung(2, 42, "2026-10-09T00:00:00Z", &["de"]);
+        zuordnung("frage/1");
+        let a = uebernehmen(&o.0, neu(), NORMAL).unwrap();
+        assert_eq!(a.status, Status::ZuPruefen);
+        assert!(a.grund.unwrap().contains("frage/1 (themenzuordnung.json)"));
+        zuordnung("frage/7");
+        assert_eq!(uebernehmen(&o.0, neu(), NORMAL).unwrap().status, Status::Geaendert);
+    }
+
+    #[test]
+    fn fehler_und_absturz_werden_zur_protokollzeile() {
+        let a = abgesichert("vag", || bail!("503"));
+        assert_eq!((a.status, a.grund.as_deref()), (Status::Fehler, Some("503")));
+        let a = abgesichert("vag", || panic!("Parser stolpert"));
+        assert_eq!(a.status, Status::Fehler);
+        assert!(a.grund.unwrap().contains("Absturz"));
+        let a = abgesichert("vag", || Ok(Ausgang::neu("vag", Status::Unveraendert)));
+        assert_eq!(a.status, Status::Unveraendert);
+    }
+
+    #[test]
+    fn durchwinken_nur_fuer_ein_benanntes_regelwerk() {
+        assert!(schalter_lesen(|s| s == "--trotz-bremse", None).is_err());
+        assert!(schalter_lesen(|s| s == "--trotz-bremse", Some("vag")).unwrap().trotz_bremse);
+        assert!(!schalter_lesen(|_| false, None).unwrap().trotz_bremse);
     }
 }
