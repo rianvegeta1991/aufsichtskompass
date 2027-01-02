@@ -57,7 +57,7 @@
     ]
   },
   "002.002": {
-    "h": "50f48ebc6a885b18dfe8f86405197505",
+    "h": "489c690fb8e3695fe01a2d6cd73c8401",
     "b": [
       {
         "art": "p",
@@ -69,13 +69,17 @@
           {
             "m": "",
             "t": "Zahl der Finanzunternehmen einer in Artikel 2 Absatz 1 der Verordnung (EU) 2022/2554 genannten Kategorie von Finanzunternehmen, für die IKT-Dienstleistungen zur Unterstützung kritischer oder wichtiger Funktionen der Finanzunternehmen von ein und demselben IKT-Drittdienstleister erbracht werden"
+          },
+          {
+            "m": "",
+            "t": "Gesamtzahl der Finanzunternehmen einer in Artikel 2 Absatz 1 der Verordnung (EU) 2022/2554 genannten Kategorie von Finanzunternehmen"
           }
         ]
       }
     ]
   },
   "002.003": {
-    "h": "11cdf1c799b38337bc081f84499abba2",
+    "h": "2a3207498b4bf8d39ac6c4d2db9a3eba",
     "b": [
       {
         "art": "p",
@@ -87,6 +91,10 @@
           {
             "m": "",
             "t": "Gesamtwert der Vermögenswerte der Finanzunternehmen einer in Artikel 2 Absatz 1 der Verordnung (EU) 2022/2554 genannten Kategorie von Finanzunternehmen, für die IKT-Dienstleistungen zur Unterstützung kritischer oder wichtiger Funktionen der Finanzunternehmen von ein und demselben IKT-Drittdienstleister erbracht werden"
+          },
+          {
+            "m": "",
+            "t": "Gesamtwert der Vermögenswerte aller EU-Finanzunternehmen derselben in Artikel 2 Absatz 1 der Verordnung (EU) 2022/2554 genannten Kategorie"
           }
         ]
       }
@@ -234,7 +242,7 @@
     ]
   },
   "005.002": {
-    "h": "1a2e370d623f72a6ffde4772da4ad887",
+    "h": "c52e31142a51dde3ceb6a5586afdc5ef",
     "b": [
       {
         "art": "p",
@@ -246,13 +254,17 @@
           {
             "m": "",
             "t": "Zahl der Finanzunternehmen einer in Artikel 2 Absatz 1 der Verordnung (EU) 2022/2554 genannten Kategorie von Finanzunternehmen für die kein alternativer IKT-Drittdienstleister mit der erforderlichen Kapazität für die Erbringung derselben Art von IKT-Dienstleistungen zur Unterstützung kritischer oder wichtiger Funktionen von Finanzunternehmen zur Verfügung steht, wie sie vom betreffenden IKT-Drittdienstleister erbracht werden"
+          },
+          {
+            "m": "",
+            "t": "Gesamtzahl der Finanzunternehmen dieser in Artikel 2 Absatz 1 der Verodnung (EU) 2022/2554 genannten Kategorie von Finanzunternehmen"
           }
         ]
       }
     ]
   },
   "005.003": {
-    "h": "d2c38281ef11f5e4913429b4a6864d75",
+    "h": "ca5f2ac838899e408e4e23a9013aa466",
     "b": [
       {
         "art": "p",
@@ -264,6 +276,10 @@
           {
             "m": "",
             "t": "Zahl der Finanzunternehmen einer in Artikel 2 Absatz 1 der Verordnung (EU) 2022/2554 genannten Kategorie von Finanzunternehmen, für die es höchst schwierig ist,eine vom betreffenden IKT-Drittdienstleister erbrachte IKT-Dienstleistung zur Unterstützung kritischer oder wichtiger Funktionen von Finanzunternehmen zu einem anderen IKT-Drittdienstleister zu migrieren"
+          },
+          {
+            "m": "",
+            "t": "Gesamtzahl der EU-Finanzunternehmen dieser in Artikel 2 Absatz 1 der Verodnung (EU) 2022/2554 genannten Kategorie von Finanzunternehmen"
           }
         ]
       }

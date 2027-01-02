@@ -88,6 +88,20 @@ pub struct Muster {
     artikel: Regex,
     paragraf: Regex,
     rechtsakt: Regex,
+    /// Andere Quellen ohne Nummer: Vertraege, Charta, "jener Verordnung".
+    fremd: Regex,
+    /// Aenderungsbefehl - "Artikel 26" meint dort den geaenderten Rechtsakt.
+    befehl: Regex,
+}
+
+/// Wohin zeigt "Artikel N"?
+enum Ziel {
+    /// Kein anderer Rechtsakt genannt - das eigene Regelwerk.
+    Eigenes,
+    Anderes(String),
+    /// Ein anderer Rechtsakt, der nicht im Katalog steht. Dann gibt es keinen Verweis:
+    /// Bis v1.19 wurde daraus faelschlich ein Verweis auf das eigene Regelwerk.
+    Unbekannt,
 }
 
 impl Muster {
@@ -96,9 +110,15 @@ impl Muster {
             artikel: Regex::new(r"Artikel\s+(\d{1,3}[a-z]?)(?:\s+Absatz\s+(\d{1,3}[a-z]?))?").unwrap(),
             paragraf: Regex::new(r"§\s*(\d{1,3}[a-z]?)(?:\s+Absatz\s+(\d{1,3}[a-z]?))?").unwrap(),
             rechtsakt: Regex::new(
-                r"(?:Verordnung|Richtlinie)\s+\(E[UG]\)\s+(?:Nr\.\s*)?(\d{1,4}/\d{2,4})",
+                r"(?:[Vv]erordnung(?:en)?|[Rr]ichtlinien?|[Bb]eschluss(?:es)?)\s+(?:\((?:E[UG]|EWG|Euratom)[^)]{0,12}\)\s+)?(?:Nr\.\s*)?(\d{1,4}/\d{1,4})",
             )
             .unwrap(),
+            fremd: Regex::new(
+                r"^.{0,40}?(?:AEUV|EUV|\bder Charta|\bdes Vertrags|\b(?:jener|derselben|der genannten|der letztgenannten) (?:Delegierten |Durchführungs)?(?:Verordnung|Richtlinie|verordnung))",
+            )
+            .unwrap(),
+            befehl: Regex::new(r"(?:wird|werden) wie folgt geändert|erh(?:ält|alten) (?:folgende|die folgende) Fassung")
+                .unwrap(),
         }
     }
 }
@@ -129,11 +149,16 @@ pub fn finde(
             .map(|b| b.nur_text())
             .collect::<Vec<_>>()
             .join(" ");
+        let aenderungsbefehl = muster.befehl.is_match(&ganz);
 
         for m in muster.artikel.captures_iter(&ganz) {
             let ganzer = m.get(0).unwrap();
-            let ziel_rw = fremdes_regelwerk(&ganz, ganzer.end(), bestand, muster)
-                .unwrap_or_else(|| rw.to_string());
+            let ziel_rw = match zielwerk(&ganz, ganzer.end(), bestand, muster) {
+                Ziel::Anderes(z) => z,
+                Ziel::Unbekannt => continue,
+                Ziel::Eigenes if aenderungsbefehl || im_zitat(&ganz[..ganzer.start()]) => continue,
+                Ziel::Eigenes => rw.to_string(),
+            };
             if let Some(v) = bauen(
                 rw, von_pfad, &ziel_rw, "art", &m[1], m.get(2).map(|x| x.as_str()), bestand,
                 belegtext(&ganz, ganzer.start(), ganzer.end()),
@@ -181,19 +206,27 @@ fn sammle_ids(kn: &[Knoten], aus: &mut BTreeMap<String, String>) {
 }
 
 /// Steht hinter der Fundstelle ein anderer Rechtsakt ("der Verordnung (EU) 2022/2554")?
-fn fremdes_regelwerk(
-    text: &str,
-    ab: usize,
-    bestand: &Bestand,
-    muster: &Muster,
-) -> Option<String> {
+fn zielwerk(text: &str, ab: usize, bestand: &Bestand, muster: &Muster) -> Ziel {
     let rest = &text[ab..grenze(text, ab + 90)];
-    let m = muster.rechtsakt.captures(rest)?;
     // Nur wenn der Rechtsakt unmittelbar folgt - sonst gehoert er zu einem anderen Satzteil.
-    if m.get(0)?.start() > 40 {
-        return None;
+    if let Some(m) = muster.rechtsakt.captures(rest)
+        && m.get(0).is_some_and(|x| x.start() <= 40)
+    {
+        return match bestand.nach_nummer.get(&m[1]) {
+            Some(id) => Ziel::Anderes(id.clone()),
+            None => Ziel::Unbekannt,
+        };
     }
-    bestand.nach_nummer.get(&m[1]).cloned()
+    if muster.fremd.is_match(rest) { Ziel::Unbekannt } else { Ziel::Eigenes }
+}
+
+/// Steht die Stelle innerhalb von „…“? Zitierter Gesetzestext gehoert zu einem anderen Werk.
+fn im_zitat(davor: &str) -> bool {
+    match (davor.rfind('„'), davor.rfind(['“', '”'])) {
+        (Some(auf), Some(zu)) => auf > zu,
+        (Some(_), None) => true,
+        _ => false,
+    }
 }
 
 // Acht Angaben, aber jede gehoert zur Sache: woher, wohin, welche Art, welche
@@ -357,6 +390,26 @@ mod tests {
         assert_eq!(v[0].nach.pfad, "art/6/abs/1", "feinster vorhandener Treffer");
         assert!(v[0].beleg.contains("Artikel 6 Absatz 1"), "der Beleg traegt die Stelle");
         assert_eq!(v[0].typ, "verweist");
+    }
+
+    #[test]
+    fn unbekannter_rechtsakt_wird_nicht_dem_eigenen_zugeschrieben() {
+        let (b, m) = welt();
+        let s = struktur("dora", vec![knoten("a28", "art/28", vec![])]);
+        for satz in [
+            "gemäß Artikel 6 der Verordnung (EU) Nr. 1093/2010 zu erlassen",
+            "gemäß Artikel 6 der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 1094/2010",
+            "im Sinne von Artikel 6 der Richtlinie 2013/36/EU",
+            "gestützt auf Artikel 6 AEUV",
+            "nach Artikel 6 Absatz 1 jener Verordnung",
+            "Die Verordnung (EU) Nr. 648/2012 wird wie folgt geändert: 1. In Artikel 6 wird ein Satz angefügt",
+            "folgender Absatz: „Es gilt Artikel 6 entsprechend.“",
+        ] {
+            assert!(finde("dora", &s, &text(&[("a28", satz)]), &b, &m).is_empty(), "{satz}");
+        }
+        // Nach einem geschlossenen Zitat zaehlt das eigene Werk wieder.
+        let t = text(&[("a28", "Der Begriff „Vorfall“ richtet sich nach Artikel 6.")]);
+        assert_eq!(finde("dora", &s, &t, &b, &m).len(), 1);
     }
 
     #[test]

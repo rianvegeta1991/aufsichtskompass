@@ -357,6 +357,17 @@ Ergebnis einer Durchsicht von Konzept und Gestaltung im Januar 2027. Das soll so
 `daten/abruf-laeufe.json`, Anzeige über `abrufstand()` in `js/news.js`. Nach einer Parseränderung die betroffenen
 Werke mit `--erzwingen` neu schreiben, sonst entsteht beim nächsten Abruf eine Fassung, die es nie gab.
 
+## Vollständigkeit der EU-Texte (seit v1.20)
+
+Der alte CELLAR-Parser übersprang unbekannte Hüllen stillschweigend: 14 von 23 Werken waren lückenhaft, die
+Änderungsakte zu 45–66 %. Seitdem gilt: **Unbekanntes wird betreten, nicht übergangen**, und jeder Abruf misst den
+gespeicherten Text gegen die Quelle (`messung.rs`, Feld `textanteil`, Befehl `kompass messen [--rw <id>]`). Unter 99 %
+wird nichts übernommen. Ein Import gilt erst als fertig, wenn diese Zahl stimmt – nicht, wenn er durchläuft.
+
+Konsolidierte Fassungen stehen je Konnektor unter `konsolidiert` in `quellen.json`; genommen wird die jüngste mit
+erreichtem Stichtag. **Neue Konsolidierungen findet das Werkzeug nicht selbst**, sie müssen dort eingetragen werden.
+Für Solvency II ist die Fassung zum 30.01.2027 schon hinterlegt. Präambel und Erwägungsgründe kommen aus der Ursprungsfassung.
+
 ## Konventionen
 
 - **Farben:** Karmin `#C6093B` als Primärfarbe, Petrolgrau als Sekundärfarbe. Statusfarben sind
@@ -459,7 +470,7 @@ ASVS L2, siehe `SICHERHEIT.md`).
 
 Zusammen **55 von 56 Katalogeinträgen mit Text und 9.744 adressierbaren Fundstellen**,
 davon **31 im Volltext** (9.254 Fundstellen): DORA (DE/EN), die zwölf Level-2-Rechtsakte,
-NIS2, DSGVO, Solvency II (Richtlinie und DVO, Ursprungsfassung), AI Act, CRA, Data Act,
+NIS2, DSGVO, Solvency II (Richtlinie und DVO) und AI Act konsolidiert, CRA, Data Act,
 VAG, BSIG und BDSG vollständig, HGB und AO als IT-relevanter Auszug, von der BaFin die
 MaGo für SII-VU (256 Randziffern) und die FAQs zu DORA (44 Fragen) sowie NIST SP 800-53
 (1.196 Controls). Die übrigen 24 Werke sind eigene Zusammenfassungen (490 Fundstellen).
@@ -484,11 +495,6 @@ Ausgliederungsanforderungen des § 32 VAG ergänzt und nicht verdrängt.
 
 Offen, in dieser Reihenfolge sinnvoll:
 
-0. **Konsolidierte Fassungen** – Solvency II (Richtlinie, DVO) liegen in der Ursprungsfassung
-   vor. Die konsolidierten Texte der CELLAR haben anderes Markup (`div.norm`,
-   `p.title-article-norm`, `p.modref`) und werden vom Parser noch nicht erkannt; ein Versuch
-   lieferte 340 statt 893 Fundstellen und wurde zurückgenommen (Konnektor trägt dafür einen
-   `hinweis`).
 1. **Kennungen abgleichen** – die Kennungen und Titel der kostenpflichtigen Werke (ISO,
    COBIT, ITIL) sowie der aus dem Gedächtnis geschriebenen Zusammenfassungen (COSO, IDW,
    ISAE, GoBD) sind gegen die jeweilige Bezugsfassung zu prüfen; erst dann `geprueft: true`

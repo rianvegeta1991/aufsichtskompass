@@ -1393,7 +1393,7 @@
     ]
   },
   "anx_I": {
-    "h": "5d3b03331d77ff2b588bcee54f43e547",
+    "h": "8ab37464628f0dae731c5c3865efaf72",
     "b": [
       {
         "art": "liste",
@@ -1408,11 +1408,39 @@
           },
           {
             "m": "",
-            "t": "Tester"
+            "t": "Tester | ",
+            "u": [
+              {
+                "m": "☐",
+                "t": "intern"
+              },
+              {
+                "m": "☐",
+                "t": "extern"
+              },
+              {
+                "m": "☐",
+                "t": "beides"
+              }
+            ]
           },
           {
             "m": "",
-            "t": "Gemäß Artikel 9 Absatz 2 Buchstabe d und Artikel 9 Absatz 4 Buchstabe a gewählte Kommunikationskanäle, einschließlich:"
+            "t": "Gemäß Artikel 9 Absatz 2 Buchstabe d und Artikel 9 Absatz 4 Buchstabe a gewählte Kommunikationskanäle, einschließlich:",
+            "u": [
+              {
+                "m": "a)",
+                "t": "Verwendung von E-Mail-Verschlüsselung"
+              },
+              {
+                "m": "b)",
+                "t": "Verwendung von Online-Datenräumen"
+              },
+              {
+                "m": "c)",
+                "t": "Verwendung von Instant Messaging"
+              }
+            ]
           },
           {
             "m": "",
@@ -1420,11 +1448,31 @@
           },
           {
             "m": "",
-            "t": "Etwaige kritische oder wichtige Funktionen, die das Finanzunternehmen in anderen Mitgliedstaaten ausübt"
+            "t": "Etwaige kritische oder wichtige Funktionen, die das Finanzunternehmen in anderen Mitgliedstaaten ausübt | ",
+            "u": [
+              {
+                "m": "1.",
+                "t": "Auflistung kritischer oder wichtiger Funktionen, die in einem anderen Mitgliedstaat ausgeübt werden"
+              },
+              {
+                "m": "2.",
+                "t": "für jede kritische oder wichtige Funktion Angabe des Mitgliedstaats bzw. der Mitgliedstaaten, in dem (denen) sie ausgeübt werden"
+              }
+            ]
           },
           {
             "m": "",
-            "t": "Etwaige kritische oder wichtige Funktionen, die von IKT-Drittdienstleistern unterstützt werden"
+            "t": "Etwaige kritische oder wichtige Funktionen, die von IKT-Drittdienstleistern unterstützt werden | ",
+            "u": [
+              {
+                "m": "3.",
+                "t": "Auflistung kritischer oder wichtiger Funktionen, die von IKT-Drittdienstleistern unterstützt werden"
+              },
+              {
+                "m": "4.",
+                "t": "für jede Funktion Angabe des IKT-Drittdienstleisters"
+              }
+            ]
           },
           {
             "m": "",
@@ -1432,26 +1480,26 @@
           },
           {
             "m": "",
-            "t": "JJJJ-MM-TT"
+            "t": "1. der Vorbereitungsphase gemäß Artikel 9 | JJJJ-MM-TT"
           },
           {
             "m": "",
-            "t": "JJJJ-MM-TT"
+            "t": "2. der Testphase gemäß den Artikeln 10 und 11 | JJJJ-MM-TT"
           },
           {
             "m": "",
-            "t": "JJJJ-MM-TT"
+            "t": "3. der Abschlussphase gemäß Artikel 12 | JJJJ-MM-TT"
           },
           {
             "m": "",
-            "t": "JJJJ-MM-TT"
+            "t": "4. der Erstellung des Plans mit Abhilfemaßnahmen gemäß Artikel 13 | JJJJ-MM-TT"
           }
         ]
       }
     ]
   },
   "anx_II": {
-    "h": "694312841c6bca82492a8734446c0b6e",
+    "h": "4f4f7222b0804f3cb38594f5a1dbe299",
     "b": [
       {
         "art": "liste",
@@ -1462,7 +1510,45 @@
           },
           {
             "m": "2.",
-            "t": "Für jede ermittelte kritische oder wichtige Funktion sind folgende Angaben zu machen: a) Wenn die kritische oder wichtige Funktion nicht in den Anwendungsbereich des TLPT fällt, Erläuterung der Gründe, aus denen sie nicht einbezogen wurde. b) Wenn die kritische oder wichtige Funktion in den Anwendungsbereich des TLPT fällt:"
+            "t": "Für jede ermittelte kritische oder wichtige Funktion sind folgende Angaben zu machen:",
+            "u": [
+              {
+                "m": "a)",
+                "t": "Wenn die kritische oder wichtige Funktion nicht in den Anwendungsbereich des TLPT fällt, Erläuterung der Gründe, aus denen sie nicht einbezogen wurde."
+              },
+              {
+                "m": "b)",
+                "t": "Wenn die kritische oder wichtige Funktion in den Anwendungsbereich des TLPT fällt:",
+                "u": [
+                  {
+                    "m": "i)",
+                    "t": "Angabe der Gründe für die Einbeziehung,"
+                  },
+                  {
+                    "m": "ii)",
+                    "t": "das (die) identifizierte(n) IKT-System(e) zur Unterstützung dieser kritischen oder wichtigen Funktion,"
+                  },
+                  {
+                    "m": "iii)",
+                    "t": "für jedes ermittelte IKT-System:",
+                    "u": [
+                      {
+                        "m": "1.",
+                        "t": "Angabe, ob es ausgelagert ist, und falls ja, Name des IKT-Drittdienstleisters,"
+                      },
+                      {
+                        "m": "2.",
+                        "t": "Rechtsräume, in denen das IKT-System verwendet wird,"
+                      },
+                      {
+                        "m": "3.",
+                        "t": "übergeordnete Beschreibung der vorläufigen Flags, aus der hervorgeht, welcher Sicherheitsaspekt (Vertraulichkeit, Integrität, Authentizität oder Verfügbarkeit) von dem einzelnen Flag erfasst ist."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ]
       }

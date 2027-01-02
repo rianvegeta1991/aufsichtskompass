@@ -4,7 +4,7 @@
     {
       "id": "2026-07-24",
       "stand": "Fri, 24 Jul 2026 01:25:07 GMT",
-      "abgerufen": "2026-12-29T17:26:03Z",
+      "abgerufen": "2027-01-02T13:42:53Z",
       "quelle": {
         "name": "EUR-Lex / CELLAR (Amt für Veröffentlichungen der EU)",
         "url": "https://publications.europa.eu/resource/celex/32026R1744",
@@ -12,8 +12,9 @@
         "hinweis": "Rechtsverbindlich ist nur die amtlich veröffentlichte Fassung."
       },
       "etag": "\"Con-20260724032507000\"",
-      "hash": "664245c9c0cb7b6b2cb8993a8bf7463d68bea0ab327e86d31f136530a5b7598e",
-      "fundstellen": 58
+      "hash": "597eff6cc0f8e6b04cb8894607b52ca1b7ce18b91c80815c794c1412dd0159ba",
+      "fundstellen": 58,
+      "textanteil": 1.0
     }
   ]
 }

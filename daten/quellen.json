@@ -190,28 +190,37 @@
       "regelwerk": "sii-rl",
       "typ": "cellar",
       "celex": "32009L0138",
+      "konsolidiert": [
+        "02009L0138-20250117",
+        "02009L0138-20270130"
+      ],
       "sprachen": [
         "deu"
       ],
       "nutzung": "eu",
-      "aktiv": true,
-      "hinweis": "Ursprungsfassung der Richtlinie (ABl. L 335 vom 17.12.2009) – spätere Änderungen sind NICHT eingearbeitet. Die geltende konsolidierte Fassung (EUR-Lex: 02009L0138-20250117) weicht ab; eine weitere Änderung gilt ab 30.01.2027 (02009L0138-20270130). Für Aussagen zum geltenden Recht die konsolidierte Fassung heranziehen."
+      "aktiv": true
     },
     {
       "regelwerk": "sii-dvo",
       "typ": "cellar",
       "celex": "32015R0035",
+      "konsolidiert": [
+        "02015R0035-20241114",
+        "02015R0035-20270130"
+      ],
       "sprachen": [
         "deu"
       ],
       "nutzung": "eu",
-      "aktiv": true,
-      "hinweis": "Ursprungsfassung der Delegierten Verordnung (ABl. L 12 vom 17.01.2015) – spätere Änderungen sind NICHT eingearbeitet. Die geltende konsolidierte Fassung (EUR-Lex: 02015R0035-20241114) weicht ab; eine weitere Änderung gilt ab 30.01.2027 (02015R0035-20270130). Für Aussagen zum geltenden Recht die konsolidierte Fassung heranziehen."
+      "aktiv": true
     },
     {
       "regelwerk": "ai-act",
       "typ": "cellar",
       "celex": "32024R1689",
+      "konsolidiert": [
+        "02024R1689-20260727"
+      ],
       "sprachen": [
         "deu"
       ],

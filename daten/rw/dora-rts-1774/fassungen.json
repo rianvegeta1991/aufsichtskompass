@@ -4,7 +4,7 @@
     {
       "id": "2024-06-25",
       "stand": "Tue, 25 Jun 2024 01:07:27 GMT",
-      "abgerufen": "2026-10-08T19:57:03Z",
+      "abgerufen": "2027-01-02T13:42:07Z",
       "quelle": {
         "name": "EUR-Lex / CELLAR (Amt für Veröffentlichungen der EU)",
         "url": "https://publications.europa.eu/resource/celex/32024R1774",
@@ -13,7 +13,8 @@
       },
       "etag": "\"Con-20240625030727000\"",
       "hash": "0111cd5633eb8f8174ef6ccab8c85771d0b4e69505a129678a7b5142f9783f23",
-      "fundstellen": 143
+      "fundstellen": 143,
+      "textanteil": 1.0
     }
   ]
 }

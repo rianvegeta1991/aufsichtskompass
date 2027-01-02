@@ -21,7 +21,7 @@ import * as start from './start.js';
 import * as termine from './termine.js';
 import { umfang } from './start.js';
 
-export const APP_VERSION = '1.19';
+export const APP_VERSION = '1.20';
 
 const seite = document.getElementById('seite');
 
@@ -231,7 +231,7 @@ function ausbaustand() {
   return [el('h2', { style: 'margin-top:22px' }, 'Ausbaustand'), el('div.karte', { style: 'padding:12px' },
     tabelle(['Phase', 'Inhalt', 'Stand'], [
       phasenzeile('1', 'Fundament: Datenmodell, Design-Tokens hell/dunkel, Gerüst, Werkzeugkette', 'fertig'),
-      phasenzeile('2', 'Bibliothek und Viewer: CELLAR-Konnektor, DORA (DE/EN) und Level-2-Rechtsakte, Solvency II (Richtlinie und DVO), AI Act, CRA, Data Act, Anhänge, Deep-Links, Suche, NIST SP 800-53 (1.196 Controls im Originaltext), KI-Omnibus und die beiden Solvency-II-Änderungsakte als eigene Einträge', 'fertig (Solvency II und AI Act in der Ursprungsfassung, die Änderungen daneben, noch ohne Konsolidierung)'),
+      phasenzeile('2', 'Bibliothek und Viewer: CELLAR-Konnektor, DORA (DE/EN) und Level-2-Rechtsakte, Solvency II (Richtlinie und DVO), AI Act, CRA, Data Act, Anhänge, Deep-Links, Suche, NIST SP 800-53 (1.196 Controls im Originaltext), KI-Omnibus und die beiden Solvency-II-Änderungsakte als eigene Einträge', 'fertig (Solvency II und AI Act in der konsolidierten Fassung, jeder EU-Text wird auf Vollständigkeit gemessen)'),
       phasenzeile('2b', 'Konnektor für gesetze-im-internet.de: VAG, BSIG, BDSG vollständig, HGB und AO als Auszug', 'fertig'),
       phasenzeile('2c', 'BaFin: MaGo für SII-VU und für kleine VU im Volltext, dazu die DORA-FAQ – Nutzungsbedingungen geprüft und dokumentiert', 'fertig (PDF-Werke wie MaRisk bleiben Zusammenfassung)'),
       phasenzeile('3', 'Eigene Zusammenfassungen zu 24 Werken ohne zulässigen Volltext: ISO-Normen (27001, 27002, 27005, 27017, 27018, 22301), COBIT 2019, ITIL 4, BSI C5, CSA CCM, NIST CSF 2.0, MaRisk, BaFin-Aufsichtsmitteilungen, EIOPA-Leitlinien, TIBER-DE, GoBD, COSO, IDW, ISAE 3402', 'fertig; je Werk steht dabei, was am Original abgeglichen ist und was nicht'),
@@ -494,6 +494,7 @@ function aenderungskarte(e, k) {
   const box = el('details.karte.gruppe',
     el('summary', el('strong', kurzname(k, e.regelwerk)), el('span', umfang(e)),
       rw && rw.modus === 'zusammenfassung' ? chip('eigene Zusammenfassung überarbeitet', 'zusammenfassung') : null,
+      e.hinweis ? chip('auf konsolidierte Fassung umgestellt', 'zusammenfassung', e.hinweis) : null,
       el('span.punktzahl', { style: 'margin-left:auto' }, `festgestellt am ${datum(e.zeitpunkt)}`)),
     inhalt);
   let geladen = false;
@@ -517,7 +518,7 @@ function aenderungskarte(e, k) {
           return el('li', verlinken && b.pfad ? el('a', { href: `#/rw/${e.regelwerk}/${b.pfad}` }, b.text) : b.text);
         }))] : []);
       leere(inhalt).append(
-        el('p.punktzahl', `Quelldatei vom ${datum(e.fassung)}, vorher ${datum(e.vorherige)}.`,
+        el('p.punktzahl', e.hinweis ? el('strong', e.hinweis + ' ') : null, `Fassung ${datum(e.fassung)}, vorher ${datum(e.vorherige)}.`,
           rw && rw.relevanz ? ` Einstufung: ${{ relevant: 'relevant', referenz: 'Referenz', nichtrelevant: 'nicht relevant' }[nutzer.relevanz(rw)]}.` : ''),
         ...block('Neu', e.neu, neu, true), ...block('Geändert', e.geaendert, neu, true), ...block('Entfallen', e.entfallen, alt, false));
     } catch (fehler) {

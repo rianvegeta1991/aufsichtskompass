@@ -108,6 +108,10 @@ export function warnkasten(rw, ersatzName) {
  */
 export function standText(rw, fassung) {
   if (rw.modus === 'zusammenfassung') return `Zusammenfassung, Stand ${datum(fassung.id)}`;
+  // Konsolidierte Fassungen (CELEX mit führender 0) tragen ihren Rechtsstand als Kennung.
+  if (/^0/.test((fassung.quelle || {}).celex || '')) {
+    return `Konsolidierte Fassung, Stand ${datum(fassung.id)}, abgerufen am ${datum(fassung.abgerufen)}`;
+  }
   const amtlich = rw.amtlicheFassung ? rw.amtlicheFassung + ' · ' : '';
   return `${amtlich}Quelldatei vom ${datum(fassung.id)}, abgerufen am ${datum(fassung.abgerufen)}`;
 }

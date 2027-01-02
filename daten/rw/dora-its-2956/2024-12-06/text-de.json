@@ -228,7 +228,7 @@
     ]
   },
   "anx_I": {
-    "h": "da23497b4dcc561bcef07989441469c0",
+    "h": "dad9cbb99abd63fc1ae370f39919b0fb",
     "b": [
       {
         "art": "p",
@@ -275,7 +275,21 @@
           },
           {
             "m": "",
-            "t": "B_02.02 | Vertragliche Vereinbarungen – spezifische Informationen | Diese Vorlage enthält nähere Angaben zu jeder in der Vorlage B_02.01 aufgeführten vertraglichen Vereinbarung in Bezug auf:"
+            "t": "B_02.02 | Vertragliche Vereinbarungen – spezifische Informationen | Diese Vorlage enthält nähere Angaben zu jeder in der Vorlage B_02.01 aufgeführten vertraglichen Vereinbarung in Bezug auf:",
+            "u": [
+              {
+                "m": "a)",
+                "t": "die IKT-Dienstleistungen, die in den Anwendungsbereich der vertraglichen Vereinbarung fallen,"
+              },
+              {
+                "m": "b)",
+                "t": "die Funktionen der Finanzunternehmen, die von diesen IKT-Dienstleistungen unterstützt werden,"
+              },
+              {
+                "m": "c)",
+                "t": "sonstige wichtige Informationen zu den spezifischen erbrachten IKT-Dienstleistungen (z. B. Kündigungsfrist, für die Vereinbarung geltendes Recht usw.)."
+              }
+            ]
           },
           {
             "m": "",
@@ -299,15 +313,67 @@
           },
           {
             "m": "",
-            "t": "B_05.01 | IKT-Drittdienstleister | Diese Vorlage enthält allgemeine Informationen zur Ermittlung"
+            "t": "B_05.01 | IKT-Drittdienstleister | Diese Vorlage enthält allgemeine Informationen zur Ermittlung",
+            "u": [
+              {
+                "m": "a)",
+                "t": "der direkten IKT-Drittdienstleister,"
+              },
+              {
+                "m": "b)",
+                "t": "der gruppeninternen IKT-Dienstleister,"
+              },
+              {
+                "m": "c)",
+                "t": "aller Unterauftragnehmer, die in der Vorlage B_05.02 zur IKT-Dienstleistungskette aufgeführt sind,"
+              },
+              {
+                "m": "d)",
+                "t": "des obersten Mutterunternehmens der unter den Buchstaben a, b und c genannten IKT-Drittdienstleister."
+              }
+            ]
           },
           {
             "m": "",
-            "t": "B_05.02 | IKT-Dienstleistungskette | In dieser Vorlage werden die IKT-Drittdienstleister, die Teil derselben IKT-Dienstleistungskette sind, ausgewiesen und zueinander in Beziehung gesetzt. Die Finanzunternehmen müssen die IKT-Drittdienstleister für jede in jeder vertraglichen Vereinbarung enthaltene IKT-Dienstleistung benennen und einstufen. Beispiel: Ein Finanzunternehmen hat eine vertragliche Vereinbarung mit einem IKT-Drittdienstleister (im Folgenden „IKT-Drittdienstleister X“) getroffen, um zwei spezifische IKT-Dienstleistungen (im Folgenden „IKT-Dienstleistung A“ und „IKT-Dienstleistung B“) in Anspruch zu nehmen, und der Dienstleister nutzt einen Unterauftragnehmer („IKT-Drittdienstleister Y“), um eine dieser Dienstleistungen zu erbringen („IKT-Dienstleistung B“)."
+            "t": "B_05.02 | IKT-Dienstleistungskette | In dieser Vorlage werden die IKT-Drittdienstleister, die Teil derselben IKT-Dienstleistungskette sind, ausgewiesen und zueinander in Beziehung gesetzt. Die Finanzunternehmen müssen die IKT-Drittdienstleister für jede in jeder vertraglichen Vereinbarung enthaltene IKT-Dienstleistung benennen und einstufen. Beispiel: Ein Finanzunternehmen hat eine vertragliche Vereinbarung mit einem IKT-Drittdienstleister (im Folgenden „IKT-Drittdienstleister X“) getroffen, um zwei spezifische IKT-Dienstleistungen (im Folgenden „IKT-Dienstleistung A“ und „IKT-Dienstleistung B“) in Anspruch zu nehmen, und der Dienstleister nutzt einen Unterauftragnehmer („IKT-Drittdienstleister Y“), um eine dieser Dienstleistungen zu erbringen („IKT-Dienstleistung B“).",
+            "u": [
+              {
+                "m": "—",
+                "t": "In Bezug auf die IKT-Dienstleistung A besteht die IKT-Dienstleistungskette aus einem IKT-Drittdienstleister (dem IKT-Drittdienstleister X), der in der Vorlage als Nummer 1 eingestuft wird. Der IKT-Drittdienstleister X ist der direkte IKT-Drittdienstleister."
+              },
+              {
+                "m": "—",
+                "t": "In Bezug auf die IKT-Dienstleistung B setzt sich die IKT-Dienstleistungskette aus zwei IKT-Drittdienstleistern zusammen:",
+                "u": [
+                  {
+                    "m": "a)",
+                    "t": "dem IKT-Drittdienstleister X, der in der Vorlage an erster Stelle steht. Der IKT-Drittdienstleister X ist der direkte IKT-Drittdienstleister."
+                  },
+                  {
+                    "m": "b)",
+                    "t": "dem IKT-Drittdienstleister Y, der in der Vorlage an zweiter Stelle steht. Der IKT-Drittdienstleister Y ist ein Unterauftragnehmer."
+                  },
+                  {
+                    "m": "",
+                    "t": "Alle IKT-Drittdienstleister, die derselben IKT-Dienstleistungskette angehören, haben dieselbe „Kennnummer der vertraglichen Vereinbarung“ gemäß Vorlage B_02.01 und erbringen dieselbe Art von IKT-Dienstleistungen."
+                  }
+                ]
+              }
+            ]
           },
           {
             "m": "",
-            "t": "B_06.01 | Angabe der Funktionen | In dieser Vorlage werden die Funktionen des Finanzunternehmens, das die IKT-Dienstleistungen in Anspruch nimmt, genannt und näher beschrieben. In den in dieser Vorlage bereitzustellenden Informationen müssen Finanzunternehmen für jede Kombination aus LEI, genehmigter Tätigkeit und Funktion eines Finanzunternehmens eine eindeutige Kennung, die „Funktionskennung“, angeben. Beispiel: Ein Finanzunternehmen (LEI: 21USLEIC20231109J3Z8), das im Rahmen von zwei genehmigten Tätigkeiten („Tätigkeit A“ und „Tätigkeit B“) agiert, erhält zwei eindeutige „Funktionskennungen“ für dieselbe Funktion X (z. B. Vertrieb), die jeweils für Tätigkeit A bzw. Tätigkeit B ausgeführt wird. Funktionskennung:"
+            "t": "B_06.01 | Angabe der Funktionen | In dieser Vorlage werden die Funktionen des Finanzunternehmens, das die IKT-Dienstleistungen in Anspruch nimmt, genannt und näher beschrieben. In den in dieser Vorlage bereitzustellenden Informationen müssen Finanzunternehmen für jede Kombination aus LEI, genehmigter Tätigkeit und Funktion eines Finanzunternehmens eine eindeutige Kennung, die „Funktionskennung“, angeben. Beispiel: Ein Finanzunternehmen (LEI: 21USLEIC20231109J3Z8), das im Rahmen von zwei genehmigten Tätigkeiten („Tätigkeit A“ und „Tätigkeit B“) agiert, erhält zwei eindeutige „Funktionskennungen“ für dieselbe Funktion X (z. B. Vertrieb), die jeweils für Tätigkeit A bzw. Tätigkeit B ausgeführt wird. Funktionskennung:",
+            "u": [
+              {
+                "m": "",
+                "t": "F1 für die Kombination aus „21USLEIC20231109J3Z8“, „Tätigkeit A“ und „Funktion X“"
+              },
+              {
+                "m": "",
+                "t": "F2 für die Kombination aus „21USLEIC20231109J3Z8“, „Tätigkeit B“ und „Funktion X“"
+              }
+            ]
           },
           {
             "m": "",
@@ -356,7 +422,7 @@
           },
           {
             "m": "",
-            "t": "B_01.01.0040 | Art des Finanzunternehmens | Erschöpfende Optionsliste | Benennen Sie anhand einer der Optionen aus der folgenden erschöpfenden Liste die Art des Finanzunternehmens: Wird das Informationsregister auf Gruppenebene vom Mutterunternehmen geführt, das selbst nicht der Pflicht zur Führung eines solchen Registers unterliegt, da es nicht unter die Definition der Finanzunternehmen gemäß Artikel 2 der Verordnung (EU) 2022/2554 fällt (z. B. Finanzholdinggesellschaft, gemischte Finanzholdinggesellschaft oder gemischte Holdinggesellschaft), ist die Option „Sonstiges Finanzunternehmen“ zu wählen. | Obligatorisch"
+            "t": "B_01.01.0040 | Art des Finanzunternehmens | Erschöpfende Optionsliste | Benennen Sie anhand einer der Optionen aus der folgenden erschöpfenden Liste die Art des Finanzunternehmens: 1. Kreditinstitute, 2. Zahlungsinstitute, einschließlich nach der Richtlinie (EU) 2015/2366 des Europäischen Parlaments und des Rates ausgenommene Zahlungsinstitute (), 3. Kontoinformationsdienstleister, 4. E-Geld-Institute, einschließlich nach der Richtlinie 2009/110/EG des Europäischen Parlaments und des Rates ausgenommene E-Geld-Institute (), 5. Wertpapierfirmen, 6. Anbieter von Krypto-Dienstleistungen, die gemäß der Verordnung (EU) 2023/1114 des Europäischen Parlaments und des Rates zugelassen sind (), 7. Emittenten wertreferenzierter Token, die gemäß der Verordnung (EU) 2023/1114 zugelassen sind, 8. Zentralverwahrer, 9. zentrale Gegenparteien, 10. Handelsplätze, 11. Transaktionsregister, 12. Verwalter alternativer Investmentfonds, 13. Verwaltungsgesellschaften, 14. Datenbereitstellungsdienste, 15. Versicherungs- und Rückversicherungsunternehmen, 16. Versicherungsvermittler, Rückversicherungsvermittler und Versicherungsvermittler in Nebentätigkeit, 17. Einrichtungen der betrieblichen Altersversorgung, 18. Ratingagenturen, 19. Administratoren kritischer Referenzwerte, 20. Schwarmfinanzierungsdienstleister, 21. Verbriefungsregister, 22. sonstige Finanzunternehmen. Wird das Informationsregister auf Gruppenebene vom Mutterunternehmen geführt, das selbst nicht der Pflicht zur Führung eines solchen Registers unterliegt, da es nicht unter die Definition der Finanzunternehmen gemäß Artikel 2 der Verordnung (EU) 2022/2554 fällt (z. B. Finanzholdinggesellschaft, gemischte Finanzholdinggesellschaft oder gemischte Holdinggesellschaft), ist die Option „Sonstiges Finanzunternehmen“ zu wählen. | Obligatorisch"
           },
           {
             "m": "",
@@ -401,11 +467,11 @@
           },
           {
             "m": "",
-            "t": "B_01.02.0040 | Art des Finanzunternehmens | Erschöpfende Optionsliste | Benennen Sie anhand einer der Optionen aus der folgenden erschöpfenden Liste die Art des Finanzunternehmens: | Obligatorisch"
+            "t": "B_01.02.0040 | Art des Finanzunternehmens | Erschöpfende Optionsliste | Benennen Sie anhand einer der Optionen aus der folgenden erschöpfenden Liste die Art des Finanzunternehmens: 1. Kreditinstitute, 2. Zahlungsinstitute, einschließlich nach der Richtlinie (EU) 2015/2366 ausgenommene Zahlungsinstitute, 3. Kontoinformationsdienstleister, 4. E-Geld-Institute, einschließlich nach der Richtlinie 2009/110/EG ausgenommene E-Geld-Institute, 5. Wertpapierfirmen, 6. Anbieter von Krypto-Dienstleistungen, die gemäß der Verordnung (EU) 2023/1114 zugelassen sind, 7. Emittenten wertreferenzierter Token, die gemäß der Verordnung (EU) 2023/1114 zugelassen sind, 8. Zentralverwahrer, 9. zentrale Gegenparteien, 10. Handelsplätze, 11. Transaktionsregister, 12. Verwalter alternativer Investmentfonds, 13. Verwaltungsgesellschaften, 14. Datenbereitstellungsdienste, 15. Versicherungs- und Rückversicherungsunternehmen, 16. Versicherungsvermittler, Rückversicherungsvermittler und Versicherungsvermittler in Nebentätigkeit, 17. Einrichtungen der betrieblichen Altersversorgung, 18. Ratingagenturen, 19. Administratoren kritischer Referenzwerte, 20. Schwarmfinanzierungsdienstleister, 21. Verbriefungsregister, 22. sonstige Finanzunternehmen, 23. Nichtfinanzunternehmen: gruppeninterne IKT-Dienstleister, 24. Nichtfinanzunternehmen: Sonstiges. | Obligatorisch"
           },
           {
             "m": "",
-            "t": "B_01.02.0050 | Hierarchie des Finanzunternehmens innerhalb der Gruppe (falls zutreffend) | Erschöpfende Optionsliste | Benennen Sie anhand einer der Optionen aus der folgenden erschöpfenden Liste die Hierarchie des Finanzunternehmens im Konsolidierungskreis: Trifft auf ein Unternehmen mehr als eine Option der oben angegebenen erschöpfenden Liste zu, so ist die auf das Unternehmen zutreffende höherrangige Option auszuwählen. | Obligatorisch"
+            "t": "B_01.02.0050 | Hierarchie des Finanzunternehmens innerhalb der Gruppe (falls zutreffend) | Erschöpfende Optionsliste | Benennen Sie anhand einer der Optionen aus der folgenden erschöpfenden Liste die Hierarchie des Finanzunternehmens im Konsolidierungskreis: 1. Das Finanzunternehmen ist das oberste Mutterunternehmen in der Konsolidierung. 2. Das Finanzunternehmen ist das Mutterunternehmen eines teilkonsolidierten Bereichs der Konsolidierung. 3. Das Finanzunternehmen ist ein in der Konsolidierung befindliches Tochterunternehmen und kein Mutterunternehmen eines teilkonsolidierten Bereichs. 4. Das Finanzunternehmen gehört keiner Gruppe an. 5. Das Finanzunternehmen ist ein Dienstleister, an den das Finanzunternehmen (oder der in seinem Namen handelnde Drittdienstleister) alle seine operationellen Tätigkeiten auslagert. Trifft auf ein Unternehmen mehr als eine Option der oben angegebenen erschöpfenden Liste zu, so ist die auf das Unternehmen zutreffende höherrangige Option auszuwählen. | Obligatorisch"
           },
           {
             "m": "",
@@ -450,7 +516,7 @@
           },
           {
             "m": "",
-            "t": "B_01.03.0010 | Identifikationscode der Zweigniederlassung | Alphanumerisch | Geben Sie für jede Zweigniederlassung eines Finanzunternehmens, die sich außerhalb seines Sitzlandes befindet, einen eindeutigen Code an. Aus der folgenden erschöpfenden Liste ist eine Option auszuwählen: | Obligatorisch"
+            "t": "B_01.03.0010 | Identifikationscode der Zweigniederlassung | Alphanumerisch | Geben Sie für jede Zweigniederlassung eines Finanzunternehmens, die sich außerhalb seines Sitzlandes befindet, einen eindeutigen Code an. Aus der folgenden erschöpfenden Liste ist eine Option auszuwählen: a) LEI der Zweigniederlassung, wenn sie nur für diese Zweigniederlassung gilt und sich von der Angabe in B_01.03.0020 unterscheidet, b) ein anderer Identifikationscode, der von dem Finanzunternehmen zur Identifizierung der Zweigniederlassung verwendet wird (wenn die LEI der Zweigniederlassung derjenigen in Vorlage B_01.03.0020 oder der LEI einer anderen Zweigniederlassung entspricht). | Obligatorisch"
           },
           {
             "m": "",
@@ -512,7 +578,7 @@
           },
           {
             "m": "",
-            "t": "B_02.01.0020 | Art der vertraglichen Vereinbarung | Erschöpfende Liste von Optionen | Benennen Sie anhand einer der Optionen aus der folgenden erschöpfenden Liste die Art der vertraglichen Vereinbarung: | Obligatorisch"
+            "t": "B_02.01.0020 | Art der vertraglichen Vereinbarung | Erschöpfende Liste von Optionen | Benennen Sie anhand einer der Optionen aus der folgenden erschöpfenden Liste die Art der vertraglichen Vereinbarung: 1. eigenständige Vereinbarung, 2. übergeordnete Vereinbarung / Globalvereinbarung, 3. Folge- oder Nebenvereinbarung. | Obligatorisch"
           },
           {
             "m": "",
@@ -524,7 +590,7 @@
           },
           {
             "m": "",
-            "t": "B_02.01.0050 | Jährliche Ausgaben oder voraussichtliche Kosten der vertraglichen Vereinbarung für das zurückliegende Jahr | Monetär | Jährliche Ausgaben oder voraussichtliche Kosten (oder gruppeninterner Transfer) der vertraglichen Vereinbarung für IKT-Dienstleistungen für das zurückliegende Jahr. Der monetäre Wert ist in Einheiten anzugeben. Die jährlichen Ausgaben oder voraussichtlichen Kosten sind in der in B_01.02.0040 angegebenen Währung auszuweisen. Im Falle einer übergeordneten Vereinbarung mit Folge- oder Nebenvereinbarungen muss die Summe der jährlichen Ausgaben oder voraussichtlichen Kosten, die für die übergeordnete Vereinbarung und die Folge- oder Nebenvereinbarungen gemeldet werden, den Gesamtausgaben oder den gesamten voraussichtlichen Kosten für die vertragliche Gesamtvereinbarung entsprechen. Es darf keine Wiederholung oder Doppelerfassung der jährlichen Ausgaben oder voraussichtlichen Kosten geben. Die folgenden Fälle sind zu berücksichtigen: | Obligatorisch"
+            "t": "B_02.01.0050 | Jährliche Ausgaben oder voraussichtliche Kosten der vertraglichen Vereinbarung für das zurückliegende Jahr | Monetär | Jährliche Ausgaben oder voraussichtliche Kosten (oder gruppeninterner Transfer) der vertraglichen Vereinbarung für IKT-Dienstleistungen für das zurückliegende Jahr. Der monetäre Wert ist in Einheiten anzugeben. Die jährlichen Ausgaben oder voraussichtlichen Kosten sind in der in B_01.02.0040 angegebenen Währung auszuweisen. Im Falle einer übergeordneten Vereinbarung mit Folge- oder Nebenvereinbarungen muss die Summe der jährlichen Ausgaben oder voraussichtlichen Kosten, die für die übergeordnete Vereinbarung und die Folge- oder Nebenvereinbarungen gemeldet werden, den Gesamtausgaben oder den gesamten voraussichtlichen Kosten für die vertragliche Gesamtvereinbarung entsprechen. Es darf keine Wiederholung oder Doppelerfassung der jährlichen Ausgaben oder voraussichtlichen Kosten geben. Die folgenden Fälle sind zu berücksichtigen: a) Werden die jährlichen Ausgaben oder voraussichtlichen Kosten nicht auf der Ebene der übergeordneten Vereinbarung bestimmt (also auf der Ebene 0), so sind die jährlichen Ausgaben oder voraussichtlichen Kosten auf der Ebene der einzelnen Folge- oder Nebenvereinbarungen anzugeben. b) Können die jährlichen Ausgaben oder voraussichtlichen Kosten nicht für die einzelnen Folge- oder Nebenvereinbarungen gemeldet werden, so werden die jährlichen Gesamtausgaben oder voraussichtlichen Kosten auf der Ebene der übergeordneten Vereinbarung gemeldet. c) Gibt es jährliche Ausgaben oder voraussichtliche Kosten für jede Ebene der Vereinbarung, d. h. für die übergeordnete Vereinbarung und die Folge- oder Nebenvereinbarung, und sind diese Informationen verfügbar, so sind die jährlichen Ausgaben oder voraussichtlichen Kosten ohne Doppelerfassung für jede Ebene der vertraglichen Vereinbarung anzugeben. | Obligatorisch"
           }
         ]
       },
@@ -577,7 +643,7 @@
           },
           {
             "m": "",
-            "t": "B_02.02.0090 | Grund für die Kündigung oder Beendigung der vertraglichen Vereinbarung | Erschöpfende Liste von Optionen | Wenn die vertragliche Vereinbarung gekündigt oder beendet wurde, geben Sie anhand einer der Optionen aus der folgenden erschöpfenden Liste den Grund für die Kündigung oder Beendigung der vertraglichen Vereinbarungen an: | Obligatorisch bei Kündigung der vertraglichen Vereinbarung"
+            "t": "B_02.02.0090 | Grund für die Kündigung oder Beendigung der vertraglichen Vereinbarung | Erschöpfende Liste von Optionen | Wenn die vertragliche Vereinbarung gekündigt oder beendet wurde, geben Sie anhand einer der Optionen aus der folgenden erschöpfenden Liste den Grund für die Kündigung oder Beendigung der vertraglichen Vereinbarungen an: 1. Beendigung ohne besonderen Anlass: Die vertragliche Vereinbarung ist abgelaufen/beendet und wurde von keiner der Parteien verlängert. 2. Beendigung aus gegebenem Anlass: Die vertragliche Vereinbarung wurde gekündigt, da der IKT-Drittdienstleister gegen anwendbares Recht, Regelungen oder Vertragsbestimmungen verstoßen hat. 3. Beendigung aus gegebenem Anlass: Die vertragliche Vereinbarung wurde aufgrund der Tatsache gekündigt, dass beim IKT-Drittdienstleister Schwierigkeiten festgestellt wurden, die die unterstützte Funktion beeinträchtigen könnten. 4. Beendigung aus gegebenem Anlass: Die vertragliche Vereinbarung wurde aufgrund von Defiziten des IKT-Drittdienstleisters in Bezug auf die Verwaltung und Sicherheit sensibler Daten oder Informationen einer der Gegenparteien gekündigt. 5. Kündigung auf Ersuchen einer zuständigen Behörde: Die vertragliche Vereinbarung wurde auf Ersuchen einer zuständigen Behörde gekündigt. 6. Sonstige: Die vertragliche Vereinbarung wurde von einer der Parteien aus einem anderen als den unter den Nummern 1 bis 5 genannten Gründen gekündigt. | Obligatorisch bei Kündigung der vertraglichen Vereinbarung"
           },
           {
             "m": "",
@@ -597,7 +663,7 @@
           },
           {
             "m": "",
-            "t": "B_02.02.0140 | Datenspeicherung | [Ja/Nein] | Ist die IKT-Dienstleistung mit der (vorübergehenden) Speicherung von Daten verbunden (oder sieht sie diese vor)? Aus der folgenden erschöpfenden Liste ist eine Option auszuwählen: | Obligatorisch, wenn die IKT-Dienstleistung eine kritische oder wichtige Funktion unterstützt"
+            "t": "B_02.02.0140 | Datenspeicherung | [Ja/Nein] | Ist die IKT-Dienstleistung mit der (vorübergehenden) Speicherung von Daten verbunden (oder sieht sie diese vor)? Aus der folgenden erschöpfenden Liste ist eine Option auszuwählen: 1. Ja 2. Nein | Obligatorisch, wenn die IKT-Dienstleistung eine kritische oder wichtige Funktion unterstützt"
           },
           {
             "m": "",
@@ -609,11 +675,11 @@
           },
           {
             "m": "",
-            "t": "B_02.02.0170 | Sensibilität der vom IKT-Drittdienstleister gespeicherten Daten | Erschöpfende Liste von Optionen | Geben Sie anhand einer der Optionen, die in der folgenden erschöpfenden Liste aufgeführt sind, den Grad der Sensibilität der vom IKT-Drittdienstleister gespeicherten oder verarbeiteten Daten an: Die sensibelsten Daten haben dabei Vorrang: Wenn z. B. sowohl „Mittel“ als auch „Hoch“ zutreffend sind, ist „Hoch“ zu wählen. | Obligatorisch, wenn der IKT-Drittdienstleister Daten speichert und die IKT-Dienstleistung eine kritische oder wichtige Funktion oder einen wesentlichen Bereich davon unterstützt"
+            "t": "B_02.02.0170 | Sensibilität der vom IKT-Drittdienstleister gespeicherten Daten | Erschöpfende Liste von Optionen | Geben Sie anhand einer der Optionen, die in der folgenden erschöpfenden Liste aufgeführt sind, den Grad der Sensibilität der vom IKT-Drittdienstleister gespeicherten oder verarbeiteten Daten an: 1. Gering 2. Mittel 3. Hoch Die sensibelsten Daten haben dabei Vorrang: Wenn z. B. sowohl „Mittel“ als auch „Hoch“ zutreffend sind, ist „Hoch“ zu wählen. | Obligatorisch, wenn der IKT-Drittdienstleister Daten speichert und die IKT-Dienstleistung eine kritische oder wichtige Funktion oder einen wesentlichen Bereich davon unterstützt"
           },
           {
             "m": "",
-            "t": "B_02.02.0180 | Grad der Abhängigkeit von der IKT-Dienstleistung, die die kritische oder wichtige Funktion unterstützt. | Erschöpfende Optionsliste | Aus der folgenden erschöpfenden Liste ist eine Option auszuwählen: | Obligatorisch, wenn die IKT-Dienstleistung eine kritische oder wichtige Funktion oder einen wesentlichen Bereich davon unterstützt"
+            "t": "B_02.02.0180 | Grad der Abhängigkeit von der IKT-Dienstleistung, die die kritische oder wichtige Funktion unterstützt. | Erschöpfende Optionsliste | Aus der folgenden erschöpfenden Liste ist eine Option auszuwählen: 1. Unerheblich 2. Geringe Abhängigkeit: Bei einer etwaigen Störung der Dienstleistungen werden die unterstützten Funktionen nicht wesentlich beeinträchtigt (keine Unterbrechung, kein erheblicher Schaden) oder die Störung kann schnell und mit minimalen Auswirkungen auf die unterstützten Funktionen behoben werden. 3. Wesentliche Abhängigkeit: Bei einer Störung der Dienstleistungen werden die unterstützten Funktionen erheblich beeinträchtigt, wenn die Störung länger als wenige Minuten/wenige Stunden dauert, und die Störung kann Schäden verursachen, ist aber noch beherrschbar. 4. Vollständige Abhängigkeit: Bei einer Störung der Dienstleistungen werden die unterstützten Funktionen sofort und über einen längeren Zeitraum hinweg massiv unterbrochen/geschädigt. | Obligatorisch, wenn die IKT-Dienstleistung eine kritische oder wichtige Funktion oder einen wesentlichen Bereich davon unterstützt"
           }
         ]
       },
@@ -754,7 +820,7 @@
           },
           {
             "m": "",
-            "t": "B_04.01.0030 | Art des Finanzunternehmens, das die IKT-Dienstleistung(en) in Anspruch nimmt | Erschöpfende Optionsliste | Aus der folgenden erschöpfenden Liste ist eine Option auszuwählen: | Obligatorisch"
+            "t": "B_04.01.0030 | Art des Finanzunternehmens, das die IKT-Dienstleistung(en) in Anspruch nimmt | Erschöpfende Optionsliste | Aus der folgenden erschöpfenden Liste ist eine Option auszuwählen: 1. Das Finanzunternehmen, das die IKT-Dienstleistung(en) in Anspruch nimmt, ist eine Zweigniederlassung eines Finanzunternehmens. 2. Das Finanzunternehmen, das die IKT-Dienstleistung(en) in Anspruch nimmt, ist keine Zweigniederlassung. | Obligatorisch"
           },
           {
             "m": "",
@@ -790,8 +856,56 @@
             "t": "alle obersten Mutterunternehmen der unter den Buchstaben a, b und c oben genannten IKT-Drittdienstleister.",
             "u": [
               {
-                "m": "Spaltencode",
-                "t": "Spaltenbezeichnung"
+                "m": "",
+                "t": "Spaltencode | Spaltenbezeichnung | Art | Hinweise zum Ausfüllen | Ausfülloption"
+              },
+              {
+                "m": "",
+                "t": "B_05.01.0010 | Identifikationscode des IKT-Drittdienstleisters | Alphanumerisch | Code zur Identifizierung des IKT-Drittdienstleisters. Wird die LEI verwendet, so ist diese als 20-stelliger alphanumerischer Code gemäß der Norm ISO 17442 anzugeben. Wird die EUID verwendet, so ist diese gemäß Artikel 9 der Durchführungsverordnung (EU) 2021/1042 der Kommission anzugeben. | Obligatorisch"
+              },
+              {
+                "m": "",
+                "t": "B_05.01.0020 | Art des Codes zur Identifizierung des IKT-Drittdienstleisters | Muster | Art des Codes zur Identifizierung des IKT-Drittdienstleisters gemäß B_05.01.0010. 1. „LEI“ für LEI, 2. „EUID“ für EUID, 3. „Ländercode“+Unterstrich+„Art des Codes“ bei Nicht-LEI- und Nicht-EUID-Codes. Ländercode: Geben Sie den ISO 3166-1-Alpha-2-Code des Landes an, in dem der andere Code zur Identifizierung des IKT-Drittdienstleisters ausgestellt wurde. Art des Codes: 1. CRN für die Handelsregisternummer, 2. VAT für die Umsatzsteuer-Identifikationsnummer, 3. PNR für die Reisepassnummer, 4. NIN für die Nummer des Personalausweises. Für juristische Personen gemäß den Angaben in B_05.01.0070 sind nur die LEI oder die EUID zu verwenden; ein alternativer Code darf nur für eine natürliche Person verwendet werden, die als Unternehmer handelt. Für nicht in der Union niedergelassene juristische Personen ist nur die LEI zu verwenden. | Obligatorisch"
+              },
+              {
+                "m": "",
+                "t": "B_05.01.0030 | Zusätzlicher Identifikationscode des IKT-Drittdienstleisters | Alphanumerisch | Zusätzlicher Code zur Identifizierung des IKT-Drittdienstleisters, wenn verfügbar. | Optional"
+              },
+              {
+                "m": "",
+                "t": "B_05.01.0040 | Art des zusätzlichen Codes zur Identifizierung des IKT-Drittdienstleisters | Muster | Art des zusätzlichen Codes zur Identifizierung des IKT-Drittdienstleisters gemäß den Angaben in B_05.01.0030: 1. „LEI“ für LEI, 2. „EUID“ für EUID, 3. CRN für die Handelsregisternummer, 4. VAT für die Umsatzsteuer-Identifikationsnummer, 5. PNR für die Reisepassnummer, 6. NIN für die Nummer des Personalausweises. Für juristische Personen gemäß den Angaben in B_05.01.0070 sind die LEI oder die EUID zu verwenden; ein alternativer Code darf nur für eine natürliche Person verwendet werden, die in als Unternehmer handelt. Für nicht in der Union niedergelassene juristische Personen ist nur die LEI zu verwenden. | Obligatorisch, wenn B_05.01.0030 gemeldet wird"
+              },
+              {
+                "m": "",
+                "t": "B_05.01.0050 | Offizielle Bezeichnung des IKT-Drittdienstleisters | Alphanumerisch | Offizielle Bezeichnung des IKT-Drittdienstleisters, wie im Unternehmensregister in lateinischer, kyrillischer oder griechischer Schrift angegeben. | Obligatorisch"
+              },
+              {
+                "m": "",
+                "t": "B_05.01.0060 | Name des IKT-Drittdienstleisters in lateinischer Schrift | Alphanumerisch | Name des IKT-Drittdienstleisters in lateinischer Schrift. Ist der Name des IKT-Drittanbieters gemäß B_05.01.0050 in lateinischer Schrift angegeben, so ist er in diesem Datenfeld zu wiederholen. | Obligatorisch"
+              },
+              {
+                "m": "",
+                "t": "B_05.01.0070 | Art der Person des IKT-Drittdienstleisters | Erschöpfende Liste von Optionen | Aus der folgenden erschöpfenden Liste ist eine Option auszuwählen: 1. Juristische Person, ausgenommen natürliche Personen, die als Unternehmer handeln 2. Natürliche Person, die als Unternehmer handelt | Obligatorisch"
+              },
+              {
+                "m": "",
+                "t": "B_05.01.0080 | Land, in dem der IKT-Drittdienstleister seinen Sitz hat | Land | Geben Sie den ISO 3166-1-Alpha-2-Code des Landes an, in dem sich die weltweite Hauptverwaltung des IKT-Drittdienstleisters befindet (in der Regel handelt es sich bei dem Land um das Land der steuerlichen Ansässigkeit). | Obligatorisch"
+              },
+              {
+                "m": "",
+                "t": "B_05.01.0090 | Währung des in B_05.01.0070 ausgewiesenen Betrags | Währung | Geben Sie den alphabetischen ISO 4217-Code der Währung an, in der der Betrag in B_05.01.0100 ausgewiesen ist. Die Beträge sind in der Währung auszuweisen, die das Finanzunternehmen bei der Aufstellung des Jahresabschlusses je nach Sachlage auf Unternehmensebene, teilkonsolidierter oder konsolidierter Ebene verwendet. | Obligatorisch, wenn B_05.01.0100 gemeldet wird"
+              },
+              {
+                "m": "",
+                "t": "B_05.01.0100 | Jährliche Gesamtausgaben oder voraussichtliche Kosten für den IKT-Drittdienstleister | Monetär | Jährliche Ausgaben oder voraussichtliche Kosten für die Nutzung der IKT-Dienstleistungen, die der IKT-Drittdienstleister für die Unternehmen erbringt, die die IKT-Dienstleistungen in Anspruch nehmen. Der monetäre Wert ist in Einheiten anzugeben. | Obligatorisch, wenn es sich bei dem IKT-Drittdienstleister um einen direkten IKT-Drittdienstleister handelt"
+              },
+              {
+                "m": "",
+                "t": "B_05.01.0110 | Identifikationscode des obersten Mutterunternehmens des IKT-Drittdienstleisters | Alphanumerisch | Code zur Identifizierung des obersten Mutterunternehmens des IKT-Drittdienstleisters. Der zur Identifizierung des obersten Mutterunternehmens in diesem Feld verwendete Code muss mit dem in B_05.01.0010 für dieses oberste Mutterunternehmen angegebenen Identifikationscode übereinstimmen. Ist der IKT-Drittdienstleister nicht Teil einer Gruppe, so ist der zur Identifizierung dieses IKT-Drittdienstleisters in B_05.01.0010 verwendete Identifikationscode in diesem Datenfeld zu wiederholen. | Obligatorisch, wenn der IKT-Drittdienstleister nicht das oberste Mutterunternehmen ist"
+              },
+              {
+                "m": "",
+                "t": "B_05.01.0120 | Art des Codes zur Identifizierung des Mutterunternehmens des IKT-Drittdienstleisters | Muster | Art des Codes zur Identifizierung obersten Mutterunternehmens des IKT-Drittdienstleisters gemäß B_05.01.0110. Die Art des Codes zur Identifizierung des obersten Mutterunternehmens in diesem Feld muss mit dem in B_05.01.0020 für dieses oberste Mutterunternehmen angegebenen Identifikationscode übereinstimmen. Ist der IKT-Drittdienstleister nicht Teil einer Gruppe, so ist die Art des Identifikationscodes, der in B_05.01.0020 zur Identifizierung dieses IKT-Drittdienstleisters verwendet wurde, in diesem Datenfeld zu wiederholen. | Obligatorisch, wenn der IKT-Drittdienstleister nicht das oberste Mutterunternehmen ist"
               }
             ]
           }
@@ -876,7 +990,7 @@
           },
           {
             "m": "",
-            "t": "B_05.02.0030 | Identifikationscode des IKT-Drittdienstleisters | Alphanumerisch | Wie in B_05.01.0010 für diesen IKT-Drittdienstleister angegeben. Beispiele: | Obligatorisch"
+            "t": "B_05.02.0030 | Identifikationscode des IKT-Drittdienstleisters | Alphanumerisch | Wie in B_05.01.0010 für diesen IKT-Drittdienstleister angegeben. Beispiele: — Identifikationscode des direkten IKT-Drittdienstleisters, der für das Finanzunternehmen IKT-Dienstleistungen erbringt; — Identifikationscode des Unterauftragnehmers mit Rangnummer 2, der für den direkten IKT-Drittanbieter Dienstleistungen erbringt. | Obligatorisch"
           },
           {
             "m": "",
@@ -888,11 +1002,11 @@
           },
           {
             "m": "",
-            "t": "B_05.02.0060 | Identifikationscode des Empfängers von im Unterauftrag vergebenen IKT-Dienstleistungen | Alphanumerisch | Nicht auszufüllen, wenn der IKT-Drittdienstleister (Vorlage B_05.02.0030) ein direkter IKT-Drittdienstleister ist, d. h. den „Rang“ r = 1 hat (Vorlage B_05.02.0050). Wenn der IKT-Drittdienstleister den „Rang“ r = n hat (wobei n eine Zahl größer als 1 ist), ist der „Identifikationscode des Empfängers von im Unterauftrag vergebenen Dienstleistungen“ mit dem „Rang“ r=n-1 anzugeben, wenn eine (selbst nur teilweise) Untervergabe der IKT-Dienstleistung im Zusammenhang mit dem IKT-Drittdienstleister mit dem „Rang“ r=n erfolgt ist. Beispiele: Der zur Identifizierung des Empfängers von im Unterauftrag vergebenen IKT-Dienstleistungen verwendete Code muss mit dem in B_05.01.0010 für diesen Dienstleister angegebenen Identifikationscode übereinstimmen. | Obligatorisch; nicht zutreffend bei Rang 1"
+            "t": "B_05.02.0060 | Identifikationscode des Empfängers von im Unterauftrag vergebenen IKT-Dienstleistungen | Alphanumerisch | Nicht auszufüllen, wenn der IKT-Drittdienstleister (Vorlage B_05.02.0030) ein direkter IKT-Drittdienstleister ist, d. h. den „Rang“ r = 1 hat (Vorlage B_05.02.0050). Wenn der IKT-Drittdienstleister den „Rang“ r = n hat (wobei n eine Zahl größer als 1 ist), ist der „Identifikationscode des Empfängers von im Unterauftrag vergebenen Dienstleistungen“ mit dem „Rang“ r=n-1 anzugeben, wenn eine (selbst nur teilweise) Untervergabe der IKT-Dienstleistung im Zusammenhang mit dem IKT-Drittdienstleister mit dem „Rang“ r=n erfolgt ist. Beispiele: — Identifikationscode des direkten IKT-Drittdienstleisters, der die Dienstleistung vom Unterauftragnehmer mit der Rangnummer 2 erhält. — Identifikationscode des Unterauftragnehmers mit der Rangnummer 2, der die Dienstleistung vom Unterauftragnehmer mit der Rangnummer 3 erhält. Der zur Identifizierung des Empfängers von im Unterauftrag vergebenen IKT-Dienstleistungen verwendete Code muss mit dem in B_05.01.0010 für diesen Dienstleister angegebenen Identifikationscode übereinstimmen. | Obligatorisch; nicht zutreffend bei Rang 1"
           },
           {
             "m": "",
-            "t": "B_05.02.0070 | Art des Codes zur Identifizierung des Empfängers von im Unterauftrag vergebenen IKT-Dienstleistungen | Muster | Nicht auszufüllen, wenn der IKT-Drittdienstleister (Vorlage B_05.02.0030) den Rang r = 1 hat (Vorlage B_05.02.0050). Wenn der IKT-Drittdienstleister den „Rang“ r = n hat (wobei n eine Zahl größer als 1 ist), ist die „Art des Codes zur Identifizierung des Empfängers von im Unterauftrag vergebenen Dienstleistungen“ mit dem „Rang“ r=n-1 anzugeben, wenn eine (selbst nur teilweise) Untervergabe der IKT-Dienstleistung im Zusammenhang mit dem IKT-Drittdienstleister mit dem „Rang“ r=n erfolgt ist. Die Art des Codes zur Identifizierung des Empfängers von im Unterauftrag vergebenen IKT-Dienstleistungen muss mit dem in B_05.01.0020 für diesen Dienstleister angegebenen Identifikationscode übereinstimmen. | Obligatorisch; nicht zutreffend bei Rang 1"
+            "t": "B_05.02.0070 | Art des Codes zur Identifizierung des Empfängers von im Unterauftrag vergebenen IKT-Dienstleistungen | Muster | Nicht auszufüllen, wenn der IKT-Drittdienstleister (Vorlage B_05.02.0030) den Rang r = 1 hat (Vorlage B_05.02.0050). Wenn der IKT-Drittdienstleister den „Rang“ r = n hat (wobei n eine Zahl größer als 1 ist), ist die „Art des Codes zur Identifizierung des Empfängers von im Unterauftrag vergebenen Dienstleistungen“ mit dem „Rang“ r=n-1 anzugeben, wenn eine (selbst nur teilweise) Untervergabe der IKT-Dienstleistung im Zusammenhang mit dem IKT-Drittdienstleister mit dem „Rang“ r=n erfolgt ist. 1. „LEI“ für LEI, 2. „EUID“ für EUID, 3. CRN für die Handelsregisternummer, 4. VAT für die Umsatzsteuer-Identifikationsnummer, 5. PNR für die Reisepassnummer, 6. NIN für die Nummer des Personalausweises. Die Art des Codes zur Identifizierung des Empfängers von im Unterauftrag vergebenen IKT-Dienstleistungen muss mit dem in B_05.01.0020 für diesen Dienstleister angegebenen Identifikationscode übereinstimmen. | Obligatorisch; nicht zutreffend bei Rang 1"
           }
         ]
       },
@@ -954,7 +1068,7 @@
           },
           {
             "m": "",
-            "t": "B_06.01.0060 | Bewertung der Kritikalität oder der Bedeutung | Erschöpfende Optionsliste | Geben Sie in dieser Spalte an, ob die Funktion nach Einschätzung des Finanzunternehmens kritisch oder wichtig ist. Aus der folgenden erschöpfenden Liste ist eine Option auszuwählen: | Obligatorisch"
+            "t": "B_06.01.0060 | Bewertung der Kritikalität oder der Bedeutung | Erschöpfende Optionsliste | Geben Sie in dieser Spalte an, ob die Funktion nach Einschätzung des Finanzunternehmens kritisch oder wichtig ist. Aus der folgenden erschöpfenden Liste ist eine Option auszuwählen: 1. Ja 2. Nein 3. Keine Bewertung durchgeführt | Obligatorisch"
           },
           {
             "m": "",
@@ -974,7 +1088,7 @@
           },
           {
             "m": "",
-            "t": "B_06.01.0110 | Auswirkung der Einstellung der Funktion | Erschöpfende Optionsliste | Geben Sie in dieser Spalte die Auswirkung der Einstellung der Funktion nach Einschätzung des Finanzunternehmens an. Aus der folgenden erschöpfenden Liste ist eine Option auszuwählen: | Obligatorisch"
+            "t": "B_06.01.0110 | Auswirkung der Einstellung der Funktion | Erschöpfende Optionsliste | Geben Sie in dieser Spalte die Auswirkung der Einstellung der Funktion nach Einschätzung des Finanzunternehmens an. Aus der folgenden erschöpfenden Liste ist eine Option auszuwählen: 1. Gering 2. Mittel 3. Hoch 4. Keine Bewertung durchgeführt | Obligatorisch"
           }
         ]
       },
@@ -1011,31 +1125,31 @@
           },
           {
             "m": "",
-            "t": "B_07.01.0050 | Substituierbarkeit des IKT-Drittdienstleisters | Erschöpfende Optionsliste | Geben Sie in dieser Spalte die Ergebnisse der Bewertung des Finanzunternehmens in Bezug auf den Grad der Substituierbarkeit des IKT-Drittdienstleisters für die Erbringung der spezifischen IKT-Dienstleistungen zur Unterstützung einer kritischen oder wichtigen Funktion an. Aus der folgenden erschöpfenden Liste ist eine Option auszuwählen: | Obligatorisch"
+            "t": "B_07.01.0050 | Substituierbarkeit des IKT-Drittdienstleisters | Erschöpfende Optionsliste | Geben Sie in dieser Spalte die Ergebnisse der Bewertung des Finanzunternehmens in Bezug auf den Grad der Substituierbarkeit des IKT-Drittdienstleisters für die Erbringung der spezifischen IKT-Dienstleistungen zur Unterstützung einer kritischen oder wichtigen Funktion an. Aus der folgenden erschöpfenden Liste ist eine Option auszuwählen: 1. Nicht substituierbar 2. Äußerst komplizierte Substituierbarkeit 3. Mittelschwere Substituierbarkeit 4. Problemlos substituierbar | Obligatorisch"
           },
           {
             "m": "",
-            "t": "B_07.01.0060 | Grund, warum der IKT-Drittdienstleister als nicht substituierbar oder schwer substituierbar angesehen wird | Erschöpfende Optionsliste | Aus der folgenden erschöpfenden Liste ist eine Option auszuwählen: | Obligatorisch, wenn in B_07.01.0041 „Nicht substituierbar“ oder „Äußerst komplizierte Substituierbarkeit“ ausgewählt wurde."
+            "t": "B_07.01.0060 | Grund, warum der IKT-Drittdienstleister als nicht substituierbar oder schwer substituierbar angesehen wird | Erschöpfende Optionsliste | Aus der folgenden erschöpfenden Liste ist eine Option auszuwählen: 1. Mangel an echten, auch teilweisen Alternativen aufgrund der begrenzten Zahl von IKT-Drittdienstleistern, die auf einem bestimmten Markt tätig sind, oder des Marktanteils des betreffenden IKT-Drittdienstleisters oder der damit verbundenen technischen Komplexität oder Differenziertheit, auch in Bezug auf proprietäre Technologien, oder der besonderen Merkmale der Organisation oder Tätigkeit des IKT-Drittdienstleisters, 2. Schwierigkeiten bei der teilweisen oder vollständigen Migration der einschlägigen Daten und Arbeitslasten vom jeweiligen IKT-Drittdienstleister zu einem anderen IKT-Drittdienstleister oder bei deren Wiedereingliederung in den Betrieb des Finanzunternehmens, die entweder auf erhebliche finanzielle Kosten, zeitliche oder sonstige Ressourcen, die der Migrationsprozess mit sich bringen kann, oder auf erhöhte IKT-Risiken oder sonstige operationelle Risiken zurückzuführen sind, denen das Finanzunternehmen ausgesetzt sein könnte, 3. Beide unter Punkt 1 und 2 genannten Gründe. | Obligatorisch, wenn in B_07.01.0041 „Nicht substituierbar“ oder „Äußerst komplizierte Substituierbarkeit“ ausgewählt wurde."
           },
           {
             "m": "",
-            "t": "B_07.01.0070 | Datum des letzten Audits über den IKT-Drittdienstleister | Datum | Geben Sie in dieser Spalte das Datum des letzten Audits über die spezifischen IKT-Dienstleistungen an, die vom IKT-Drittdienstleister erbracht werden. Diese Spalte bezieht sich auf Audits, die von einer der folgenden Stellen durchgeführt werden: Diese Spalte bezieht sich nicht auf den Eingang oder den Stichtag von Zertifizierungen durch Dritte oder von Innenrevisionsberichten des IKT-Drittdienstleisters, den Zeitpunkt der jährlichen Überwachung der Vereinbarung durch das Finanzunternehmen oder den Zeitpunkt der Überprüfung der Risikobewertung durch das Finanzunternehmen. In dieser Spalte sind alle Arten von Audits anzugeben, die von einer der unter den Buchstaben a, b und c genannten Stellen durchgeführt wurden und sich ganz oder teilweise auf die vom IKT-Drittdienstleister erbrachten IKT-Dienstleistungen beziehen. Für die Angabe des Datums ist der ISO 8601-Code (JJJJ-MM-TT) zu verwenden. Wurde kein Audit durchgeführt, ist an dieser Stelle „9999-12-31“ anzugeben. | Obligatorisch"
+            "t": "B_07.01.0070 | Datum des letzten Audits über den IKT-Drittdienstleister | Datum | Geben Sie in dieser Spalte das Datum des letzten Audits über die spezifischen IKT-Dienstleistungen an, die vom IKT-Drittdienstleister erbracht werden. Diese Spalte bezieht sich auf Audits, die von einer der folgenden Stellen durchgeführt werden: a) der Innenrevision oder sonstigem zusätzlichen qualifizierten Personal des Finanzunternehmens, b) einem gemeinsamen Team mit anderen Kunden desselben IKT-Drittdienstleisters („Sammelaudit“), c) einem Dritten, der vom beaufsichtigten Unternehmen mit dem Audit über den Dienstleister beauftragt wird. Diese Spalte bezieht sich nicht auf den Eingang oder den Stichtag von Zertifizierungen durch Dritte oder von Innenrevisionsberichten des IKT-Drittdienstleisters, den Zeitpunkt der jährlichen Überwachung der Vereinbarung durch das Finanzunternehmen oder den Zeitpunkt der Überprüfung der Risikobewertung durch das Finanzunternehmen. In dieser Spalte sind alle Arten von Audits anzugeben, die von einer der unter den Buchstaben a, b und c genannten Stellen durchgeführt wurden und sich ganz oder teilweise auf die vom IKT-Drittdienstleister erbrachten IKT-Dienstleistungen beziehen. Für die Angabe des Datums ist der ISO 8601-Code (JJJJ-MM-TT) zu verwenden. Wurde kein Audit durchgeführt, ist an dieser Stelle „9999-12-31“ anzugeben. | Obligatorisch"
           },
           {
             "m": "",
-            "t": "B_07.01.0080 | Vorliegen eines Ausstiegsplans | [Ja/Nein] | Geben Sie in dieser Spalte an, ob ein Ausstiegsplan für den IKT-Drittdienstleister in Bezug auf die spezielle erbrachte IKT-Dienstleistung vorliegt. Aus der folgenden erschöpfenden Liste ist eine Option auszuwählen: | Obligatorisch"
+            "t": "B_07.01.0080 | Vorliegen eines Ausstiegsplans | [Ja/Nein] | Geben Sie in dieser Spalte an, ob ein Ausstiegsplan für den IKT-Drittdienstleister in Bezug auf die spezielle erbrachte IKT-Dienstleistung vorliegt. Aus der folgenden erschöpfenden Liste ist eine Option auszuwählen: 1. Ja 2. Nein | Obligatorisch"
           },
           {
             "m": "",
-            "t": "B_07.01.0090 | Möglichkeit der Wiedereingliederung der vertraglich vereinbarten IKT-Dienstleistung | Erschöpfende Optionsliste | Aus der folgenden erschöpfenden Liste ist eine Option auszuwählen: Verwenden Sie diese Spalte, wenn die IKT-Dienstleistung von einem IKT-Drittdienstleister erbracht wird, der kein gruppeninterner IKT-Dienstleister ist. | Obligatorisch"
+            "t": "B_07.01.0090 | Möglichkeit der Wiedereingliederung der vertraglich vereinbarten IKT-Dienstleistung | Erschöpfende Optionsliste | Aus der folgenden erschöpfenden Liste ist eine Option auszuwählen: 1. Problemlos 2. Schwierig 3. Äußerst kompliziert Verwenden Sie diese Spalte, wenn die IKT-Dienstleistung von einem IKT-Drittdienstleister erbracht wird, der kein gruppeninterner IKT-Dienstleister ist. | Obligatorisch"
           },
           {
             "m": "",
-            "t": "B_07.01.0100 | Auswirkung der Einstellung der IKT-Dienstleistungen | Erschöpfende Optionsliste | In dieser Spalte ist das Ausmaß der Auswirkungen anzugeben, die die Einstellung der vom IKT-Drittdienstleister erbrachten IKT-Dienstleistungen nach Einschätzung des Finanzunternehmens für das Finanzunternehmen hätte. Aus der folgenden erschöpfenden Liste ist eine Option auszuwählen: | Obligatorisch"
+            "t": "B_07.01.0100 | Auswirkung der Einstellung der IKT-Dienstleistungen | Erschöpfende Optionsliste | In dieser Spalte ist das Ausmaß der Auswirkungen anzugeben, die die Einstellung der vom IKT-Drittdienstleister erbrachten IKT-Dienstleistungen nach Einschätzung des Finanzunternehmens für das Finanzunternehmen hätte. Aus der folgenden erschöpfenden Liste ist eine Option auszuwählen: 1. Gering 2. Mittel 3. Hoch 4. Keine Bewertung durchgeführt | Obligatorisch"
           },
           {
             "m": "",
-            "t": "B_07.01.0110 | Gibt es alternative IKT-Drittdienstleister? | Erschöpfende Optionsliste | Aus der folgenden erschöpfenden Liste ist eine Option auszuwählen: Für jeden IKT-Drittdienstleister, der eine kritische oder wichtige Funktion unterstützt, muss eine Bewertung zur Ermittlung eines alternativen Dienstleisters durchgeführt werden. | Obligatorisch"
+            "t": "B_07.01.0110 | Gibt es alternative IKT-Drittdienstleister? | Erschöpfende Optionsliste | Aus der folgenden erschöpfenden Liste ist eine Option auszuwählen: 1. Ja 2. Nein 7. Keine Bewertung durchgeführt Für jeden IKT-Drittdienstleister, der eine kritische oder wichtige Funktion unterstützt, muss eine Bewertung zur Ermittlung eines alternativen Dienstleisters durchgeführt werden. | Obligatorisch"
           },
           {
             "m": "",
@@ -1064,79 +1178,193 @@
           },
           {
             "m": "",
-            "t": "B_99.01.R0010 | B_02.01.0020 | Art der vertraglichen Vereinbarung"
+            "t": "B_99.01.R0010 | B_02.01.0020 | Art der vertraglichen Vereinbarung | ",
+            "u": [
+              {
+                "m": "1.",
+                "t": "Eigenständige Vereinbarung"
+              }
+            ]
           },
           {
             "m": "",
-            "t": "B_99.01.R0020"
+            "t": "B_99.01.R0020 | ",
+            "u": [
+              {
+                "m": "2.",
+                "t": "Übergeordnete Vereinbarung"
+              }
+            ]
           },
           {
             "m": "",
-            "t": "B_99.01.R0030"
+            "t": "B_99.01.R0030 | ",
+            "u": [
+              {
+                "m": "3.",
+                "t": "Folge- oder Nebenvereinbarung."
+              }
+            ]
           },
           {
             "m": "",
-            "t": "B_99.01.R0040 | B_02.02.0170 | Sensibilität der vom IKT-Drittdienstleister gespeicherten Daten"
+            "t": "B_99.01.R0040 | B_02.02.0170 | Sensibilität der vom IKT-Drittdienstleister gespeicherten Daten | ",
+            "u": [
+              {
+                "m": "1.",
+                "t": "Gering"
+              }
+            ]
           },
           {
             "m": "",
-            "t": "B_99.01.R0050"
+            "t": "B_99.01.R0050 | ",
+            "u": [
+              {
+                "m": "2.",
+                "t": "Mittel"
+              }
+            ]
           },
           {
             "m": "",
-            "t": "B_99.01.R0060"
+            "t": "B_99.01.R0060 | ",
+            "u": [
+              {
+                "m": "3.",
+                "t": "Hoch"
+              }
+            ]
           },
           {
             "m": "",
-            "t": "B_99.01.R0070 | B_06.01.0110 | Auswirkung der Einstellung der Funktion"
+            "t": "B_99.01.R0070 | B_06.01.0110 | Auswirkung der Einstellung der Funktion | ",
+            "u": [
+              {
+                "m": "1.",
+                "t": "Gering"
+              }
+            ]
           },
           {
             "m": "",
-            "t": "B_99.01.R0080"
+            "t": "B_99.01.R0080 | ",
+            "u": [
+              {
+                "m": "2.",
+                "t": "Mittel"
+              }
+            ]
           },
           {
             "m": "",
-            "t": "B_99.01.R0090"
+            "t": "B_99.01.R0090 | ",
+            "u": [
+              {
+                "m": "3.",
+                "t": "Hoch"
+              }
+            ]
           },
           {
             "m": "",
-            "t": "B_99.01.R0100 | B_07.01.0050 | Substituierbarkeit des IKT-Drittdienstleisters"
+            "t": "B_99.01.R0100 | B_07.01.0050 | Substituierbarkeit des IKT-Drittdienstleisters | ",
+            "u": [
+              {
+                "m": "1.",
+                "t": "Nicht substituierbar"
+              }
+            ]
           },
           {
             "m": "",
-            "t": "B_99.01.R0110"
+            "t": "B_99.01.R0110 | ",
+            "u": [
+              {
+                "m": "2.",
+                "t": "Äußerst komplizierte Substituierbarkeit"
+              }
+            ]
           },
           {
             "m": "",
-            "t": "B_99.01.R0120"
+            "t": "B_99.01.R0120 | ",
+            "u": [
+              {
+                "m": "3.",
+                "t": "Mittelschwere Substituierbarkeit"
+              }
+            ]
           },
           {
             "m": "",
-            "t": "B_99.01.R0130"
+            "t": "B_99.01.R0130 | ",
+            "u": [
+              {
+                "m": "4.",
+                "t": "Problemlos substituierbar"
+              }
+            ]
           },
           {
             "m": "",
-            "t": "B_99.01.R0140 | B_07.01.0090 | Möglichkeit der Wiedereingliederung der vertraglich vereinbarten IKT-Dienstleistung"
+            "t": "B_99.01.R0140 | B_07.01.0090 | Möglichkeit der Wiedereingliederung der vertraglich vereinbarten IKT-Dienstleistung | ",
+            "u": [
+              {
+                "m": "1.",
+                "t": "Problemlos"
+              }
+            ]
           },
           {
             "m": "",
-            "t": "B_99.01.R0150"
+            "t": "B_99.01.R0150 | ",
+            "u": [
+              {
+                "m": "2.",
+                "t": "Schwierig"
+              }
+            ]
           },
           {
             "m": "",
-            "t": "B_99.01.R0160"
+            "t": "B_99.01.R0160 | ",
+            "u": [
+              {
+                "m": "3.",
+                "t": "Äußerst kompliziert"
+              }
+            ]
           },
           {
             "m": "",
-            "t": "B_99.01.R0170 | B_07.01.0100 | Auswirkung der Einstellung der IKT-Dienstleistungen"
+            "t": "B_99.01.R0170 | B_07.01.0100 | Auswirkung der Einstellung der IKT-Dienstleistungen | ",
+            "u": [
+              {
+                "m": "1.",
+                "t": "Gering"
+              }
+            ]
           },
           {
             "m": "",
-            "t": "B_99.01.R0180"
+            "t": "B_99.01.R0180 | ",
+            "u": [
+              {
+                "m": "2.",
+                "t": "Mittel"
+              }
+            ]
           },
           {
             "m": "",
-            "t": "B_99.01.R0190"
+            "t": "B_99.01.R0190 | ",
+            "u": [
+              {
+                "m": "3.",
+                "t": "Hoch"
+              }
+            ]
           }
         ]
       },
@@ -1155,7 +1383,7 @@
     ]
   },
   "anx_II": {
-    "h": "20b121ddacdb0428e24cedbf501c9e27",
+    "h": "2e81f311017a506ce1f155627c5b9abf",
     "b": [
       {
         "art": "liste",
@@ -1166,87 +1394,87 @@
           },
           {
             "m": "",
-            "t": "Tätigkeiten, die in Anhang I der Richtlinie 2013/36/EU aufgeführt sind, und Tätigkeiten, die in Abschnitt A und B von Anhang I der Richtlinie 2014/65/EU aufgeführt sind"
+            "t": "a) Kreditinstitute | Tätigkeiten, die in Anhang I der Richtlinie 2013/36/EU aufgeführt sind, und Tätigkeiten, die in Abschnitt A und B von Anhang I der Richtlinie 2014/65/EU aufgeführt sind"
           },
           {
             "m": "",
-            "t": "Tätigkeiten, die in Anhang I der Richtlinie (EU) 2015/2366 aufgeführt sind"
+            "t": "b) Zahlungsinstitute, einschließlich nach der Richtlinie (EU) 2015/2366 ausgenommene Zahlungsinstitute | Tätigkeiten, die in Anhang I der Richtlinie (EU) 2015/2366 aufgeführt sind"
           },
           {
             "m": "",
-            "t": "Kontoinformationsdienste gemäß Anhang I Nummer 8 der Richtlinie (EU) 2015/2366"
+            "t": "c) Kontoinformationsdienstleister | Kontoinformationsdienste gemäß Anhang I Nummer 8 der Richtlinie (EU) 2015/2366"
           },
           {
             "m": "",
-            "t": "Ausgabe von E-Geld gemäß der Richtlinie 2009/110/EG und Tätigkeiten, die in Anhang I der Richtlinie (EU) 2015/2366 aufgeführt sind"
+            "t": "d) E-Geld-Institute, einschließlich nach der Richtlinie 2009/110/EG ausgenommene E-Geld-Institute | Ausgabe von E-Geld gemäß der Richtlinie 2009/110/EG und Tätigkeiten, die in Anhang I der Richtlinie (EU) 2015/2366 aufgeführt sind"
           },
           {
             "m": "",
-            "t": "Wertpapierdienstleistungen und Tätigkeiten, die in Abschnitt A und B des Anhangs I der Richtlinie 2014/65/EU aufgeführt sind"
+            "t": "e) Wertpapierfirmen | Wertpapierdienstleistungen und Tätigkeiten, die in Abschnitt A und B des Anhangs I der Richtlinie 2014/65/EU aufgeführt sind"
           },
           {
             "m": "",
-            "t": "Dienstleistungen und Tätigkeiten, die in Artikel 3 Nummer 16 der Verordnung (EU) 2023/1114 aufgeführt sind"
+            "t": "f) Anbieter von Krypto-Dienstleistungen, die gemäß der Verordnung (EU) 2023/1114 zugelassen sind | Dienstleistungen und Tätigkeiten, die in Artikel 3 Nummer 16 der Verordnung (EU) 2023/1114 aufgeführt sind"
           },
           {
             "m": "",
-            "t": "Tätigkeiten gemäß Artikel 16 Absatz 1 der Verordnung (EU) 2023/1114"
+            "t": "g) Emittenten wertreferenzierter Token, die gemäß der Verordnung (EU) 2023/1114 zugelassen sind | Tätigkeiten gemäß Artikel 16 Absatz 1 der Verordnung (EU) 2023/1114"
           },
           {
             "m": "",
-            "t": "Tätigkeiten, die im Anhang der Verordnung (EU) Nr. 909/2014 des Europäischen Parlaments und des Rates aufgeführt sind ()"
+            "t": "h) Zentralverwahrer | Tätigkeiten, die im Anhang der Verordnung (EU) Nr. 909/2014 des Europäischen Parlaments und des Rates aufgeführt sind ()"
           },
           {
             "m": "",
-            "t": "Tätigkeit zentraler Gegenparteien im Sinne des Artikels 2 Nummer 1 der Verordnung (EU) Nr. 648/2012"
+            "t": "i) zentrale Gegenparteien | Tätigkeit zentraler Gegenparteien im Sinne des Artikels 2 Nummer 1 der Verordnung (EU) Nr. 648/2012"
           },
           {
             "m": "",
-            "t": "Tätigkeit von Handelsplätzen im Sinne des Artikels 4 Nummern 21 bis 24 der Richtlinie 2014/65/EU"
+            "t": "j) Handelsplätze | Tätigkeit von Handelsplätzen im Sinne des Artikels 4 Nummern 21 bis 24 der Richtlinie 2014/65/EU"
           },
           {
             "m": "",
-            "t": "Tätigkeiten von Transaktionsregistern im Sinne des Artikels 2 Nummer 2 der Verordnung (EU) Nr. 648/2012 und des Artikels 3 Nummer 1 der Verordnung (EU) 2015/2365 des Europäischen Parlaments und des Rates ()"
+            "t": "k) Transaktionsregister | Tätigkeiten von Transaktionsregistern im Sinne des Artikels 2 Nummer 2 der Verordnung (EU) Nr. 648/2012 und des Artikels 3 Nummer 1 der Verordnung (EU) 2015/2365 des Europäischen Parlaments und des Rates ()"
           },
           {
             "m": "",
-            "t": "Tätigkeiten, die in Artikel 6 Absatz 4 und in Anhang I der Richtlinie 2011/61/EU des Europäischen Parlaments und des Rates aufgeführt sind ()"
+            "t": "l) Verwalter alternativer Investmentfonds | Tätigkeiten, die in Artikel 6 Absatz 4 und in Anhang I der Richtlinie 2011/61/EU des Europäischen Parlaments und des Rates aufgeführt sind ()"
           },
           {
             "m": "",
-            "t": "Tätigkeiten, die in Artikel 6 Absatz 3 und in Anhang II der Richtlinie 2009/65/EG des Europäischen Parlaments und des Rates aufgeführt sind ()"
+            "t": "m) Verwaltungsgesellschaften | Tätigkeiten, die in Artikel 6 Absatz 3 und in Anhang II der Richtlinie 2009/65/EG des Europäischen Parlaments und des Rates aufgeführt sind ()"
           },
           {
             "m": "",
-            "t": "Dienstleistungen gemäß Artikel 2 Absatz 1 Nummer 34, 35 und 36 der Verordnung (EU) Nr. 600/2014 des Europäischen Parlaments und des Rates ()"
+            "t": "n) Datenbereitstellungsdienste | Dienstleistungen gemäß Artikel 2 Absatz 1 Nummer 34, 35 und 36 der Verordnung (EU) Nr. 600/2014 des Europäischen Parlaments und des Rates ()"
           },
           {
             "m": "",
-            "t": "Zugelassene Tätigkeiten für i) die in Anhang I Abschnitt B der Richtlinie 2009/138/EG des Europäischen Parlaments und des Rates () genannten Versicherungszweige der Nichtlebensversicherung; ii) Lebensversicherungszweige gemäß Anhang II der Richtlinie; iii) Tätigkeiten der Nichtlebensrückversicherung und iv) Tätigkeiten der Lebensrückversicherung gemäß Artikel 15 Absatz 5 jener Richtlinie."
+            "t": "o) Versicherungs- und Rückversicherungsunternehmen | Zugelassene Tätigkeiten für i) die in Anhang I Abschnitt B der Richtlinie 2009/138/EG des Europäischen Parlaments und des Rates () genannten Versicherungszweige der Nichtlebensversicherung; ii) Lebensversicherungszweige gemäß Anhang II der Richtlinie; iii) Tätigkeiten der Nichtlebensrückversicherung und iv) Tätigkeiten der Lebensrückversicherung gemäß Artikel 15 Absatz 5 jener Richtlinie."
           },
           {
             "m": "",
-            "t": "Tätigkeiten des Versicherungs- und Rückversicherungsvertriebs im Sinne des Artikels 2 Absatz 1 Nummer 1 und 2 der Richtlinie (EU) 2016/97 des Europäischen Parlaments und des Rates ()"
+            "t": "p) Versicherungsvermittler, Rückversicherungsvermittler und Versicherungsvermittler in Nebentätigkeit | Tätigkeiten des Versicherungs- und Rückversicherungsvertriebs im Sinne des Artikels 2 Absatz 1 Nummer 1 und 2 der Richtlinie (EU) 2016/97 des Europäischen Parlaments und des Rates ()"
           },
           {
             "m": "",
-            "t": "Tätigkeiten von Einrichtungen der betrieblichen Altersversorgung gemäß Artikel 7 der Richtlinie (EU) 2016/2341 des Europäischen Parlaments und des Rates ()"
+            "t": "q) Einrichtungen der betrieblichen Altersversorgung | Tätigkeiten von Einrichtungen der betrieblichen Altersversorgung gemäß Artikel 7 der Richtlinie (EU) 2016/2341 des Europäischen Parlaments und des Rates ()"
           },
           {
             "m": "",
-            "t": "Tätigkeiten von Ratingagenturen gemäß Artikel 3 Absatz 1 Buchstaben a und b der Verordnung (EG) Nr. 1060/2009 des Europäischen Parlaments und des Rates ()"
+            "t": "r) Ratingagenturen | Tätigkeiten von Ratingagenturen gemäß Artikel 3 Absatz 1 Buchstaben a und b der Verordnung (EG) Nr. 1060/2009 des Europäischen Parlaments und des Rates ()"
           },
           {
             "m": "",
-            "t": "Bereitstellung von Referenzwerten durch Administratoren im Sinne des Artikels 3 Absatz 1 Nummern 5 und 6 der Verordnung (EU) 2016/1011 des Europäischen Parlaments und des Rates in Bezug auf kritische Referenzwerte im Sinne des Artikels 3 Absatz 1 Nummer 25 jener Verordnung"
+            "t": "s) Administratoren kritischer Referenzwerte | Bereitstellung von Referenzwerten durch Administratoren im Sinne des Artikels 3 Absatz 1 Nummern 5 und 6 der Verordnung (EU) 2016/1011 des Europäischen Parlaments und des Rates in Bezug auf kritische Referenzwerte im Sinne des Artikels 3 Absatz 1 Nummer 25 jener Verordnung"
           },
           {
             "m": "",
-            "t": "Erbringung von Schwarmfinanzierungsdienstleistungen gemäß Artikel 3 der Verordnung (EU) 2020/1503 des Europäischen Parlaments und des Rates ()"
+            "t": "t) Schwarmfinanzierungsdienstleister | Erbringung von Schwarmfinanzierungsdienstleistungen gemäß Artikel 3 der Verordnung (EU) 2020/1503 des Europäischen Parlaments und des Rates ()"
           },
           {
             "m": "",
-            "t": "Tätigkeit von Verbriefungsregistern im Sinne des Artikels 2 Nummer 23 der Verordnung (EU) 2017/2402 des Europäischen Parlaments und des Rates () und Artikel 1 Nummern 4 und 5 der Delegierten Verordnung (EU) 2020/1230 der Kommission ()"
+            "t": "u) Verbriefungsregister | Tätigkeit von Verbriefungsregistern im Sinne des Artikels 2 Nummer 23 der Verordnung (EU) 2017/2402 des Europäischen Parlaments und des Rates () und Artikel 1 Nummern 4 und 5 der Delegierten Verordnung (EU) 2020/1230 der Kommission ()"
           },
           {
             "m": "",
@@ -1313,7 +1541,7 @@
     ]
   },
   "anx_III": {
-    "h": "cd391a146f1e83a754b67a466f6e9153",
+    "h": "76ed477eb2be7fa18729bc1d4f055d76",
     "b": [
       {
         "art": "p",
@@ -1328,86 +1556,86 @@
           },
           {
             "m": "",
-            "t": "S01 | Erbringung von Dienstleistungen im Zusammenhang mit dem Projektmanagement."
+            "t": "S01 | 1. IKT-Projektmanagement | Erbringung von Dienstleistungen im Zusammenhang mit dem Projektmanagement."
           },
           {
             "m": "",
-            "t": "S02 | Erbringung von Dienstleistungen im Zusammenhang mit: Unternehmensanalyse, Softwaredesign und -entwicklung, Tests."
+            "t": "S02 | 2. IKT-Entwicklung | Erbringung von Dienstleistungen im Zusammenhang mit: Unternehmensanalyse, Softwaredesign und -entwicklung, Tests."
           },
           {
             "m": "",
-            "t": "S03 | Erbringung von Dienstleistungen im Zusammenhang mit: Helpdesk-Support und First-Level-Support bei IKT-Vorfällen"
+            "t": "S03 | 3. IKT-Helpdesk und First-Level-Support | Erbringung von Dienstleistungen im Zusammenhang mit: Helpdesk-Support und First-Level-Support bei IKT-Vorfällen"
           },
           {
             "m": "",
-            "t": "S04 | Erbringung von Dienstleistungen im Zusammenhang mit: IKT-Sicherheit (Schutz, Erkennung, Reaktion und Wiederherstellung), einschließlich Umgang mit Sicherheitsvorfällen und Forensik."
+            "t": "S04 | 4. IKT-Sicherheitsmanagementdienste | Erbringung von Dienstleistungen im Zusammenhang mit: IKT-Sicherheit (Schutz, Erkennung, Reaktion und Wiederherstellung), einschließlich Umgang mit Sicherheitsvorfällen und Forensik."
           },
           {
             "m": "",
-            "t": "S05 | Abonnement der Dienste von Datenanbietern. (digitaler Datendienst)"
+            "t": "S05 | 5. Bereitstellung von Daten | Abonnement der Dienste von Datenanbietern. (digitaler Datendienst)"
           },
           {
             "m": "",
-            "t": "S06 | Erbringung von Dienstleistungen im Zusammenhang mit der Unterstützung der Datenanalyse. (digitaler Datendienst)"
+            "t": "S06 | 6. Datenanalyse | Erbringung von Dienstleistungen im Zusammenhang mit der Unterstützung der Datenanalyse. (digitaler Datendienst)"
           },
           {
             "m": "",
-            "t": "S07 | Bereitstellung von IKT-Infrastruktur, Betriebsmitteln und Hostingdiensten, einschließlich Versorgungsleistungen (Energie, Wärmemanagement usw.), Telekommunikationszugang und physischer Sicherheit (ohne Cloud-Dienste), Zahlungsabwicklungstätigkeiten oder Bereitstellung von Zahlungsinfrastrukturen"
+            "t": "S07 | 7. IKT, Betriebsmittel und Hostingdienste (ohne Cloud-Dienste) | Bereitstellung von IKT-Infrastruktur, Betriebsmitteln und Hostingdiensten, einschließlich Versorgungsleistungen (Energie, Wärmemanagement usw.), Telekommunikationszugang und physischer Sicherheit (ohne Cloud-Dienste), Zahlungsabwicklungstätigkeiten oder Bereitstellung von Zahlungsinfrastrukturen"
           },
           {
             "m": "",
-            "t": "S08 | Bereitstellung digitaler Verarbeitungskapazitäten (einschließlich Datenrechenleistung), mit Ausnahme der im Rahmen einer Cloud-Umgebung erbrachten Rechendienste."
+            "t": "S08 | 8. Rechenleistung | Bereitstellung digitaler Verarbeitungskapazitäten (einschließlich Datenrechenleistung), mit Ausnahme der im Rahmen einer Cloud-Umgebung erbrachten Rechendienste."
           },
           {
             "m": "",
-            "t": "S09 | Bereitstellung von Datenspeicherplattformen (ohne Cloud-Dienste)."
+            "t": "S09 | 9. Datenspeicherung außerhalb der Cloud | Bereitstellung von Datenspeicherplattformen (ohne Cloud-Dienste)."
           },
           {
             "m": "",
-            "t": "S10 | Betrieb von Telekommunikationssystemen und Ablaufmanagement. Traditionelle analoge Telefondienste sind gemäß Artikel 3 Nummer 21 der Verordnung (EU) 2022/2554 ausdrücklich ausgeschlossen."
+            "t": "S10 | 10. Telekommunikationsanbieter | Betrieb von Telekommunikationssystemen und Ablaufmanagement. Traditionelle analoge Telefondienste sind gemäß Artikel 3 Nummer 21 der Verordnung (EU) 2022/2554 ausdrücklich ausgeschlossen."
           },
           {
             "m": "",
-            "t": "S11 | Bereitstellung von Netzwerkinfrastruktur"
+            "t": "S11 | 11. Netzwerkinfrastruktur | Bereitstellung von Netzwerkinfrastruktur"
           },
           {
             "m": "",
-            "t": "S12 | Bereitstellung von Arbeitsplätzen, Telefonen, Servern, Datenspeichergeräten, Vorrichtungen usw. in Form einer Dienstleistung"
+            "t": "S12 | 12. Hardware und physische Geräte | Bereitstellung von Arbeitsplätzen, Telefonen, Servern, Datenspeichergeräten, Vorrichtungen usw. in Form einer Dienstleistung"
           },
           {
             "m": "",
-            "t": "S13 | Bereitstellung von lokal ausgeführter Software."
+            "t": "S13 | 13. Softwarelizenzierung (ohne SaaS) | Bereitstellung von lokal ausgeführter Software."
           },
           {
             "m": "",
-            "t": "S14 | Erbringung von Dienstleistungen im Zusammenhang mit: Infrastrukturkonfiguration (Systeme und Hardware mit Ausnahme des Netzwerks), Wartung, Installation, Kapazitätsmanagement, betriebliches Kontinuitätsmanagement usw. Einschließlich Anbieter von verwalteten Dienstleistungen (Managed Service Providers, MSPs)"
+            "t": "S14 | 14. IKT-Betriebsmanagement (einschließlich Wartung) | Erbringung von Dienstleistungen im Zusammenhang mit: Infrastrukturkonfiguration (Systeme und Hardware mit Ausnahme des Netzwerks), Wartung, Installation, Kapazitätsmanagement, betriebliches Kontinuitätsmanagement usw. Einschließlich Anbieter von verwalteten Dienstleistungen (Managed Service Providers, MSPs)"
           },
           {
             "m": "",
-            "t": "S15 | Erbringung von auf Know-how/IKT-Fachwissen beruhenden Dienstleistungen."
+            "t": "S15 | 15. IKT-Beratung | Erbringung von auf Know-how/IKT-Fachwissen beruhenden Dienstleistungen."
           },
           {
             "m": "",
-            "t": "S16 | Überprüfung der Einhaltung der Anforderungen für das IKT-Risikomanagement gemäß Artikel 6 Absatz 10 der Verordnung (EU) 2022/2554"
+            "t": "S16 | 16. IKT-Risikomanagement | Überprüfung der Einhaltung der Anforderungen für das IKT-Risikomanagement gemäß Artikel 6 Absatz 10 der Verordnung (EU) 2022/2554"
           },
           {
             "m": "",
-            "t": "S17 | Infrastructure-as-a-Service"
+            "t": "S17 | 17. Cloud-Dienste: IaaS | Infrastructure-as-a-Service"
           },
           {
             "m": "",
-            "t": "S18 | Platform-as-a-Service"
+            "t": "S18 | 18. Cloud-Dienste: PaaS | Platform-as-a-Service"
           },
           {
             "m": "",
-            "t": "S19 | Software-as-a-Service"
+            "t": "S19 | 19. Cloud-Dienste: SaaS | Software-as-a-Service"
           }
         ]
       }
     ]
   },
   "anx_IV": {
-    "h": "0cddf2436911ca5025f6406944ca1ed9",
+    "h": "a435fd9ab9d653cad9387a575fdd1ff8",
     "b": [
       {
         "art": "liste",
@@ -1418,87 +1646,87 @@
           },
           {
             "m": "",
-            "t": "Angaben gemäß Meldebogen C40.00 Zeile 0410 Spalte 0010 in Anhang X der Durchführungsverordnung (EU) 2021/451 der Kommission ()"
+            "t": "a) Kreditinstitute | Angaben gemäß Meldebogen C40.00 Zeile 0410 Spalte 0010 in Anhang X der Durchführungsverordnung (EU) 2021/451 der Kommission ()"
           },
           {
             "m": "",
-            "t": "Gesamtwert der Aktiva in den Rechnungslegungsdaten"
+            "t": "b) Zahlungsinstitute, einschließlich nach der Richtlinie (EU) 2015/2366 ausgenommene Zahlungsinstitute | Gesamtwert der Aktiva in den Rechnungslegungsdaten"
           },
           {
             "m": "",
-            "t": "Gesamtwert der Aktiva in den Rechnungslegungsdaten"
+            "t": "c) Kontoinformationsdienstleister | Gesamtwert der Aktiva in den Rechnungslegungsdaten"
           },
           {
             "m": "",
-            "t": "Gesamtwert der Aktiva in den Rechnungslegungsdaten"
+            "t": "d) E-Geld-Institute, einschließlich nach der Richtlinie 2009/110/EG ausgenommene E-Geld-Institute | Gesamtwert der Aktiva in den Rechnungslegungsdaten"
           },
           {
             "m": "",
-            "t": "Angaben gemäß Meldebogen Z01.00 Spalte 0090 in Anhang I der Durchführungsverordnung (EU) 2018/1624 der Kommission ()"
+            "t": "e) Wertpapierfirmen | Angaben gemäß Meldebogen Z01.00 Spalte 0090 in Anhang I der Durchführungsverordnung (EU) 2018/1624 der Kommission ()"
           },
           {
             "m": "",
-            "t": "Gesamtwert der Aktiva in den Rechnungslegungsdaten"
+            "t": "f) Anbieter von Krypto-Dienstleistungen, die gemäß der Verordnung (EU) 2023/1114 zugelassen sind | Gesamtwert der Aktiva in den Rechnungslegungsdaten"
           },
           {
             "m": "",
-            "t": "Gesamtwert der Aktiva in den Rechnungslegungsdaten"
+            "t": "g) Emittenten wertreferenzierter Token, die gemäß der Verordnung (EU) 2023/1114 zugelassen sind | Gesamtwert der Aktiva in den Rechnungslegungsdaten"
           },
           {
             "m": "",
-            "t": "Gesamtwert der Aktiva in den geprüften Jahresabschlüssen, die den zuständigen Behörden gemäß Artikel 41 Buchstabe a der Delegierten Verordnung (EU) 2017/392 der Kommission gemeldet wurden ()"
+            "t": "h) Zentralverwahrer | Gesamtwert der Aktiva in den geprüften Jahresabschlüssen, die den zuständigen Behörden gemäß Artikel 41 Buchstabe a der Delegierten Verordnung (EU) 2017/392 der Kommission gemeldet wurden ()"
           },
           {
             "m": "",
-            "t": "Angaben gemäß Feld 15.2 der „Veröffentlichten quantitativen Offenlegungsstandards für zentrale Gegenparteien“ der BIZ/IOSCO."
+            "t": "i) zentrale Gegenparteien | Angaben gemäß Feld 15.2 der „Veröffentlichten quantitativen Offenlegungsstandards für zentrale Gegenparteien“ der BIZ/IOSCO."
           },
           {
             "m": "",
-            "t": "Gesamtwert der Aktiva in den Rechnungslegungsdaten"
+            "t": "j) Handelsplätze | Gesamtwert der Aktiva in den Rechnungslegungsdaten"
           },
           {
             "m": "",
-            "t": "Gesamtwert der Aktiva in den Rechnungslegungsdaten"
+            "t": "k) Transaktionsregister | Gesamtwert der Aktiva in den Rechnungslegungsdaten"
           },
           {
             "m": "",
-            "t": "Gesamtwert der Aktiva in den Rechnungslegungsdaten"
+            "t": "l) Verwalter alternativer Investmentfonds | Gesamtwert der Aktiva in den Rechnungslegungsdaten"
           },
           {
             "m": "",
-            "t": "Gesamtwert der Aktiva in den Rechnungslegungsdaten"
+            "t": "m) Verwaltungsgesellschaften | Gesamtwert der Aktiva in den Rechnungslegungsdaten"
           },
           {
             "m": "",
-            "t": "Gesamtwert der Aktiva in den Rechnungslegungsdaten"
+            "t": "n) Datenbereitstellungsdienste | Gesamtwert der Aktiva in den Rechnungslegungsdaten"
           },
           {
             "m": "",
-            "t": "Angaben gemäß Anhang II und Meldebogen S02.01 Zeile 0500 Spalte 0010 in Anhang III der Durchführungsverordnung (EU) 2023/894 der Kommission ()"
+            "t": "o) Versicherungs- und Rückversicherungsunternehmen | Angaben gemäß Anhang II und Meldebogen S02.01 Zeile 0500 Spalte 0010 in Anhang III der Durchführungsverordnung (EU) 2023/894 der Kommission ()"
           },
           {
             "m": "",
-            "t": "Gesamtwert der Aktiva in den Rechnungslegungsdaten"
+            "t": "p) Versicherungsvermittler, Rückversicherungsvermittler und Versicherungsvermittler in Nebentätigkeit | Gesamtwert der Aktiva in den Rechnungslegungsdaten"
           },
           {
             "m": "",
-            "t": "Das Gesamtvermögen muss der Summe aller getrennt auf der Aktivseite der Bilanz ausgewiesenen Positionen sowie auch der Passiva insgesamt entsprechen"
+            "t": "q) Einrichtungen der betrieblichen Altersversorgung | Das Gesamtvermögen muss der Summe aller getrennt auf der Aktivseite der Bilanz ausgewiesenen Positionen sowie auch der Passiva insgesamt entsprechen"
           },
           {
             "m": "",
-            "t": "Gesamtwert der Aktiva in den Rechnungslegungsdaten"
+            "t": "r) Ratingagenturen | Gesamtwert der Aktiva in den Rechnungslegungsdaten"
           },
           {
             "m": "",
-            "t": "Gesamtwert der Aktiva in den Rechnungslegungsdaten"
+            "t": "s) Administratoren kritischer Referenzwerte | Gesamtwert der Aktiva in den Rechnungslegungsdaten"
           },
           {
             "m": "",
-            "t": "Gesamtwert der Aktiva in den Rechnungslegungsdaten"
+            "t": "t) Schwarmfinanzierungsdienstleister | Gesamtwert der Aktiva in den Rechnungslegungsdaten"
           },
           {
             "m": "",
-            "t": "Gesamtwert der Aktiva in den Rechnungslegungsdaten"
+            "t": "u) Verbriefungsregister | Gesamtwert der Aktiva in den Rechnungslegungsdaten"
           },
           {
             "m": "",

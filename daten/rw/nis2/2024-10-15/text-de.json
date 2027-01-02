@@ -2926,7 +2926,7 @@
     ]
   },
   "anx_I": {
-    "h": "0a22ade7daf83229b90a49194967606e",
+    "h": "64b652660a6585262f9e339d88adf331",
     "b": [
       {
         "art": "liste",
@@ -2937,19 +2937,479 @@
           },
           {
             "m": "",
-            "t": "Kreditinstitute im Sinne von Artikel 4 Nummer 1 der Verordnung (EU) Nr. 575/2013 des Europäischen Parlaments und des Rates ()"
+            "t": "1. Energie | a) Elektrizität | ",
+            "u": [
+              {
+                "m": "—",
+                "t": "Elektrizitätsunternehmen im Sinne des Artikels 2 Nummer 57 der Richtlinie (EU) 2019/944 des Europäischen Parlaments und des Rates (), die die Funktion „Versorgung“ im Sinne des Artikels 2 Nummer 12 jener Richtlinie wahrnehmen"
+              }
+            ]
           },
           {
             "m": "",
-            "t": "Lieferanten von und Unternehmen der Versorgung mit „Wasser für den menschlichen Gebrauch“ im Sinne des Artikels 2 Nummer 1 Buchstabe a der Richtlinie (EU) 2020/2184 des Europäischen Parlaments und des Rates (), jedoch unter Ausschluss der Lieferanten, für die die Lieferung von Wasser für den menschlichen Gebrauch ein nicht wesentlicher Teil ihrer allgemeinen Tätigkeit der Lieferung anderer Rohstoffe und Güter ist"
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "Verteilernetzbetreiber im Sinne von Artikel 2 Nummer 29 der Richtlinie (EU) 2019/944"
+              }
+            ]
           },
           {
             "m": "",
-            "t": "Unternehmen, die kommunales Abwasser, häusliches Abwasser oder industrielles Abwasser im Sinne des Artikels 2 Nummern 1, 2 und 3 der Richtlinie 91/271/EWG des Rates () sammeln, entsorgen oder behandeln, jedoch unter Ausschluss der Unternehmen, für die das Sammeln, die Entsorgung oder die Behandlung solchen Abwassers ein nicht wesentlicher Teil ihrer allgemeinen Tätigkeit ist"
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "Übertragungsnetzbetreiber im Sinne des Artikels 2 Nummer 35 der Richtlinie (EU) 2019/944"
+              }
+            ]
           },
           {
             "m": "",
-            "t": "Betreiber von Bodeninfrastrukturen, die sich im Eigentum von Mitgliedstaaten oder privaten Parteien befinden und von diesen verwaltet und betrieben werden und die Erbringung von weltraumgestützten Diensten unterstützen, ausgenommen Anbieter öffentlicher elektronischer Kommunikationsnetze"
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "Erzeuger im Sinne des Artikels 2 Nummer 38 der Richtlinie (EU) 2019/944"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "nominierte Strommarktbetreiber im Sinne des Artikels 2 Nummer 8 der Verordnung (EU) 2019/943 des Europäischen Parlaments und des Rates ()"
+              },
+              {
+                "m": "—",
+                "t": "Marktteilnehmer im Sinne des Artikels 2 Nummer 25 der Verordnung (EU) 2019/943, die Aggregierungs-, Laststeuerungs- oder Energiespeicherungsdienste im Sinne des Artikels 2 Nummern 18, 20 und 59 der Richtlinie (EU) 2019/944 anbieten"
+              },
+              {
+                "m": "—",
+                "t": "Betreiber von Ladepunkten, die für die Verwaltung und den Betrieb eines Ladepunkts zuständig sind und Endnutzern einen Aufladedienst erbringen, auch im Namen und Auftrag eines Mobilitätsdienstleisters"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "b) Fernwärme und -kälte | ",
+            "u": [
+              {
+                "m": "—",
+                "t": "Betreiber von Fernwärme oder Fernkälte im Sinne des Artikels 2 Nummer 19 der Richtlinie (EU) 2018/2001 des Europäischen Parlaments und des Rates ()"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "c) Erdöl | ",
+            "u": [
+              {
+                "m": "—",
+                "t": "Betreiber von Erdöl-Fernleitungen"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "Betreiber von Anlagen zur Produktion, Raffination und Aufbereitung von Erdöl sowie Betreiber von Erdöllagern und Erdöl-Fernleitungen"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "zentrale Bevorratungsstellen im Sinne des Artikels 2 Buchstabe f der Richtlinie 2009/119/EG des Rates ()"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "d) Erdgas | ",
+            "u": [
+              {
+                "m": "—",
+                "t": "Versorgungsunternehmen im Sinne des Artikels 2 Nummer 8 der Richtlinie 2009/73/EG des Europäischen Parlaments und des Rates ()"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "Verteilernetzbetreiber im Sinne des Artikels 2 Nummer 6 der Richtlinie 2009/73/EG"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "Fernleitungsnetzbetreiber im Sinne des Artikels 2 Nummer 4 der Richtlinie 2009/73/EG"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "Betreiber einer Speicheranlage im Sinne des Artikels 2 Nummer 10 der Richtlinie 2009/73/EG"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "Betreiber einer LNG-Anlage im Sinne des Artikels 2 Nummer 12 der Richtlinie 2009/73/EG"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "Erdgasunternehmen im Sinne des Artikels 2 Nummer 1 der Richtlinie 2009/73/EG"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "Betreiber von Anlagen zur Raffination und Aufbereitung von Erdgas"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "e) Wasserstoff | ",
+            "u": [
+              {
+                "m": "—",
+                "t": "Betreiber im Bereich Wasserstofferzeugung, -speicherung und -fernleitung"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "2. Verkehr | a) Luftverkehr | ",
+            "u": [
+              {
+                "m": "—",
+                "t": "Luftfahrtunternehmen im Sinne des Artikels 3 Nummer 4 der Verordnung (EG) Nr. 300/2008, die für gewerbliche Zwecke genutzt werden"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "Flughafenleitungsorgane im Sinne des Artikels 2 Nummer 2 der Richtlinie 2009/12/EG des Europäischen Parlaments und des Rates (), Flughäfen im Sinne des Artikels 2 Nummer 1 jener Richtlinie, einschließlich der in Anhang II Abschnitt 2 der Verordnung (EU) Nr. 1315/2013 des Europäischen Parlaments und des Rates () aufgeführten Flughäfen des Kernnetzes, und Einrichtungen, die innerhalb von Flughäfen befindliche zugehörige Einrichtungen betreiben"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "Betreiber von Verkehrsmanagement- und Verkehrssteuerungssystemen, die Flugverkehrskontrolldienste im Sinne des Artikels 2 Nummer 1 der Verordnung (EG) Nr. 549/2004 des Europäischen Parlaments und des Rates () bereitstellen"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "b) Schienenverkehr | ",
+            "u": [
+              {
+                "m": "—",
+                "t": "Infrastrukturbetreiber im Sinne des Artikels 3 Nummer 2 der Richtlinie 2012/34/EU des Europäischen Parlaments und des Rates ()"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "Eisenbahnunternehmen im Sinne des Artikels 3 Nummer 1 der Richtlinie 2012/34/EU, einschließlich Betreiber einer Serviceeinrichtung im Sinne des Artikels 3 Nummer 12 jener Richtlinie"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "c) Schifffahrt | ",
+            "u": [
+              {
+                "m": "—",
+                "t": "Passagier- und Frachtbeförderungsunternehmen der Binnen-, See- und Küstenschifffahrt, wie sie in Anhang I der Verordnung (EG) Nr. 725/2004 des Europäischen Parlaments und des Rates () für die Schifffahrt definiert sind, ausschließlich der einzelnen von diesen Unternehmen betriebenen Schiffe"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "Leitungsorgane von Häfen im Sinne des Artikels 3 Nummer 1 der Richtlinie 2005/65/EG des Europäischen Parlaments und des Rates (), einschließlich ihrer Hafenanlagen im Sinne des Artikels 2 Nummer 11 der Verordnung (EG) Nr. 725/2004, sowie Einrichtungen, die innerhalb von Häfen befindliche Anlagen und Ausrüstung betreiben"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "Betreiber von Schiffsverkehrsdiensten im Sinne des Artikels 3 Buchstabe o der Richtlinie 2002/59/EG des Europäischen Parlaments und des Rates ()"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "d) Straßenverkehr | ",
+            "u": [
+              {
+                "m": "—",
+                "t": "Straßenverkehrsbehörden im Sinne des Artikels 2 Nummer 12 der Delegierten Verordnung (EU) 2015/962 der Kommission (), die für Verkehrsmanagement und Verkehrssteuerung verantwortlich sind, ausgenommen öffentliche Einrichtungen, für die das Verkehrsmanagement oder der Betrieb intelligenter Verkehrssysteme ein nicht wesentlicher Teil ihrer allgemeinen Tätigkeit ist"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "Betreiber intelligenter Verkehrssysteme im Sinne des Artikels 4 Nummer 1 der Richtlinie 2010/40/EU des Europäischen Parlaments und des Rates ()"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "3. Bankwesen | Kreditinstitute im Sinne von Artikel 4 Nummer 1 der Verordnung (EU) Nr. 575/2013 des Europäischen Parlaments und des Rates ()"
+          },
+          {
+            "m": "",
+            "t": "4. Finanzmarktinfrastrukturen | ",
+            "u": [
+              {
+                "m": "—",
+                "t": "Betreiber von Handelsplätzen im Sinne des Artikels 4 Nummer 24 der Richtlinie 2014/65/EU des Europäischen Parlaments und des Rates ()"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "zentrale Gegenparteien im Sinne des Artikels 2 Nummer 1 der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates ()"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "5. Gesundheitswesen | ",
+            "u": [
+              {
+                "m": "—",
+                "t": "Gesundheitsdienstleister im Sinne des Artikels 3 Buchstabe g der Richtlinie 2011/24/EU des Europäischen Parlaments und des Rates ()"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "EU-Referenzlaboratorien im Sinne des Artikels 15 der Verordnung (EU) 2022/2371 des Europäischen Parlaments und des Rates ()"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "Einrichtungen, die Forschungs- und Entwicklungstätigkeiten in Bezug auf Arzneimittel im Sinne des Artikels 1 Nummer 2 der Richtlinie 2001/83/EG des Europäischen Parlaments und des Rates () ausüben"
+              },
+              {
+                "m": "—",
+                "t": "Einrichtungen, die pharmazeutische Erzeugnisse im Sinne des Abschnitts C Abteilung 21 der Statistischen Systematik der Wirtschaftszweige in der Europäischen Gemeinschaft (NACE Rev. 2) herstellen"
+              },
+              {
+                "m": "—",
+                "t": "Einrichtungen, die Medizinprodukte herstellen, die während einer Notlage im Bereich der öffentlichen Gesundheit als kritisch im Sinne des Artikels 22 der Verordnung (EU) 2022/123 des Europäischen Parlaments und des Rates () („Liste kritischer Medizinprodukte für Notlagen im Bereich der öffentlichen Gesundheit“) eingestuft werden"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "6. Trinkwasser | Lieferanten von und Unternehmen der Versorgung mit „Wasser für den menschlichen Gebrauch“ im Sinne des Artikels 2 Nummer 1 Buchstabe a der Richtlinie (EU) 2020/2184 des Europäischen Parlaments und des Rates (), jedoch unter Ausschluss der Lieferanten, für die die Lieferung von Wasser für den menschlichen Gebrauch ein nicht wesentlicher Teil ihrer allgemeinen Tätigkeit der Lieferung anderer Rohstoffe und Güter ist"
+          },
+          {
+            "m": "",
+            "t": "7. Abwasser | Unternehmen, die kommunales Abwasser, häusliches Abwasser oder industrielles Abwasser im Sinne des Artikels 2 Nummern 1, 2 und 3 der Richtlinie 91/271/EWG des Rates () sammeln, entsorgen oder behandeln, jedoch unter Ausschluss der Unternehmen, für die das Sammeln, die Entsorgung oder die Behandlung solchen Abwassers ein nicht wesentlicher Teil ihrer allgemeinen Tätigkeit ist"
+          },
+          {
+            "m": "",
+            "t": "8. Digitale Infrastruktur | ",
+            "u": [
+              {
+                "m": "—",
+                "t": "Betreiber von Internet-Knoten"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "DNS-Diensteanbieter, ausgenommen Betreiber von Root-Namenservern"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "TLD-Namenregister"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "Anbieter von Cloud-Computing-Diensten"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "Anbieter von Rechenzentrumsdiensten"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "Betreiber von Inhaltszustellnetzen"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "Vertrauensdiensteanbieter"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "Anbieter öffentlicher elektronischer Kommunikationsnetze oder"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "Anbieter öffentlich zugänglicher elektronischer Kommunikationsdienste"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "9. Verwaltung von IKT-Diensten (Business-to-Business) | ",
+            "u": [
+              {
+                "m": "—",
+                "t": "Anbieter verwalteter Dienste"
+              },
+              {
+                "m": "—",
+                "t": "Anbieter verwalteter Sicherheitsdienste"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "10. öffentliche Verwaltung | ",
+            "u": [
+              {
+                "m": "—",
+                "t": "Einrichtungen der öffentlichen Verwaltung von Zentralregierungen entsprechend der Definition eines Mitgliedstaats gemäß nationalem Recht"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "Einrichtungen der öffentlichen Verwaltung auf regionaler Ebene entsprechend der Definition eines Mitgliedstaats gemäß nationalem Recht"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "11. Weltraum | Betreiber von Bodeninfrastrukturen, die sich im Eigentum von Mitgliedstaaten oder privaten Parteien befinden und von diesen verwaltet und betrieben werden und die Erbringung von weltraumgestützten Diensten unterstützen, ausgenommen Anbieter öffentlicher elektronischer Kommunikationsnetze"
           }
         ]
       },
@@ -3048,7 +3508,7 @@
     ]
   },
   "anx_II": {
-    "h": "eb972ddfc6271b3b1c9d204b753e6743",
+    "h": "a4fba04b5564dcf2c3eeae04425fe3bd",
     "b": [
       {
         "art": "liste",
@@ -3059,47 +3519,77 @@
           },
           {
             "m": "",
-            "t": "Anbieter von Postdiensten im Sinne des Artikels 2 Nummer 1a der Richtlinie 97/67/EG, einschließlich Anbieter von Kurierdiensten"
+            "t": "1. Post- und Kurierdienste | Anbieter von Postdiensten im Sinne des Artikels 2 Nummer 1a der Richtlinie 97/67/EG, einschließlich Anbieter von Kurierdiensten"
           },
           {
             "m": "",
-            "t": "Unternehmen der Abfallbewirtschaftung im Sinne des Artikels 3 Nummer 9 der Richtlinie 2008/98/EG des Europäischen Parlaments und des Rates (), ausgenommen Unternehmen, für die Abfallbewirtschaftung nicht ihre Hauptwirtschaftstätigkeit ist"
+            "t": "2. Abfallbewirtschaftung | Unternehmen der Abfallbewirtschaftung im Sinne des Artikels 3 Nummer 9 der Richtlinie 2008/98/EG des Europäischen Parlaments und des Rates (), ausgenommen Unternehmen, für die Abfallbewirtschaftung nicht ihre Hauptwirtschaftstätigkeit ist"
           },
           {
             "m": "",
-            "t": "Unternehmen im Sinne des Artikels 3 Nummern 9 und 14 der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates (), die Stoffe herstellen und mit Stoffen oder Gemischen handeln, und Unternehmen, die Erzeugnisse im Sinne des Artikels 3 Nummer 3 der genannten Verordnung aus Stoffen oder Gemischen produzieren"
+            "t": "3. Produktion, Herstellung und Handel mit chemischen Stoffen | Unternehmen im Sinne des Artikels 3 Nummern 9 und 14 der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates (), die Stoffe herstellen und mit Stoffen oder Gemischen handeln, und Unternehmen, die Erzeugnisse im Sinne des Artikels 3 Nummer 3 der genannten Verordnung aus Stoffen oder Gemischen produzieren"
           },
           {
             "m": "",
-            "t": "Lebensmittelunternehmen im Sinne des Artikels 3 Nummer 2 der Verordnung (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates (), die im Großhandel sowie in der industriellen Produktion und Verarbeitung tätig sind"
+            "t": "4. Produktion, Verarbeitung und Vertrieb von Lebensmitteln | Lebensmittelunternehmen im Sinne des Artikels 3 Nummer 2 der Verordnung (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates (), die im Großhandel sowie in der industriellen Produktion und Verarbeitung tätig sind"
           },
           {
             "m": "",
-            "t": "Einrichtungen, die Medizinprodukte im Sinne des Artikels 2 Nummer 1 der Verordnung (EU) 2017/745 des Europäischen Parlaments und des Rates () herstellen, und Einrichtungen, die In-vitro-Diagnostika im Sinne des Artikels 2 Nummer 2 der Verordnung (EU) 2017/746 des Europäischen Parlaments und des Rates () herstellen, mit Ausnahme der unter Anhang I Nummer 5 fünfter Gedankenstrich dieser Richtlinie aufgeführten Einrichtungen, die Medizinprodukte herstellen"
+            "t": "5. Verarbeitendes Gewerbe/Herstellung von Waren | a) Herstellung von Medizinprodukten und In-vitro-Diagnostika | Einrichtungen, die Medizinprodukte im Sinne des Artikels 2 Nummer 1 der Verordnung (EU) 2017/745 des Europäischen Parlaments und des Rates () herstellen, und Einrichtungen, die In-vitro-Diagnostika im Sinne des Artikels 2 Nummer 2 der Verordnung (EU) 2017/746 des Europäischen Parlaments und des Rates () herstellen, mit Ausnahme der unter Anhang I Nummer 5 fünfter Gedankenstrich dieser Richtlinie aufgeführten Einrichtungen, die Medizinprodukte herstellen"
           },
           {
             "m": "",
-            "t": "Unternehmen, die eine der Wirtschaftstätigkeiten im Sinne des Abschnitts C Abteilung 26 der Statistischen Systematik der Wirtschaftszweige in der Europäischen Gemeinschaft (NACE Rev. 2) ausüben"
+            "t": "b) Herstellung von Datenverarbeitungsgeräten, elektronischen und optischen Erzeugnissen | Unternehmen, die eine der Wirtschaftstätigkeiten im Sinne des Abschnitts C Abteilung 26 der Statistischen Systematik der Wirtschaftszweige in der Europäischen Gemeinschaft (NACE Rev. 2) ausüben"
           },
           {
             "m": "",
-            "t": "Unternehmen, die eine der Wirtschaftstätigkeiten im Sinne des Abschnitts C Abteilung 27 der Statistischen Systematik der Wirtschaftszweige in der Europäischen Gemeinschaft (NACE Rev. 2) ausüben"
+            "t": "c) Herstellung von elektrischen Ausrüstungen | Unternehmen, die eine der Wirtschaftstätigkeiten im Sinne des Abschnitts C Abteilung 27 der Statistischen Systematik der Wirtschaftszweige in der Europäischen Gemeinschaft (NACE Rev. 2) ausüben"
           },
           {
             "m": "",
-            "t": "Unternehmen, die eine der Wirtschaftstätigkeiten im Sinne des Abschnitts C Abteilung 28 der Statistischen Systematik der Wirtschaftszweige in der Europäischen Gemeinschaft (NACE Rev. 2) ausüben"
+            "t": "d) Maschinenbau | Unternehmen, die eine der Wirtschaftstätigkeiten im Sinne des Abschnitts C Abteilung 28 der Statistischen Systematik der Wirtschaftszweige in der Europäischen Gemeinschaft (NACE Rev. 2) ausüben"
           },
           {
             "m": "",
-            "t": "Unternehmen, die eine der Wirtschaftstätigkeiten im Sinne des Abschnitts C Abteilung 29 der Statistischen Systematik der Wirtschaftszweige in der Europäischen Gemeinschaft (NACE Rev. 2) ausüben"
+            "t": "e) Herstellung von Kraftwagen und Kraftwagenteilen | Unternehmen, die eine der Wirtschaftstätigkeiten im Sinne des Abschnitts C Abteilung 29 der Statistischen Systematik der Wirtschaftszweige in der Europäischen Gemeinschaft (NACE Rev. 2) ausüben"
           },
           {
             "m": "",
-            "t": "Unternehmen, die eine der Wirtschaftstätigkeiten im Sinne des Abschnitts C Abteilung 30 der Statistischen Systematik der Wirtschaftszweige in der Europäischen Gemeinschaft (NACE Rev. 2) ausüben"
+            "t": "f) sonstiger Fahrzeugbau | Unternehmen, die eine der Wirtschaftstätigkeiten im Sinne des Abschnitts C Abteilung 30 der Statistischen Systematik der Wirtschaftszweige in der Europäischen Gemeinschaft (NACE Rev. 2) ausüben"
           },
           {
             "m": "",
-            "t": "Forschungseinrichtungen"
+            "t": "6. Anbieter digitaler Dienste | ",
+            "u": [
+              {
+                "m": "—",
+                "t": "Anbieter von Online-Marktplätzen"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "Anbieter von Online-Suchmaschinen"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "",
+            "u": [
+              {
+                "m": "—",
+                "t": "Anbieter von Plattformen für Dienste sozialer Netzwerke"
+              }
+            ]
+          },
+          {
+            "m": "",
+            "t": "7. Forschung | Forschungseinrichtungen"
           }
         ]
       },

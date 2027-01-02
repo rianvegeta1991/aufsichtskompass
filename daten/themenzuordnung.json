@@ -1657,6 +1657,14 @@
     },
     {
       "rw": "ai-act",
+      "pfad": "art/4a",
+      "themen": [
+        "ki-governance",
+        "datenschutz"
+      ]
+    },
+    {
+      "rw": "ai-act",
       "pfad": "art/5",
       "themen": [
         "ki-governance"

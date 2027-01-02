@@ -1,5 +1,5 @@
 {
-  "gebaut": "2027-01-02T13:39:23Z",
+  "gebaut": "2027-01-02T13:59:00Z",
   "hinweis": "Stand der Fundstellen, auf die sich die Lerninhalte stuetzen. Status 'zu pruefen' heisst: Der Text der Fundstelle hat sich geaendert, der Lerninhalt ist nachzuziehen. Nach der Durchsicht: `kompass lernstand --bestaetigen`.",
   "eintraege": [
     {
@@ -48,9 +48,9 @@
       "id": "dora-grundzuege/abschnitt-3",
       "rw": "dora",
       "pfad": "kap/III",
-      "hash": "fe2b215567babc868a8644aa8fc77673",
+      "hash": "18a09e38da508409f271ae243ceb7760",
       "status": "aktuell",
-      "seit": "2027-01-02T13:39:23Z"
+      "seit": "2027-01-02T13:59:00Z"
     },
     {
       "schluessel": "lektionen.json#dora-grundzuege/abschnitt-3#dora#kap/IV",
@@ -68,9 +68,9 @@
       "id": "dora-grundzuege/abschnitt-3",
       "rw": "dora",
       "pfad": "kap/V",
-      "hash": "7136227017f46b30110d59171cad980b",
+      "hash": "b80f61ac1e3024de02fa8ad458eaee4e",
       "status": "aktuell",
-      "seit": "2027-01-02T13:39:23Z"
+      "seit": "2027-01-02T13:59:00Z"
     },
     {
       "schluessel": "lektionen.json#dora-grundzuege/abschnitt-4#dora#art/5",
@@ -1068,9 +1068,9 @@
       "id": "dora-eine-seite",
       "rw": "dora",
       "pfad": "kap/III",
-      "hash": "fe2b215567babc868a8644aa8fc77673",
+      "hash": "18a09e38da508409f271ae243ceb7760",
       "status": "aktuell",
-      "seit": "2027-01-02T13:39:23Z"
+      "seit": "2027-01-02T13:59:00Z"
     },
     {
       "schluessel": "cheatsheets.json#dora-eine-seite#dora#kap/IV",
@@ -1088,9 +1088,9 @@
       "id": "dora-eine-seite",
       "rw": "dora",
       "pfad": "kap/V",
-      "hash": "7136227017f46b30110d59171cad980b",
+      "hash": "b80f61ac1e3024de02fa8ad458eaee4e",
       "status": "aktuell",
-      "seit": "2027-01-02T13:39:23Z"
+      "seit": "2027-01-02T13:59:00Z"
     },
     {
       "schluessel": "cheatsheets.json#dora-eine-seite#dora#kap/VI",

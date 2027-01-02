@@ -37,6 +37,11 @@ pub struct Konnektor {
     /// CELEX-Nummer, z. B. `32022R2554` fuer DORA.
     #[serde(default)]
     pub celex: Option<String>,
+    /// Konsolidierte Fassungen desselben Rechtsakts (`02009L0138-20250117`), auch kuenftige.
+    /// Uebernommen wird die juengste, deren Stichtag erreicht ist; die Praeambel kommt
+    /// weiter aus `celex`, weil konsolidierte Texte keine fuehren. Leer = Ursprungsfassung.
+    #[serde(default)]
+    pub konsolidiert: Vec<String>,
     /// Kennung bei gesetze-im-internet.de, z. B. `vag_2016`.
     #[serde(default)]
     pub kennung: Option<String>,
@@ -85,6 +90,10 @@ pub struct Fassung {
     /// Anzahl Fundstellen mit Text - zur Sichtkontrolle im Betrieb.
     #[serde(default)]
     pub fundstellen: usize,
+    /// Anteil des Quelltextes, der im Bestand steht (0 bis 1), gemessen beim Abruf.
+    /// Nur bei CELLAR; `kompass pruefen` haelt ihn gegen die Schwelle in `messung.rs`.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub textanteil: Option<f64>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -254,6 +263,9 @@ pub struct Aenderung {
     #[serde(default, skip_serializing_if = "Vec::is_empty")]
     pub entfallen: Vec<String>,
     pub quelle: String,
+    /// Warum sich so viel geaendert hat, wenn es keine Rechtsaenderung war.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub hinweis: Option<String>,
 }
 
 #[cfg(test)]

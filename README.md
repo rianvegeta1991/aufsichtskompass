@@ -109,6 +109,7 @@ Offen bleiben: Von den 24 Zusammenfassungen sind sieben am Original abgeglichen 
 GDV, ISAE 3402, IDW PS 860, CSA CCM und – Katalog 2026 – BSI C5). Bei ISO, COBIT, ITIL, COSO und
 zwei IDW-Standards sind nur Ausgabe, Aufbau und Titel geprüft, die Inhalte stehen im
 kostenpflichtigen Original und tragen „ungeprüft“. Kein Abgleich ersetzt die Durchsicht durch
-einen Menschen. MaRisk und die BaFin-Mitteilungen gibt es nur als PDF. Solvency II liegt in der Ursprungsfassung vor, nicht konsolidiert.
+einen Menschen. MaRisk und die BaFin-Mitteilungen gibt es nur als PDF. Solvency II und der AI Act liegen konsolidiert
+vor; konsolidierte Fassungen dienen der Dokumentation und sind nicht rechtsverbindlich.
 Außerdem offen: ein regelmäßiger `cargo audit`, die Diff-Ansicht sowie XLSX- und PDF-Export. Der Ausbaustand steht auch
 in der App unter „Quellen & Betrieb“.

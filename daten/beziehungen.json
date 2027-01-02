@@ -1734,7 +1734,7 @@
         "datenschutz",
         "ki-governance"
       ],
-      "begruendung": "Sind die Pflichten der Grundrechte-Folgenabschätzung bereits durch eine Datenschutz-Folgenabschätzung erfüllt, ergänzt jene diese. Beide Verfahren lassen sich also zusammen planen, ersetzen einander aber nicht.",
+      "begruendung": "Nach Artikel 27 Absatz 4 in der Fassung des KI-Omnibus kann der Betreiber in der Grundrechte-Folgenabschätzung auf die einschlägigen Abschnitte einer vorhandenen Datenschutz-Folgenabschätzung verweisen oder sie übernehmen. Beide Verfahren lassen sich also zusammen planen, ersetzen einander aber nicht.",
       "quelle": "Wortlaut der Vorschrift",
       "konfidenz": "hoch",
       "geprueft": false
@@ -2177,7 +2177,7 @@
       "themen": [
         "ki-governance"
       ],
-      "begruendung": "Artikel 113 Absatz 3 des AI Act wird geändert: Die Hochrisiko-Pflichten (Kapitel III Abschnitte 1 bis 3) gelten für Anhang-III-Systeme erst ab dem 02.12.2027 und für Anhang-I-Systeme ab dem 02.08.2028; die neuen Verbote nach Artikel 5 gelten ab dem 02.12.2026. Wer nur den ursprünglichen Artikel 113 liest, nennt falsche Fristen.",
+      "begruendung": "Artikel 113 Absatz 3 des AI Act wird geändert: Die Hochrisiko-Pflichten (Kapitel III Abschnitte 1 bis 3) gelten für Anhang-III-Systeme erst ab dem 02.12.2027 und für Anhang-I-Systeme ab dem 02.08.2028; die neuen Verbote nach Artikel 5 gelten ab dem 02.12.2026. Der Text des AI Act im Bestand ist konsolidiert und nennt diese Fristen bereits; die Amtsblatt-Fassung von 2024 nennt noch die alten.",
       "quelle": "Verordnung (EU) 2026/1744, Amtsblatt vom 24.07.2026 (am Wortlaut geprüft)",
       "konfidenz": "hoch",
       "geprueft": false
@@ -2195,7 +2195,7 @@
         "it-governance",
         "iks"
       ],
-      "begruendung": "Die Richtlinie (EU) 2025/2 ändert die Richtlinie 2009/138/EG, darunter die Vorschriften zur Aufsichtsqualität und zu Nachhaltigkeitsrisiken. Die Änderungen gelten nach Angaben der EIOPA ab dem 30.01.2027. Der Text der Richtlinie 2009/138/EG im Bestand ist die Ursprungsfassung, die Änderungen sind nicht eingearbeitet. Welche Artikel im Einzelnen betroffen sind, ist noch nicht je Vorschrift erfasst.",
+      "begruendung": "Die Richtlinie (EU) 2025/2 ändert die Richtlinie 2009/138/EG, darunter die Vorschriften zur Aufsichtsqualität und zu Nachhaltigkeitsrisiken. Die Änderungen gelten nach Angaben der EIOPA ab dem 30.01.2027. Der Text der Richtlinie 2009/138/EG im Bestand ist konsolidiert mit Stand 17.01.2025; die Fassung mit diesen Änderungen wird zum 30.01.2027 übernommen. Welche Artikel im Einzelnen betroffen sind, ist noch nicht je Vorschrift erfasst.",
       "quelle": "Richtlinie (EU) 2025/2; EIOPA, Übersicht zur Überarbeitung",
       "konfidenz": "mittel",
       "geprueft": false
@@ -2213,7 +2213,7 @@
         "it-governance",
         "iks"
       ],
-      "begruendung": "Die Delegierte Verordnung (EU) 2026/269 ändert die Delegierte Verordnung (EU) 2015/35 (versicherungstechnische Rückstellungen, langfristige Garantien, Eigenmittel, Aktienrisiko u. a.). Sie gilt zusammen mit der Überarbeitung der Richtlinie ab dem 30.01.2027. Der Text der Delegierten Verordnung 2015/35 im Bestand ist die Ursprungsfassung. Die Änderungen betreffen überwiegend die Kapitalseite, nicht die IKT-Governance; die Vorschriften zur Auslagerung und Geschäftsorganisation sind nach dem Titel der Verordnung nicht ihr Gegenstand (am Einzeltext noch nicht geprüft).",
+      "begruendung": "Die Delegierte Verordnung (EU) 2026/269 ändert die Delegierte Verordnung (EU) 2015/35 (versicherungstechnische Rückstellungen, langfristige Garantien, Eigenmittel, Aktienrisiko u. a.). Sie gilt zusammen mit der Überarbeitung der Richtlinie ab dem 30.01.2027. Der Text der Delegierten Verordnung 2015/35 im Bestand ist konsolidiert mit Stand 14.11.2024; die Fassung mit diesen Änderungen wird zum 30.01.2027 übernommen. Die Änderungen betreffen überwiegend die Kapitalseite, nicht die IKT-Governance; die Vorschriften zur Auslagerung und Geschäftsorganisation sind nach dem Titel der Verordnung nicht ihr Gegenstand (am Einzeltext noch nicht geprüft).",
       "quelle": "Delegierte Verordnung (EU) 2026/269",
       "konfidenz": "mittel",
       "geprueft": false

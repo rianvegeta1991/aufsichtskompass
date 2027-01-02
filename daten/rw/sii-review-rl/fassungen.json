@@ -4,7 +4,7 @@
     {
       "id": "2025-01-08",
       "stand": "Wed, 08 Jan 2025 01:56:41 GMT",
-      "abgerufen": "2026-12-29T17:26:05Z",
+      "abgerufen": "2027-01-02T13:42:51Z",
       "quelle": {
         "name": "EUR-Lex / CELLAR (Amt für Veröffentlichungen der EU)",
         "url": "https://publications.europa.eu/resource/celex/32025L0002",
@@ -12,8 +12,9 @@
         "hinweis": "Rechtsverbindlich ist nur die amtlich veröffentlichte Fassung."
       },
       "etag": "\"Con-20250108025641000\"",
-      "hash": "253064c0861f25d9f656b82326358b1483291ea8306ce046e0d39f87f73a3a7c",
-      "fundstellen": 119
+      "hash": "d16a5b56a3e55f7e454285a7b3c8984dc6b4a6288a88d716dea07a7460668f6c",
+      "fundstellen": 119,
+      "textanteil": 1.0
     }
   ]
 }

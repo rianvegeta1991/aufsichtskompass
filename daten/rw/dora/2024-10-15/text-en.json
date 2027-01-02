@@ -2744,7 +2744,7 @@
     ]
   },
   "035.001": {
-    "h": "48d101e65bf579b66203e3f786ba9bee",
+    "h": "2e961907cde1c319c42783e119abf659",
     "b": [
       {
         "art": "p",
@@ -2767,7 +2767,7 @@
           },
           {
             "m": "(d)",
-            "t": "to issue recommendations on the areas referred to in Article 33(3), in particular concerning the following: For the purpose of point (iv) of this point, ICT third-party service providers shall, using the template referred to in Article 41(1), point (b), transmit the information regarding subcontracting to the Lead Overseer.",
+            "t": "to issue recommendations on the areas referred to in Article 33(3), in particular concerning the following:",
             "u": [
               {
                 "m": "(i)",
@@ -2798,6 +2798,10 @@
                     "t": "the Lead Overseer deems that the use of such subcontracting poses a clear and serious risk to the financial stability of the Union or to financial entities, including to the ability of financial entities to comply with supervisory requirements."
                   }
                 ]
+              },
+              {
+                "m": "",
+                "t": "For the purpose of point (iv) of this point, ICT third-party service providers shall, using the template referred to in Article 41(1), point (b), transmit the information regarding subcontracting to the Lead Overseer."
               }
             ]
           }
@@ -4219,7 +4223,7 @@
     ]
   },
   "art_20": {
-    "h": "2295a1f72856205ff8aa49c22f3eaefd",
+    "h": "40ca91ac49c9eb87e8fe0806e54cde94",
     "b": [
       {
         "art": "p",
@@ -4230,7 +4234,7 @@
         "p": [
           {
             "m": "(a)",
-            "t": "common draft regulatory technical standards in order to: When developing those draft regulatory technical standards, the ESAs shall take into account the size and the overall risk profile of the financial entity, and the nature, scale and complexity of its services, activities and operations, and in particular, with a view to ensuring that, for the purposes of this paragraph, point (a), point (ii), different time limits may reflect, as appropriate, specificities of financial sectors, without prejudice to maintaining a consistent approach to ICT-related incident reporting pursuant to this Regulation and to Directive (EU) 2022/2555. The ESAs shall, as applicable, provide justification when deviating from the approaches taken in the context of that Directive;",
+            "t": "common draft regulatory technical standards in order to:",
             "u": [
               {
                 "m": "(i)",
@@ -4243,6 +4247,10 @@
               {
                 "m": "(iii)",
                 "t": "establish the content of the notification for significant cyber threats."
+              },
+              {
+                "m": "",
+                "t": "When developing those draft regulatory technical standards, the ESAs shall take into account the size and the overall risk profile of the financial entity, and the nature, scale and complexity of its services, activities and operations, and in particular, with a view to ensuring that, for the purposes of this paragraph, point (a), point (ii), different time limits may reflect, as appropriate, specificities of financial sectors, without prejudice to maintaining a consistent approach to ICT-related incident reporting pursuant to this Regulation and to Directive (EU) 2022/2555. The ESAs shall, as applicable, provide justification when deviating from the approaches taken in the context of that Directive;"
               }
             ]
           },
@@ -4669,7 +4677,7 @@
     ]
   },
   "art_60": {
-    "h": "8cfe68241d6e5ea0d627d371984fcc0b",
+    "h": "349a764c42fb26a7d61eafb7e0ef43f1",
     "b": [
       {
         "art": "p",
@@ -4684,7 +4692,17 @@
             "u": [
               {
                 "m": "(a)",
-                "t": "paragraph 3 is replaced by the following: (*2) Regulation (EU) 2022/2554 of the European Parliament and of the Council of 14 December 2022 on digital operational resilience for the financial sector and amending Regulations (EC) No 1060/2009, (EU) No 648/2012, (EU) No 600/2014, (EU) No 909/2014 and (EU) 2016/1011 (OJ L 333, 27.12.2022, p. 1).’;\""
+                "t": "paragraph 3 is replaced by the following:",
+                "u": [
+                  {
+                    "m": "",
+                    "t": "‘3. A CCP shall maintain and operate an organisational structure that ensures continuity and orderly functioning in the performance of its services and activities. It shall employ appropriate and proportionate systems, resources and procedures, including ICT systems managed in accordance with Regulation (EU) 2022/2554 of the European Parliament and of the Council ()."
+                  },
+                  {
+                    "m": "",
+                    "t": "(*2) Regulation (EU) 2022/2554 of the European Parliament and of the Council of 14 December 2022 on digital operational resilience for the financial sector and amending Regulations (EC) No 1060/2009, (EU) No 648/2012, (EU) No 600/2014, (EU) No 909/2014 and (EU) 2016/1011 (OJ L 333, 27.12.2022, p. 1).’;\""
+                  }
+                ]
               },
               {
                 "m": "(b)",
@@ -4698,21 +4716,49 @@
             "u": [
               {
                 "m": "(a)",
-                "t": "paragraph 1 is replaced by the following:"
+                "t": "paragraph 1 is replaced by the following:",
+                "u": [
+                  {
+                    "m": "",
+                    "t": "‘1. A CCP shall establish, implement and maintain an adequate business continuity policy and disaster recovery plan, which shall include ICT business continuity policy and ICT response and recovery plans put in place and implemented in accordance with Regulation (EU) 2022/2554, aiming to ensure the preservation of its functions, the timely recovery of operations and the fulfilment of the CCP’s obligations.’;"
+                  }
+                ]
               },
               {
                 "m": "(b)",
-                "t": "in paragraph 3, the first subparagraph is replaced by the following:"
+                "t": "in paragraph 3, the first subparagraph is replaced by the following:",
+                "u": [
+                  {
+                    "m": "",
+                    "t": "‘3. In order to ensure consistent application of this Article, ESMA shall, after consulting the members of the ESCB, develop draft regulatory technical standards specifying the minimum content and requirements of the business continuity policy and of the disaster recovery plan, excluding ICT business continuity policy and disaster recovery plans.’;"
+                  }
+                ]
               }
             ]
           },
           {
             "m": "(3)",
-            "t": "in Article 56(3), the first subparagraph is replaced by the following:"
+            "t": "in Article 56(3), the first subparagraph is replaced by the following:",
+            "u": [
+              {
+                "m": "",
+                "t": "‘3. In order to ensure consistent application of this Article, ESMA shall develop draft regulatory technical standards specifying the details, other than for requirements related to ICT risk management, of the application for registration referred to in paragraph 1.’;"
+              }
+            ]
           },
           {
             "m": "(4)",
-            "t": "in Article 79, paragraphs 1 and 2 are replaced by the following:"
+            "t": "in Article 79, paragraphs 1 and 2 are replaced by the following:",
+            "u": [
+              {
+                "m": "",
+                "t": "‘1. A trade repository shall identify sources of operational risk and minimise them also through the development of appropriate systems, controls and procedures, including ICT systems managed in accordance with Regulation (EU) 2022/2554."
+              },
+              {
+                "m": "",
+                "t": "2. A trade repository shall establish, implement and maintain an adequate business continuity policy and disaster recovery plan including ICT business continuity policy and ICT response and recovery plans established in accordance with Regulation (EU) 2022/2554, aiming to ensure the maintenance of its functions, the timely recovery of operations and the fulfilment of the trade repository’s obligations.’;"
+              }
+            ]
           },
           {
             "m": "(5)",
@@ -4783,7 +4829,7 @@
     ]
   },
   "art_61": {
-    "h": "26343481de185c83eeca5c357ca2327d",
+    "h": "7476e88ac8099a3656080a76ce3be80e",
     "b": [
       {
         "art": "p",
@@ -4794,7 +4840,17 @@
         "p": [
           {
             "m": "(1)",
-            "t": "paragraph 1 is replaced by the following: (*3) Regulation (EU) 2022/2554 of the European Parliament and of the Council of 14 December 2022 on digital operational resilience for the financial sector and amending Regulations (EC) No 1060/2009, (EU) No 648/2012, (EU) No 600/2014, (EU) No 909/2014 and (EU) 2016/1011 (OJ L 333, 27.12.2022, p. 1).’;\""
+            "t": "paragraph 1 is replaced by the following:",
+            "u": [
+              {
+                "m": "",
+                "t": "‘1. A CSD shall identify sources of operational risk, both internal and external, and minimise their impact also through the deployment of appropriate ICT tools, processes and policies set up and managed in accordance with Regulation (EU) 2022/2554 of the European Parliament and of the Council (), as well as through any other relevant appropriate tools, controls and procedures for other types of operational risk, including for all the securities settlement systems it operates."
+              },
+              {
+                "m": "",
+                "t": "(*3) Regulation (EU) 2022/2554 of the European Parliament and of the Council of 14 December 2022 on digital operational resilience for the financial sector and amending Regulations (EC) No 1060/2009, (EU) No 648/2012, (EU) No 600/2014, (EU) No 909/2014 and (EU) 2016/1011 (OJ L 333, 27.12.2022, p. 1).’;\""
+              }
+            ]
           },
           {
             "m": "(2)",
@@ -4802,22 +4858,44 @@
           },
           {
             "m": "(3)",
-            "t": "paragraphs 3 and 4 are replaced by the following:"
+            "t": "paragraphs 3 and 4 are replaced by the following:",
+            "u": [
+              {
+                "m": "",
+                "t": "‘3. For services that it provides as well as for each securities settlement system that it operates, a CSD shall establish, implement and maintain an adequate business continuity policy and disaster recovery plan, including ICT business continuity policy and ICT response and recovery plans established in accordance with Regulation (EU) 2022/2554, to ensure the preservation of its services, the timely recovery of operations and the fulfilment of the CSD’s obligations in the case of events that pose a significant risk to disrupting operations."
+              },
+              {
+                "m": "",
+                "t": "4. The plan referred to in paragraph 3 shall provide for the recovery of all transactions and participants’ positions at the time of disruption to allow the participants of a CSD to continue to operate with certainty and to complete settlement on the scheduled date, including by ensuring that critical IT systems can resume operations from the time of disruption as provided for in Article 12(5) and (7) of Regulation (EU) 2022/2554.’;"
+              }
+            ]
           },
           {
             "m": "(4)",
-            "t": "paragraph 6 is replaced by the following:"
+            "t": "paragraph 6 is replaced by the following:",
+            "u": [
+              {
+                "m": "",
+                "t": "‘6. A CSD shall identify, monitor and manage the risks that key participants in the securities settlement systems it operates, as well as service and utility providers, and other CSDs or other market infrastructures might pose to its operations. It shall, upon request, provide competent and relevant authorities with information on any such risk identified. It shall also inform the competent authority and relevant authorities without delay of any operational incidents, other than in relation to ICT risk, resulting from such risks.’;"
+              }
+            ]
           },
           {
             "m": "(5)",
-            "t": "in paragraph 7, the first subparagraph is replaced by the following:"
+            "t": "in paragraph 7, the first subparagraph is replaced by the following:",
+            "u": [
+              {
+                "m": "",
+                "t": "‘7. ESMA shall, in close cooperation with the members of the ESCB, develop draft regulatory technical standards to specify the operational risks referred to in paragraphs 1 and 6, other than ICT risk, and the methods to test, to address or to minimise those risks, including the business continuity policies and disaster recovery plans referred to in paragraphs 3 and 4 and the methods of assessment thereof.’."
+              }
+            ]
           }
         ]
       }
     ]
   },
   "art_62": {
-    "h": "21cd2045e8672c2fb6ab01c29c142938",
+    "h": "37cf717b2165dae6b5fdb0c0437d4250",
     "b": [
       {
         "art": "p",
@@ -4832,11 +4910,15 @@
             "u": [
               {
                 "m": "(a)",
-                "t": "paragraph 4 is replaced by the following: (*4) Regulation (EU) 2022/2554 of the European Parliament and of the Council of 14 December 2022 on digital operational resilience for the financial sector and amending Regulations (EC) No 1060/2009, (EU) No 648/2012, (EU) No 600/2014, (EU) No 909/2014 and (EU) 2016/1011 (OJ L 333, 27.12.2022, p. 1).’;\"",
+                "t": "paragraph 4 is replaced by the following:",
                 "u": [
                   {
                     "m": "‘4.",
                     "t": "An APA shall comply with the requirements concerning the security of network and information systems set out in Regulation (EU) 2022/2554 of the European Parliament and of the Council ()."
+                  },
+                  {
+                    "m": "",
+                    "t": "(*4) Regulation (EU) 2022/2554 of the European Parliament and of the Council of 14 December 2022 on digital operational resilience for the financial sector and amending Regulations (EC) No 1060/2009, (EU) No 648/2012, (EU) No 600/2014, (EU) No 909/2014 and (EU) 2016/1011 (OJ L 333, 27.12.2022, p. 1).’;\""
                   }
                 ]
               },
@@ -4858,7 +4940,13 @@
             "u": [
               {
                 "m": "(a)",
-                "t": "paragraph 5 is replaced by the following:"
+                "t": "paragraph 5 is replaced by the following:",
+                "u": [
+                  {
+                    "m": "",
+                    "t": "‘5. A CTP shall comply with the requirements concerning the security of network and information systems set out in Regulation (EU) 2022/2554.’."
+                  }
+                ]
               },
               {
                 "m": "(b)",
@@ -4878,7 +4966,13 @@
             "u": [
               {
                 "m": "(a)",
-                "t": "paragraph 3 is replaced by the following:"
+                "t": "paragraph 3 is replaced by the following:",
+                "u": [
+                  {
+                    "m": "",
+                    "t": "‘3. An ARM shall comply with the requirements concerning the security of network and information systems set out in Regulation (EU) 2022/2554.’;"
+                  }
+                ]
               },
               {
                 "m": "(b)",

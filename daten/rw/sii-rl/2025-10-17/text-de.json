@@ -6437,7 +6437,7 @@
     ]
   },
   "212.001": {
-    "h": "9db57fc84bd1cef41cb7c90da3a68064",
+    "h": "525a87850f0122143582db63f066dd89",
     "b": [
       {
         "art": "p",
@@ -6464,7 +6464,7 @@
               },
               {
                 "m": "ii)",
-                "t": "die auf der Einrichtung von vertraglichen oder sonstigen starken und nachhaltigen finanziellen Beziehungen zwischen allen diesen Unternehmen beruht und zu der Versicherungsvereine auf Gegenseitigkeit oder diesen ähnliche Vereine gehören können, sofern: das Unternehmen, das die zentrale Koordination ausübt, wird als Mutterunternehmen und die anderen Unternehmen werden als Tochterunternehmen betrachtet;",
+                "t": "die auf der Einrichtung von vertraglichen oder sonstigen starken und nachhaltigen finanziellen Beziehungen zwischen allen diesen Unternehmen beruht und zu der Versicherungsvereine auf Gegenseitigkeit oder diesen ähnliche Vereine gehören können, sofern:",
                 "u": [
                   {
                     "m": "—",
@@ -6473,6 +6473,10 @@
                   {
                     "m": "—",
                     "t": "die Einrichtung und Auflösung dieser Beziehungen für die Zwecke dieses Titels der vorherigen Genehmigung durch die für die Gruppenaufsicht zuständige Behörde unterliegen;"
+                  },
+                  {
+                    "m": "",
+                    "t": "das Unternehmen, das die zentrale Koordination ausübt, wird als Mutterunternehmen und die anderen Unternehmen werden als Tochterunternehmen betrachtet;"
                   }
                 ]
               }
@@ -9531,7 +9535,7 @@
     ]
   },
   "304.001": {
-    "h": "0c4c75f8ab4836c5c77f43bd8fc17726",
+    "h": "591c61a24d0c538227aa3d50411bb953",
     "b": [
       {
         "art": "p",
@@ -9546,7 +9550,7 @@
           },
           {
             "m": "b)",
-            "t": "Altersversorgungsleistungen, die unter Berücksichtigung des Eintretens oder in Erwartung des Eintretens in den Ruhestand gezahlt werden, wenn die Versicherungsnehmer die Beiträge für diese Leistungen nach den nationalen Rechtsvorschriften des Mitgliedstaats, der das Unternehmen zugelassen hat, steuerlich geltend machen können; wenn ermächtigen, ein Untermodul des Aktienrisikos der Solvenzkapitalanforderung anzuwenden, das unter Verwendung einer Value-at-Risk-Maßnahme über einen Zeitraum kalibriert wird, der mit der typischen Haltedauer der Aktieninvestitionen des betroffenen Unternehmens übereinstimmt, mit einem Konfidenzniveau, durch das die Versicherungsnehmer und die Anspruchsberechtigten ein Maß an Schutz genießen, das dem nach Artikel 101 entspricht, wenn die in diesem Artikel vorgesehene Methode nur in Bezug auf die in Ziffer i genannten Vermögenswerte und Verbindlichkeiten zur Anwendung kommt. Bei der Berechnung der Solvenzkapitalanforderung werden diese Vermögenswerte und Verbindlichkeiten zur Bewertung der Diversifikationseffekte vollständig berücksichtigt, unbeschadet der Notwendigkeit, die Interessen der Versicherungsnehmer und der Anspruchsberechtigten in anderen Mitgliedstaaten zu wahren. Vorbehaltlich der Genehmigung durch die Aufsichtsbehörden wird die in Unterabsatz 1 genannte Methode nur dann angewendet, wenn die Solvabilität und die Liquidität sowie die Strategien, Prozesse und Meldeverfahren des betreffenden Unternehmens in Bezug auf das Aktiv-Passiv-Management ständig die Gewähr dafür bieten, dass das Unternehmen in der Lage ist, Aktieninvestitionen während eines Zeitraums zu halten, der mit der typischen Haltedauer seiner Aktieninvestitionen übereinstimmt. Das Unternehmen muss gegenüber der Aufsichtsbehörde nachweisen können, dass diese Bedingung mit dem Konfidenzniveau überprüft wird, das erforderlich ist, um den Versicherungsnehmern und den Anspruchsberechtigten ein Schutzniveau zu gewähren, das dem in Artikel 101 genannten gleichwertig ist. Die Versicherungs- und Rückversicherungsunternehmen kehren nicht zur Anwendung der Methode nach Artikel 105 zurück, es sei denn unter hinreichend gerechtfertigten Umständen und vorbehaltlich der Genehmigung durch die Aufsichtsbehörden.",
+            "t": "Altersversorgungsleistungen, die unter Berücksichtigung des Eintretens oder in Erwartung des Eintretens in den Ruhestand gezahlt werden, wenn die Versicherungsnehmer die Beiträge für diese Leistungen nach den nationalen Rechtsvorschriften des Mitgliedstaats, der das Unternehmen zugelassen hat, steuerlich geltend machen können; wenn",
             "u": [
               {
                 "m": "i)",
@@ -9559,6 +9563,18 @@
               {
                 "m": "iii)",
                 "t": "die durchschnittliche Duration der Verbindlichkeiten des Unternehmens im Zusammenhang mit diesen Geschäften 12 Jahre übersteigt;"
+              },
+              {
+                "m": "",
+                "t": "ermächtigen, ein Untermodul des Aktienrisikos der Solvenzkapitalanforderung anzuwenden, das unter Verwendung einer Value-at-Risk-Maßnahme über einen Zeitraum kalibriert wird, der mit der typischen Haltedauer der Aktieninvestitionen des betroffenen Unternehmens übereinstimmt, mit einem Konfidenzniveau, durch das die Versicherungsnehmer und die Anspruchsberechtigten ein Maß an Schutz genießen, das dem nach Artikel 101 entspricht, wenn die in diesem Artikel vorgesehene Methode nur in Bezug auf die in Ziffer i genannten Vermögenswerte und Verbindlichkeiten zur Anwendung kommt. Bei der Berechnung der Solvenzkapitalanforderung werden diese Vermögenswerte und Verbindlichkeiten zur Bewertung der Diversifikationseffekte vollständig berücksichtigt, unbeschadet der Notwendigkeit, die Interessen der Versicherungsnehmer und der Anspruchsberechtigten in anderen Mitgliedstaaten zu wahren."
+              },
+              {
+                "m": "",
+                "t": "Vorbehaltlich der Genehmigung durch die Aufsichtsbehörden wird die in Unterabsatz 1 genannte Methode nur dann angewendet, wenn die Solvabilität und die Liquidität sowie die Strategien, Prozesse und Meldeverfahren des betreffenden Unternehmens in Bezug auf das Aktiv-Passiv-Management ständig die Gewähr dafür bieten, dass das Unternehmen in der Lage ist, Aktieninvestitionen während eines Zeitraums zu halten, der mit der typischen Haltedauer seiner Aktieninvestitionen übereinstimmt. Das Unternehmen muss gegenüber der Aufsichtsbehörde nachweisen können, dass diese Bedingung mit dem Konfidenzniveau überprüft wird, das erforderlich ist, um den Versicherungsnehmern und den Anspruchsberechtigten ein Schutzniveau zu gewähren, das dem in Artikel 101 genannten gleichwertig ist."
+              },
+              {
+                "m": "",
+                "t": "Die Versicherungs- und Rückversicherungsunternehmen kehren nicht zur Anwendung der Methode nach Artikel 105 zurück, es sei denn unter hinreichend gerechtfertigten Umständen und vorbehaltlich der Genehmigung durch die Aufsichtsbehörden."
               }
             ]
           }
@@ -10462,7 +10478,7 @@
     ]
   },
   "anx_IV": {
-    "h": "3068bf756d665faaa0a43837f0a2379c",
+    "h": "70ec85e756f7c0d5b9e49082c48fdfb6",
     "b": [
       {
         "art": "p",
@@ -10471,6 +10487,10 @@
       {
         "art": "p",
         "t": "Die in Artikel 104 Absatz 1 dargelegte Basissolvenzkapitalanforderung wird wie folgt ermittelt:"
+      },
+      {
+        "art": "p",
+        "t": "[Formel oder Abbildung – in der Quelle nur als Bild]"
       },
       {
         "art": "p",
@@ -10544,6 +10564,10 @@
       },
       {
         "art": "p",
+        "t": "[Formel oder Abbildung – in der Quelle nur als Bild]"
+      },
+      {
+        "art": "p",
         "t": "wobei SCRi das Untermodul i und SCRj das Untermodul j bezeichnet; „i, j“ bedeutet, dass in der Summe alle möglichen Kombinationen von i und j erfasst sein sollten. Bei der Berechnung treten an die Stelle von SCRi und SCRj:"
       },
       {
@@ -10566,6 +10590,10 @@
       {
         "art": "p",
         "t": "Das in Artikel 105 Absatz 3 genannte lebensversicherungstechnische Risikomodul errechnet sich wie folgt:"
+      },
+      {
+        "art": "p",
+        "t": "[Formel oder Abbildung – in der Quelle nur als Bild]"
       },
       {
         "art": "p",
@@ -10615,6 +10643,10 @@
       {
         "art": "p",
         "t": "Das in Artikel 105 Absatz 5 genannte Marktrisikomodul errechnet sich wie folgt:"
+      },
+      {
+        "art": "p",
+        "t": "[Formel oder Abbildung – in der Quelle nur als Bild]"
       },
       {
         "art": "p",
@@ -13196,7 +13228,7 @@
     ]
   },
   "art_13": {
-    "h": "a1115ce16997ce91310933e90b4320bf",
+    "h": "58e98cb79a48b7d5116bb5901c4da3e1",
     "b": [
       {
         "art": "p",
@@ -13411,7 +13443,7 @@
           },
           {
             "m": "27.",
-            "t": "„Großrisiken“: Gehört der Versicherungsnehmer zu einer Unternehmensgruppe, für die der konsolidierte Abschluss nach Maßgabe der Richtlinie 83/349/EWG erstellt wird, so werden die in Unterabsatz 1 Buchstabe c genannten Kriterien auf den konsolidierten Abschluss angewandt. Die Mitgliedstaaten können zu der in Unterabsatz 1 Buchstabe c genannten Kategorie die Risiken hinzufügen, die von Berufsverbänden, „Joint ventures“ oder vorübergehenden Vereinigungen versichert werden;",
+            "t": "„Großrisiken“:",
             "u": [
               {
                 "m": "a)",
@@ -13438,6 +13470,14 @@
                     "t": "eine durchschnittliche Beschäftigtenzahl von 250 Beschäftigten im Verlauf des Geschäftsjahres."
                   }
                 ]
+              },
+              {
+                "m": "",
+                "t": "Gehört der Versicherungsnehmer zu einer Unternehmensgruppe, für die der konsolidierte Abschluss nach Maßgabe der Richtlinie 83/349/EWG erstellt wird, so werden die in Unterabsatz 1 Buchstabe c genannten Kriterien auf den konsolidierten Abschluss angewandt."
+              },
+              {
+                "m": "",
+                "t": "Die Mitgliedstaaten können zu der in Unterabsatz 1 Buchstabe c genannten Kategorie die Risiken hinzufügen, die von Berufsverbänden, „Joint ventures“ oder vorübergehenden Vereinigungen versichert werden;"
               }
             ]
           },
@@ -14496,7 +14536,7 @@
     ]
   },
   "art_303": {
-    "h": "e681fc5286fe2071fd62e3bc9a9e9a12",
+    "h": "06c66f000918f1ea876b9baef3e6393c",
     "b": [
       {
         "art": "p",
@@ -14507,15 +14547,353 @@
         "p": [
           {
             "m": "1.",
-            "t": "Artikel 17 Absatz 2 erhält folgende Fassung:"
+            "t": "Artikel 17 Absatz 2 erhält folgende Fassung:",
+            "u": [
+              {
+                "m": "",
+                "t": "„(2) Zur Berechnung der Mindesthöhe der zusätzlichen Vermögenswerte sind die Vorschriften der Artikel 17a bis 17d anzuwenden.“"
+              }
+            ]
           },
           {
             "m": "2.",
-            "t": "Folgende Artikel werden eingefügt: (*1) ABl. L 335 vom 17.12.2009, S. 1 “ \""
+            "t": "Folgende Artikel werden eingefügt:",
+            "u": [
+              {
+                "m": "",
+                "t": "„Artikel 17a"
+              },
+              {
+                "m": "",
+                "t": "Verfügbare Solvabilitätsspanne"
+              },
+              {
+                "m": "",
+                "t": "(1) Jeder Mitgliedstaat verpflichtet die in Artikel 17 Absatz 1 genannten Einrichtungen mit Standort in seinem Gebiet, stets eine mit Rücksicht auf den Gesamtumfang ihrer Geschäftstätigkeit ausreichende verfügbare Solvabilitätsspanne bereitzustellen, die mindestens den Anforderungen dieser Richtlinie entspricht."
+              },
+              {
+                "m": "",
+                "t": "(2) Die verfügbare Solvabilitätsspanne besteht aus dem freien, unbelasteten Eigenkapital der Einrichtung abzüglich der immateriellen Werte; dazu gehören:"
+              },
+              {
+                "m": "a)",
+                "t": "das eingezahlte Grundkapital oder, im Falle einer Einrichtung, die die Form eines Unternehmens auf Gegenseitigkeit hat, der tatsächliche Gründungsstock zuzüglich der Konten der Mitglieder des Unternehmens auf Gegenseitigkeit, die den folgenden Kriterien entsprechen:",
+                "u": [
+                  {
+                    "m": "i)",
+                    "t": "in der Satzung muss vorgesehen sein, dass Zahlungen an Mitglieder des Unternehmens auf Gegenseitigkeit aus diesen Konten nur vorgenommen werden dürfen, sofern die verfügbare Solvabilitätsspanne dadurch nicht unter die vorgeschriebene Höhe absinkt oder sofern im Fall der Auflösung des Unternehmens alle anderen Schulden des Unternehmens beglichen worden sind;"
+                  },
+                  {
+                    "m": "ii)",
+                    "t": "in der Satzung muss vorgesehen sein, dass bei unter Ziffer i genannten Zahlungen, wenn sie aus anderen Gründen als der Beendigung einer einzelnen Mitgliedschaft erfolgen, die zuständigen Behörden mindestens einen Monat im Voraus zu benachrichtigen sind und innerhalb dieses Zeitraums berechtigt sind, die Zahlung zu untersagen; und"
+                  },
+                  {
+                    "m": "iii)",
+                    "t": "die Bestimmungen der Satzung dürfen nur geändert werden, sofern die zuständigen Behörden mitgeteilt haben, dass unbeschadet der unter den Ziffern i und ii genannten Kriterien keine Einwände gegen die Änderung bestehen;"
+                  }
+                ]
+              },
+              {
+                "m": "b)",
+                "t": "die gesetzlichen und freien Rücklagen;"
+              },
+              {
+                "m": "c)",
+                "t": "der Gewinn- oder Verlustvortrag nach Abzug der auszuschüttenden Dividenden; und"
+              },
+              {
+                "m": "d)",
+                "t": "in dem Maß, in dem das Recht eines Mitgliedstaats es zulässt, die in der Bilanz erscheinenden Gewinnrücklagen, sofern diese zur Deckung etwaiger Verluste herangezogen werden können und soweit für die Überschussbeteiligung der Mitglieder und Begünstigten noch keine Deklarierung erfolgt ist."
+              },
+              {
+                "m": "",
+                "t": "Die verfügbare Solvabilitätsspanne wird um den Betrag der im unmittelbaren Besitz der Einrichtung befindlichen eigenen Aktien verringert."
+              },
+              {
+                "m": "",
+                "t": "(3) Die Mitgliedstaaten können vorsehen, dass die verfügbare Solvabilitätsspanne auch Folgendes umfasst:"
+              },
+              {
+                "m": "a)",
+                "t": "kumulative Vorzugsaktien und nachrangige Darlehen bis zu einer Höchstgrenze von 50 % des niedrigeren Betrags der verfügbaren Solvabilitätsspanne und der geforderten Solvabilitätsspanne; davon können höchstens 25 % auf nachrangige Darlehen mit fester Laufzeit oder auf kumulative Vorzugsaktien von begrenzter Laufzeit entfallen, soweit bindende Vereinbarungen vorliegen, nach denen im Fall der Insolvenz oder der Liquidation der Einrichtung die nachrangigen Darlehen oder Vorzugsaktien hinter den Forderungen aller anderen Gläubiger zurückstehen und erst nach der Begleichung aller anderen zu diesem Zeitpunkt bestehenden Verpflichtungen zurückgezahlt werden;"
+              },
+              {
+                "m": "b)",
+                "t": "Wertpapiere mit unbestimmter Laufzeit und sonstige Instrumente, einschließlich anderer als der unter Buchstabe a genannten kumulativen Vorzugsaktien, bis zu einer Höchstgrenze von 50 % des jeweils niedrigeren Betrags der verfügbaren Solvabilitätsspanne und der geforderten Solvabilitätsspanne für den Gesamtbetrag dieser Wertpapiere und der unter Buchstabe a genannten nachrangigen Darlehen, sofern sie folgende Kriterien erfüllen:",
+                "u": [
+                  {
+                    "m": "i)",
+                    "t": "sie dürfen nicht auf Initiative des Inhabers bzw. ohne vorherige Genehmigung der zuständigen Behörde zurückgezahlt werden;"
+                  },
+                  {
+                    "m": "ii)",
+                    "t": "der Emissionsvertrag muss der Einrichtung die Möglichkeit einräumen, die Zahlung der Darlehenszinsen zu verschieben;"
+                  },
+                  {
+                    "m": "iii)",
+                    "t": "die Forderungen des Darlehensgebers an die Einrichtung müssen den Forderungen aller bevorrechtigten Gläubiger in vollem Umfang nachgeordnet sein;"
+                  },
+                  {
+                    "m": "iv)",
+                    "t": "in den Dokumenten, in denen die Ausgabe der Wertpapiere geregelt wird, muss vorgesehen werden, dass Verluste durch Schulden und nicht gezahlte Zinsen ausgeglichen werden können, der Einrichtung jedoch gleichzeitig die Fortsetzung ihrer Tätigkeit ermöglicht wird; und"
+                  },
+                  {
+                    "m": "v)",
+                    "t": "es werden lediglich die tatsächlich einbezahlten Beträge berücksichtigt."
+                  },
+                  {
+                    "m": "",
+                    "t": "Für die Zwecke von Buchstabe a müssen die nachrangigen Darlehen außerdem die folgenden Bedingungen erfüllen:"
+                  },
+                  {
+                    "m": "i)",
+                    "t": "es werden nur die tatsächlich eingezahlten Mittel berücksichtigt;"
+                  },
+                  {
+                    "m": "ii)",
+                    "t": "bei Darlehen mit fester Laufzeit muss die Ursprungslaufzeit mindestens fünf Jahre betragen. Spätestens ein Jahr vor dem Rückzahlungstermin legt die Einrichtung den zuständigen Behörden einen Plan zur Genehmigung vor, aus dem hervorgeht, wie die verfügbare Solvabilitätsspanne erhalten oder auf das bei Ende der Laufzeit geforderte Niveau gebracht wird, es sei denn, der Umfang, bis zu dem das Darlehen in die verfügbare Solvabilitätsspanne einbezogen werden kann, ist innerhalb der zumindest fünf letzten Jahre vor Ende der Laufzeit allmählich verringert worden. Die zuständigen Behörden können die vorzeitige Rückzahlung dieser Darlehen auf Antrag der emittierenden Einrichtung genehmigen, sofern deren verfügbare Solvabilitätsspanne nicht unter das geforderte Niveau sinkt;"
+                  },
+                  {
+                    "m": "iii)",
+                    "t": "bei Darlehen ohne feste Laufzeit ist eine Kündigungsfrist von fünf Jahren vorzusehen, es sei denn, sie werden nicht länger als Bestandteile der verfügbaren Solvabilitätsspanne angesehen, oder für ihre vorzeitige Rückzahlung ist ausdrücklich die vorherige Zustimmung der zuständigen Behörden vorgeschrieben. Im letzteren Fall unterrichtet die Einrichtung die zuständigen Behörden mindestens sechs Monate vor dem vorgeschlagenen Rückzahlungszeitpunkt, wobei sie die verfügbare und die geforderte Solvabilitätsspanne vor und nach der Rückzahlung angibt. Die zuständigen Behörden genehmigen die Rückzahlung nur, wenn die verfügbare Solvabilitätsspanne der Einrichtung nicht unter das geforderte Niveau abzusinken droht;"
+                  },
+                  {
+                    "m": "iv)",
+                    "t": "die Darlehensvereinbarung darf keine Klauseln enthalten, wonach die Schuld unter anderen Umständen als einer Liquidation der Einrichtung vor dem vereinbarten Rückzahlungstermin rückzahlbar wird; und"
+                  },
+                  {
+                    "m": "v)",
+                    "t": "die Darlehensvereinbarung darf nur geändert werden, wenn die zuständigen Behörden erklärt haben, dass sie keine Einwände gegen die Änderung haben."
+                  }
+                ]
+              },
+              {
+                "m": "",
+                "t": "(4) Auf mit entsprechenden Nachweisen versehenen Antrag der Einrichtung bei der zuständigen Behörde des Herkunftsmitgliedstaats sowie mit der Zustimmung dieser zuständigen Behörde darf die verfügbare Solvabilitätsspanne auch Folgendes umfassen:"
+              },
+              {
+                "m": "a)",
+                "t": "den Unterschiedsbetrag zwischen der un- oder nur teilweise gezillmerten und einer mit einem dem in der Prämie enthaltenen Abschlusskostenzuschlag entsprechenden Zillmersatz gezillmerten mathematischen Rückstellung, wenn nicht oder zu einem unter dem in der Prämie enthaltenen Abschlusskostenzuschlag liegenden Zillmersatz gezillmert wurde;"
+              },
+              {
+                "m": "b)",
+                "t": "die stillen Nettoreserven, die sich aus der Bewertung der Aktiva ergeben, soweit diese stillen Nettoreserven nicht Ausnahmecharakter haben;"
+              },
+              {
+                "m": "c)",
+                "t": "die Hälfte des nichteingezahlten Teils des Grundkapitals oder des Gründungsstocks, sobald der eingezahlte Teil 25 % des Grundkapitals oder des Gründungsstocks erreicht, und zwar bis zu einer Höchstgrenze von 50 % der verfügbaren Solvabilitätsspanne bzw. der geforderten Solvabilitätsspanne, je nachdem welcher Betrag niedriger ist."
+              },
+              {
+                "m": "",
+                "t": "Der in Buchstabe a genannte Betrag darf jedoch für sämtliche Verträge, bei denen eine Zillmerung möglich ist, 3,5 % der Summe der Unterschiedsbeträge zwischen dem in Betracht kommenden Kapital der Tätigkeiten ‚Leben‘ und ‚betriebliche Altersversorgung‘ und den mathematischen Rückstellungen nicht überschreiten. Dieser Unterschiedsbetrag wird aber gegebenenfalls um die nicht amortisierten Abschlusskosten gekürzt, die auf der Aktivseite erscheinen."
+              },
+              {
+                "m": "",
+                "t": "(5) Die Kommission kann Durchführungsmaßnahmen für die Absätze 2, 3 und 4 erlassen, um Entwicklungen zu berücksichtigen, die eine technische Anpassung der für die Solvabilitätsspanne in Frage kommenden Elemente rechtfertigen."
+              },
+              {
+                "m": "",
+                "t": "Diese Maßnahmen zur Änderung nicht wesentlicher Bestimmungen dieser Richtlinie durch Ergänzung werden nach dem in Artikel 21b genannten Regelungsverfahren mit Kontrolle erlassen."
+              },
+              {
+                "m": "",
+                "t": "Artikel 17b"
+              },
+              {
+                "m": "",
+                "t": "Geforderte Solvabilitätsspanne"
+              },
+              {
+                "m": "",
+                "t": "(1) Vorbehaltlich des Artikels 17c bestimmt sich die geforderte Solvabilitätsspanne gemäß den eingegangenen Verbindlichkeiten nach den Absätzen 2 bis 6."
+              },
+              {
+                "m": "",
+                "t": "(2) Die geforderte Solvabilitätsspanne entspricht der Summe der beiden folgenden Ergebnisse:"
+              },
+              {
+                "m": "a)",
+                "t": "erstes Ergebnis: Der Betrag, der 4 % der mathematischen Rückstellungen aus dem Direktversicherungsgeschäft und aus dem aktiven Rückversicherungsgeschäft ohne Abzug des in Rückversicherung gegebenen Anteils entspricht, ist mit dem Quotienten zu multiplizieren, der sich für das letzte Geschäftsjahr aus dem Betrag der mathematischen Rückstellungen abzüglich des in Rückversicherung gegebenen Anteils und dem Bruttobetrag der mathematischen Rückstellungen ergibt; dieser Quotient darf nicht niedriger als 85 % sein;"
+              },
+              {
+                "m": "b)",
+                "t": "zweites Ergebnis: Bei den Verträgen, bei denen das Risikokapital nicht negativ ist, wird der Betrag, der 0,3 % des von der Einrichtung übernommenen Risikokapitals entspricht, mit dem Quotienten multipliziert, der sich für das letzte Geschäftsjahr aus dem Risikokapital, das nach Abzug des in Rückversicherung oder Retrozession gegebenen Anteils bei der Einrichtung verbleibt, und dem Risikokapital ohne Abzug der Rückversicherung ergibt; dieser Quotient darf jedoch nicht niedriger als 50 % sein. Bei kurzfristigen Versicherungen auf den Todesfall mit einer Höchstlaufzeit von drei Jahren beträgt der Betrag 0,1 %. Bei solchen Versicherungen mit einer Laufzeit von mehr als drei und bis zu fünf Jahren beträgt er 0,15 %."
+              },
+              {
+                "m": "",
+                "t": "(3) Bei Zusatzversicherungen nach Artikel 2 Absatz 3 Buchstabe a Ziffer iii der Richtlinie 2009/138/EG des Europäischen Parlaments und des Rates vom 25. November 2009 betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) () entspricht die geforderte Solvabilitätsspanne der geforderten Solvabilitätsspanne für Einrichtungen gemäß Artikel 17d."
+              },
+              {
+                "m": "",
+                "t": "(4) Bei Kapitalisierungsgeschäften nach Artikel 2 Absatz 3 Buchstabe b Ziffer ii der Richtlinie 2009/138/EG entspricht die geforderte Solvabilitätsspanne einem Betrag von 4 % der mathematischen Rückstellungen, der nach Absatz 2 Buchstabe a berechnet wird."
+              },
+              {
+                "m": "",
+                "t": "(5) Bei Geschäften nach Artikel 2 Absatz 3 Buchstabe b Ziffer i der Richtlinie 2009/138/EG entspricht die geforderte Solvabilitätsspanne einem Betrag von 1 % ihrer Vermögenswerte."
+              },
+              {
+                "m": "",
+                "t": "(6) Bei fondsgebundenen Versicherungen nach Artikel 2 Absatz 3 Buchstabe a Ziffer ii der Richtlinie 2009/138/EG sowie bei Geschäften nach Artikel 2 Absatz 3 Buchstabe b Ziffern iii, iv und v der Richtlinie 2009/138/EG entspricht die geforderte Solvabilitätsspanne der Summe aus folgenden Beträgen:"
+              },
+              {
+                "m": "a)",
+                "t": "sofern die Einrichtung ein Anlagerisiko trägt, einem Betrag von 4 % der versicherungstechnischen Rückstellungen, der nach Absatz 2 Buchstabe a berechnet wird;"
+              },
+              {
+                "m": "b)",
+                "t": "sofern die Einrichtung zwar kein Anlagerisiko trägt, aber die Zuweisung zur Deckung der Verwaltungskosten für einen Zeitraum von mehr als fünf Jahren festgelegt wird, einem Betrag von 1 % der versicherungstechnischen Rückstellungen, der nach Absatz 2 Buchstabe a berechnet wird;"
+              },
+              {
+                "m": "c)",
+                "t": "sofern die Einrichtung kein Anlagerisiko trägt und die Zuweisung zur Deckung der Verwaltungskosten nicht für einen Zeitraum von mehr als fünf Jahren festgelegt wird, einem Betrag von 25 % der entsprechenden, diesen Verträgen zurechenbaren Netto-Verwaltungsaufwendungen im letzten Geschäftsjahr;"
+              },
+              {
+                "m": "d)",
+                "t": "sofern die Einrichtung ein Sterblichkeitsrisiko deckt, einem Betrag von 0,3 % des Risikokapitals, der nach Absatz 2 Buchstabe b berechnet wird."
+              },
+              {
+                "m": "",
+                "t": "Artikel 17c"
+              },
+              {
+                "m": "",
+                "t": "Garantiefonds"
+              },
+              {
+                "m": "",
+                "t": "(1) Die Mitgliedstaaten können festlegen, dass der Garantiefonds aus einem Drittel der geforderten Solvabilitätsspanne nach Artikel 17b gebildet wird. Dieser Fonds besteht aus den in Artikel 17a Absätze 2 und 3 und — unter Einwilligung der zuständigen Behörde des Herkunftsmitgliedstaats — Artikel 17a Absatz 4 Buchstabe b genannten Bestandteilen."
+              },
+              {
+                "m": "",
+                "t": "(2) Der Garantiefonds muss mindestens 3 Mio. EUR betragen. Jeder Mitgliedstaat kann die Ermäßigung des Mindestgarantiefonds bei Versicherungsvereinen auf Gegenseitigkeit und bei Unternehmen, die auf dem Gegenseitigkeitsprinzip beruhen, um 25 % vorsehen."
+              },
+              {
+                "m": "",
+                "t": "Artikel 17d"
+              },
+              {
+                "m": "",
+                "t": "Geforderte Solvabilitätsspanne für die Zwecke des Artikels 17b Absatz 3"
+              },
+              {
+                "m": "",
+                "t": "(1) Die geforderte Solvabilitätsspanne berechnet sich entweder nach den jährlichen Prämien- oder Beitragseinnahmen oder nach der mittleren Schadensbelastung für die letzten drei Geschäftsjahre."
+              },
+              {
+                "m": "",
+                "t": "(2) Die geforderte Solvabilitätsspanne muss dem höheren der beiden in den Absätzen 3 und 4 genannten Indizes entsprechen."
+              },
+              {
+                "m": "",
+                "t": "(3) Der Beitragsindex errechnet sich anhand des jeweils höheren Betrags der gebuchten (wie nachstehend berechnet) oder der verdienten Bruttoprämien oder -beiträge."
+              },
+              {
+                "m": "",
+                "t": "Es werden die gesamten, zum Soll gestellten Prämien- oder Beitragseinnahmen im Direktversicherungsgeschäft des letzten Geschäftsjahres (einschließlich Nebeneinnahmen) zusammengerechnet."
+              },
+              {
+                "m": "",
+                "t": "Zu dieser Summe werden die im letzten Geschäftsjahr aus Rückversicherung übernommenen Beiträge addiert."
+              },
+              {
+                "m": "",
+                "t": "Hiervon wird der Gesamtbetrag der im letzten Geschäftsjahr stornierten Prämien oder Beiträge sowie der Gesamtbetrag der auf die zusammengerechneten Beitragseinnahmen entfallenden Steuern und Gebühren abgezogen."
+              },
+              {
+                "m": "",
+                "t": "Der sich ergebende Betrag wird in zwei Stufen unterteilt, wobei die erste Stufe bis 50 Mio. EUR reicht und die zweite Stufe den darüberliegenden Betrag umfasst; die Prozentsätze 18 % der ersten Stufe und 16 % der zweiten Stufe werden zusammengerechnet."
+              },
+              {
+                "m": "",
+                "t": "Die so erhaltene Summe wird multipliziert mit dem Quotienten, der sich für das betreffende Unternehmen für die letzten drei Geschäftsjahre aus den Eigenbehaltschäden nach Abzug der im Rahmen der Rückversicherung einforderbaren Beträge und der Bruttoschadenbelastung ergibt. Dieser Quotient darf jedoch nicht niedriger als 50 % sein."
+              },
+              {
+                "m": "",
+                "t": "(4) Der Schadensindex wird wie folgt berechnet:"
+              },
+              {
+                "m": "",
+                "t": "Alle Erstattungsleistungen, die für Schäden im Direktversicherungsgeschäft im Laufe der in Absatz 1 genannten Zeiträume gezahlt wurden, ohne Abzug derjenigen Schäden, die zu Lasten der Rückversicherer und Retrozessionare gehen, werden zusammengerechnet."
+              },
+              {
+                "m": "",
+                "t": "Zu dieser Summe wird der Betrag der Erstattungsleistungen addiert, der für in Rückversicherung oder in Retrozession übernommene Verpflichtungen im Laufe der gleichen Zeiträume gezahlt worden ist; ferner kommt der Betrag der Rückstellungen für noch nicht abgewickelte Versicherungsfälle hinzu, der am Ende des letzten Geschäftsjahrs sowohl für Direktgeschäfte als auch für in Rückversicherung übernommene Verpflichtungen gebildet worden ist."
+              },
+              {
+                "m": "",
+                "t": "Davon abgezogen wird der Betrag der im Laufe der in Absatz 1 genannten Zeiträume aus Rückgriffen erzielten Einnahmen."
+              },
+              {
+                "m": "",
+                "t": "Abgezogen wird ferner der Betrag der Rückstellungen für noch nicht abgewickelte Versicherungsfälle, der zu Beginn des zweiten Geschäftsjahres, das dem letzten abgeschlossenen Geschäftsjahr vorhergeht, gebildet worden ist, und zwar sowohl für Direktgeschäfte als auch für in Rückversicherung übernommene Verpflichtungen."
+              },
+              {
+                "m": "",
+                "t": "Ein Drittel des so gebildeten Betrags wird in zwei Stufen unterteilt, wobei die erste Stufe bis 35 Mio. EUR reicht und die zweite Stufe den darüberliegenden Betrag umfasst; die Prozentsätze 26 % der ersten Stufe und 23 % der zweiten Stufe werden zusammengerechnet."
+              },
+              {
+                "m": "",
+                "t": "Die so erhaltene Summe wird multipliziert mit dem Quotienten, der sich für das betreffende Unternehmen für die letzten drei Geschäftsjahre aus den Eigenbehaltschäden nach Abzug der im Rahmen der Rückversicherung einforderbaren Beträge und der Bruttoschadenbelastung ergibt. Dieser Quotient darf jedoch nicht niedriger als 50 % sein."
+              },
+              {
+                "m": "",
+                "t": "(5) Ist die nach den Absätzen 2, 3 und 4 berechnete Solvabilitätsspanne niedriger als die geforderte Solvabilitätsspanne des Vorjahres, so muss sie wenigstens dem Betrag der geforderten Solvabilitätsspanne des Vorjahrs multipliziert mit dem Quotienten aus dem jeweiligen Betrag der versicherungstechnischen Rückstellungen für noch nicht abgewickelte Versicherungsfälle am Ende und zu Beginn des letzten Geschäftsjahres entsprechen. Bei der Berechnung der versicherungstechnischen Rückstellungen wird die Rückversicherung außer Betracht gelassen; der Quotient darf jedoch in keinem Fall höher als 1 sein."
+              },
+              {
+                "m": "",
+                "t": "(*1) ABl. L 335 vom 17.12.2009, S. 1 “ \""
+              }
+            ]
           },
           {
             "m": "3.",
-            "t": "Folgende Artikel werden eingefügt: (*2) ABl. L 3 vom 7.1.2004, S. 34.“ \""
+            "t": "Folgende Artikel werden eingefügt:",
+            "u": [
+              {
+                "m": "",
+                "t": "„Artikel 21a"
+              },
+              {
+                "m": "",
+                "t": "Überprüfung des Betrags des Garantiefonds"
+              },
+              {
+                "m": "",
+                "t": "(1) Der in Artikel 17c Absatz 2 in Euro festgesetzte Betrag wird jährlich, beginnend am 31. Oktober 2012, überprüft, um den von Eurostat veröffentlichten Änderungen der harmonisierten Verbraucherpreisindizes aller Mitgliedstaaten Rechnung zu tragen."
+              },
+              {
+                "m": "",
+                "t": "Der Betrag wird automatisch angepasst, indem der Grundbetrag in Euro um die prozentuale Änderung des genannten Indexes in der Zeit zwischen dem 31. Dezember 2009 und dem Zeitpunkt der Überprüfung erhöht und auf ein Vielfaches von 100 000 EUR aufgerundet wird."
+              },
+              {
+                "m": "",
+                "t": "Beträgt die prozentuale Veränderung seit der letzten Anpassung weniger als 5 %, bleibt der Betrag unverändert."
+              },
+              {
+                "m": "",
+                "t": "(2) Die Kommission unterrichtet das Europäische Parlament und den Rat jährlich über die Überprüfung und den nach Absatz 1 angepassten Betrag."
+              },
+              {
+                "m": "",
+                "t": "Artikel 21b"
+              },
+              {
+                "m": "",
+                "t": "Ausschussverfahren"
+              },
+              {
+                "m": "",
+                "t": "(1) Die Kommission wird vom Europäischen Ausschuss für das Versicherungswesen und die betriebliche Altersversorgung, der durch den Beschluss 2004/9/EG () der Kommission eingesetzt wurde, unterstützt."
+              },
+              {
+                "m": "",
+                "t": "(2) Wird auf diesen Absatz Bezug genommen, so gelten Artikel 5a Absätze 1 bis 4 und Artikel 7 des Beschlusses 1999/468/EG unter Beachtung von dessen Artikel 8."
+              },
+              {
+                "m": "",
+                "t": "(*2) ABl. L 3 vom 7.1.2004, S. 34.“ \""
+              }
+            ]
           }
         ]
       }

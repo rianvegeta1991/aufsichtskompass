@@ -4,7 +4,7 @@
     {
       "id": "2024-10-17",
       "stand": "Thu, 17 Oct 2024 11:39:21 GMT",
-      "abgerufen": "2026-10-08T20:01:28Z",
+      "abgerufen": "2027-01-02T13:42:47Z",
       "quelle": {
         "name": "EUR-Lex / CELLAR (Amt für Veröffentlichungen der EU)",
         "url": "https://publications.europa.eu/resource/celex/32024R1689",
@@ -12,8 +12,25 @@
         "hinweis": "Rechtsverbindlich ist nur die amtlich veröffentlichte Fassung."
       },
       "etag": "\"Con-20241017133921000\"",
-      "hash": "10ff27e026abbd9b80a264b06a5a98c70cd1927e4324497e6c47219fa631541c",
-      "fundstellen": 719
+      "hash": "803ebfa75955326b1017918ad3ee69544e8d24537885449adec094de8f6bd95e",
+      "gueltig_bis": "2026-07-27T00:00:00Z",
+      "fundstellen": 719,
+      "textanteil": 1.0
+    },
+    {
+      "id": "2026-07-27",
+      "stand": "2026-07-27T00:00:00Z",
+      "abgerufen": "2027-01-02T13:52:03Z",
+      "quelle": {
+        "name": "EUR-Lex / CELLAR (Amt für Veröffentlichungen der EU)",
+        "url": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+        "celex": "02024R1689-20260727",
+        "hinweis": "Konsolidierte Fassung mit Stand 27.07.2026 (CELEX 02024R1689-20260727). Konsolidierte Texte dienen der Dokumentation und haben keine Rechtswirkung; verbindlich sind allein die im Amtsblatt der EU veröffentlichten Rechtsakte. „—————“ steht für gestrichenen Text, die Änderungsmarken der Quelle (▼M1) sind weggelassen. Bezugsvermerke und Erwägungsgründe stammen aus der Ursprungsfassung. Rechtsverbindlich ist nur die amtlich veröffentlichte Fassung."
+      },
+      "etag": "\"Con-20261008174435000\"",
+      "hash": "24f2e1eb559b9180955ff49e837057c4a8d99dbfbdb4f5c4d9f7171bc7b211f6",
+      "fundstellen": 772,
+      "textanteil": 1.0
     }
   ]
 }
