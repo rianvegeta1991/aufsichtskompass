@@ -1443,31 +1443,31 @@
     {
       "id": "bsi-c5",
       "kurzname": "BSI C5",
-      "langtitel": "Cloud Computing Compliance Criteria Catalogue (C5) des BSI",
+      "langtitel": "Kriterienkatalog Cloud Computing (Cloud Computing Compliance Criteria Catalogue, C5:2026) des BSI",
       "typ": "Kriterienkatalog",
       "herausgeber": "BSI",
       "verbindlichkeit": "standard",
       "status": "in Kraft",
-      "gueltigAb": null,
+      "gueltigAb": "2026-04-07",
       "gueltigBis": null,
       "quelle": {
-        "url": "https://www.bsi.bund.de/",
-        "suchbegriff": "C5 Kriterienkatalog"
+        "url": "https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/CloudComputing/Anforderungskatalog/2026/C5_2026.html",
+        "suchbegriff": "C5:2026 Kriterienkatalog"
       },
       "modus": "zusammenfassung",
-      "tiefe": "grob",
+      "tiefe": "mittel",
       "relevanz": "referenz",
       "gruppe": "framework",
       "themen": [
         "drittparteien-auslagerung",
         "infosec"
       ],
-      "geprueft": false,
-      "hinweis": "Die 17 Kriterienbereiche im Überblick, als eigene Zusammenfassung nach der Fassung C5:2020. ACHTUNG: Das BSI hat im Frühjahr 2026 C5:2026 veröffentlicht (nach Presseberichten 168 statt 121 Kriterien, neu u. a. Post-Quanten-Kryptografie und Confidential Computing); C5:2026 gilt nach diesen Berichten verbindlich für Prüfungen ab 01.06.2027. Die Zusammenfassung ist noch nicht auf C5:2026 umgestellt. Der Katalog ist beim BSI kostenlos erhältlich; Direktlink noch zu verifizieren.",
-      "warnung": {
-        "stufe": "veraltet",
-        "text": "Diese Zusammenfassung beschreibt C5:2020. Das BSI hat 2026 eine neue Fassung veröffentlicht."
-      }
+      "geprueft": true,
+      "hinweis": "C5:2026 (Version 1.1.1, erstmals veröffentlicht am 07.04.2026) mit 168 Kriterien in 17 Bereichen, als eigene Zusammenfassung je Bereich. ACHTUNG Übergang: Testate nach C5:2020 sind weiter im Umlauf. C5:2026 ist anzuwenden auf Typ-1-Berichte mit Stichtag ab dem 01.06.2027 und auf Typ-2-Berichte, deren Prüfungszeitraum ab dem 01.06.2027 beginnt; früher begonnene Zeiträume laufen nach C5:2020 zu Ende. C5 ist eine Empfehlung und wird erst durch andere Vorschriften oder Verträge verbindlich; ein Testat ersetzt die Pflichten nach DORA nicht. Rechte: CC BY-ND 4.0, kostenlos beim BSI; hier ist kein Text übernommen.",
+      "kuerzel": [
+        "C5",
+        "BSI C5"
+      ]
     },
     {
       "id": "nist-csf2",

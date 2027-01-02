@@ -1,0 +1,992 @@
+{
+  "z_am": {
+    "h": "6edabc2e4c1803fc3892175ea8e3bb35",
+    "b": [
+      {
+        "art": "p",
+        "t": "Der Anbieter soll wissen, womit er den Dienst erbringt, und jedes Gerät und jede Software von der Anschaffung bis zur Entsorgung schützen. Neu gegenüber C5:2020: Der Bereich verdoppelt sich auf 12 Kriterien, unter anderem mit Vorgaben zu ungenutzter Hardware, Transport sowie Wechselmedien und Endgeräten."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Getrennte, gepflegte Verzeichnisse für Hardware und Software"
+          },
+          {
+            "m": "2.",
+            "t": "Freigabe vor Inbetriebnahme, sichere Löschung oder Vernichtung bei Außerbetriebnahme"
+          },
+          {
+            "m": "3.",
+            "t": "Einstufung nach Schutzbedarf mit jährlicher Überprüfung"
+          },
+          {
+            "m": "4.",
+            "t": "Schutz von Geräten beim Transport und bei Nichtnutzung"
+          },
+          {
+            "m": "5.",
+            "t": "Verschlüsselung von Wechselmedien und mobilen Endgeräten"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: C5-Bericht, Bereich AM, Lösch- oder Vernichtungsnachweise des Anbieters."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Für den Versicherer: Liefert die Gewissheit, dass Datenträger mit Versichertendaten nicht unkontrolliert das Rechenzentrum verlassen. Das eigene Verzeichnis nach Artikel 8 DORA muss die genutzten Cloud-Dienste trotzdem selbst führen."
+      }
+    ]
+  },
+  "z_bcm": {
+    "h": "1e3d03158a3ed25bd88fe4af3037d534",
+    "b": [
+      {
+        "art": "p",
+        "t": "Der Anbieter soll auch bei schweren Störungen handlungsfähig bleiben und dies regelmäßig üben. Neu gegenüber C5:2020: kein zusätzliches Kriterium (weiterhin 4), aber ausdrücklich ein Managementsystem nach ISO 22301 oder BSI-Standard 200-4 und feste Überprüfungen von Auswirkungsanalyse und Plänen."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Managementsystem für Notfälle in Verantwortung der obersten Leitung"
+          },
+          {
+            "m": "2.",
+            "t": "Auswirkungsanalyse mit Wiederanlaufzielen, mindestens jährlich überprüft"
+          },
+          {
+            "m": "3.",
+            "t": "Notfallpläne, die auch die Benachrichtigung der Kunden regeln"
+          },
+          {
+            "m": "4.",
+            "t": "Tests mindestens jährlich unter Beteiligung betroffener Kunden und wichtiger Dritter"
+          },
+          {
+            "m": "5.",
+            "t": "Übungen auf Grundlage früherer Vorfälle nur als Zusatzkriterium"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: C5-Bericht, Bereich BCM, Zugesagte Wiederanlaufzeiten, Testberichte des Anbieters."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Für den Versicherer: Die Ziele des Anbieters mit den eigenen Vorgaben nach Artikel 12 Absatz 6 DORA abgleichen. Der Katalog gibt keine Höchstwerte vor, sondern verlangt nur, dass Ziele bestehen. Die Beteiligung an Tests einfordern und mit den eigenen Kontinuitätstests nach Artikel 11 DORA verbinden."
+      }
+    ]
+  },
+  "z_com": {
+    "h": "4f5eddef8e6697aa80d3af5205adca10",
+    "b": [
+      {
+        "art": "p",
+        "t": "Der Anbieter soll seine Pflichten kennen und ihre Einhaltung durch unabhängige interne Prüfungen und die Leitung überwachen. Neu gegenüber C5:2020: kein zusätzliches Kriterium (weiterhin 4), aber ein mehrjähriges Auditprogramm und strengere Unabhängigkeit der internen Prüfer."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Festgehaltene gesetzliche, aufsichtliche, selbst auferlegte und vertragliche Anforderungen"
+          },
+          {
+            "m": "2.",
+            "t": "Mehrjähriges Auditprogramm, das sich am Risiko orientiert"
+          },
+          {
+            "m": "3.",
+            "t": "Interne Audits mindestens jährlich durch Personal, das dem geprüften Bereich nicht unterstellt ist, oder mit Ausgleichsmaßnahmen"
+          },
+          {
+            "m": "4.",
+            "t": "Jährliche Bewertung durch die oberste Leitung"
+          },
+          {
+            "m": "5.",
+            "t": "Vertragliche Informations- und Prüfungsrechte der Kunden nur als Zusatzkriterium"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: C5-Bericht, Bereich COM, Vertragsklauseln zu Prüfungs- und Zugangsrechten, Auditprogramm des Anbieters in Grundzügen."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Für den Versicherer: Ein Testat über die Basiskriterien belegt keine Prüfungsrechte. Zugangs-, Inspektions- und Auditrechte für Versicherer und Aufsicht bei kritischen oder wichtigen Funktionen müssen nach Artikel 30 Absatz 3 DORA im Vertrag stehen. Gruppenaudits, die der Zusatz nennt, passen zu den Sammelaudits nach Artikel 8 der Delegierten Verordnung (EU) 2024/1773."
+      }
+    ]
+  },
+  "z_cos": {
+    "h": "5a2be473e95e676414fc950da11b55ee",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die Netze des Anbieters sollen Angriffen standhalten und die Daten der Kunden voneinander trennen. Neu gegenüber C5:2020: kein zusätzliches Kriterium (weiterhin 8), aber gestaffelte Abwehr, weitere Angriffsarten und eine deutlich ausführlichere Netzdokumentation."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Mehrstufige Abwehr netzbasierter Angriffe, angebunden an die zentrale Ereignisauswertung"
+          },
+          {
+            "m": "2.",
+            "t": "Sicherheitszonen mit geregelten und regelmäßig überprüften Übergängen"
+          },
+          {
+            "m": "3.",
+            "t": "Eigene Netze für die Administration"
+          },
+          {
+            "m": "4.",
+            "t": "Trennung des Datenverkehrs verschiedener Kunden"
+          },
+          {
+            "m": "5.",
+            "t": "Aktuelle Netzpläne mit Datenflüssen, Außenverbindungen und Speicherorten"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: C5-Bericht, Bereich COS, Netzübersicht des Anbieters, soweit er sie offenlegt."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Für den Versicherer: Die Anbindung an das eigene Netz und die Netzregeln innerhalb des gebuchten Dienstes liegen meist auf der Kundenseite und sind durch das Testat nicht abgedeckt. Ergänzt die eigenen Pflichten zur Netzwerksicherheit nach Artikel 9 DORA."
+      }
+    ]
+  },
+  "z_cry": {
+    "h": "55fc1e299aa4ebe5b7756056c034c45d",
+    "b": [
+      {
+        "art": "p",
+        "t": "Verschlüsselung soll nach anerkannten Verfahren erfolgen, und die Schlüssel sollen über ihre ganze Lebensdauer geschützt sein. Neu gegenüber C5:2020: Aus 4 werden 19 Kriterien, weil das frühere Sammelkriterium zur Schlüsselverwaltung in einzelne Lebensphasen zerlegt wurde; hinzu kommen unter anderem jährliche Überprüfung sowie externe und vom Kunden mitgebrachte Schlüssel."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Vorgaben zu Verfahren und Schlüssellängen im Abgleich mit BSI TR-02102 oder NIST"
+          },
+          {
+            "m": "2.",
+            "t": "Fähigkeit, Verfahren bei Bedarf auszutauschen (Kryptoagilität)"
+          },
+          {
+            "m": "3.",
+            "t": "Verschlüsselung bei der Übertragung über öffentliche Netze und bei der Speicherung, Schlüssel grundsätzlich nur für den Kunden zugänglich"
+          },
+          {
+            "m": "4.",
+            "t": "Regeln für Erzeugung, Verteilung, Wechsel, Archivierung, Sperrung und Vernichtung von Schlüsseln"
+          },
+          {
+            "m": "5.",
+            "t": "Unverzügliche Information des Kunden, wenn Schlüssel kompromittiert sind"
+          },
+          {
+            "m": "6.",
+            "t": "Strategie für Post-Quanten-Verfahren sowie Sicherheitsmodule zur Schlüsselspeicherung nur als Zusatzkriterium"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: C5-Bericht, Bereich CRY, Schlüsselkonzept mit Angabe, wer worauf zugreifen kann, Aussage zu Post-Quanten-Planung, falls geprüft."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Für den Versicherer: Festlegen, wer die Schlüssel hält, und dies im Ausstiegsplan berücksichtigen. Wer eigene Schlüssel mitbringt, trägt auch das Verlustrisiko. Im eigenen Haus verlangen Artikel 6 und 7 der Delegierten Verordnung (EU) 2024/1774 eine Verschlüsselungsrichtlinie und ein Schlüsselmanagement über den gesamten Lebenszyklus. Ein Testat sagt nicht, dass der Anbieter auf Post-Quanten-Verfahren vorbereitet ist, solange der Zusatz nicht mitgeprüft wurde."
+      }
+    ]
+  },
+  "z_dev": {
+    "h": "9ce73088ad1063af4e97877172f1452a",
+    "b": [
+      {
+        "art": "p",
+        "t": "Sicherheit soll von Beginn an in Software und Änderungen eingebaut sein, auch bei zugelieferten Teilen. Neu gegenüber C5:2020: fünf Kriterien (jetzt 15), unter anderem Entwurfsdokumentation, Verzeichnisse der Softwarekomponenten, Software von Dritten und Notfalländerungen."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Vorgaben für sichere Entwicklung, die den Zugriff des Anbieters auf Kundendaten von vornherein klein halten"
+          },
+          {
+            "m": "2.",
+            "t": "Risikobeurteilung vor der Vergabe von Entwicklung nach außen, mit gleichem Sicherheitsniveau"
+          },
+          {
+            "m": "3.",
+            "t": "Bewertung von Änderungen auch in ihrer gemeinsamen Wirkung, dokumentierte Tests und Freigabe"
+          },
+          {
+            "m": "4.",
+            "t": "Getrennte Umgebungen; Kundendaten in Tests nur mit Zustimmung und unkenntlich gemacht"
+          },
+          {
+            "m": "5.",
+            "t": "Verzeichnis der verwendeten Softwarekomponenten"
+          },
+          {
+            "m": "6.",
+            "t": "Geregeltes Verfahren für Notfalländerungen"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: C5-Bericht, Bereich DEV, Änderungsmitteilungen des Anbieters, Komponentenverzeichnis, soweit bereitgestellt."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Für den Versicherer: Änderungsmitteilungen brauchen im eigenen Haus einen Empfänger, der die Folgen für angebundene Anwendungen beurteilt. Komponentenverzeichnisse helfen, bei einer neuen Lücke rasch zu klären, ob der Dienst betroffen ist."
+      }
+    ]
+  },
+  "z_gc": {
+    "h": "2281ee9075750f634500d18e85ed8d6c",
+    "b": [
+      {
+        "art": "p",
+        "t": "Neben den Kriterien verlangt der Katalog Angaben zum Umfeld des Dienstes. Sie sind keine Sicherheitsanforderungen mit Mindestniveau, sondern schaffen Transparenz, damit der Kunde die Eignung für seinen Fall beurteilen kann."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Anwendbares Recht, Gerichtsstand sowie Länder, Regionen und Standorte der Verarbeitung (GC-01)"
+          },
+          {
+            "m": "2.",
+            "t": "Zusagen zu Verfügbarkeit und Störungsbeseitigung (GC-02)"
+          },
+          {
+            "m": "3.",
+            "t": "Parameter für Wiederanlauf und Notbetrieb, auf Anfrage (GC-03)"
+          },
+          {
+            "m": "4.",
+            "t": "Konzept, mit dem die Verfügbarkeit des Dienstes erreicht wird (GC-04)"
+          },
+          {
+            "m": "5.",
+            "t": "Umgang mit staatlichen Anfragen (GC-05)"
+          },
+          {
+            "m": "6.",
+            "t": "Vorhandene Zertifikate und Bescheinigungen (GC-06)"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Entsprechende Abschnitte der Systembeschreibung im Prüfungsbericht, Abgleich mit Vertrag und Informationsregister."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Für den Versicherer: Die Angaben helfen bei der Prüfung vor Vertragsschluss nach Artikel 28 Absatz 4 DORA, bei den Standortangaben nach Artikel 30 Absatz 2 Buchstabe b DORA und beim Pflegen des Informationsregisters. Angaben in der Systembeschreibung sind keine Vertragszusagen. Was zählen soll, muss im Vertrag stehen."
+      }
+    ]
+  },
+  "z_hr": {
+    "h": "f270edaaa20e9a6b9bf6f0936dc5cf7b",
+    "b": [
+      {
+        "art": "p",
+        "t": "Beschäftigte und externe Kräfte des Anbieters sollen vertrauenswürdig, verpflichtet und geschult sein, vom Eintritt bis nach dem Ausscheiden. Neu gegenüber C5:2020: zwei Kriterien zur Arbeit außerhalb der Betriebsstätten, insgesamt 8 Kriterien."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Überprüfung vor Aufnahme der Tätigkeit, abgestuft nach dem Risiko der Position, mit neuer Beurteilung bei Rollenwechsel"
+          },
+          {
+            "m": "2.",
+            "t": "Verpflichtung auf Sicherheitsvorgaben und Geheimhaltung"
+          },
+          {
+            "m": "3.",
+            "t": "Schulung passend zur Rolle, deren Wirkung gemessen wird"
+          },
+          {
+            "m": "4.",
+            "t": "Geregelte Folgen bei Verstößen und geregelte Pflichten nach dem Ausscheiden"
+          },
+          {
+            "m": "5.",
+            "t": "Remote-Arbeit nur mit freigegebenen Geräten und abgesichertem Zugang"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: C5-Bericht, Bereich HR, Beschreibung des Überprüfungsverfahrens, Schulungsquoten und Auswertung."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Für den Versicherer: Relevant ist vor allem, wer beim Anbieter aus der Ferne und aus welchen Ländern administriert. Das gehört in die eigene Risikobewertung. Vergleichbar mit den personenbezogenen Maßnahmen A.6.1 bis A.6.8 ISO/IEC 27001."
+      }
+    ]
+  },
+  "z_iam": {
+    "h": "ac18315e14c241c18cb2b2e5eaa886f2",
+    "b": [
+      {
+        "art": "p",
+        "t": "Zugriffe des Anbieterpersonals, vor allem mit hohen Rechten, sollen begründet, begrenzt und nachvollziehbar sein. Neu gegenüber C5:2020: Der Bereich hieß dort IDM und behält seine 9 Kriterien, ist inhaltlich aber erweitert, etwa um automatisierte Zugriffe und den Umgang mit gestohlenen Zugangsdaten."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Rollenmodell mit geringstmöglichen Rechten und Funktionstrennung"
+          },
+          {
+            "m": "2.",
+            "t": "Mehr-Faktor-Anmeldung für Zugriffe auf die Produktionsumgebung"
+          },
+          {
+            "m": "3.",
+            "t": "Entzug hoher Rechte innerhalb von 48 Stunden, sonstiger Rechte innerhalb von 14 Tagen"
+          },
+          {
+            "m": "4.",
+            "t": "Überprüfung der Berechtigungen mindestens jährlich; halbjährlich für hohe Rechte nur als Zusatzkriterium"
+          },
+          {
+            "m": "5.",
+            "t": "Information des Kunden über Zugriffe auf seine unverschlüsselten Daten, denen er nicht vorab zugestimmt hat, spätestens 72 Stunden nach Beginn"
+          },
+          {
+            "m": "6.",
+            "t": "Vorherige Zustimmung des Kunden zu solchen Zugriffen nur als Zusatzkriterium"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: C5-Bericht, Bereich IAM, Mitteilungen über Zugriffe auf Kundendaten, Nachweis der letzten Berechtigungsüberprüfung."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Für den Versicherer: Bei Gesundheitsdaten und Daten unter § 203 StGB die vorherige Zustimmung zu Zugriffen gesondert vereinbaren und die Mitteilungen auch auswerten. Die Rechte der eigenen Nutzer im Dienst verwaltet der Versicherer selbst; dafür gelten Artikel 9 Absatz 4 DORA und die eigenen Vorgaben."
+      }
+    ]
+  },
+  "z_inq": {
+    "h": "e688d2276eb032c4f15da4aa28b0dba9",
+    "b": [
+      {
+        "art": "p",
+        "t": "Verlangt eine Behörde Kundendaten, soll der Anbieter das rechtlich prüfen, den Kunden informieren und nur das Nötige offenlegen. Neu gegenüber C5:2020: ein Kriterium, nach dem der Anbieter die technischen Wege einer Offenlegung je Dienst beschreibt; zwei frühere Kriterien wurden zusammengelegt (weiterhin 4)."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Juristische Prüfung jedes Verlangens, Zugriff nur bei bestätigter Rechtsgrundlage"
+          },
+          {
+            "m": "2.",
+            "t": "Unverzügliche Information des Kunden, außer bei gesetzlichem Verbot oder klaren Hinweisen auf rechtswidrige Nutzung"
+          },
+          {
+            "m": "3.",
+            "t": "Beschränkung auf die verlangten Daten, sonst Anonymisierung oder Pseudonymisierung"
+          },
+          {
+            "m": "4.",
+            "t": "Für den Kunden verständliche Beschreibung, wie eine Offenlegung technisch abläuft"
+          },
+          {
+            "m": "5.",
+            "t": "Überwachung der Ermittlungstätigkeiten nur als Zusatzkriterium"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: C5-Bericht, Bereich INQ, Dokumentation der Offenlegungsverfahren je Dienst, Angaben zu staatlichen Anfragen nach GC-05."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Für den Versicherer: Die neue Dokumentation hilft, das Risiko von Zugriffen aus Drittländern zu beurteilen, auch für die Prüfung von Übermittlungen nach Kapitel V DSGVO. Ein Datenschutznachweis ist das Testat nicht. Wer die Schlüssel allein hält, begrenzt dieses Risiko wirksamer als jede Zusage."
+      }
+    ]
+  },
+  "z_l1": {
+    "h": "45033df1fc6c5cdbe93bde7a17b0e942",
+    "b": [
+      {
+        "art": "p",
+        "t": "Welche Fassung einem Testat zugrunde liegt, entscheidet über seinen Aussagewert. Bis zum Stichtag 01.06.2027 bleiben Testate nach C5:2020 regulär im Umlauf, und auch danach sind sie noch eine Zeit lang anzutreffen. Die neue Fassung erschien erstmals am 07.04.2026; ausgewertet ist hier die Version 1.1.1."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Typ-1-Berichte: C5:2026 ist anzuwenden, wenn der geprüfte Zeitpunkt auf den 01.06.2027 oder später fällt"
+          },
+          {
+            "m": "2.",
+            "t": "Typ-2-Berichte: C5:2026 ist anzuwenden, wenn der Prüfungszeitraum am 01.06.2027 oder später beginnt; auf sein Ende kommt es nach dem Katalog nicht an"
+          },
+          {
+            "m": "3.",
+            "t": "Ein Typ-2-Zeitraum, der vorher beginnt und über den Stichtag hinausläuft, soll allein nach C5:2020 geprüft werden; beide Fassungen in einem Auftrag zu mischen, ist nicht vorgesehen"
+          },
+          {
+            "m": "4.",
+            "t": "Die neue Fassung darf freiwillig früher angewendet werden"
+          },
+          {
+            "m": "5.",
+            "t": "Berichte nach C5:2020, deren Zeitraum am 28.02.2027 oder später endet, müssen in der Systembeschreibung zusätzlich nennen, welche Kontrollen der Anbieter für C5:2026 noch ändern will, mit Stand und Termin; geprüft wird nur die sachgerechte Darstellung, nicht die Wirksamkeit"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Angabe der Katalogfassung, der Berichtsart und des Zeitraums auf dem Testat, Abschnitt zu geplanten Kontrolländerungen in der Systembeschreibung, Umstellungsplan des Anbieters."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Für den Versicherer: Bei jedem Testat Fassung und Zeitraum festhalten und den Umstellungstermin des Anbieters erfragen. Ein Typ-2-Bericht über zwölf Monate, der im Mai 2027 beginnt, weist noch bis ins Frühjahr 2028 zulässig C5:2020 nach. Abweichung beim BSI selbst: Die Webseite zu C5:2020 stellt auf das Ende des Prüfungszeitraums ab, verweist aber auf Abschnitt 3.5 des Katalogs. Dort ist der Beginn maßgeblich."
+      }
+    ]
+  },
+  "z_l2": {
+    "h": "eff3154cabb47ee189c2eafc4a278d98",
+    "b": [
+      {
+        "art": "p",
+        "t": "Der Katalog beschreibt, was ein Cloud-Anbieter mindestens leisten soll, und macht Anbieter vergleichbar. Er umfasst 168 Kriterien in 17 Bereichen (C5:2020: 121 Kriterien in ebenfalls 17 Bereichen). Neu gegenüber C5:2020: Die Kriterien sind in einzeln nummerierte Unterkriterien zerlegt, und bei den Zusätzen ist erkennbar, ob sie eine Basisanforderung verschärfen oder einen weiteren Aspekt ergänzen."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Basiskriterien bilden den Mindestumfang jeder Prüfung und zielen auf Daten mit normalem Schutzbedarf"
+          },
+          {
+            "m": "2.",
+            "t": "Zusatzkriterien sind für höheren Schutzbedarf gedacht; ob und welche geprüft werden, legt der Anbieter fest"
+          },
+          {
+            "m": "3.",
+            "t": "Korrespondierende Kundenkriterien zeigen, wo der Kunde typischerweise selbst mitwirken muss; die Aufstellung ist nicht abschließend"
+          },
+          {
+            "m": "4.",
+            "t": "Ob die Basiskriterien für den eigenen Anwendungsfall reichen, muss der Kunde selbst beurteilen"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Übersicht der geprüften Basis- und Zusatzkriterien im Prüfungsbericht, Eigene Gegenüberstellung von Schutzbedarf und geprüften Zusatzkriterien."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Für den Versicherer: Gesundheits- und Leistungsdaten haben oft einen höheren Schutzbedarf. Dann genügt ein Testat über die Basiskriterien allein in der Regel nicht, und die benötigten Zusatzkriterien sind gezielt beim Anbieter abzufragen. Verhältnis zu DORA: Der Katalog erwähnt DORA nur beispielhaft in ergänzenden Hinweisen. Eine Abbildung auf DORA oder eine Gleichwertigkeit enthält er nicht. Verhältnis zu NIS2 und EUCS: Die NIS2-Richtlinie und ihre Durchführungsverordnung für digitale Dienste sind als Grundlagen berücksichtigt. C5:2026 baut auf CEN/TS 18026:2024 auf und soll mit der Stufe „Substantial“ des geplanten europäischen Zertifizierungsschemas EUCS zusammenpassen."
+      }
+    ]
+  },
+  "z_l3": {
+    "h": "084b14ec1f4c2eb7b3e43b3c32d5338f",
+    "b": [
+      {
+        "art": "p",
+        "t": "Ergebnis einer C5-Prüfung ist das Testat eines Wirtschaftsprüfers mit ausführlichem Bericht, kein Zertifikat. Geprüft wird nach ISAE 3000 (Revised), in Deutschland auch nach IDW PS 860, mit hinreichender Sicherheit. Der Nutzen entsteht erst durch das Lesen des Berichts, nicht durch sein Vorliegen."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Typ 1 beurteilt die Ausgestaltung der Kontrollen zu einem Zeitpunkt und ist nur für den Einstieg gedacht; Typ 2 beurteilt zusätzlich die Wirksamkeit über einen Zeitraum"
+          },
+          {
+            "m": "2.",
+            "t": "Auch bei uneingeschränktem Prüfungsurteil kann der Bericht festgestellte Abweichungen enthalten"
+          },
+          {
+            "m": "3.",
+            "t": "Unterdienstleister sind entweder mitgeprüft (Inclusive-Methode) oder ausgeklammert (Carve-out-Methode); im zweiten Fall bleibt eine Lücke, die anders zu schließen ist"
+          },
+          {
+            "m": "4.",
+            "t": "Kontrollen, die der Bericht beim Kunden voraussetzt, muss der Kunde selbst einrichten, sonst trägt die Aussage nicht"
+          },
+          {
+            "m": "5.",
+            "t": "Das BSI prüft die Berichte nicht und erteilt keine Freigabe"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Vollständiger Typ-2-Bericht mit Systembeschreibung und Abweichungsliste, Auswertungsvermerk des Versicherers, zum Beispiel mit dem Auswertungsleitfaden des BSI, Liste der Kundenkontrollen mit Umsetzungsstand, Anschlussbestätigung für die Zeit seit Ende des Prüfungszeitraums."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Für den Versicherer: Der Bericht ist ein Baustein der Dienstleisterüberwachung nach Artikel 28 DORA. Artikel 8 der Delegierten Verordnung (EU) 2024/1773 lässt Zertifizierungen und Auditberichte Dritter als eine von mehreren Methoden zu; die Verantwortung bleibt beim Versicherer. Einen Anspruch auf den Bericht gibt der Katalog nicht. Die Herausgabe gehört deshalb in den Vertrag. Verwandt: ISAE 3402 und IDW PS 951 für rechnungslegungsbezogene Kontrollen beim Dienstleister."
+      }
+    ]
+  },
+  "z_ois": {
+    "h": "9c9e85e8a5902d5e0d225748bd3b0fa6",
+    "b": [
+      {
+        "art": "p",
+        "t": "Der Anbieter soll Informationssicherheit planmäßig steuern und nicht dem Einzelfall überlassen: mit einem Managementsystem, klaren Zuständigkeiten und einem Risikoverfahren, das auch die Kundenseite einbezieht. Neu gegenüber C5:2020: eigene Kriterien für Bedrohungsinformationen, Risikobehandlung und Projektmanagement; der Bereich wächst auf 10 Kriterien."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Managementsystem nach ISO/IEC 27001 für den Dienst; ein Zertifikat darüber ist nur Zusatzkriterium"
+          },
+          {
+            "m": "2.",
+            "t": "Beschreibung, welche Sicherheitsaufgaben beim Anbieter und welche beim Kunden liegen"
+          },
+          {
+            "m": "3.",
+            "t": "Trennung unvereinbarer Aufgaben, verbleibende Konflikte werden erfasst und überwacht"
+          },
+          {
+            "m": "4.",
+            "t": "Auswertung von Bedrohungsinformationen als Eingang in das Risikomanagement"
+          },
+          {
+            "m": "5.",
+            "t": "Risikobeurteilung mindestens jährlich und aus Anlass, mit Behandlungsplan für die Ergebnisse"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: C5-Bericht, Bereich OIS, Darstellung der geteilten Verantwortung je Dienst, Zertifikat nach ISO/IEC 27001 mit Geltungsbereich, falls vorhanden."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Für den Versicherer: Die Aufteilung der Verantwortung ist die Vorlage für das eigene Kontrollsystem. Jede dem Kunden zugewiesene Aufgabe braucht im eigenen Haus eine zuständige Stelle. Stützt die Beurteilung angemessener Sicherheitsstandards nach Artikel 28 Absatz 5 DORA, ersetzt die eigene Risikobewertung aber nicht."
+      }
+    ]
+  },
+  "z_ops": {
+    "h": "3d0bca846d84539daecc2f3e93ca2475",
+    "b": [
+      {
+        "art": "p",
+        "t": "Der größte Bereich (35 Kriterien) deckt den laufenden Betrieb ab: Kapazität, Schadsoftware, Datensicherung, Protokollierung, Schwachstellen, Störungen und Trennung der Mandanten. Neu gegenüber C5:2020: elf Kriterien, unter anderem zu Patch-Management, Programmabstürzen und Speicherabbildern, Drittbibliotheken, Containern und Confidential Computing."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Sicherungen an einem entfernten Standort bei verschlüsselter Übertragung und Wiederherstellungstests mindestens jährlich; Daten des Kunden gehören nur dazu, wenn das vertraglich vereinbart ist"
+          },
+          {
+            "m": "2.",
+            "t": "Zentrale Auswertung sicherheitsrelevanter Ereignisse mit Alarmierung, Protokolle gegen Veränderung geschützt"
+          },
+          {
+            "m": "3.",
+            "t": "Schwachstellenscan mindestens monatlich, Penetrationstest mindestens jährlich; halbjährliche externe Tests sind Zusatzkriterium"
+          },
+          {
+            "m": "4.",
+            "t": "Bearbeitung von Schwachstellen nach Schwere: bei kritischen zeitnah auch außerhalb der Arbeitszeit, bei hohen spätestens nach einem Arbeitstag"
+          },
+          {
+            "m": "5.",
+            "t": "Trennung der Mandanten über alle Schichten des Dienstes"
+          },
+          {
+            "m": "6.",
+            "t": "Confidential Computing mit Nachweis der geschützten Umgebung, aber nur, wenn der Anbieter es anbietet"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: C5-Bericht, Bereich OPS, Zusammenfassung des letzten Penetrationstests, Protokoll eines Wiederherstellungstests, Kennzahlen zur Behebung von Schwachstellen."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Für den Versicherer: Datensicherung ausdrücklich beauftragen oder selbst einrichten, und die Wiederherstellung selbst testen. Artikel 12 DORA verpflichtet das Finanzunternehmen, nicht den Anbieter. Confidential Computing kann Artikel 6 Absatz 2 Buchstabe b der Delegierten Verordnung (EU) 2024/1774 stützen, der die Verschlüsselung gerade verwendeter Daten behandelt, soweit erforderlich."
+      }
+    ]
+  },
+  "z_pi": {
+    "h": "ff82165316834de9fc4ec56705a68304",
+    "b": [
+      {
+        "art": "p",
+        "t": "Der Kunde soll den Dienst mit anderen Systemen verbinden, seine Daten wieder herausbekommen und sich auf die Löschung verlassen können. Neu gegenüber C5:2020: weiterhin 3 Kriterien, aber mit technischen Mitteln zum Herausholen der Daten, mehr vertraglichen Regelungspunkten und einem Löschnachweis."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Standardisierte Schnittstellen und Datenformate"
+          },
+          {
+            "m": "2.",
+            "t": "Werkzeuge zur Datenentnahme oder, wo das nicht praktikabel ist, ein entsprechender Dienst des Anbieters"
+          },
+          {
+            "m": "3.",
+            "t": "Vertragliche Regelung von Format, Weg, Fristen, Kündigung und Löschzeitpunkt; die Daten bleiben Eigentum des Kunden"
+          },
+          {
+            "m": "4.",
+            "t": "Löschung nach Vertragsende so, dass eine Wiederherstellung ausgeschlossen ist, mit Nachweis"
+          },
+          {
+            "m": "5.",
+            "t": "Herausgabe auch der abgeleiteten Daten nur als Zusatzkriterium"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: C5-Bericht, Bereich PI, Vertragsklauseln zu Rückgabe und Löschung, Löschbestätigung, Protokoll einer Probeentnahme."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Für den Versicherer: Grundlage der Ausstiegsstrategie nach Artikel 28 Absatz 8 DORA. Die Entnahme mit echten Datenmengen vorher erproben, denn das Testat belegt nur das Verfahren des Anbieters. Für den Anbieterwechsel gelten daneben die Vertragsvorgaben nach Artikel 25 der Datenverordnung (EU) 2023/2854."
+      }
+    ]
+  },
+  "z_ps": {
+    "h": "3c1764534c27605131660d27d4a9ed2d",
+    "b": [
+      {
+        "art": "p",
+        "t": "Rechenzentren und Gebäude sollen gegen unbefugten Zutritt, Umwelteinflüsse und Versorgungsausfälle geschützt sein. Neu gegenüber C5:2020: ein eigenes Kriterium für Büroarbeitsplätze (insgesamt 8); der verlangte autarke Betrieb bei Stromausfall steigt im Zusatzkriterium von 48 auf 72 Stunden."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Mindestens zwei Standorte, die sich gegenseitig absichern, mit jährlichem Test der Redundanz"
+          },
+          {
+            "m": "2.",
+            "t": "Gestaffelte Sicherheitsbereiche und eine Außenhülle, die einem Einbruch mindestens zehn Minuten widersteht"
+          },
+          {
+            "m": "3.",
+            "t": "Mehr-Faktor-Zutritt zu Bereichen mit Systemen, auf denen Kundendaten liegen"
+          },
+          {
+            "m": "4.",
+            "t": "Brandabschnitte, redundante Versorgung und Notstrom"
+          },
+          {
+            "m": "5.",
+            "t": "Mehr als zwei Standorte und 72 Stunden Autarkie nur als Zusatzkriterium"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: C5-Bericht, Bereich PS, Standortliste mit Redundanzkonzept, Protokolle der Ausfalltests."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Für den Versicherer: Für kritische oder wichtige Funktionen prüfen, ob die gebuchte Konfiguration die Standortredundanz überhaupt nutzt. Der Nachweis gilt für den Anbieter, nicht für den eigenen Zuschnitt. Häufig liegen Rechenzentren bei Unterdienstleistern; dann entscheidet die Carve-out-Frage über den Wert dieses Bereichs."
+      }
+    ]
+  },
+  "z_pss": {
+    "h": "beeaf931451ad140f740dc7121c281b8",
+    "b": [
+      {
+        "art": "p",
+        "t": "Der Dienst selbst soll sich sicher nutzen lassen: mit verständlichen Hinweisen, Informationen zu Schwachstellen und passenden Sicherheitsfunktionen für den Kunden. Neu gegenüber C5:2020: kein zusätzliches Kriterium (weiterhin 12), aber ausführlichere Hinweise zu Kundenkontrollen, Mehr-Faktor-Anmeldung und strengere Vorgaben zur Datenregion."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Leitlinien zur sicheren Einrichtung, einschließlich der Kontrollen, die der Kunde selbst übernehmen muss"
+          },
+          {
+            "m": "2.",
+            "t": "Verzeichnis bekannter Schwachstellen mit Angaben zu Schwere und Abhilfe"
+          },
+          {
+            "m": "3.",
+            "t": "Protokolle, Rollen und Rechte, die der Kunde selbst einstellen und überprüfen kann"
+          },
+          {
+            "m": "4.",
+            "t": "Mehr-Faktor-Anmeldung, die der Kunde für seine Nutzer erzwingen kann"
+          },
+          {
+            "m": "5.",
+            "t": "Vertraglich festgelegte Datenregion, die auch Unterdienstleister einhalten; Änderungen nur nach Vorabinformation"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: C5-Bericht, Bereich PSS, Härtungsleitfäden des Anbieters mit eigenem Umsetzungsstand, Festlegung der Datenregion im Vertrag."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Für den Versicherer: Der praktisch wichtigste Bereich für den eigenen Betrieb. Die Hinweise zu Kundenkontrollen in das eigene Kontrollsystem übernehmen, Protokolle anbinden und Schwachstellenmeldungen abonnieren. Die Region stützt die Standortangaben nach Artikel 30 Absatz 2 Buchstabe b DORA, der auch eine Vorabinformation bei geplanten Standortänderungen verlangt."
+      }
+    ]
+  },
+  "z_sim": {
+    "h": "e0ffacbd57557d765da03d532c84e2c2",
+    "b": [
+      {
+        "art": "p",
+        "t": "Vorfälle sollen einheitlich erfasst, bewertet, behandelt und an betroffene Kunden gemeldet werden, und der Anbieter soll daraus lernen. Neu gegenüber C5:2020: ein Kriterium für Reaktionspläne (jetzt 6) sowie Vorfallkatalog, gesicherte Archivierung und Wissensdatenbank."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Eingerichtetes Reaktionsteam und festgelegte Meldewege zum Kunden"
+          },
+          {
+            "m": "2.",
+            "t": "Reaktionspläne über alle Phasen, mindestens jährlich überarbeitet"
+          },
+          {
+            "m": "3.",
+            "t": "Einstufung und Ursachenanalyse, Belege werden gegen Veränderung geschützt aufbewahrt"
+          },
+          {
+            "m": "4.",
+            "t": "Zeitnahe Information betroffener Kunden; eine feste Frist nennt der Katalog nicht"
+          },
+          {
+            "m": "5.",
+            "t": "Abschlussdokumentation für betroffene Kunden"
+          },
+          {
+            "m": "6.",
+            "t": "Jährliche Übungen, etwa mit Angriffssimulation, nur als Zusatzkriterium"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: C5-Bericht, Bereich SIM, Vertragliche Meldefristen und Ansprechpartner, Vorfallberichte des Anbieters."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Für den Versicherer: Feste Meldefristen vertraglich vereinbaren. Die Meldepflicht für schwerwiegende IKT-Vorfälle nach Artikel 19 DORA trifft den Versicherer, und „zeitnah“ genügt dafür nicht. Auch die Mitwirkung bei einem Vorfall gehört nach Artikel 30 Absatz 2 DORA in den Vertrag."
+      }
+    ]
+  },
+  "z_sp": {
+    "h": "d0293940021f7c256f4df2ebdcf0d7c9",
+    "b": [
+      {
+        "art": "p",
+        "t": "Regeln sollen einheitlich aufgebaut, freigegeben, bekannt und aktuell sein, und Abweichungen davon sollen sichtbar bleiben. Neu gegenüber C5:2020: kein zusätzliches Kriterium (weiterhin 3), aber ein strengerer Umgang mit Ausnahmen."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Richtlinien mit einheitlichem Aufbau, Versionsführung und Freigabe durch die Leitung oder eine befugte Stelle"
+          },
+          {
+            "m": "2.",
+            "t": "Überprüfung wenigstens einmal im Jahr und zusätzlich, wenn sich der Dienst wesentlich ändert"
+          },
+          {
+            "m": "3.",
+            "t": "Verzeichnis aller Ausnahmen mit Risikobeurteilung, Genehmigung und Befristung"
+          },
+          {
+            "m": "4.",
+            "t": "Betrachtung, wie sich mehrere Ausnahmen zusammen auswirken"
+          },
+          {
+            "m": "5.",
+            "t": "Keine Ausnahme darf dazu führen, dass ein geprüftes C5-Kriterium verfehlt wird"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: C5-Bericht, Bereich SP, Richtlinienverzeichnis mit Überprüfungsdaten, Aussage zu Zahl und Art offener Ausnahmen."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Für den Versicherer: Bei Auffälligkeiten nach den Ausnahmen fragen, sie zeigen besser als die Richtlinien selbst, wie streng der Anbieter arbeitet. Vergleichbar mit A.5.1 ISO/IEC 27001 und mit den Richtlinienpflichten nach Artikel 9 Absatz 4 DORA im eigenen Haus."
+      }
+    ]
+  },
+  "z_sso": {
+    "h": "b652f772240f794b2d84676ecaaf43c0",
+    "b": [
+      {
+        "art": "p",
+        "t": "Der Anbieter soll seine eigenen Dienstleister so steuern, dass das zugesagte Schutzniveau in der Kette nicht verloren geht. Neu gegenüber C5:2020: drei Kriterien (jetzt 8), darunter Datenzugriff durch Dritte und Transparenz über die Kette gegenüber dem Kunden."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Risikobeurteilung vor dem Einsatz und danach jährlich, auch zu Abhängigkeit und weiteren Unterauftragnehmern"
+          },
+          {
+            "m": "2.",
+            "t": "Verzeichnis der Dienstleister mit Standorten und anwendbarer Rechtsordnung"
+          },
+          {
+            "m": "3.",
+            "t": "Laufende Überwachung und Information des Kunden bei sicherheitsrelevanter Verschlechterung"
+          },
+          {
+            "m": "4.",
+            "t": "Zugriff Dritter auf Kundendaten nur nach Risikobeurteilung und mit schriftlicher Genehmigung des Kunden, einzeln oder allgemein"
+          },
+          {
+            "m": "5.",
+            "t": "Ausstiegsstrategie bei sehr hoher Abhängigkeit"
+          },
+          {
+            "m": "6.",
+            "t": "Namentliche Nennung der Subunternehmer der Dienstleister nur als Zusatzkriterium"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: C5-Bericht, Bereich SSO, Liste der Dienstleister und Unterauftragnehmer, Berichte der ausgeklammerten Unterdienstleister."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Für den Versicherer: Bei kritischen oder wichtigen Funktionen verlangen Artikel 30 DORA und die Delegierte Verordnung (EU) 2025/532 mehr, als die Basiskriterien hergeben. Die Kette und Widerspruchs- oder Zustimmungsrechte vertraglich regeln. Eine allgemein erteilte Genehmigung im Kleingedruckten erfüllt das Kriterium ebenfalls. Vor Vertragsschluss prüfen, was dort steht."
+      }
+    ]
+  }
+}

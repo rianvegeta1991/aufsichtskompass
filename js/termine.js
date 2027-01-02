@@ -37,7 +37,7 @@ export function zeile(t, name, knapp = false) {
   return el('li.termin', { dataset: { nah: n >= 0 && n <= 60 ? 'ja' : 'nein' } },
     el('div.termin-zeit', el('strong', datum(t.datum)), el('span', resttext(t.datum))),
     el('div.termin-text',
-      el('a', { href: `#/rw/${t.rw}/${t.pfad}` }, t.titel),
+      el('a', { href: `#/rw/${t.rw}${t.pfad ? '/' + t.pfad : ''}` }, t.titel),
       knapp ? null : el('p', t.folge),
       knapp ? null : el('p.punktzahl', `${name(t.rw)} · Beleg: ${t.beleg} `,
         t.geprueft ? null : chip('ungeprüft', 'warn'))));

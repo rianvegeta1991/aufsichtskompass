@@ -1,5 +1,5 @@
 {
-  "gebaut": "2027-01-02T13:38:12Z",
+  "gebaut": "2027-01-02T13:39:22Z",
   "indizes": [
     {
       "regelwerk": "ai-act",
@@ -53,9 +53,9 @@
     {
       "regelwerk": "bsi-c5",
       "sprache": "de",
-      "fassung": "2026-10-01",
-      "datei": "rw/bsi-c5/2026-10-01/index-de.json",
-      "dokumente": 17
+      "fassung": "2027-01-02",
+      "datei": "rw/bsi-c5/2027-01-02/index-de.json",
+      "dokumente": 21
     },
     {
       "regelwerk": "bsig",

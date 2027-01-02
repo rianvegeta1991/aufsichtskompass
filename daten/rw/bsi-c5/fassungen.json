@@ -11,7 +11,20 @@
         "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein BSI, Cloud Computing Compliance Criteria Catalogue (C5) (Cloud Computing Compliance Criteria Catalogue (C5) des BSI, Fassung 2020)."
       },
       "hash": "bcd2cc299b3823cad829e486ffc2d37c9cb61277b82d7465515234c9ba9222de",
+      "gueltig_bis": "2027-01-02T00:00:00Z",
       "fundstellen": 17
+    },
+    {
+      "id": "2027-01-02",
+      "stand": "2027-01-02T00:00:00Z",
+      "abgerufen": "2027-01-02T13:38:27Z",
+      "quelle": {
+        "name": "Eigene Zusammenfassung (KI-erstellt nach vollständiger Lektüre der Kriterien im Original, ungeprüft) – Bezugsfassung: C5:2026, Version 1.1.1, erstmals veröffentlicht am 07.04.2026; Testate nach C5:2020 bleiben übergangsweise im Umlauf",
+        "url": "https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/CloudComputing/Anforderungskatalog/2026/C5_2026.html",
+        "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein BSI, Kriterienkatalog Cloud Computing C5:2026 (C5:2026, Version 1.1.1, erstmals veröffentlicht am 07.04.2026; Testate nach C5:2020 bleiben übergangsweise im Umlauf)."
+      },
+      "hash": "614664ec32457334a0ed6ccaa37d327dae441bd204dfe91ce33f85171218cd98",
+      "fundstellen": 21
     }
   ]
 }

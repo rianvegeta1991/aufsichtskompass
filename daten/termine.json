@@ -149,6 +149,19 @@
       ],
       "beleg": "EIOPA-BoS-14/253-Rev1, veröffentlicht am 24.11.2026",
       "geprueft": true
+    },
+    {
+      "datum": "2027-06-01",
+      "titel": "C5:2026 löst C5:2020 bei neuen Prüfungen ab",
+      "folge": "Maßgeblich für Typ-1-Berichte mit Stichtag und Typ-2-Berichte mit Prüfungszeitraum ab diesem Tag. Testate nach C5:2020 können wegen laufender Zeiträume bis 2028 neu entstehen; bei Dienstleistern also nach der Fassung fragen.",
+      "rw": "bsi-c5",
+      "pfad": "",
+      "themen": [
+        "drittparteien-auslagerung",
+        "infosec"
+      ],
+      "beleg": "C5:2026 Version 1.1.1, Abschnitt 3.5 (BSI)",
+      "geprueft": true
     }
   ]
 }
