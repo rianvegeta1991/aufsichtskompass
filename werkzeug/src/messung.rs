@@ -358,7 +358,13 @@ pub fn befehl(daten: &Path, nur: Option<&str>, celex: Option<&str>, ablage: Opti
     for (rw, c, s) in auftraege {
         let html = quelltext(&leine, &c, &s, ablage)?;
         let kurz = &s[..2];
-        if let Some((kn, t)) = aus_bestand(daten, &rw, kurz)? {
+        if let Some((mut kn, mut t)) = aus_bestand(daten, &rw, kurz)? {
+            if crate::cellar::stichtag(&c).is_some() {
+                // Die Praeambel kommt aus der Ursprungsfassung und steht nicht in dieser Quelle.
+                // Mitgezaehlt wuerden ihre Woerter Luecken in den Artikeln verdecken.
+                kn.retain(|k| k.art != Art::Praeambel);
+                t.retain(|id, _| !id.starts_with("rct_") && !id.starts_with("cit_"));
+            }
             zeile(&rw, &c, &messen(&html, kurz, &kn, &t), nur.is_some());
         }
         match crate::cellar::parse(&html) {

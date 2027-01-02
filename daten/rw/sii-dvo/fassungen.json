@@ -13,7 +13,23 @@
       },
       "etag": "\"Con-20250613090640000\"",
       "hash": "7f3b301c46b4ab1f3d06b3d0f4e6db0261c0635cbe10413bfad91b2289919dc1",
+      "gueltig_bis": "2024-11-14T00:00:00Z",
       "fundstellen": 1273,
+      "textanteil": 1.0
+    },
+    {
+      "id": "2024-11-14",
+      "stand": "2024-11-14T00:00:00Z",
+      "abgerufen": "2027-01-02T13:52:01Z",
+      "quelle": {
+        "name": "EUR-Lex / CELLAR (Amt für Veröffentlichungen der EU)",
+        "url": "https://publications.europa.eu/resource/celex/02015R0035-20241114",
+        "celex": "02015R0035-20241114",
+        "hinweis": "Konsolidierte Fassung mit Stand 14.11.2024 (CELEX 02015R0035-20241114). Konsolidierte Texte dienen der Dokumentation und haben keine Rechtswirkung; verbindlich sind allein die im Amtsblatt der EU veröffentlichten Rechtsakte. „—————“ steht für gestrichenen Text, die Änderungsmarken der Quelle (▼M1) sind weggelassen. Bezugsvermerke und Erwägungsgründe stammen aus der Ursprungsfassung. Ab 30.01.2027 gilt eine geänderte Fassung (CELEX 02015R0035-20270130), die hier noch nicht eingearbeitet ist. Rechtsverbindlich ist nur die amtlich veröffentlichte Fassung."
+      },
+      "etag": "\"Con-20241217210750000\"",
+      "hash": "6b6c905861e4909aa6cd3f321210b7f0e8fc09c6a312bd6c1bc2d27910e89c6f",
+      "fundstellen": 1357,
       "textanteil": 1.0
     }
   ]
