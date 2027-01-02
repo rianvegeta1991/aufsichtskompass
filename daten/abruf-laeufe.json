@@ -126,10 +126,27 @@
     },
     "vag": {
       "status": "unveraendert",
-      "bestaetigt": "2027-01-02T13:52:56Z"
+      "bestaetigt": "2027-01-02T13:55:43Z"
     }
   },
   "laeufe": [
+    {
+      "start": "2027-01-02T13:55:43Z",
+      "ende": "2027-01-02T13:55:44Z",
+      "ausloeser": "workflow_dispatch",
+      "umfang": "vag",
+      "ergebnis": "ok",
+      "geprueft": 1,
+      "geaendert": 0,
+      "zu_pruefen": 0,
+      "fehler": 0,
+      "regelwerke": [
+        {
+          "regelwerk": "vag",
+          "status": "unveraendert"
+        }
+      ]
+    },
     {
       "start": "2027-01-02T13:52:56Z",
       "ende": "2027-01-02T13:53:06Z",
