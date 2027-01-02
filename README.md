@@ -19,7 +19,7 @@ amtlich veröffentlichte Fassung.
   und HGB und AO als IT-relevanter Auszug – und von der BaFin die **MaGo für SII-VU**
   (Rundschreiben 09/2025 (VA), adressierbar je Randziffer: `rz/31`), die **MaGo für
   kleine VU** (Rundschreiben 01/2020 (VA)) sowie die
-  **FAQs zu DORA** (44 Fragen) und **NIST SP 800-53 Rev. 5** (1.196 Controls, englisch) sowie die Änderungsakte zum AI Act (KI-Omnibus 2026/1744) und zu Solvency II (Richtlinie 2025/2, Delegierte Verordnung 2026/269).
+  **FAQs zu DORA** (45 Fragen) und **NIST SP 800-53 Rev. 5** (1.196 Controls, englisch) sowie die Änderungsakte zum AI Act (KI-Omnibus 2026/1744) und zu Solvency II (Richtlinie 2025/2, Delegierte Verordnung 2026/269).
   Dazu 24 Werke als eigene Zusammenfassung. Die aktuellen Zahlen stehen in der App unter
   „Quellen & Betrieb“. Unvollständige, überholte oder nicht mehr angewandte Werke tragen dort,
   wo man liest und zitiert, eine Warnung.
@@ -32,7 +32,7 @@ amtlich veröffentlichte Fassung.
 - **Volltextsuche** über alle Fundstellen (BM25, deutsche Stammbildung), clientseitig.
 - **Zusammenhänge**: Mapping-Matrix, Heatmap Thema × Regelwerk, Meldepflichten-Matrix
   (DORA / BSIG / DSGVO), Rollen- und Three-Lines-Sicht, Netzwerkgraph –
-  jeweils mit CSV-Export. Dazu rund 2.700 Verweise, die das Werkzeug aus dem Wortlaut der
+  jeweils mit CSV-Export. Dazu rund 6.700 Verweise, die das Werkzeug aus dem Wortlaut der
   Texte selbst gewonnen hat, jeder mit seiner Belegstelle.
 - **Themenseiten** zu 22 Themen mit Zielbild, Fundstellen über alle Regelwerke hinweg,
   Prüfungsschwerpunkten und typischen Nachweisen.

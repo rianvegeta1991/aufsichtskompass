@@ -146,7 +146,7 @@ Indexbau. Ein weiterer Konnektor braucht deshalb nur Abruf und Parser.
 | Datei | Herkunft | Inhalt |
 |---|---|---|
 | `daten/beziehungen.json` | redaktionell, von Hand | Typ, **Begründung**, Quelle der Zuordnung, Konfidenz, Prüfstatus |
-| `daten/verweise.json` | `kompass verweise` aus dem Wortlaut | rund 2.700 belegte Verweise, jeder mit seiner Textstelle |
+| `daten/verweise.json` | `kompass verweise` aus dem Wortlaut | rund 6.700 belegte Verweise, jeder mit seiner Textstelle. Nennt der Text einen Rechtsakt, den der Katalog nicht führt, entsteht **kein** Verweis (bis v1.19 zeigte er fälschlich ins eigene Regelwerk) |
 
 Was sich aus dem Text ergibt, wird **belegt**, nicht bewertet: Der Extraktor erkennt
 „Artikel 6 Absatz 1", „§ 23 Absatz 1" und „Artikel 6 der Verordnung (EU) 2022/2554",
@@ -265,7 +265,7 @@ Fassung; der Viewer zeigt daraufhin den Pflichthinweis
 „Eigene Zusammenfassung – ersetzt nicht das Original" samt Bezugsfassung, Herkunft
 und Prüfstatus (`zusammenfassungshinweis()` in `js/viewer.js`).
 
-Enthalten sind **24 Werke** mit zusammen 490 Fundstellen. Die ersten sieben (Stand v1.7):
+Enthalten sind **24 Werke** (Umfang je Werk in `bestand.json`). Die ersten sieben (Stand v1.7):
 
 | Werk | Umfang | Pfade |
 |---|---|---|
@@ -468,12 +468,12 @@ Auftrag „Pruefung".
 Änderungserkennung – Diff-Ansicht steht noch aus), 7 (Lernbereich), 8 (Härtung nach
 ASVS L2, siehe `SICHERHEIT.md`).
 
-Zusammen **55 von 56 Katalogeinträgen mit Text und 9.744 adressierbaren Fundstellen**,
-davon **31 im Volltext** (9.254 Fundstellen): DORA (DE/EN), die zwölf Level-2-Rechtsakte,
+Stand v1.20 (02.01.2027): **alle 56 Katalogeinträge mit Text, 10.150 adressierbare Fundstellen**,
+davon **32 im Volltext**: DORA (DE/EN), die zwölf Level-2-Rechtsakte,
 NIS2, DSGVO, Solvency II (Richtlinie und DVO) und AI Act konsolidiert, CRA, Data Act,
 VAG, BSIG und BDSG vollständig, HGB und AO als IT-relevanter Auszug, von der BaFin die
-MaGo für SII-VU (256 Randziffern) und die FAQs zu DORA (44 Fragen) sowie NIST SP 800-53
-(1.196 Controls). Die übrigen 24 Werke sind eigene Zusammenfassungen (490 Fundstellen).
+MaGo für SII-VU (256 Randziffern) und die FAQs zu DORA (45 Fragen) sowie NIST SP 800-53
+(1.196 Controls). Die übrigen 24 Werke sind eigene Zusammenfassungen.
 Die MaGo für kleine VU liegt seit v1.17 im Volltext vor. **Bis v1.11 (Anfang Oktober 2026) wurde „alle Phasen fertig"
 zu früh gemeldet:** 24 Katalogeinträge hatten damals gar keinen Text – das ist jetzt behoben,
 aber ein Hinweis darauf, Zahlen im Bestand (`bestand.json`) statt aus dem Kopf zu nennen. Viewer mit Gliederungsbaum, Deep-Links,
@@ -483,8 +483,8 @@ Glossar aus den Begriffsbestimmungen, Zitat-Export, Lesezeichen und Notizen, BM2
 beiden Erscheinungsbildern.
 
 Dazu 22 Themenseiten mit Zielbild, Fundstellentabelle, Prüfungsschwerpunkten und
-Nachweisen; **342 Themenzuordnungen** und **114 fachliche Beziehungen** mit Begründung,
-Konfidenz und Prüfstatus; rund 2.700 belegte Verweise aus dem Wortlaut; sechs
+Nachweisen; **375 Themenzuordnungen** und **122 fachliche Beziehungen** mit Begründung,
+Konfidenz und Prüfstatus; rund 6.700 belegte Verweise aus dem Wortlaut; fünf
 Matrix-Ansichten mit CSV-Export; Beziehungen im Kontext-Panel des Viewers.
 
 Die wertvollsten Beziehungen sind seit v1.9 die zur MaGo, weil beide Seiten im Volltext
