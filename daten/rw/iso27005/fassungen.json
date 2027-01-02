@@ -11,6 +11,19 @@
         "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein ISO/IEC 27005 (ISO/IEC 27005 – Leitfaden zum Management von Informationssicherheitsrisiken (Ausgabe 2022))."
       },
       "hash": "88820f2ffc47c280305a673c71942a4ecf6dd15f98d8c252a34f3770ba5f7f33",
+      "gueltig_bis": "2027-01-02T00:00:00Z",
+      "fundstellen": 8
+    },
+    {
+      "id": "2027-01-02",
+      "stand": "2027-01-02T00:00:00Z",
+      "abgerufen": "2027-01-02T13:45:11Z",
+      "quelle": {
+        "name": "Eigene Zusammenfassung (KI-erstellt; Ausgabe, Aufbau und Prozessschritte am 02.01.2027 am Inhaltsverzeichnis abgeglichen, Inhalte nicht, ungeprüft) – Bezugsfassung: ISO/IEC 27005:2022 (4. Ausgabe) – Leitfaden zum Umgang mit Informationssicherheitsrisiken",
+        "url": "https://www.iso.org/standard/80585.html",
+        "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein ISO/IEC 27005:2022 (ISO/IEC 27005:2022 (4. Ausgabe) – Leitfaden zum Umgang mit Informationssicherheitsrisiken)."
+      },
+      "hash": "7fd761d70d4fd6c68d7ae6d3830ad408d1a24744a04c5ee3a8bd5543accd765c",
       "fundstellen": 8
     }
   ]

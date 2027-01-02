@@ -1,13 +1,13 @@
 {
   "regelwerk": "idw-ps330",
-  "bezugsfassung": "IDW PS 330 – Abschlussprüfung bei Einsatz von Informationstechnologie",
-  "stand": "2026-10-08",
-  "herkunft": "KI-erstellt aus dem Gedächtnis, nicht gegen das Original abgeglichen",
+  "bezugsfassung": "IDW PS 330 – Abschlussprüfung bei Einsatz von Informationstechnologie (Stand 24.09.2002), abgelöst durch ISA [DE] 315 (Revised 2019)",
+  "stand": "2027-01-02",
+  "herkunft": "KI-erstellt; Status am 02.01.2027 an Angaben des IDW geprüft, Inhalte nicht",
   "geprueft": false,
-  "hinweis": "Der Prüfungsstandard des Instituts der Wirtschaftsprüfer (IDW) ist nicht frei zugänglich, die Zusammenfassung beschreibt Zweck und Anwendungsfall in eigenen Worten und nur grob (so verlangt es der Auftrag für IDW-Standards). Der IDW überarbeitet seine Prüfungsstandards fortlaufend; ob die hier beschriebene Fassung noch gilt oder durch eine neue Fassung ersetzt wurde, ist vor einer Verwendung beim IDW zu prüfen. Die Beschreibung stammt aus dem Gedächtnis.",
+  "hinweis": "Abgelöst: Laut IDW Akademie ersetzt ISA [DE] 315 (Revised 2019) neben IDW PS 261 n.F. auch IDW PS 330, erstmals für Prüfungszeiträume, die am oder nach dem 15.12.2022 beginnen. Die IDW-Liste der Verlautbarungen (08.12.2026) führt PS 330 noch auf, weist aber darauf hin, dass vereinzelt nicht mehr aktuelle Verlautbarungen enthalten sein können. Hilfestellung zur IT gibt heute der IDW Prüfungshinweis 9.315DE.R2019.1. Der Text von PS 330 ist nicht frei zugänglich; die Inhalte sind nicht geprüft und beschreiben den früheren Stand.",
   "quelle": {
-    "name": "IDW PS 330",
-    "url": "https://www.idw.de/"
+    "name": "IDW, Meldung zu ISA [DE] 315 (Revised 2019)",
+    "url": "https://www.idw.de/news/isa-de-315-revised-2019-zu-risiken-wesentlicher-falscher-darstellungen-verabschiedet.html"
   },
   "gruppen": [
     {
@@ -21,7 +21,7 @@
       "titel": "Zweck und Anwendungsfall",
       "gruppe": "P",
       "pfad": "a/zweck",
-      "zweck": "Der Standard beschreibt, wie der Abschlussprüfer den Einsatz von IT bei der Prüfung des Jahresabschlusses berücksichtigt: Er beurteilt die IT-gestützte Rechnungslegung als Teil des Prüfungsrisikos und legt davon Art und Umfang seiner Prüfungshandlungen ab.",
+      "zweck": "Abgelöst durch ISA [DE] 315 (Revised 2019). Der Standard beschrieb, wie der Abschlussprüfer den Einsatz von IT berücksichtigt: Er beurteilte die IT-gestützte Rechnungslegung als Teil des Prüfungsrisikos und leitete daraus Art und Umfang seiner Prüfungshandlungen ab. Der Nachfolger verlangt ebenfalls, das IT-Umfeld und die Risiken aus dem IT-Einsatz zu verstehen.",
       "anforderungen": [
         "IT-Umfeld und IT-Organisation verstehen",
         "IT-gestützte Rechnungslegungssysteme und die darauf wirkenden Kontrollen beurteilen",
@@ -31,7 +31,7 @@
         "Prüfungsprogramm zur IT-Prüfung im Rahmen der Abschlussprüfung"
       ],
       "bezuege": [
-        "Prüfungsmaßstab für die IT-Kontrollen, die auch COSO (Prinzip 11) und die GoBD verlangen."
+        "Für laufende Abschlussprüfungen ISA [DE] 315 (Revised 2019) und IDW PH 9.315DE.R2019.1 heranziehen. Die Themen überschneiden sich mit COSO (Prinzip 11) und den GoBD."
       ]
     },
     {

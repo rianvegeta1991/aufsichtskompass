@@ -1,0 +1,246 @@
+{
+  "z_de": {
+    "h": "efc1fdeaf0c470e401b2af14030771e6",
+    "b": [
+      {
+        "art": "p",
+        "t": "Mögliche Angriffe und Kompromittierungen finden und auswerten."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Assets fortlaufend auf Auffälligkeiten überwachen (DE.CM)"
+          },
+          {
+            "m": "2.",
+            "t": "Auffälligkeiten und mögliche schädliche Ereignisse analysieren, Ausmaß abschätzen und bei erfüllten Kriterien einen Vorfall ausrufen (DE.AE)"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Überwachungskonzept, Alarmauswertungen."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Artikel 10 DORA verlangt Erkennungsmechanismen mit festgelegten Alarmschwellen."
+      }
+    ]
+  },
+  "z_gv": {
+    "h": "ec138fc9e7a7c697c8d75918540efd79",
+    "b": [
+      {
+        "art": "p",
+        "t": "Mit der Version 2.0 neu hinzugekommen: Kontext, Strategie, Rollen, Richtlinien, Aufsicht und Lieferkette. Die Funktion steuert, wie die übrigen fünf umgesetzt werden."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Organisatorischen Kontext verstehen, auch Abhängigkeiten und rechtliche Anforderungen (GV.OC)"
+          },
+          {
+            "m": "2.",
+            "t": "Risikostrategie mit Risikoappetit und -toleranz festlegen (GV.RM)"
+          },
+          {
+            "m": "3.",
+            "t": "Rollen, Verantwortlichkeiten und Befugnisse zuweisen (GV.RR)"
+          },
+          {
+            "m": "4.",
+            "t": "Richtlinie in Kraft setzen und durchsetzen (GV.PO)"
+          },
+          {
+            "m": "5.",
+            "t": "Ergebnisse überprüfen und die Strategie anpassen (GV.OV)"
+          },
+          {
+            "m": "6.",
+            "t": "Cyberrisiken in der Lieferkette steuern (GV.SC)"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Strategiepapier, Rollenbeschreibungen, Richtlinienverzeichnis."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Entspricht dem Gedanken des Artikels 5 DORA: Steuerung ist Sache des Leitungsorgans."
+      }
+    ]
+  },
+  "z_id": {
+    "h": "a3cbf1643bb3e89d914167d60697621c",
+    "b": [
+      {
+        "art": "p",
+        "t": "Die eigenen Cyberrisiken verstehen: Was ist vorhanden, was bedroht es, und was ist zu verbessern?"
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Assets nach ihrer Bedeutung erfassen und steuern (ID.AM)"
+          },
+          {
+            "m": "2.",
+            "t": "Risiken für Organisation, Assets und Personen bewerten (ID.RA)"
+          },
+          {
+            "m": "3.",
+            "t": "Verbesserungen aus Bewertungen, Tests und Übungen ableiten; hierzu gehören auch das Aufstellen und Pflegen der Reaktionspläne (ID.IM)"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Assetverzeichnis, Risikoregister, Verbesserungsplan; Reaktions- und Notfallpläne."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Artikel 8 DORA verlangt dieselbe Identifizierung als Grundlage des Rahmens."
+      }
+    ]
+  },
+  "z_pr": {
+    "h": "7a9c7853444f7afe39396e0ca77c0698",
+    "b": [
+      {
+        "art": "p",
+        "t": "Schutzmaßnahmen, die Eintritt oder Auswirkung von Cybervorfällen verringern."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Identitäten, Authentisierung und Zugriffe steuern (PR.AA)"
+          },
+          {
+            "m": "2.",
+            "t": "Beschäftigte sensibilisieren und schulen (PR.AT)"
+          },
+          {
+            "m": "3.",
+            "t": "Daten schützen: gespeichert, übertragen und in Verwendung (PR.DS)"
+          },
+          {
+            "m": "4.",
+            "t": "Hardware, Software und Dienste der Plattformen absichern (PR.PS)"
+          },
+          {
+            "m": "5.",
+            "t": "Technische Infrastruktur widerstandsfähig auslegen (PR.IR)"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Berechtigungskonzept, Schulungsnachweise, Härtungsvorgaben."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Artikel 9 DORA regelt Schutz und Prävention."
+      }
+    ]
+  },
+  "z_rc": {
+    "h": "0d15e73a22fda73ae24d9716c8d1e935",
+    "b": [
+      {
+        "art": "p",
+        "t": "Betroffene Systeme und Abläufe wiederherstellen."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Den Wiederherstellungsteil des Reaktionsplans ausführen, Maßnahmen priorisieren und die Integrität von Backups und wiederhergestellten Systemen prüfen (RC.RP)"
+          },
+          {
+            "m": "2.",
+            "t": "Fortschritt der Wiederherstellung intern und extern mitteilen (RC.CO)"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Wiederherstellungsprotokolle, Abschlussbericht zum Vorfall."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Artikel 11 und 12 DORA verlangen Pläne, Datensicherung und Wiederherstellung; die Zielwerte für Zeit und Datenstand legt das Unternehmen nach Artikel 12 Absatz 6 je Funktion selbst fest."
+      }
+    ]
+  },
+  "z_rs": {
+    "h": "99303b024dca82b7d3a4f49ff37e770a",
+    "b": [
+      {
+        "art": "p",
+        "t": "Handeln, wenn ein Vorfall erkannt ist."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Vorfälle nach Plan bearbeiten: einstufen, priorisieren, eskalieren (RS.MA)"
+          },
+          {
+            "m": "2.",
+            "t": "Ursache und Ausmaß untersuchen, Beweise sichern (RS.AN)"
+          },
+          {
+            "m": "3.",
+            "t": "Intern und extern berichten und abstimmen (RS.CO)"
+          },
+          {
+            "m": "4.",
+            "t": "Ausbreitung eindämmen und Vorfall beseitigen (RS.MI)"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Vorfallhandbuch, Vorfallakten."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Artikel 17 DORA verlangt einen solchen Prozess, Artikel 19 zusätzlich die Meldung an die Aufsicht."
+      }
+    ]
+  }
+}

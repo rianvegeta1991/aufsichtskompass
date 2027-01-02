@@ -1,0 +1,60 @@
+{
+  "regelwerk": "idw-ps860",
+  "fassung": "2027-01-02",
+  "abgerufen": "2027-01-02T13:45:06Z",
+  "quelle": {
+    "name": "Eigene Zusammenfassung (KI-erstellt, am 02.01.2027 am Standardtext in der Leseprobe des IDW Verlags abgeglichen, fachlich geprüft) – Bezugsfassung: IDW PS 860 – IT-Prüfung außerhalb der Abschlussprüfung (Stand 02.03.2018, redaktionell geändert 26.03.2021)",
+    "url": "https://shop.idw-verlag.de/media/28/1a/3f/1741097325/12121_IT-Prfung_Inhalt.pdf",
+    "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein IDW Verlag, Leseprobe „IT-Prüfung“ (IDW PS 860) (IDW PS 860 – IT-Prüfung außerhalb der Abschlussprüfung (Stand 02.03.2018, redaktionell geändert 26.03.2021))."
+  },
+  "sprachen": [
+    "de"
+  ],
+  "knoten": [
+    {
+      "id": "g_p",
+      "art": "abschnitt",
+      "nummer": "P",
+      "bez": "P",
+      "titel": {
+        "de": "Prüfungsstandard"
+      },
+      "pfad": "gr/p",
+      "kinder": [
+        {
+          "id": "z_z",
+          "art": "control",
+          "nummer": "Z",
+          "bez": "Z",
+          "titel": {
+            "de": "Zweck und Anwendungsfall"
+          },
+          "pfad": "a/zweck",
+          "text": true
+        },
+        {
+          "id": "z_a",
+          "art": "control",
+          "nummer": "A",
+          "bez": "A",
+          "titel": {
+            "de": "Auftragsarten und Umfang der Prüfung"
+          },
+          "pfad": "a/arten",
+          "text": true
+        },
+        {
+          "id": "z_b",
+          "art": "control",
+          "nummer": "B",
+          "bez": "B",
+          "titel": {
+            "de": "Berichterstattung und Verwendung der Ergebnisse"
+          },
+          "pfad": "a/bericht",
+          "text": true
+        }
+      ]
+    }
+  ]
+}

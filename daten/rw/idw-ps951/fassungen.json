@@ -11,6 +11,19 @@
         "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein IDW PS 951 (IDW PS 951 – Die Prüfung des internen Kontrollsystems bei Dienstleistungsunternehmen)."
       },
       "hash": "cf20c0b10e2c08cb27dd77fc6d54f1df8e29105d4bd718a7a41906d92d11c866",
+      "gueltig_bis": "2027-01-02T00:00:00Z",
+      "fundstellen": 3
+    },
+    {
+      "id": "2027-01-02",
+      "stand": "2027-01-02T00:00:00Z",
+      "abgerufen": "2027-01-02T13:45:07Z",
+      "quelle": {
+        "name": "Eigene Zusammenfassung (KI-erstellt; Fassung und Gliederung am 02.01.2027 am Inhaltsverzeichnis des IDW Verlags abgeglichen, Inhalte nicht, ungeprüft) – Bezugsfassung: IDW PS 951 n.F. (03.2021) – Die Prüfung des internen Kontrollsystems bei Dienstleistungsunternehmen",
+        "url": "https://shop.idw-verlag.de/media/53/9c/a2/1623076113/978-3-8021-2666-6_inh.pdf",
+        "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein IDW Verlag, IDW PS 951 n.F. (Inhaltsverzeichnis) (IDW PS 951 n.F. (03.2021) – Die Prüfung des internen Kontrollsystems bei Dienstleistungsunternehmen)."
+      },
+      "hash": "785fc89d542af9a790c586f7dae7d672bb716f4c4f3cd8b6036efba9453b0c97",
       "fundstellen": 3
     }
   ]

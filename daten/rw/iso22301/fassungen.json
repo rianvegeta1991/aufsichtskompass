@@ -11,6 +11,19 @@
         "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein ISO 22301 (ISO 22301:2019 – Sicherheit und Resilienz – Business-Continuity-Managementsysteme – Anforderungen)."
       },
       "hash": "bec8a37406a659552c25f73ddd2a5bece0c5620d2dfff3af29f70b5357c56959",
+      "gueltig_bis": "2027-01-02T00:00:00Z",
+      "fundstellen": 12
+    },
+    {
+      "id": "2027-01-02",
+      "stand": "2027-01-02T00:00:00Z",
+      "abgerufen": "2027-01-02T13:45:14Z",
+      "quelle": {
+        "name": "Eigene Zusammenfassung (KI-erstellt; Ausgabe, Klauselnummern und Titel am 02.01.2027 am Inhaltsverzeichnis abgeglichen, Inhalte nicht, ungeprüft) – Bezugsfassung: ISO 22301:2019 mit Änderung 1:2024 – Business-Continuity-Managementsysteme – Anforderungen",
+        "url": "https://www.iso.org/standard/75106.html",
+        "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein ISO 22301:2019 (ISO 22301:2019 mit Änderung 1:2024 – Business-Continuity-Managementsysteme – Anforderungen)."
+      },
+      "hash": "b6db93a9fbe2db303c0b73badf7a46e9dd593235538f8274c1826918e0c7640c",
       "fundstellen": 12
     }
   ]

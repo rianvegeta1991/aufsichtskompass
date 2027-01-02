@@ -11,6 +11,19 @@
         "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein COBIT 2019 (ISACA) (COBIT 2019 (Framework: Governance and Management Objectives))."
       },
       "hash": "8ad0e35cb3a71dbb80075044a82b47f275f8a6d19e56c840c753e4efe748c0cd",
+      "gueltig_bis": "2027-01-02T00:00:00Z",
+      "fundstellen": 40
+    },
+    {
+      "id": "2027-01-02",
+      "stand": "2027-01-02T00:00:00Z",
+      "abgerufen": "2027-01-02T13:45:16Z",
+      "quelle": {
+        "name": "Eigene Zusammenfassung (KI-erstellt; Zahl, Domänen und ein Teil der Titel am 02.01.2027 an ISACA-Seiten abgeglichen, Inhalte nicht, ungeprüft) – Bezugsfassung: COBIT 2019 (Framework: Governance and Management Objectives)",
+        "url": "https://www.isaca.org/resources/cobit",
+        "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein COBIT (ISACA) (COBIT 2019 (Framework: Governance and Management Objectives))."
+      },
+      "hash": "de21660779e85e684d218883cf30a775eb7360d0ba9047d3e59243bbe84f9f8a",
       "fundstellen": 40
     }
   ]

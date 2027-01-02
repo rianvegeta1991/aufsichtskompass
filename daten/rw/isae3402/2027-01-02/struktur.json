@@ -1,0 +1,71 @@
+{
+  "regelwerk": "isae3402",
+  "fassung": "2027-01-02",
+  "abgerufen": "2027-01-02T13:45:08Z",
+  "quelle": {
+    "name": "Eigene Zusammenfassung (KI-erstellt, am 02.01.2027 am Standardtext im IAASB-Handbuch 2021 abgeglichen, fachlich geprüft) – Bezugsfassung: ISAE 3402 – Assurance Reports on Controls at a Service Organization (IAASB), Fassung im Handbuch 2021",
+    "url": "https://www.ifac.org/system/files/publications/files/IAASB-2021-Handbook-Volume-2.pdf",
+    "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein IAASB, Handbook 2021, Volume 2 (ISAE 3402) (ISAE 3402 – Assurance Reports on Controls at a Service Organization (IAASB), Fassung im Handbuch 2021)."
+  },
+  "sprachen": [
+    "de"
+  ],
+  "knoten": [
+    {
+      "id": "g_s",
+      "art": "abschnitt",
+      "nummer": "S",
+      "bez": "S",
+      "titel": {
+        "de": "Standard"
+      },
+      "pfad": "gr/s",
+      "kinder": [
+        {
+          "id": "z_z",
+          "art": "control",
+          "nummer": "Z",
+          "bez": "Z",
+          "titel": {
+            "de": "Zweck und Anwendungsfall"
+          },
+          "pfad": "i/zweck",
+          "text": true
+        },
+        {
+          "id": "z_t",
+          "art": "control",
+          "nummer": "T",
+          "bez": "T",
+          "titel": {
+            "de": "Typ 1 und Typ 2"
+          },
+          "pfad": "i/typen",
+          "text": true
+        },
+        {
+          "id": "z_k",
+          "art": "control",
+          "nummer": "K",
+          "bez": "K",
+          "titel": {
+            "de": "Ergänzende Kontrollen der Kunden und Unterdienstleister"
+          },
+          "pfad": "i/kunden",
+          "text": true
+        },
+        {
+          "id": "z_n",
+          "art": "control",
+          "nummer": "N",
+          "bez": "N",
+          "titel": {
+            "de": "Nutzung der Berichte durch Auslagerer und Aufsicht"
+          },
+          "pfad": "i/nutzung",
+          "text": true
+        }
+      ]
+    }
+  ]
+}

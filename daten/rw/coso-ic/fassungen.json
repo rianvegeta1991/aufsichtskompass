@@ -11,6 +11,19 @@
         "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein COSO Internal Control – Integrated Framework (COSO, Internal Control – Integrated Framework (2013): fünf Komponenten, siebzehn Prinzipien)."
       },
       "hash": "b6bc657c0f8474c5e4270096d8f3ac8af2ba4e78d6e5e7c07f3cbcca02418374",
+      "gueltig_bis": "2027-01-02T00:00:00Z",
+      "fundstellen": 22
+    },
+    {
+      "id": "2027-01-02",
+      "stand": "2027-01-02T00:00:00Z",
+      "abgerufen": "2027-01-02T13:45:04Z",
+      "quelle": {
+        "name": "Eigene Zusammenfassung (KI-erstellt; Komponenten und Prinzipien am 02.01.2027 an der COSO Executive Summary abgeglichen, Umsetzungsbeispiele nicht, ungeprüft) – Bezugsfassung: COSO, Internal Control – Integrated Framework (Mai 2013): fünf Komponenten, siebzehn Prinzipien",
+        "url": "https://www.coso.org/_files/ugd/3059fc_1df7d5dd38074006bce8fdf621a942cf.pdf",
+        "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein COSO, Internal Control – Integrated Framework, Executive Summary (COSO, Internal Control – Integrated Framework (Mai 2013): fünf Komponenten, siebzehn Prinzipien)."
+      },
+      "hash": "f204e69647ce9d75c4e8301f4c0ce4af01b8efe7b87a5598f519f68e5abbef30",
       "fundstellen": 22
     }
   ]

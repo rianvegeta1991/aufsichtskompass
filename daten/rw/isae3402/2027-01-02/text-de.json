@@ -1,0 +1,158 @@
+{
+  "z_k": {
+    "h": "7ca8ffeec506afef1c3b5234e4e51160",
+    "b": [
+      {
+        "art": "p",
+        "t": "Manche Kontrollziele sind nur erreichbar, wenn auch der Kunde Kontrollen umsetzt; die Beschreibung nennt sie, der Prüfer beurteilt sie nicht. Unterdienstleister sind entweder einbezogen (Inclusive-Methode) oder ausgenommen (Carve-out-Methode)."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Ergänzende Kundenkontrollen aus dem Bericht übernehmen und umsetzen"
+          },
+          {
+            "m": "2.",
+            "t": "Carve-out: Ziele und Kontrollen des Unterdienstleisters fehlen; enthalten sind nur die Kontrollen, mit denen der Dienstleister ihn überwacht"
+          },
+          {
+            "m": "3.",
+            "t": "Inclusive: Ziele und Kontrollen des Unterdienstleisters sind beschrieben und mitgeprüft"
+          },
+          {
+            "m": "4.",
+            "t": "Bei Carve-out Berichte der Unterdienstleister gesondert beschaffen (eigene Empfehlung)"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Liste der ergänzenden Kundenkontrollen."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Unterauftragsketten nach Artikel 30 DORA und Delegierter Verordnung (EU) 2025/532."
+      }
+    ]
+  },
+  "z_n": {
+    "h": "786794f9a8f7557034a74ffedb02ed7b",
+    "b": [
+      {
+        "art": "p",
+        "t": "Der Bericht ist nur für Kunden und deren Prüfer bestimmt, die ihn zusammen mit ihren eigenen Kontrollen einordnen können (Tz. 53). Für die Auswertung im Versicherungsunternehmen empfiehlt sich ein fester Ablauf; die folgenden Punkte sind eigene Empfehlungen, keine Vorgaben des Standards."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Prüfen, ob Leistungen, Systeme und Zeitraum die eigenen Anforderungen abdecken"
+          },
+          {
+            "m": "2.",
+            "t": "Art des Urteils lesen: uneingeschränkt, eingeschränkt, versagt oder nicht erteilt"
+          },
+          {
+            "m": "3.",
+            "t": "Abweichungen, ausgenommene Unterdienstleister und Lücken bis zum eigenen Stichtag nachverfolgen"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Auswertung des Berichts."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Zugangs-, Inspektions- und Auditrechte nach Artikel 30 Absatz 3 Buchstabe e DORA (kritische oder wichtige Funktionen) ersetzt ein Bericht nicht."
+      }
+    ]
+  },
+  "z_t": {
+    "h": "725fc8b79ee803982f4ae0fa4581cb4a",
+    "b": [
+      {
+        "art": "p",
+        "t": "Typ 1 beurteilt Beschreibung und Ausgestaltung der Kontrollen zu einem Stichtag. Typ 2 beurteilt beides über einen Zeitraum und zusätzlich die Wirksamkeit. Üblich sind mindestens sechs Monate; eine starre Mindestdauer gibt es nicht, bei kürzeren Zeiträumen kann der Prüfer die Gründe im Bericht nennen (Tz. A30)."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Typ 1: Stichtag, Beschreibung und Ausgestaltung"
+          },
+          {
+            "m": "2.",
+            "t": "Typ 2: Zeitraum, zusätzlich Wirksamkeit, mit Beschreibung der Tests und ihrer Ergebnisse"
+          },
+          {
+            "m": "3.",
+            "t": "Typ 2 nennt auch festgestellte Abweichungen, selbst wenn das Kontrollziel insgesamt erreicht ist (Tz. 54)"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Berichtstyp und Zeitraum prüfen."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Für kritische oder wichtige Funktionen reicht ein Typ-1-Bericht kaum aus; ein Typ-2-Bericht trägt mehr."
+      }
+    ]
+  },
+  "z_z": {
+    "h": "516998fef45974a7a171debed7057eef",
+    "b": [
+      {
+        "art": "p",
+        "t": "Ein Prüfer beurteilt beim Dienstleister diejenigen Kontrollen, die für das rechnungslegungsbezogene interne Kontrollsystem der Kunden bedeutsam sind. Der Bericht richtet sich an die Kunden und deren Abschlussprüfer. Der Standard ergänzt ISAE 3000 und gilt für Berichtszeiträume, die am oder nach dem 15. Juni 2011 enden."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Der Dienstleister beschreibt sein System und erklärt schriftlich, dass die Beschreibung zutrifft und die Kontrollen angemessen ausgestaltet sind, bei Typ 2 auch wirksam"
+          },
+          {
+            "m": "2.",
+            "t": "Ein unabhängiger Prüfer urteilt darüber mit hinreichender Sicherheit"
+          },
+          {
+            "m": "3.",
+            "t": "Kontrollen ohne Bezug zur Rechnungslegung der Kunden, etwa reine Datenschutz- oder Verfügbarkeitsthemen, fallen nicht darunter; dafür kommt ISAE 3000 in Betracht"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Bericht des Prüfers mit Systembeschreibung und Erklärung der Leitung."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Auslagerungen: Berichte sind gängige Nachweise nach Artikel 28 DORA, ersetzen aber nicht die eigene Überwachung."
+      }
+    ]
+  }
+}

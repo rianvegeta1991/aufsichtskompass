@@ -1,47 +1,141 @@
 {
   "regelwerk": "nist-csf2",
-  "bezugsfassung": "NIST Cybersecurity Framework 2.0",
-  "stand": "2026-10-01",
-  "herkunft": "KI-erstellt",
-  "geprueft": false,
-  "hinweis": "Bewusst nur grobe Übersicht über die sechs Funktionen. NIST-Publikationen sind gemeinfrei – der Volltext wäre also zulässig, wird hier aber nicht geführt, weil das Rahmenwerk für Versicherungsunternehmen nur Referenzcharakter hat. Kennungen und Bezeichnungen sind gegen das Rahmenwerk abzugleichen.",
+  "bezugsfassung": "NIST Cybersecurity Framework 2.0 (NIST CSWP 29, 26. Februar 2024)",
+  "stand": "2027-01-02",
+  "herkunft": "KI-erstellt, am 02.01.2027 vollständig an NIST CSWP 29 abgeglichen",
+  "geprueft": true,
+  "hinweis": "Eigene Zusammenfassung der sechs Funktionen mit ihren 22 Kategorien (Kennungen wie GV.OC), nicht der Text des Rahmenwerks; die Unterkategorien sind nicht aufgenommen. Alle sechs Einträge wurden am 02.01.2027 am Originaldokument des NIST geprüft. „Nachweise“ und „Bezüge“ sind eigene redaktionelle Angaben.",
   "quelle": {
-    "name": "NIST Cybersecurity Framework",
-    "url": "https://www.nist.gov/cyberframework"
+    "name": "NIST CSWP 29, The NIST Cybersecurity Framework (CSF) 2.0",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
   },
   "gruppen": [
-    { "kennung": "CSF", "titel": "Funktionen des Rahmenwerks" }
+    {
+      "kennung": "CSF",
+      "titel": "Funktionen des Rahmenwerks"
+    }
   ],
   "eintraege": [
-    { "kennung": "GV", "titel": "Govern – Steuern", "gruppe": "CSF", "pfad": "f/gv",
-      "zweck": "Die 2.0 neu hinzugekommene Funktion: Strategie, Rollen, Richtlinien, Risikoappetit und die Steuerung der Lieferkette. Sie klammert die übrigen fünf Funktionen ein.",
-      "anforderungen": ["Strategie und Risikoappetit festlegen", "Rollen und Verantwortlichkeiten zuweisen", "Richtlinien in Kraft setzen und überwachen", "Risiken in der Lieferkette steuern"],
-      "nachweise": ["Strategiepapier", "Rollenbeschreibungen", "Richtlinienverzeichnis"],
-      "bezuege": ["Entspricht dem Gedanken des Artikels 5 DORA: Steuerung ist Sache des Leitungsorgans."] },
-    { "kennung": "ID", "titel": "Identify – Erkennen der eigenen Lage", "gruppe": "CSF", "pfad": "f/id",
-      "zweck": "Verstehen, was man hat und was es bedroht: Assets, Geschäftsprozesse, Abhängigkeiten und Risiken.",
-      "anforderungen": ["Assets und Abhängigkeiten erfassen", "Risiken bewerten", "Verbesserungsbedarf ableiten"],
-      "nachweise": ["Assetverzeichnis", "Risikoregister"],
-      "bezuege": ["Artikel 8 DORA verlangt dieselbe Identifizierung als Grundlage des Rahmens."] },
-    { "kennung": "PR", "titel": "Protect – Schützen", "gruppe": "CSF", "pfad": "f/pr",
-      "zweck": "Schutzmaßnahmen, die einen Vorfall verhindern oder begrenzen: Zugriffssteuerung, Schulung, Datensicherheit, sichere Konfiguration und Resilienz der Technik.",
-      "anforderungen": ["Zugriffe steuern", "Beschäftigte schulen", "Daten und Plattformen absichern", "Resilienz technisch verankern"],
-      "nachweise": ["Berechtigungskonzept", "Schulungsnachweise", "Härtungsvorgaben"],
-      "bezuege": ["Artikel 9 DORA regelt Schutz und Prävention."] },
-    { "kennung": "DE", "titel": "Detect – Erkennen von Ereignissen", "gruppe": "CSF", "pfad": "f/de",
-      "zweck": "Fortlaufende Überwachung und Analyse, damit Auffälligkeiten früh sichtbar werden.",
-      "anforderungen": ["Überwachung einrichten", "Ereignisse analysieren und bewerten", "Erkennungsregeln pflegen"],
-      "nachweise": ["Überwachungskonzept", "Alarmauswertungen"],
-      "bezuege": ["Artikel 10 DORA verlangt Erkennungsmechanismen mit festgelegten Alarmschwellen."] },
-    { "kennung": "RS", "titel": "Respond – Reagieren", "gruppe": "CSF", "pfad": "f/rs",
-      "zweck": "Handeln im Vorfall: eindämmen, analysieren, kommunizieren, abmildern.",
-      "anforderungen": ["Vorfallprozess festlegen und üben", "Kommunikation regeln", "Maßnahmen dokumentieren"],
-      "nachweise": ["Vorfallhandbuch", "Vorfallakten", "Übungsprotokolle"],
-      "bezuege": ["Artikel 17 DORA verlangt einen solchen Prozess, Artikel 19 zusätzlich die Meldung an die Aufsicht."] },
-    { "kennung": "RC", "titel": "Recover – Wiederherstellen", "gruppe": "CSF", "pfad": "f/rc",
-      "zweck": "Zurück in den Normalbetrieb: Wiederherstellungspläne, Prioritäten und Kommunikation nach dem Vorfall.",
-      "anforderungen": ["Wiederherstellungspläne erstellen und testen", "Prioritäten festlegen", "Nach der Wiederherstellung kommunizieren und auswerten"],
-      "nachweise": ["Wiederherstellungspläne", "Testberichte", "Nachbetrachtungen"],
-      "bezuege": ["Artikel 11 und 12 DORA verlangen Wiederherstellung und Backup mit festen Zielgrößen."] }
+    {
+      "kennung": "GV",
+      "titel": "Govern – Steuern",
+      "gruppe": "CSF",
+      "pfad": "f/gv",
+      "zweck": "Mit der Version 2.0 neu hinzugekommen: Kontext, Strategie, Rollen, Richtlinien, Aufsicht und Lieferkette. Die Funktion steuert, wie die übrigen fünf umgesetzt werden.",
+      "anforderungen": [
+        "Organisatorischen Kontext verstehen, auch Abhängigkeiten und rechtliche Anforderungen (GV.OC)",
+        "Risikostrategie mit Risikoappetit und -toleranz festlegen (GV.RM)",
+        "Rollen, Verantwortlichkeiten und Befugnisse zuweisen (GV.RR)",
+        "Richtlinie in Kraft setzen und durchsetzen (GV.PO)",
+        "Ergebnisse überprüfen und die Strategie anpassen (GV.OV)",
+        "Cyberrisiken in der Lieferkette steuern (GV.SC)"
+      ],
+      "nachweise": [
+        "Strategiepapier",
+        "Rollenbeschreibungen",
+        "Richtlinienverzeichnis"
+      ],
+      "bezuege": [
+        "Entspricht dem Gedanken des Artikels 5 DORA: Steuerung ist Sache des Leitungsorgans."
+      ]
+    },
+    {
+      "kennung": "ID",
+      "titel": "Identify – Erkennen der eigenen Lage",
+      "gruppe": "CSF",
+      "pfad": "f/id",
+      "zweck": "Die eigenen Cyberrisiken verstehen: Was ist vorhanden, was bedroht es, und was ist zu verbessern?",
+      "anforderungen": [
+        "Assets nach ihrer Bedeutung erfassen und steuern (ID.AM)",
+        "Risiken für Organisation, Assets und Personen bewerten (ID.RA)",
+        "Verbesserungen aus Bewertungen, Tests und Übungen ableiten; hierzu gehören auch das Aufstellen und Pflegen der Reaktionspläne (ID.IM)"
+      ],
+      "nachweise": [
+        "Assetverzeichnis",
+        "Risikoregister",
+        "Verbesserungsplan; Reaktions- und Notfallpläne"
+      ],
+      "bezuege": [
+        "Artikel 8 DORA verlangt dieselbe Identifizierung als Grundlage des Rahmens."
+      ]
+    },
+    {
+      "kennung": "PR",
+      "titel": "Protect – Schützen",
+      "gruppe": "CSF",
+      "pfad": "f/pr",
+      "zweck": "Schutzmaßnahmen, die Eintritt oder Auswirkung von Cybervorfällen verringern.",
+      "anforderungen": [
+        "Identitäten, Authentisierung und Zugriffe steuern (PR.AA)",
+        "Beschäftigte sensibilisieren und schulen (PR.AT)",
+        "Daten schützen: gespeichert, übertragen und in Verwendung (PR.DS)",
+        "Hardware, Software und Dienste der Plattformen absichern (PR.PS)",
+        "Technische Infrastruktur widerstandsfähig auslegen (PR.IR)"
+      ],
+      "nachweise": [
+        "Berechtigungskonzept",
+        "Schulungsnachweise",
+        "Härtungsvorgaben"
+      ],
+      "bezuege": [
+        "Artikel 9 DORA regelt Schutz und Prävention."
+      ]
+    },
+    {
+      "kennung": "DE",
+      "titel": "Detect – Erkennen von Ereignissen",
+      "gruppe": "CSF",
+      "pfad": "f/de",
+      "zweck": "Mögliche Angriffe und Kompromittierungen finden und auswerten.",
+      "anforderungen": [
+        "Assets fortlaufend auf Auffälligkeiten überwachen (DE.CM)",
+        "Auffälligkeiten und mögliche schädliche Ereignisse analysieren, Ausmaß abschätzen und bei erfüllten Kriterien einen Vorfall ausrufen (DE.AE)"
+      ],
+      "nachweise": [
+        "Überwachungskonzept",
+        "Alarmauswertungen"
+      ],
+      "bezuege": [
+        "Artikel 10 DORA verlangt Erkennungsmechanismen mit festgelegten Alarmschwellen."
+      ]
+    },
+    {
+      "kennung": "RS",
+      "titel": "Respond – Reagieren",
+      "gruppe": "CSF",
+      "pfad": "f/rs",
+      "zweck": "Handeln, wenn ein Vorfall erkannt ist.",
+      "anforderungen": [
+        "Vorfälle nach Plan bearbeiten: einstufen, priorisieren, eskalieren (RS.MA)",
+        "Ursache und Ausmaß untersuchen, Beweise sichern (RS.AN)",
+        "Intern und extern berichten und abstimmen (RS.CO)",
+        "Ausbreitung eindämmen und Vorfall beseitigen (RS.MI)"
+      ],
+      "nachweise": [
+        "Vorfallhandbuch",
+        "Vorfallakten"
+      ],
+      "bezuege": [
+        "Artikel 17 DORA verlangt einen solchen Prozess, Artikel 19 zusätzlich die Meldung an die Aufsicht."
+      ]
+    },
+    {
+      "kennung": "RC",
+      "titel": "Recover – Wiederherstellen",
+      "gruppe": "CSF",
+      "pfad": "f/rc",
+      "zweck": "Betroffene Systeme und Abläufe wiederherstellen.",
+      "anforderungen": [
+        "Den Wiederherstellungsteil des Reaktionsplans ausführen, Maßnahmen priorisieren und die Integrität von Backups und wiederhergestellten Systemen prüfen (RC.RP)",
+        "Fortschritt der Wiederherstellung intern und extern mitteilen (RC.CO)"
+      ],
+      "nachweise": [
+        "Wiederherstellungsprotokolle",
+        "Abschlussbericht zum Vorfall"
+      ],
+      "bezuege": [
+        "Artikel 11 und 12 DORA verlangen Pläne, Datensicherung und Wiederherstellung; die Zielwerte für Zeit und Datenstand legt das Unternehmen nach Artikel 12 Absatz 6 je Funktion selbst fest."
+      ]
+    }
   ]
 }

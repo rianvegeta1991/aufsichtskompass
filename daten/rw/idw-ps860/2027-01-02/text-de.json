@@ -1,0 +1,120 @@
+{
+  "z_a": {
+    "h": "a19b9b771436547cb74f0f027f82e46b",
+    "b": [
+      {
+        "art": "p",
+        "t": "Unterschieden werden zwei Auftragsarten: die Prüfung einer Erklärung der gesetzlichen Vertreter zum IT-System und die direkte IT-Prüfung ohne eine solche Erklärung (Tz. 6). Beide gibt es als Angemessenheits- oder als Wirksamkeitsprüfung."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Angemessenheitsprüfung: Sind die Maßnahmen geeignet und zum Prüfungszeitpunkt eingerichtet?"
+          },
+          {
+            "m": "2.",
+            "t": "Wirksamkeitsprüfung: zusätzlich, ob die Maßnahmen über einen Zeitraum wirksam waren"
+          },
+          {
+            "m": "3.",
+            "t": "Projektbegleitende Prüfungen gehören nicht hierher; dafür gibt es IDW PS 850"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Prüfungsbericht."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Angemessenheits- und Wirksamkeitsprüfung ähneln im Zuschnitt Typ 1 und Typ 2 nach ISAE 3402 und IDW PS 951."
+      }
+    ]
+  },
+  "z_b": {
+    "h": "00b8a6f27bab116512a6ce6b25dec1ba",
+    "b": [
+      {
+        "art": "p",
+        "t": "Das Ergebnis ist ein schriftlicher Prüfungsvermerk oder ein Prüfungsbericht, jeweils mit einem Prüfungsurteil (Tz. 102 bis 115). Der Prüfungsbericht beschreibt zusätzlich Prüfungshandlungen und Feststellungen."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Gegenstand, angewandte Kriterien und Verantwortlichkeiten benennen"
+          },
+          {
+            "m": "2.",
+            "t": "Das Urteil klar von Hinweisen, Feststellungen und Empfehlungen trennen (Tz. 104)"
+          },
+          {
+            "m": "3.",
+            "t": "Auf Zweck und Adressatenkreis hinweisen: Für andere Zwecke kann das Ergebnis ungeeignet sein"
+          },
+          {
+            "m": "4.",
+            "t": "Auf die Grenzen der Aussage und der Übertragung in die Zukunft hinweisen"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Prüfungsvermerk oder Prüfungsbericht mit Adressatenkreis."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Prüfungsfeststellungen sind in Maßnahmen zu überführen und dem Leitungsorgan zu berichten (Artikel 13 Absatz 5 DORA)."
+      }
+    ]
+  },
+  "z_z": {
+    "h": "b71164327295abb92e6e2a17e69cd4bc",
+    "b": [
+      {
+        "art": "p",
+        "t": "Der Standard regelt, wie Wirtschaftsprüfer IT-Systeme außerhalb der Abschlussprüfung prüfen: freiwillige Aufträge mit hinreichender Sicherheit, im Einklang mit ISAE 3000 (Revised). Er gilt für Prüfungen, die nach dem 30. April 2018 beauftragt wurden."
+      },
+      {
+        "art": "p",
+        "t": "Kernanforderungen:"
+      },
+      {
+        "art": "liste",
+        "p": [
+          {
+            "m": "1.",
+            "t": "Prüfungsgegenstand klar abgrenzen: etwa Infrastruktur, Anwendungen, Daten, Prozesse, IT-Umfeld und Organisation"
+          },
+          {
+            "m": "2.",
+            "t": "Geeignete Kriterien festlegen: relevant, vollständig, verlässlich, neutral und verständlich (Tz. 32)"
+          },
+          {
+            "m": "3.",
+            "t": "Nicht anwenden, wo ein spezieller Standard besteht, zum Beispiel IDW PS 880 für Software oder IDW PS 951 für Dienstleister"
+          }
+        ]
+      },
+      {
+        "art": "p",
+        "t": "Typische Nachweise: Prüfungsauftrag mit Gegenstand und Maßstab."
+      },
+      {
+        "art": "p",
+        "t": "Bezüge: Für bestimmte Gegenstände gibt es IDW Prüfungshinweise, unter anderem 9.860.1 (Datenschutz), 9.860.2 (KRITIS), 9.860.3 (Cloud) und 9.860.4 (GoBD). Prüfungen nach DORA richten sich nach deren Kapiteln II, IV und V."
+      }
+    ]
+  }
+}

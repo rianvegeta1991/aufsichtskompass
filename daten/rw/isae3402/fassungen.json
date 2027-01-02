@@ -11,6 +11,19 @@
         "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein IAASB, ISAE 3402 (ISAE 3402 – Assurance Reports on Controls at a Service Organization (IAASB))."
       },
       "hash": "63c73cefa718f23c6480d613f7717a8ae90c7c39b3f65941ae47f8aec51afc53",
+      "gueltig_bis": "2027-01-02T00:00:00Z",
+      "fundstellen": 4
+    },
+    {
+      "id": "2027-01-02",
+      "stand": "2027-01-02T00:00:00Z",
+      "abgerufen": "2027-01-02T13:45:08Z",
+      "quelle": {
+        "name": "Eigene Zusammenfassung (KI-erstellt, am 02.01.2027 am Standardtext im IAASB-Handbuch 2021 abgeglichen, fachlich geprüft) – Bezugsfassung: ISAE 3402 – Assurance Reports on Controls at a Service Organization (IAASB), Fassung im Handbuch 2021",
+        "url": "https://www.ifac.org/system/files/publications/files/IAASB-2021-Handbook-Volume-2.pdf",
+        "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein IAASB, Handbook 2021, Volume 2 (ISAE 3402) (ISAE 3402 – Assurance Reports on Controls at a Service Organization (IAASB), Fassung im Handbuch 2021)."
+      },
+      "hash": "6d88f1bce712a404ddd3e8d80d9c6b290f02d6a7163ac79842a2ec465853149f",
       "fundstellen": 4
     }
   ]

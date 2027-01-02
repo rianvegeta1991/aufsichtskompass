@@ -1,77 +1,262 @@
 {
   "regelwerk": "gdv-coc",
-  "bezugsfassung": "Verhaltensregeln für den Umgang mit personenbezogenen Daten durch die deutsche Versicherungswirtschaft (Code of Conduct), nach der Datenschutz-Grundverordnung überarbeitete Fassung",
-  "stand": "2026-10-01",
-  "herkunft": "KI-erstellt",
-  "geprueft": false,
-  "hinweis": "Überblick über die Regelungsfelder in eigenen Worten, nicht über den Wortlaut. Die Verhaltensregeln sind kein Rechtsetzungsakt, sondern eine Selbstverpflichtung der beigetretenen Unternehmen nach Artikel 40 DSGVO; sie treten nicht an die Stelle der DSGVO. Die Nummerierung K01 bis K12 ist eine eigene Ordnung dieser Anwendung und entspricht nicht der Gliederung des Dokuments. Fassung, Stand und Gliederung sind vor Verwendung gegen die veröffentlichte Fassung des Verbands abzugleichen; einzelne Regelungsfelder können dort anders geschnitten oder zwischenzeitlich geändert sein.",
+  "bezugsfassung": "Verhaltensregeln des GDV für die Versicherungswirtschaft nach Artikel 40 DSGVO (Code of Conduct), Stand 10.10.2025",
+  "stand": "2027-01-02",
+  "herkunft": "KI-erstellt, am 02.01.2027 vollständig an der vom GDV veröffentlichten Fassung abgeglichen",
+  "geprueft": true,
+  "hinweis": "Eigene Zusammenfassung in zwölf Regelungsfeldern; die Feldnummern K01 bis K12 sind eine eigene Ordnung, die Artikel der Verhaltensregeln stehen jeweils dabei. Alle Einträge wurden am 02.01.2027 am Text des GDV (Stand 10.10.2025) geprüft. Laut GDV hat die Berliner Beauftragte für Datenschutz und Informationsfreiheit die Regeln genehmigt; das genaue Genehmigungsdatum steht in der veröffentlichten Fassung nicht. „Nachweise“ und „Bezüge“ sind eigene Angaben.",
   "quelle": {
-    "name": "GDV, Verhaltensregeln für den Umgang mit personenbezogenen Daten (Code of Conduct)",
-    "url": "https://www.gdv.de/"
+    "name": "GDV, Verhaltensregeln Datenschutz",
+    "url": "https://www.gdv.de/gdv/service/datenschutzkodex"
   },
   "gruppen": [
-    { "kennung": "COC", "titel": "Regelungsfelder der Verhaltensregeln" }
+    {
+      "kennung": "COC",
+      "titel": "Regelungsfelder der Verhaltensregeln"
+    }
   ],
   "eintraege": [
-    { "kennung": "K01", "titel": "Geltung und Bindungswirkung", "gruppe": "COC", "pfad": "k/01",
-      "zweck": "Die Verhaltensregeln binden die Unternehmen, die ihnen beigetreten sind. Sie konkretisieren die Datenschutz-Grundverordnung für die besonderen Verarbeitungslagen der Versicherungswirtschaft und entfalten keine eigene gesetzliche Wirkung.",
-      "anforderungen": ["Beitritt dokumentieren und innerbetrieblich bekannt machen", "Verhältnis zu DSGVO und BDSG klarstellen: die Regeln konkretisieren, sie ersetzen nicht", "Einhaltung als Selbstverpflichtung nachweisen können"],
-      "nachweise": ["Beitrittserklärung", "Innerbetriebliche Datenschutzrichtlinie mit Bezug auf die Verhaltensregeln"],
-      "bezuege": ["Artikel 40 und 41 DSGVO regeln Verhaltensregeln und ihre Überwachung."] },
-    { "kennung": "K02", "titel": "Grundsätze der Verarbeitung", "gruppe": "COC", "pfad": "k/02",
-      "zweck": "Zweckbindung, Erforderlichkeit, Richtigkeit, Speicherbegrenzung und Rechenschaft werden für das Versicherungsgeschäft ausbuchstabiert – von der Antragsaufnahme bis zur Beendigung des Vertrags.",
-      "anforderungen": ["Zwecke je Verarbeitung festlegen und dokumentieren", "Rechtsgrundlage je Zweck bestimmen", "Datenbestand auf das Erforderliche begrenzen"],
-      "nachweise": ["Verzeichnis der Verarbeitungstätigkeiten", "Löschkonzept"],
-      "bezuege": ["Artikel 5 und 6 DSGVO; § 26 BDSG ergänzt für das Beschäftigungsverhältnis."] },
-    { "kennung": "K03", "titel": "Information der Betroffenen", "gruppe": "COC", "pfad": "k/03",
-      "zweck": "Antragstellende, Versicherte und weitere Betroffene sind verständlich darüber zu unterrichten, welche Daten zu welchen Zwecken verarbeitet und an wen sie weitergegeben werden.",
-      "anforderungen": ["Informationen zum Zeitpunkt der Erhebung bereitstellen", "Verständliche Sprache und erreichbare Form wählen", "Änderungen der Verarbeitung nachziehen"],
-      "nachweise": ["Datenschutzhinweise in den Antragsunterlagen", "Nachweis der Aktualisierung"],
-      "bezuege": ["Artikel 13 und 14 DSGVO."] },
-    { "kennung": "K04", "titel": "Einwilligung", "gruppe": "COC", "pfad": "k/04",
-      "zweck": "Wo die Verarbeitung auf eine Einwilligung gestützt wird, muss diese freiwillig, bestimmt, informiert und nachweisbar erteilt und jederzeit widerrufbar sein.",
-      "anforderungen": ["Einwilligungstexte auf Zweck und Umfang begrenzen", "Erteilung und Widerruf nachweisbar protokollieren", "Auf den Widerruf hinweisen und ihn umsetzen"],
-      "nachweise": ["Einwilligungstexte", "Protokoll der Erteilungen und Widerrufe"],
-      "bezuege": ["Artikel 6 Absatz 1 Buchstabe a und Artikel 7 DSGVO."] },
-    { "kennung": "K05", "titel": "Gesundheitsdaten und weitere besondere Kategorien", "gruppe": "COC", "pfad": "k/05",
-      "zweck": "Für Gesundheits- und andere besonders geschützte Daten gelten engere Voraussetzungen, eine engere Zweckbindung und besondere Vorkehrungen gegen unbefugte Kenntnisnahme im Unternehmen.",
-      "anforderungen": ["Verarbeitung auf die zulässigen Ausnahmetatbestände stützen", "Zugriff im Unternehmen eng begrenzen und protokollieren", "Weitergabe an Dritte nur in den vorgesehenen Fällen"],
-      "nachweise": ["Berechtigungskonzept mit besonderer Schutzklasse", "Zugriffsprotokolle", "Schulungsnachweise der betroffenen Bereiche"],
-      "bezuege": ["Artikel 9 DSGVO und § 22 BDSG; Artikel 32 DSGVO verlangt dem Risiko angemessene Maßnahmen, was bei diesen Daten ein höheres Maß bedeutet."] },
-    { "kennung": "K06", "titel": "Antrag, Vertrag und Leistungsfall", "gruppe": "COC", "pfad": "k/06",
-      "zweck": "Für Risikoprüfung, Vertragsverwaltung und Leistungsbearbeitung wird beschrieben, welche Daten erforderlich sind und wie weit Erhebungen bei Dritten reichen dürfen.",
-      "anforderungen": ["Erhebung auf den jeweiligen Bearbeitungsschritt begrenzen", "Erhebungen bei Dritten offenlegen und begründen", "Entscheidungen nachvollziehbar dokumentieren"],
-      "nachweise": ["Verfahrensbeschreibungen für Antrag und Leistung", "Dokumentation der Erhebungen bei Dritten"],
-      "bezuege": ["Artikel 6 Absatz 1 Buchstabe b DSGVO (Vertragserfüllung); bei vollautomatisierten Entscheidungen zusätzlich Artikel 22 DSGVO."] },
-    { "kennung": "K07", "titel": "Missbrauchsbekämpfung und branchenbezogene Auskunftssysteme", "gruppe": "COC", "pfad": "k/07",
-      "zweck": "Die Aufklärung und Verhinderung von Versicherungsmissbrauch wird an feste Voraussetzungen gebunden, ebenso die Beteiligung an branchenbezogenen Hinweis- und Auskunftssystemen.",
-      "anforderungen": ["Voraussetzungen für eine Einmeldung festlegen und prüfen", "Betroffene über Einmeldungen unterrichten", "Speicherdauer begrenzen und Einträge überprüfen"],
-      "nachweise": ["Verfahrensanweisung zur Missbrauchsbekämpfung", "Protokoll der Einmeldungen und Unterrichtungen"],
-      "bezuege": ["Artikel 6 Absatz 1 Buchstabe f DSGVO (berechtigtes Interesse) mit Abwägung; Artikel 14 DSGVO für die Unterrichtung."] },
-    { "kennung": "K08", "titel": "Weitergabe an Vermittler, Rückversicherer und Unternehmensgruppe", "gruppe": "COC", "pfad": "k/08",
-      "zweck": "Für die Weitergabe von Daten an Vermittler, Mit- und Rückversicherer sowie innerhalb einer Unternehmensgruppe werden Zweck und Umfang eingegrenzt.",
-      "anforderungen": ["Empfängerkategorien und Zwecke festlegen", "Weitergabe auf das Erforderliche begrenzen", "Empfänger vertraglich binden"],
-      "nachweise": ["Übersicht der Empfängerkategorien", "Vereinbarungen mit Vermittlern und Rückversicherern"],
-      "bezuege": ["Artikel 13 Absatz 1 Buchstabe e DSGVO verlangt die Angabe der Empfänger; ein Konzernprivileg kennt die DSGVO nicht."] },
-    { "kennung": "K09", "titel": "Auftragsverarbeitung und Dienstleister", "gruppe": "COC", "pfad": "k/09",
-      "zweck": "Wer Daten im Auftrag verarbeitet, ist auszuwählen, vertraglich zu binden und zu überwachen; die Verantwortung bleibt beim Versicherungsunternehmen.",
-      "anforderungen": ["Eignung vor Beauftragung prüfen", "Vertrag mit den vorgeschriebenen Inhalten schließen", "Einhaltung überwachen und dokumentieren"],
-      "nachweise": ["Verträge zur Auftragsverarbeitung", "Verzeichnis der Auftragsverarbeiter", "Überwachungsnachweise"],
-      "bezuege": ["Artikel 28 DSGVO; für IKT-Dienstleistungen treten die Pflichten der Artikel 28 bis 30 DORA hinzu, einschließlich Informationsregister und Ausstiegsstrategie."] },
-    { "kennung": "K10", "titel": "Rechte der Betroffenen und Beschwerdeweg", "gruppe": "COC", "pfad": "k/10",
-      "zweck": "Auskunft, Berichtigung, Löschung, Einschränkung, Übertragbarkeit und Widerspruch sind in festgelegten Verfahren und Fristen zu bearbeiten; zusätzlich steht ein Beschwerdeweg offen.",
-      "anforderungen": ["Verfahren und Fristen je Recht festlegen", "Identität der Anfragenden prüfen", "Beschwerdestelle benennen und erreichbar halten"],
-      "nachweise": ["Verfahrensanweisung Betroffenenrechte", "Auswertung der Bearbeitungsfristen", "Beschwerdeverzeichnis"],
-      "bezuege": ["Artikel 15 bis 22 DSGVO; Artikel 12 Absatz 3 DSGVO setzt die Monatsfrist."] },
-    { "kennung": "K11", "titel": "Datensicherheit, Aufbewahrung und Löschung", "gruppe": "COC", "pfad": "k/11",
-      "zweck": "Technische und organisatorische Maßnahmen, Aufbewahrungsfristen und Löschregeln werden für die Versicherungswirtschaft eingeordnet – einschließlich des Gleichlaufs mit handels- und steuerrechtlichen Pflichten.",
-      "anforderungen": ["Maßnahmen am Risiko ausrichten und überprüfen", "Aufbewahrungsfristen je Datenart festlegen", "Löschung nach Fristende durchführen und nachweisen"],
-      "nachweise": ["Maßnahmenverzeichnis", "Löschkonzept mit Fristen je Datenart", "Löschprotokolle"],
-      "bezuege": ["Artikel 32 DSGVO; die Fristen folgen unter anderem § 257 HGB und § 147 AO, die Informationssicherheit zusätzlich Artikel 9 DORA."] },
-    { "kennung": "K12", "titel": "Überwachung der Einhaltung", "gruppe": "COC", "pfad": "k/12",
-      "zweck": "Die Einhaltung der Verhaltensregeln wird innerbetrieblich und durch eine überwachende Stelle kontrolliert; Verstöße haben Folgen bis zum Ausschluss aus den Verhaltensregeln.",
-      "anforderungen": ["Datenschutzbeauftragte Person bestellen und einbinden", "Einhaltung regelmäßig überprüfen", "Verstöße bewerten, abstellen und melden"],
-      "nachweise": ["Bestellungsurkunde und Berichte der datenschutzbeauftragten Person", "Prüfberichte", "Verzeichnis der Datenschutzverstöße"],
-      "bezuege": ["Artikel 37 bis 39 DSGVO zur datenschutzbeauftragten Person, Artikel 41 DSGVO zur Überwachung von Verhaltensregeln, Artikel 33 DSGVO zur Meldung von Verletzungen."] }
+    {
+      "kennung": "K01",
+      "titel": "Geltung und Bindungswirkung",
+      "gruppe": "COC",
+      "pfad": "k/01",
+      "zweck": "Die Verhaltensregeln gelten für die Verarbeitung personenbezogener Daten im Versicherungsgeschäft (Artikel 1) und verpflichten die Unternehmen, die ihnen beigetreten sind (Artikel 30). Sie konkretisieren die Datenschutz-Grundverordnung, sind von der Datenschutzaufsicht genehmigt und ersetzen den Kodex vom 1. August 2018.",
+      "anforderungen": [
+        "Beitritt gegenüber dem GDV erklären; er wird in einer Liste veröffentlicht",
+        "Bestandskunden über den Beitritt im Internet und spätestens mit der nächsten Vertragspost informieren",
+        "Wirksam ist immer die jeweils gültige Fassung; eine Rücknahme des Beitritts ist jederzeit möglich",
+        "Die Regeln werden spätestens alle fünf Jahre evaluiert (Artikel 31)"
+      ],
+      "nachweise": [
+        "Beitrittserklärung und Eintrag in der Beitrittsliste",
+        "Innerbetriebliche Datenschutzrichtlinie mit Bezug auf die Verhaltensregeln"
+      ],
+      "bezuege": [
+        "Artikel 40 und 41 DSGVO regeln Verhaltensregeln, ihre Genehmigung und ihre Überwachung. Der Beitritt ist freiwillig."
+      ]
+    },
+    {
+      "kennung": "K02",
+      "titel": "Grundsätze der Verarbeitung",
+      "gruppe": "COC",
+      "pfad": "k/02",
+      "zweck": "Daten werden für die Zwecke des Versicherungsgeschäfts verarbeitet, soweit es für Begründung, Durchführung und Beendigung von Versicherungsverhältnissen erforderlich ist (Artikel 2).",
+      "anforderungen": [
+        "Zwecke je Verarbeitung festlegen und dokumentieren",
+        "Rechtsgrundlage je Zweck bestimmen",
+        "Datenbestand auf das Erforderliche begrenzen"
+      ],
+      "nachweise": [
+        "Verzeichnis der Verarbeitungstätigkeiten",
+        "Löschkonzept"
+      ],
+      "bezuege": [
+        "Artikel 5 und 6 DSGVO. Die Verarbeitung von Beschäftigtendaten ist nicht Gegenstand der Verhaltensregeln."
+      ]
+    },
+    {
+      "kennung": "K03",
+      "titel": "Information der Betroffenen",
+      "gruppe": "COC",
+      "pfad": "k/03",
+      "zweck": "Texte für Betroffene sind verständlich, klar und leicht zugänglich (Artikel 4). Erhoben wird in der Regel bei den Betroffenen selbst; sie werden dabei über die Verarbeitung informiert (Artikel 7), bei Erhebung über Dritte nachträglich (Artikel 8).",
+      "anforderungen": [
+        "Informationen bei der Erhebung bereitstellen",
+        "Bei Erhebung über Dritte in angemessener Frist informieren, längstens innerhalb eines Monats",
+        "Bekanntzugebende Angaben im Internet veröffentlichen und auf Anfrage in Textform zusenden",
+        "Bei einer Datenschutzverletzung mit voraussichtlich hohem Risiko die Betroffenen benachrichtigen"
+      ],
+      "nachweise": [
+        "Datenschutzhinweise in den Antragsunterlagen",
+        "Nachweis der Aktualisierung"
+      ],
+      "bezuege": [
+        "Artikel 12 bis 14 und 34 DSGVO."
+      ]
+    },
+    {
+      "kennung": "K04",
+      "titel": "Einwilligung",
+      "gruppe": "COC",
+      "pfad": "k/04",
+      "zweck": "Stützt sich eine Verarbeitung auf Einwilligung oder Schweigepflichtentbindung, müssen diese freiwillig, informiert, unmissverständlich und nicht widerrufen sein (Artikel 5). Werbung ist nur mit Einwilligung oder nach Interessenabwägung zulässig, der Direktwerbung kann widersprochen werden (Artikel 18); für Marktumfragen gilt Artikel 19.",
+      "anforderungen": [
+        "Zur Verarbeitung von Gesundheitsdaten muss die Einwilligung ausdrücklich und für festgelegte Zwecke abgegeben sein",
+        "Einwilligungen sind auch elektronisch oder mündlich möglich; der Inhalt muss nachweisbar sein, mündliche werden in Textform bestätigt",
+        "Minderjährige können bei Einsichtsfähigkeit selbst einwilligen, in der Regel ab 16 Jahren",
+        "Auf den jederzeit möglichen Widerruf und seine Folgen hinweisen"
+      ],
+      "nachweise": [
+        "Einwilligungstexte",
+        "Protokoll der Erteilungen und Widerrufe"
+      ],
+      "bezuege": [
+        "Artikel 6 Absatz 1 Buchstabe a und Artikel 7 DSGVO; § 7 UWG für Werbung."
+      ]
+    },
+    {
+      "kennung": "K05",
+      "titel": "Gesundheitsdaten und weitere besondere Kategorien",
+      "gruppe": "COC",
+      "pfad": "k/05",
+      "zweck": "Gesundheitsdaten und andere besondere Kategorien werden nur auf gesetzlicher Grundlage oder mit Einwilligung verarbeitet, bei Bedarf zusammen mit einer Schweigepflichtentbindung (Artikel 6).",
+      "anforderungen": [
+        "Gesetzliche Grundlage oder Einwilligung je Fall bestimmen, etwa Geltendmachung oder Abwehr von Rechtsansprüchen",
+        "Gesundheitsdaten bei Ärzten und anderen Dritten nur unter den Voraussetzungen des § 213 VVG erheben",
+        "Zugriff im Unternehmen eng begrenzen"
+      ],
+      "nachweise": [
+        "Berechtigungskonzept mit besonderer Schutzklasse",
+        "Zugriffsprotokolle",
+        "Schulungsnachweise der betroffenen Bereiche"
+      ],
+      "bezuege": [
+        "Artikel 9 DSGVO und § 213 VVG; Artikel 32 DSGVO verlangt dem Risiko angemessene Maßnahmen, was bei diesen Daten ein höheres Maß bedeutet."
+      ]
+    },
+    {
+      "kennung": "K06",
+      "titel": "Antrag, Vertrag und Leistungsfall",
+      "gruppe": "COC",
+      "pfad": "k/06",
+      "zweck": "Für Antrag, Vertrag und Leistungsfall wird beschrieben, welche Daten bei wem erhoben werden dürfen (Artikel 7, 8 und 15) und wie Statistik, Tarifierung, Scoring, Bonitätsdaten und automatisierte Entscheidungen einzuordnen sind (Artikel 10 bis 13).",
+      "anforderungen": [
+        "Daten grundsätzlich bei den Betroffenen erheben, bei Dritten nur in den vorgesehenen Fällen",
+        "Scoring und Bonitätsabfragen nur nach den gesetzlichen Regeln",
+        "Automatisierte Einzelentscheidungen nur, wenn zulässig; Betroffene darüber informieren und eine Prüfung durch einen Menschen ermöglichen"
+      ],
+      "nachweise": [
+        "Verfahrensbeschreibungen für Antrag und Leistung",
+        "Dokumentation der Erhebungen bei Dritten"
+      ],
+      "bezuege": [
+        "Artikel 6 Absatz 1 Buchstabe b DSGVO (Vertragserfüllung); bei vollautomatisierten Entscheidungen zusätzlich Artikel 22 DSGVO."
+      ]
+    },
+    {
+      "kennung": "K07",
+      "titel": "Missbrauchsbekämpfung und branchenbezogene Auskunftssysteme",
+      "gruppe": "COC",
+      "pfad": "k/07",
+      "zweck": "Das Hinweis- und Informationssystem (HIS) der Versicherungswirtschaft dient der Risikobeurteilung, der Sachverhaltsaufklärung und der Betrugsbekämpfung; Zugriff und Speicherdauer sind begrenzt (Artikel 14). Artikel 15 regelt die Aufklärung von Widersprüchlichkeiten.",
+      "anforderungen": [
+        "Getrennte Datenbestände für Antrag und Leistung, Zugriff nach Sparte und Aufgabe getrennt",
+        "Vor einer Einmeldung Interessen abwägen und dies dokumentieren; Gesundheitsdaten werden nicht gemeldet",
+        "Ein Treffer ist nur ein Hinweis, nie die alleinige Entscheidungsgrundlage",
+        "Über die Nutzung des HIS bei Vertragsschluss und über Einmeldungen informieren",
+        "Löschung spätestens am Ende des vierten Jahres; bei erneuter Meldung und in bestimmten Fällen der Lebensversicherung höchstens zehn Jahre; bei nicht zustande gekommenem Vertrag drei Jahre"
+      ],
+      "nachweise": [
+        "Verfahrensanweisung zur Missbrauchsbekämpfung",
+        "Protokoll der Einmeldungen und Unterrichtungen"
+      ],
+      "bezuege": [
+        "Artikel 6 Absatz 1 Buchstabe f DSGVO (berechtigtes Interesse) mit Abwägung; Artikel 14 DSGVO für die Unterrichtung."
+      ]
+    },
+    {
+      "kennung": "K08",
+      "titel": "Weitergabe in der Gruppe, an andere Versicherer, Rückversicherer und Vermittler",
+      "gruppe": "COC",
+      "pfad": "k/08",
+      "zweck": "Für gemeinsame Stammdaten in der Unternehmensgruppe (Artikel 9), den Austausch mit anderen Versicherern (Artikel 16), die Weitergabe an Rückversicherer (Artikel 17) und an selbstständige Vermittler (Artikel 20) werden Zweck und Umfang eingegrenzt.",
+      "anforderungen": [
+        "Gemeinsam nutzbare Stammdaten nur mit passenden technischen und organisatorischen Maßnahmen, etwa Berechtigungskonzepten",
+        "Rückversicherer erhalten Daten anonymisiert oder möglichst früh ohne Personenbezug; personenbezogen nur, soweit erforderlich",
+        "Vermittler erhalten nur, was sie für Antrag, Vertrag oder Betreuung brauchen",
+        "Vor einem Wechsel des Versicherungsvertreters mindestens zwei Wochen vorher informieren und auf das Widerspruchsrecht hinweisen"
+      ],
+      "nachweise": [
+        "Übersicht der Empfängerkategorien",
+        "Vereinbarungen mit Vermittlern und Rückversicherern"
+      ],
+      "bezuege": [
+        "Artikel 13 Absatz 1 Buchstabe e DSGVO verlangt die Angabe der Empfänger; ein Konzernprivileg kennt die DSGVO nicht."
+      ]
+    },
+    {
+      "kennung": "K09",
+      "titel": "Auftragsverarbeitung, Dienstleister und gemeinsame Verantwortung",
+      "gruppe": "COC",
+      "pfad": "k/09",
+      "zweck": "Die Regeln unterscheiden Auftragsverarbeitung (Artikel 21), eigenverantwortlich tätige Dienstleister (Artikel 22) und gemeinsam Verantwortliche in einer Gruppe (Artikel 22a).",
+      "anforderungen": [
+        "Aktuelle Liste der Auftragsverarbeiter und Dienstleister führen und in geeigneter Form bekannt geben",
+        "Datenschutzbeauftragte an den Vertragsklauseln beteiligen",
+        "Übermittlung an eigenverantwortliche Dienstleister nur nach den Voraussetzungen des Artikels 22",
+        "Bei gemeinsamer Verantwortung Zwecke, Beteiligte und Ansprechpartner offenlegen"
+      ],
+      "nachweise": [
+        "Verträge zur Auftragsverarbeitung",
+        "Verzeichnis der Auftragsverarbeiter",
+        "Überwachungsnachweise"
+      ],
+      "bezuege": [
+        "Artikel 26 und 28 DSGVO; für IKT-Dienstleistungen treten die Pflichten der Artikel 28 bis 30 DORA hinzu, einschließlich Informationsregister und Ausstiegsstrategie."
+      ]
+    },
+    {
+      "kennung": "K10",
+      "titel": "Rechte der Betroffenen und Beschwerdeweg",
+      "gruppe": "COC",
+      "pfad": "k/10",
+      "zweck": "Auskunft (Artikel 23), Datenübertragbarkeit (Artikel 24), Löschung (Artikel 25) und der Umgang mit Beschwerden (Artikel 29) sind geregelt.",
+      "anforderungen": [
+        "Auskunft bei großen Datenmengen gestuft möglich: Das Unternehmen darf um Präzisierung bitten",
+        "Identität der Anfragenden prüfen",
+        "Beschwerden unverzüglich beantworten, spätestens innerhalb eines Monats, oder einen Zwischenbescheid geben"
+      ],
+      "nachweise": [
+        "Verfahrensanweisung Betroffenenrechte",
+        "Auswertung der Bearbeitungsfristen",
+        "Beschwerdeverzeichnis"
+      ],
+      "bezuege": [
+        "Artikel 15 bis 22 DSGVO; Artikel 12 Absatz 3 DSGVO setzt die Monatsfrist."
+      ]
+    },
+    {
+      "kennung": "K11",
+      "titel": "Datensicherheit, Aufbewahrung und Löschung",
+      "gruppe": "COC",
+      "pfad": "k/11",
+      "zweck": "Technische und organisatorische Maßnahmen richten sich nach Risiko und Stand der Technik (Artikel 3); der Datenbestand wird regelmäßig auf Löschung geprüft (Artikel 25), und bei voraussichtlich hohem Risiko ist eine Datenschutz-Folgenabschätzung nötig (Artikel 27).",
+      "anforderungen": [
+        "Maßnahmen am Risiko ausrichten und überprüfen",
+        "Datenbestand mindestens einmal jährlich auf Löschung prüfen, auf Verlangen unverzüglich",
+        "Keine Löschung, soweit Aufbewahrungspflichten oder Rechtsansprüche entgegenstehen",
+        "Schwellwertanalyse durchführen und bei hohem Risiko eine Datenschutz-Folgenabschätzung vornehmen"
+      ],
+      "nachweise": [
+        "Maßnahmenverzeichnis",
+        "Löschkonzept mit Fristen je Datenart",
+        "Löschprotokolle"
+      ],
+      "bezuege": [
+        "Artikel 17, 32 und 35 DSGVO; die Fristen folgen unter anderem § 257 HGB und § 147 AO, die Informationssicherheit zusätzlich Artikel 9 DORA."
+      ]
+    },
+    {
+      "kennung": "K12",
+      "titel": "Überwachung der Einhaltung",
+      "gruppe": "COC",
+      "pfad": "k/12",
+      "zweck": "Im Unternehmen überwachen Datenschutzbeauftragte die Einhaltung (Artikel 28), von außen eine akkreditierte Überwachungsstelle (Artikel 29a bis 29k). Ihre Maßnahmen reichen stufenweise bis zum Ausschluss von den Verhaltensregeln.",
+      "anforderungen": [
+        "Beschäftigte zur Vertraulichkeit verpflichten (Artikel 26)",
+        "Datenschutzbeauftragte benennen; sie überwachen weisungsunabhängig",
+        "Die Überwachungsstelle prüft vor dem Beitritt, ob das Unternehmen die Regeln anwenden kann, und jährlich eine Stichprobe der beigetretenen Unternehmen",
+        "Bei Anfragen und Prüfungen der Überwachungsstelle mitwirken"
+      ],
+      "nachweise": [
+        "Bestellungsurkunde und Berichte der datenschutzbeauftragten Person",
+        "Prüfberichte",
+        "Verzeichnis der Datenschutzverstöße"
+      ],
+      "bezuege": [
+        "Artikel 37 bis 39 DSGVO zu Datenschutzbeauftragten, Artikel 41 DSGVO zur Überwachungsstelle. Diese Aufgabe nimmt laut GDV die SCOPE Germany Monitoring UG wahr."
+      ]
+    }
   ]
 }

@@ -1,102 +1,360 @@
 {
   "regelwerk": "csa-ccm",
-  "bezugsfassung": "Cloud Controls Matrix v4.x",
-  "stand": "2026-10-01",
-  "herkunft": "KI-erstellt",
-  "geprueft": false,
-  "hinweis": "Überblick über die Domänen in eigenen Worten. Die Control-Texte der CSA werden nicht wiedergegeben; die von der CSA veröffentlichten Mappings dürfen nur im Rahmen ihrer Nutzungsbedingungen verwendet werden – das ist vor einer Übernahme zu prüfen. Kennungen und Domänennamen sind gegen die Matrix abzugleichen.",
+  "bezugsfassung": "Cloud Controls Matrix v4.1 (Stand 4.1.1 vom 1. Oktober 2026): 17 Domänen, 207 Controls",
+  "stand": "2027-01-02",
+  "herkunft": "KI-erstellt, am 02.01.2027 an der Matrix v4.1.1 der CSA abgeglichen",
+  "geprueft": true,
+  "hinweis": "Überblick über die 17 Domänen in eigenen Worten; die Control-Texte der CSA und ihre Mappings werden nicht wiedergegeben. Alle Einträge wurden am 02.01.2027 an der Matrix v4.1.1 geprüft, die die CSA ohne Anmeldung bereitstellt. Die Vorgängerfassungen 4.0.x zieht die CSA im Dezember 2027 zurück. „Nachweise“ und „Bezüge“ sind eigene Angaben.",
   "quelle": {
-    "name": "Cloud Security Alliance, Cloud Controls Matrix",
-    "url": "https://cloudsecurityalliance.org/research/cloud-controls-matrix"
+    "name": "Cloud Security Alliance, Cloud Controls Matrix v4.1",
+    "url": "https://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4-1"
   },
   "gruppen": [
-    { "kennung": "CCM", "titel": "Domänen der Cloud Controls Matrix" }
+    {
+      "kennung": "CCM",
+      "titel": "Domänen der Cloud Controls Matrix"
+    }
   ],
   "eintraege": [
-    { "kennung": "A&A", "titel": "Audit und Prüfungssicherheit", "gruppe": "CCM", "pfad": "d/aa",
-      "zweck": "Planung, Durchführung und Nachverfolgung von Prüfungen in der Cloud-Umgebung – einschließlich der Frage, welche Nachweise der Anbieter liefert und welche der Kunde selbst erbringen muss.",
-      "anforderungen": ["Prüfplanung und unabhängige Prüfungen vorsehen", "Prüfrechte gegenüber dem Anbieter sichern", "Feststellungen nachverfolgen"],
-      "nachweise": ["Prüfpläne", "Berichte des Anbieters nach ISAE 3402 oder IDW PS 951"],
-      "bezuege": ["Artikel 30 DORA verlangt uneingeschränkte Zugangs-, Inspektions- und Prüfungsrechte."] },
-    { "kennung": "AIS", "titel": "Anwendungs- und Schnittstellensicherheit", "gruppe": "CCM", "pfad": "d/ais",
-      "zweck": "Sichere Entwicklung, Absicherung von Schnittstellen und Prüfung von Anwendungen, die in oder mit der Cloud betrieben werden.",
-      "anforderungen": ["Sicherheitsanforderungen im Entwicklungsprozess verankern", "Schnittstellen absichern und dokumentieren", "Anwendungen vor Freigabe prüfen"],
-      "nachweise": ["Entwicklungsrichtlinie", "Schnittstellendokumentation", "Testberichte"],
-      "bezuege": [] },
-    { "kennung": "BCR", "titel": "Geschäftsfortführung und operative Resilienz", "gruppe": "CCM", "pfad": "d/bcr",
-      "zweck": "Fortführung des Betriebs bei Störungen: Pläne, Wiederanlaufziele, Tests und die Frage, was der Anbieter zusichert.",
-      "anforderungen": ["Wiederanlaufziele festlegen und mit dem Anbieter abgleichen", "Pläne erstellen und testen", "Abhängigkeiten von Anbietern berücksichtigen"],
-      "nachweise": ["Notfallpläne", "Testberichte", "Zusicherungen des Anbieters"],
-      "bezuege": ["Artikel 11 und 12 DORA verlangen Reaktions-, Wiederherstellungs- und Backup-Verfahren."] },
-    { "kennung": "CCC", "titel": "Änderungs- und Konfigurationsmanagement", "gruppe": "CCM", "pfad": "d/ccc",
-      "zweck": "Geordnete Änderungen und beherrschte Konfigurationen – beim Kunden wie beim Anbieter.",
-      "anforderungen": ["Änderungsverfahren festlegen", "Sollkonfigurationen definieren und überwachen", "Änderungen des Anbieters bewerten"],
-      "nachweise": ["Change-Verzeichnis", "Konfigurationsvorgaben"],
-      "bezuege": ["Vergleichbar mit A.8.32 ISO/IEC 27001 und Artikel 9 DORA."] },
-    { "kennung": "CEK", "titel": "Kryptografie, Verschlüsselung und Schlüsselverwaltung", "gruppe": "CCM", "pfad": "d/cek",
-      "zweck": "Verfahren, Schlüsselverwaltung und die entscheidende Frage, wer die Schlüssel hält.",
-      "anforderungen": ["Zugelassene Verfahren festlegen", "Schlüsselverwaltung über den Lebenszyklus regeln", "Verantwortung für Schlüssel eindeutig zuordnen"],
-      "nachweise": ["Kryptografierichtlinie", "Schlüsselverwaltungskonzept"],
-      "bezuege": ["Artikel 9 DORA verlangt Verschlüsselung ruhender und übertragener Daten."] },
-    { "kennung": "DCS", "titel": "Rechenzentrumssicherheit", "gruppe": "CCM", "pfad": "d/dcs",
-      "zweck": "Physische Sicherheit der Standorte, an denen die Daten tatsächlich liegen – einschließlich der Frage, wo das ist.",
-      "anforderungen": ["Standorte und Verarbeitungsorte kennen und vertraglich festhalten", "Physische Schutzmaßnahmen nachweisen lassen", "Zutrittsregelungen prüfen"],
-      "nachweise": ["Standortverzeichnis", "Zertifikate und Prüfberichte"],
-      "bezuege": ["Artikel 30 DORA verlangt die Angabe der Orte der Leistungserbringung und Datenverarbeitung."] },
-    { "kennung": "DSP", "titel": "Datensicherheit und Lebenszyklus personenbezogener Daten", "gruppe": "CCM", "pfad": "d/dsp",
-      "zweck": "Schutz der Daten über ihren gesamten Lebenszyklus, von der Klassifizierung bis zur Löschung.",
-      "anforderungen": ["Daten klassifizieren und Schutzmaßnahmen zuordnen", "Löschung und Rückgabe regeln", "Datenschutzanforderungen einbinden"],
-      "nachweise": ["Klassifizierungsschema", "Lösch- und Rückgabekonzept", "Auftragsverarbeitungsvertrag"],
-      "bezuege": ["Artikel 28 und 32 DSGVO sind hier mitzudenken."] },
-    { "kennung": "GRC", "titel": "Governance, Risikomanagement und Compliance", "gruppe": "CCM", "pfad": "d/grc",
-      "zweck": "Steuerung, Risikobehandlung und Nachweis der Einhaltung für Cloud-Nutzung.",
-      "anforderungen": ["Verantwortlichkeiten festlegen", "Cloud-Risiken im Risikomanagement führen", "Einhaltung regelmäßig nachweisen"],
-      "nachweise": ["Cloud-Richtlinie", "Risikoregister", "Nachweisdokumentation"],
-      "bezuege": ["Artikel 6 DORA verlangt die Einbettung in den IKT-Risikomanagementrahmen."] },
-    { "kennung": "HRS", "titel": "Personal", "gruppe": "CCM", "pfad": "d/hrs",
-      "zweck": "Anforderungen an Beschäftigte und Dienstleisterpersonal – von der Überprüfung bis zur Schulung.",
-      "anforderungen": ["Anforderungen an Personal vertraglich verankern", "Schulung und Sensibilisierung sicherstellen", "Austrittsprozesse regeln"],
-      "nachweise": ["Vertragsklauseln", "Schulungsnachweise"],
-      "bezuege": [] },
-    { "kennung": "IAM", "titel": "Identitäts- und Zugriffsmanagement", "gruppe": "CCM", "pfad": "d/iam",
-      "zweck": "Wer darf was in der Cloud-Umgebung – einschließlich der privilegierten Zugänge des Anbieters.",
-      "anforderungen": ["Rollen- und Rechtekonzept für Cloud-Dienste führen", "Starke Authentisierung erzwingen", "Zugriffe des Anbieters begrenzen und protokollieren"],
-      "nachweise": ["Berechtigungskonzept", "Protokollauswertungen", "Rezertifizierungen"],
-      "bezuege": ["Vergleichbar mit A.5.15 bis A.5.18 und A.8.2 ISO/IEC 27001."] },
-    { "kennung": "IPY", "titel": "Interoperabilität und Portabilität", "gruppe": "CCM", "pfad": "d/ipy",
-      "zweck": "Die Fähigkeit, Daten und Verarbeitung wieder herauszubekommen – technische Grundlage jeder Ausstiegsstrategie.",
-      "anforderungen": ["Exportformate und Schnittstellen vereinbaren", "Rückführung der Daten erproben", "Abhängigkeiten von anbieterspezifischen Diensten bewerten"],
-      "nachweise": ["Ausstiegskonzept", "Exporttests"],
-      "bezuege": ["Artikel 30 DORA verlangt Ausstiegsstrategien für kritische oder wichtige Funktionen."] },
-    { "kennung": "IVS", "titel": "Infrastruktur- und Virtualisierungssicherheit", "gruppe": "CCM", "pfad": "d/ivs",
-      "zweck": "Absicherung der geteilten Infrastruktur, Mandantentrennung und Netzsegmentierung.",
-      "anforderungen": ["Mandantentrennung nachweisen lassen", "Netzsegmentierung umsetzen", "Härtung der virtuellen Ressourcen sicherstellen"],
-      "nachweise": ["Architekturdokumentation", "Prüfberichte des Anbieters"],
-      "bezuege": [] },
-    { "kennung": "LOG", "titel": "Protokollierung und Überwachung", "gruppe": "CCM", "pfad": "d/log",
-      "zweck": "Welche Protokolle entstehen, wer sie sieht und wie lange sie verfügbar sind – in der Cloud keine Selbstverständlichkeit.",
-      "anforderungen": ["Verfügbare Protokolle und Aufbewahrung vertraglich klären", "Auswertung und Alarmierung einrichten", "Zugriff auf Protokolle sicherstellen"],
-      "nachweise": ["Protokollierungskonzept", "Vertragliche Zusagen zur Protokollbereitstellung"],
-      "bezuege": ["Artikel 10 DORA verlangt Mechanismen zur Erkennung ungewöhnlicher Aktivitäten."] },
-    { "kennung": "SEF", "titel": "Sicherheitsvorfälle, E-Discovery und Cloud-Forensik", "gruppe": "CCM", "pfad": "d/sef",
-      "zweck": "Zusammenarbeit im Vorfall: Meldewege zum Anbieter, Beweissicherung und Unterstützungspflichten.",
-      "anforderungen": ["Meldepflichten des Anbieters vertraglich festlegen", "Unterstützung bei Untersuchungen vereinbaren", "Forensische Möglichkeiten vorab klären"],
-      "nachweise": ["Vertragsklauseln zu Vorfällen", "Eskalationsplan"],
-      "bezuege": ["Artikel 30 DORA verlangt Vorgaben zur Unterstützung bei IKT-Vorfällen."] },
-    { "kennung": "STA", "titel": "Lieferkette, Transparenz und Rechenschaft", "gruppe": "CCM", "pfad": "d/sta",
-      "zweck": "Wer steht hinter dem Anbieter? Unterauftragnehmer, Verantwortungsteilung und Nachweispflichten.",
-      "anforderungen": ["Unterauftragnehmer offenlegen lassen", "Verantwortungsteilung dokumentieren", "Nachweise regelmäßig einfordern"],
-      "nachweise": ["Verantwortungsmatrix", "Verzeichnis der Unterauftragnehmer"],
-      "bezuege": ["Die Delegierte Verordnung (EU) 2025/532 regelt die Untervergabe bei kritischen oder wichtigen Funktionen."] },
-    { "kennung": "TVM", "titel": "Bedrohungs- und Schwachstellenmanagement", "gruppe": "CCM", "pfad": "d/tvm",
-      "zweck": "Erkennen und Beheben von Schwachstellen in geteilter Verantwortung.",
-      "anforderungen": ["Verantwortung für Schwachstellen je Ebene klären", "Behebungsfristen vereinbaren", "Meldungen des Anbieters auswerten"],
-      "nachweise": ["Verantwortungsmatrix", "Schwachstellenberichte"],
-      "bezuege": ["Vergleichbar mit A.8.8 ISO/IEC 27001."] },
-    { "kennung": "UEM", "titel": "Endgeräteverwaltung", "gruppe": "CCM", "pfad": "d/uem",
-      "zweck": "Absicherung der Geräte, über die auf Cloud-Dienste zugegriffen wird.",
-      "anforderungen": ["Geräteanforderungen für den Cloud-Zugriff festlegen", "Verwaltung und Härtung sicherstellen", "Zugriff nicht verwalteter Geräte begrenzen"],
-      "nachweise": ["Geräterichtlinie", "Verwaltungsberichte"],
-      "bezuege": ["Vergleichbar mit A.8.1 ISO/IEC 27001."] }
+    {
+      "kennung": "A&A",
+      "titel": "Audit und Prüfungssicherheit",
+      "gruppe": "CCM",
+      "pfad": "d/aa",
+      "zweck": "Unabhängige Prüfungen der Cloud-Umgebung planen, durchführen und nachverfolgen (6 Controls).",
+      "anforderungen": [
+        "Mindestens jährlich unabhängig prüfen, zusätzlich risikoorientiert und bei wesentlichen Änderungen",
+        "Einhaltung der einschlägigen Vorgaben prüfen",
+        "Prüfprozess festlegen und Feststellungen mit risikobasiertem Maßnahmenplan beheben"
+      ],
+      "nachweise": [
+        "Prüfpläne",
+        "Berichte des Anbieters nach ISAE 3402 oder IDW PS 951"
+      ],
+      "bezuege": [
+        "Artikel 30 Absatz 3 Buchstabe e DORA verlangt für kritische oder wichtige Funktionen uneingeschränkte Zugangs-, Inspektions- und Auditrechte; in der Matrix steht das Prüfrecht bei den Verträgen der Domäne STA."
+      ]
+    },
+    {
+      "kennung": "AIS",
+      "titel": "Anwendungs- und Schnittstellensicherheit",
+      "gruppe": "CCM",
+      "pfad": "d/ais",
+      "zweck": "Anwendungen und Programmierschnittstellen über den ganzen Entwicklungszyklus absichern (8 Controls).",
+      "anforderungen": [
+        "Grundanforderungen an die Anwendungssicherheit und einen sicheren Entwicklungsprozess festlegen",
+        "Vor Freigabe testen und kontrolliert ausrollen, möglichst automatisiert",
+        "Schwachstellen in Anwendungen beheben und Schnittstellen absichern"
+      ],
+      "nachweise": [
+        "Entwicklungsrichtlinie",
+        "Schnittstellendokumentation",
+        "Testberichte"
+      ],
+      "bezuege": []
+    },
+    {
+      "kennung": "BCR",
+      "titel": "Geschäftsfortführung und operative Resilienz",
+      "gruppe": "CCM",
+      "pfad": "d/bcr",
+      "zweck": "Betrieb bei Störungen und Katastrophen fortführen und wiederherstellen (11 Controls).",
+      "anforderungen": [
+        "Auswirkungen und Risiken von Unterbrechungen bestimmen und daraus Strategie und Pläne ableiten",
+        "Pläne mindestens jährlich oder bei wesentlichen Änderungen üben",
+        "Daten sichern und die Wiederherstellung überprüfen",
+        "Kritische Ausstattung redundant und räumlich getrennt vorhalten"
+      ],
+      "nachweise": [
+        "Notfallpläne",
+        "Testberichte",
+        "Zusicherungen des Anbieters"
+      ],
+      "bezuege": [
+        "Artikel 11 und 12 DORA verlangen Reaktions-, Wiederherstellungs- und Backup-Verfahren."
+      ]
+    },
+    {
+      "kennung": "CCC",
+      "titel": "Änderungs- und Konfigurationsmanagement",
+      "gruppe": "CCM",
+      "pfad": "d/ccc",
+      "zweck": "Änderungen und Konfigurationen geordnet steuern (9 Controls).",
+      "anforderungen": [
+        "Änderungen genehmigen, testen und dokumentieren; unbefugte Änderungen verhindern",
+        "Sollkonfigurationen festlegen und Abweichungen erkennen",
+        "Ausnahmen und Notfälle regeln, Rückfall auf den letzten guten Stand vorsehen",
+        "Änderungen mit Wirkung auf Kundenumgebungen nur nach ausdrücklicher Freigabe"
+      ],
+      "nachweise": [
+        "Change-Verzeichnis",
+        "Konfigurationsvorgaben"
+      ],
+      "bezuege": [
+        "Vergleichbar mit A.8.9 und A.8.32 ISO/IEC 27001, Artikel 9 Absatz 4 Buchstabe e DORA und Artikel 17 des RTS zum IKT-Risikomanagementrahmen."
+      ]
+    },
+    {
+      "kennung": "CEK",
+      "titel": "Kryptografie, Verschlüsselung und Schlüsselverwaltung",
+      "gruppe": "CCM",
+      "pfad": "d/cek",
+      "zweck": "Verschlüsselung und Schlüssel über ihren gesamten Lebenszyklus verwalten (21 Controls, die größte Domäne).",
+      "anforderungen": [
+        "Daten bei Speicherung und Übertragung, wo möglich auch bei der Verarbeitung, mit anerkannten Verfahren schützen",
+        "Schlüssel von der Erzeugung bis zur Vernichtung verwalten und inventarisieren",
+        "Kunden die Verwaltung eigener Schlüssel ermöglichen",
+        "Verschlüsselung und Schlüsselverwaltung mindestens jährlich prüfen"
+      ],
+      "nachweise": [
+        "Kryptografierichtlinie",
+        "Schlüsselverwaltungskonzept"
+      ],
+      "bezuege": [
+        "Artikel 6 und 7 des RTS zum IKT-Risikomanagementrahmen regeln Verschlüsselung und Schlüsselverwaltung; Grundlage ist Artikel 9 Absatz 2 und 4 DORA."
+      ]
+    },
+    {
+      "kennung": "DCS",
+      "titel": "Rechenzentrumssicherheit",
+      "gruppe": "CCM",
+      "pfad": "d/dcs",
+      "zweck": "Physische Sicherheit und Betrieb der Rechenzentren (18 Controls).",
+      "anforderungen": [
+        "Sicherheitsbereiche abgrenzen, Zutritt beschränken, protokollieren und überwachen",
+        "Werte klassifizieren und katalogisieren, Transport und Entsorgung regeln",
+        "Klima, Versorgung und Verkabelung schützen und prüfen",
+        "Kennzahlen führen und den laufenden Betrieb absichern"
+      ],
+      "nachweise": [
+        "Standortverzeichnis",
+        "Zertifikate und Prüfberichte"
+      ],
+      "bezuege": [
+        "Artikel 30 Absatz 2 Buchstabe b DORA verlangt die Angabe der Standorte von Leistung und Datenverarbeitung; die Matrix behandelt den Datenstandort in der Domäne DSP."
+      ]
+    },
+    {
+      "kennung": "DSP",
+      "titel": "Datensicherheit und Datenschutz über den Lebenszyklus",
+      "gruppe": "CCM",
+      "pfad": "d/dsp",
+      "zweck": "Daten über ihren gesamten Lebenszyklus schützen, mit Schwerpunkt auf personenbezogenen und sensiblen Daten (19 Controls).",
+      "anforderungen": [
+        "Daten inventarisieren, klassifizieren, Datenflüsse und Verantwortliche dokumentieren",
+        "Datenschutz durch Technikgestaltung und Folgenabschätzung berücksichtigen",
+        "Betroffenenrechte, Zweckbindung, Unterauftragsverarbeitung und behördliche Auskunftsersuchen regeln",
+        "Aufbewahrung, Löschung, Produktionsdaten im Test und Datenstandorte steuern"
+      ],
+      "nachweise": [
+        "Klassifizierungsschema",
+        "Lösch- und Rückgabekonzept",
+        "Auftragsverarbeitungsvertrag"
+      ],
+      "bezuege": [
+        "Artikel 28 und 32 DSGVO sind hier mitzudenken."
+      ]
+    },
+    {
+      "kennung": "GRC",
+      "titel": "Governance, Risikomanagement und Compliance",
+      "gruppe": "CCM",
+      "pfad": "d/grc",
+      "zweck": "Steuerung, Risikomanagement und Einhaltung von Vorgaben (8 Controls).",
+      "anforderungen": [
+        "Steuerungsprogramm mit Rollen und Verantwortlichkeiten festlegen",
+        "Unternehmensweites Risikomanagement mit Rückhalt der Leitung führen",
+        "Richtlinien mindestens jährlich überprüfen, Ausnahmen genehmigen",
+        "Einschlägige rechtliche und vertragliche Anforderungen erfassen"
+      ],
+      "nachweise": [
+        "Cloud-Richtlinie",
+        "Risikoregister",
+        "Nachweisdokumentation"
+      ],
+      "bezuege": [
+        "Artikel 6 DORA verlangt die Einbettung in den IKT-Risikomanagementrahmen."
+      ]
+    },
+    {
+      "kennung": "HRS",
+      "titel": "Personal",
+      "gruppe": "CCM",
+      "pfad": "d/hrs",
+      "zweck": "Anforderungen an Beschäftigte und externes Personal von der Überprüfung bis zum Austritt (13 Controls).",
+      "anforderungen": [
+        "Hintergrundüberprüfung im Rahmen des geltenden Rechts",
+        "Nutzungsregeln, aufgeräumter Arbeitsplatz und Arbeiten aus der Ferne regeln",
+        "Pflichten und Vertraulichkeit vertraglich festhalten, bevor Zugriff gewährt wird",
+        "Schulen und sensibilisieren; Rückgabe und Austritt regeln"
+      ],
+      "nachweise": [
+        "Vertragsklauseln",
+        "Schulungsnachweise"
+      ],
+      "bezuege": []
+    },
+    {
+      "kennung": "IAM",
+      "titel": "Identitäts- und Zugriffsmanagement",
+      "gruppe": "CCM",
+      "pfad": "d/iam",
+      "zweck": "Identitäten und Zugriffe steuern, auch privilegierte (15 Controls).",
+      "anforderungen": [
+        "Identitäten inventarisieren und eindeutig zuordnen",
+        "Funktionstrennung und geringste Rechte umsetzen, Rechte zeitnah ändern und mindestens jährlich überprüfen",
+        "Privilegierte Rechte trennen und zeitlich begrenzen, Kunden bei risikoreichen Rollen beteiligen",
+        "Starke Authentisierung mit mehreren Faktoren, Zugangsdaten sicher verwalten"
+      ],
+      "nachweise": [
+        "Berechtigungskonzept",
+        "Protokollauswertungen",
+        "Rezertifizierungen"
+      ],
+      "bezuege": [
+        "Vergleichbar mit A.5.15 bis A.5.18 und A.8.2 ISO/IEC 27001."
+      ]
+    },
+    {
+      "kennung": "IPY",
+      "titel": "Interoperabilität und Portabilität",
+      "gruppe": "CCM",
+      "pfad": "d/ipy",
+      "zweck": "Daten und Anwendungen zwischen Diensten übertragen können – die technische Grundlage jeder Ausstiegsstrategie (4 Controls).",
+      "anforderungen": [
+        "Richtlinien zu Schnittstellen, Datenaustausch und Übertragbarkeit festlegen",
+        "Schnittstellen bereitstellen, über die Kunden ihre Daten abrufen können",
+        "Import und Export über sichere Protokolle",
+        "Vertraglich regeln, wie Kunden bei Vertragsende an ihre Daten kommen: Format, Dauer, Umfang, Löschung"
+      ],
+      "nachweise": [
+        "Ausstiegskonzept",
+        "Exporttests"
+      ],
+      "bezuege": [
+        "Artikel 28 Absatz 8 und Artikel 30 Absatz 3 Buchstabe f DORA verlangen Ausstiegsstrategien für kritische oder wichtige Funktionen."
+      ]
+    },
+    {
+      "kennung": "I&S",
+      "titel": "Infrastruktursicherheit",
+      "gruppe": "CCM",
+      "pfad": "d/ivs",
+      "zweck": "Infrastruktur, Virtualisierung und Netze absichern und Mandanten trennen (9 Controls). In Version 4.0 trug die Domäne die Kennung IVS.",
+      "anforderungen": [
+        "Kapazität planen und überwachen",
+        "Netzverbindungen beschränken, verschlüsseln und mindestens jährlich überprüfen",
+        "Betriebssysteme und Virtualisierung härten",
+        "Mandanten sowie Produktions- und Testumgebungen trennen",
+        "Angriffe auf das Netz abwehren und erkennen"
+      ],
+      "nachweise": [
+        "Architekturdokumentation",
+        "Prüfberichte des Anbieters"
+      ],
+      "bezuege": [
+        "Vergleichbar mit A.8.20 bis A.8.22 und A.8.31 ISO/IEC 27001 und Artikel 13 des RTS zum IKT-Risikomanagementrahmen."
+      ]
+    },
+    {
+      "kennung": "LOG",
+      "titel": "Protokollierung und Überwachung",
+      "gruppe": "CCM",
+      "pfad": "d/log",
+      "zweck": "Sicherheitsrelevante Ereignisse aufzeichnen, schützen und auswerten (14 Controls).",
+      "anforderungen": [
+        "Umfang der Protokollierung festlegen und mindestens jährlich überprüfen",
+        "Protokolle vor Änderung, Löschung und unbefugtem Zugriff schützen, Aufbewahrung regeln",
+        "Auffälligkeiten überwachen, melden und behandeln",
+        "Einheitliche Zeitquelle nutzen; auch Schlüsselverwendung und physischen Zutritt protokollieren"
+      ],
+      "nachweise": [
+        "Protokollierungskonzept",
+        "Vertragliche Zusagen zur Protokollbereitstellung"
+      ],
+      "bezuege": [
+        "Artikel 10 DORA verlangt Mechanismen zur Erkennung ungewöhnlicher Aktivitäten."
+      ]
+    },
+    {
+      "kennung": "SEF",
+      "titel": "Sicherheitsvorfälle, E-Discovery und Cloud-Forensik",
+      "gruppe": "CCM",
+      "pfad": "d/sef",
+      "zweck": "Vorfälle vorbereiten, behandeln und melden (10 Controls).",
+      "anforderungen": [
+        "Reaktionsplan mit Kommunikation an interne Stellen, Kunden und Lieferkette",
+        "Pläne in geplanten Abständen üben, Kennzahlen führen",
+        "Ereignisse einstufen und nach Schwere behandeln",
+        "Verletzungen nach Vertrag und Recht melden, Kontakte zu Behörden pflegen, Vorfälle auf Ursachen auswerten"
+      ],
+      "nachweise": [
+        "Vertragsklauseln zu Vorfällen",
+        "Eskalationsplan"
+      ],
+      "bezuege": [
+        "Artikel 30 Absatz 2 Buchstabe f DORA verlangt die Unterstützung durch den Dienstleister bei IKT-Vorfällen; Artikel 17 bis 19 DORA regeln Behandlung, Klassifizierung und Meldung."
+      ]
+    },
+    {
+      "kennung": "STA",
+      "titel": "Lieferkette, Transparenz und Rechenschaft",
+      "gruppe": "CCM",
+      "pfad": "d/sta",
+      "zweck": "Lieferkette und geteilte Verantwortung zwischen Anbieter und Kunde steuern (16 Controls).",
+      "anforderungen": [
+        "Verantwortungsteilung für jedes Control festlegen, dokumentieren und an Kunden weitergeben",
+        "Verzeichnis der Lieferbeziehungen und Stückliste der Dienste führen",
+        "Mindestinhalte der Verträge: Sicherheit, Änderungen, Vorfälle, Prüfrecht, Beendigung, Datenschutz",
+        "Lieferkette regelmäßig und risikobasiert bewerten"
+      ],
+      "nachweise": [
+        "Verantwortungsmatrix",
+        "Verzeichnis der Unterauftragnehmer"
+      ],
+      "bezuege": [
+        "Die Delegierte Verordnung (EU) 2025/532 regelt die Untervergabe bei kritischen oder wichtigen Funktionen."
+      ]
+    },
+    {
+      "kennung": "TVM",
+      "titel": "Bedrohungs- und Schwachstellenmanagement",
+      "gruppe": "CCM",
+      "pfad": "d/tvm",
+      "zweck": "Bedrohungen und Schwachstellen erkennen, bewerten und beheben (12 Controls).",
+      "anforderungen": [
+        "Schwachstellen mindestens monatlich ermitteln, Erkennungswerkzeuge mindestens wöchentlich aktualisieren",
+        "Behebung und Abwehr risikobasiert priorisieren",
+        "Fremdbibliotheken überwachen und Penetrationstests durch unabhängige Dritte durchführen",
+        "Bedrohungen analysieren; Kennzahlen und Behebungsstand berichten"
+      ],
+      "nachweise": [
+        "Schwachstellenberichte",
+        "Berichte zu Penetrationstests"
+      ],
+      "bezuege": [
+        "Vergleichbar mit A.8.8 ISO/IEC 27001."
+      ]
+    },
+    {
+      "kennung": "UEM",
+      "titel": "Endgeräteverwaltung",
+      "gruppe": "CCM",
+      "pfad": "d/uem",
+      "zweck": "Endgeräte verwalten, mit denen auf Unternehmensdaten zugegriffen wird (14 Controls).",
+      "anforderungen": [
+        "Endgeräte inventarisieren, Anwendungen und Dienste freigeben",
+        "Bildschirmsperre, Verschlüsselung, Schadsoftwareschutz und Firewall durchsetzen",
+        "Ortung und Fernlöschung ermöglichen, soweit rechtlich zulässig",
+        "Auch Endgeräte Dritter absichern"
+      ],
+      "nachweise": [
+        "Geräterichtlinie",
+        "Verwaltungsberichte"
+      ],
+      "bezuege": [
+        "Vergleichbar mit A.8.1 ISO/IEC 27001."
+      ]
+    }
   ]
 }

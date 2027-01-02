@@ -11,6 +11,19 @@
         "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein Cloud Security Alliance, Cloud Controls Matrix (Cloud Controls Matrix v4.x)."
       },
       "hash": "2506e1954441731f29bf4208b452b1b4382afb6d5f7962ea55cd4312d0820e64",
+      "gueltig_bis": "2027-01-02T00:00:00Z",
+      "fundstellen": 17
+    },
+    {
+      "id": "2027-01-02",
+      "stand": "2027-01-02T00:00:00Z",
+      "abgerufen": "2027-01-02T13:45:20Z",
+      "quelle": {
+        "name": "Eigene Zusammenfassung (KI-erstellt, am 02.01.2027 an der Matrix v4.1.1 der CSA abgeglichen, fachlich geprüft) – Bezugsfassung: Cloud Controls Matrix v4.1 (Stand 4.1.1 vom 1. Oktober 2026): 17 Domänen, 207 Controls",
+        "url": "https://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4-1",
+        "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein Cloud Security Alliance, Cloud Controls Matrix v4.1 (Cloud Controls Matrix v4.1 (Stand 4.1.1 vom 1. Oktober 2026): 17 Domänen, 207 Controls)."
+      },
+      "hash": "3135608230669a65cdc1ca495e7dfd8f5d4ea6b5b5d6aa5bb86c07f0fac49151",
       "fundstellen": 17
     }
   ]

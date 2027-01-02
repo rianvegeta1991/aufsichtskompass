@@ -11,6 +11,19 @@
         "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein NIST Cybersecurity Framework (NIST Cybersecurity Framework 2.0)."
       },
       "hash": "2b7f76b40e4c4e4f05692555bda808ec3661633ce1a251dd4700182ee5e513cf",
+      "gueltig_bis": "2027-01-02T00:00:00Z",
+      "fundstellen": 6
+    },
+    {
+      "id": "2027-01-02",
+      "stand": "2027-01-02T00:00:00Z",
+      "abgerufen": "2027-01-02T13:45:22Z",
+      "quelle": {
+        "name": "Eigene Zusammenfassung (KI-erstellt, am 02.01.2027 vollständig an NIST CSWP 29 abgeglichen, fachlich geprüft) – Bezugsfassung: NIST Cybersecurity Framework 2.0 (NIST CSWP 29, 26. Februar 2024)",
+        "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+        "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein NIST CSWP 29, The NIST Cybersecurity Framework (CSF) 2.0 (NIST Cybersecurity Framework 2.0 (NIST CSWP 29, 26. Februar 2024))."
+      },
+      "hash": "f7ec9aa11994a2b9a0f8406428bb902587e3c3ca1ef699e684251f42b84d1215",
       "fundstellen": 6
     }
   ]

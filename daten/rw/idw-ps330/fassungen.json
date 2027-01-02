@@ -11,6 +11,19 @@
         "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein IDW PS 330 (IDW PS 330 – Abschlussprüfung bei Einsatz von Informationstechnologie)."
       },
       "hash": "9f951c0f80611c1bc524f979c5c4fa7f2df0d019f32afe1a1808d77279c2368a",
+      "gueltig_bis": "2027-01-02T00:00:00Z",
+      "fundstellen": 3
+    },
+    {
+      "id": "2027-01-02",
+      "stand": "2027-01-02T00:00:00Z",
+      "abgerufen": "2027-01-02T13:45:05Z",
+      "quelle": {
+        "name": "Eigene Zusammenfassung (KI-erstellt; Status am 02.01.2027 an Angaben des IDW geprüft, Inhalte nicht, ungeprüft) – Bezugsfassung: IDW PS 330 – Abschlussprüfung bei Einsatz von Informationstechnologie (Stand 24.09.2002), abgelöst durch ISA [DE] 315 (Revised 2019)",
+        "url": "https://www.idw.de/news/isa-de-315-revised-2019-zu-risiken-wesentlicher-falscher-darstellungen-verabschiedet.html",
+        "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein IDW, Meldung zu ISA [DE] 315 (Revised 2019) (IDW PS 330 – Abschlussprüfung bei Einsatz von Informationstechnologie (Stand 24.09.2002), abgelöst durch ISA [DE] 315 (Revised 2019))."
+      },
+      "hash": "9c7b06f12af42ab7f576d93da8cc2c729d156bbc94cb3aee132166c97750696e",
       "fundstellen": 3
     }
   ]

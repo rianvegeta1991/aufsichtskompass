@@ -1,0 +1,60 @@
+{
+  "regelwerk": "idw-ps951",
+  "fassung": "2027-01-02",
+  "abgerufen": "2027-01-02T13:45:07Z",
+  "quelle": {
+    "name": "Eigene Zusammenfassung (KI-erstellt; Fassung und Gliederung am 02.01.2027 am Inhaltsverzeichnis des IDW Verlags abgeglichen, Inhalte nicht, ungeprüft) – Bezugsfassung: IDW PS 951 n.F. (03.2021) – Die Prüfung des internen Kontrollsystems bei Dienstleistungsunternehmen",
+    "url": "https://shop.idw-verlag.de/media/53/9c/a2/1623076113/978-3-8021-2666-6_inh.pdf",
+    "hinweis": "Eigene Zusammenfassung – ersetzt nicht das Original. Maßgeblich ist allein IDW Verlag, IDW PS 951 n.F. (Inhaltsverzeichnis) (IDW PS 951 n.F. (03.2021) – Die Prüfung des internen Kontrollsystems bei Dienstleistungsunternehmen)."
+  },
+  "sprachen": [
+    "de"
+  ],
+  "knoten": [
+    {
+      "id": "g_p",
+      "art": "abschnitt",
+      "nummer": "P",
+      "bez": "P",
+      "titel": {
+        "de": "Prüfungsstandard"
+      },
+      "pfad": "gr/p",
+      "kinder": [
+        {
+          "id": "z_z",
+          "art": "control",
+          "nummer": "Z",
+          "bez": "Z",
+          "titel": {
+            "de": "Zweck und Anwendungsfall"
+          },
+          "pfad": "a/zweck",
+          "text": true
+        },
+        {
+          "id": "z_t",
+          "art": "control",
+          "nummer": "T",
+          "bez": "T",
+          "titel": {
+            "de": "Typen der Berichte"
+          },
+          "pfad": "a/typen",
+          "text": true
+        },
+        {
+          "id": "z_n",
+          "art": "control",
+          "nummer": "N",
+          "bez": "N",
+          "titel": {
+            "de": "Nutzung durch das auslagernde Unternehmen"
+          },
+          "pfad": "a/nutzung",
+          "text": true
+        }
+      ]
+    }
+  ]
+}
