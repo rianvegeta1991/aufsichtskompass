@@ -1,4 +1,280 @@
 {
-  "regelwerke": {},
-  "laeufe": []
+  "regelwerke": {
+    "ai-act": {
+      "status": "unveraendert",
+      "bestaetigt": "2027-01-02T13:49:20Z"
+    },
+    "ai-omnibus": {
+      "status": "unveraendert",
+      "bestaetigt": "2027-01-02T13:49:20Z"
+    },
+    "ao": {
+      "status": "Fehler",
+      "grund": "Abruf https://www.gesetze-im-internet.de/ao_1977/xml.zip: error sending request for url (https://www.gesetze-im-internet.de/ao_1977/xml.zip)"
+    },
+    "bafin-dora-faq": {
+      "status": "unveraendert",
+      "bestaetigt": "2027-01-02T13:49:20Z"
+    },
+    "bdsg": {
+      "status": "Fehler",
+      "grund": "Abruf https://www.gesetze-im-internet.de/bdsg_2018/xml.zip: error sending request for url (https://www.gesetze-im-internet.de/bdsg_2018/xml.zip)"
+    },
+    "bsig": {
+      "status": "Fehler",
+      "grund": "Abruf https://www.gesetze-im-internet.de/bsig_2025/xml.zip: error sending request for url (https://www.gesetze-im-internet.de/bsig_2025/xml.zip)"
+    },
+    "cra": {
+      "status": "unveraendert",
+      "bestaetigt": "2027-01-02T13:49:20Z"
+    },
+    "data-act": {
+      "status": "unveraendert",
+      "bestaetigt": "2027-01-02T13:49:20Z"
+    },
+    "dora": {
+      "status": "unveraendert",
+      "bestaetigt": "2027-01-02T13:49:20Z"
+    },
+    "dora-dv-1502": {
+      "status": "unveraendert",
+      "bestaetigt": "2027-01-02T13:49:20Z"
+    },
+    "dora-dv-1505": {
+      "status": "unveraendert",
+      "bestaetigt": "2027-01-02T13:49:20Z"
+    },
+    "dora-its-2956": {
+      "status": "unveraendert",
+      "bestaetigt": "2027-01-02T13:49:20Z"
+    },
+    "dora-its-302": {
+      "status": "unveraendert",
+      "bestaetigt": "2027-01-02T13:49:20Z"
+    },
+    "dora-rts-1190": {
+      "status": "unveraendert",
+      "bestaetigt": "2027-01-02T13:49:20Z"
+    },
+    "dora-rts-1772": {
+      "status": "unveraendert",
+      "bestaetigt": "2027-01-02T13:49:20Z"
+    },
+    "dora-rts-1773": {
+      "status": "unveraendert",
+      "bestaetigt": "2027-01-02T13:49:20Z"
+    },
+    "dora-rts-1774": {
+      "status": "unveraendert",
+      "bestaetigt": "2027-01-02T13:49:20Z"
+    },
+    "dora-rts-295": {
+      "status": "unveraendert",
+      "bestaetigt": "2027-01-02T13:49:20Z"
+    },
+    "dora-rts-301": {
+      "status": "unveraendert",
+      "bestaetigt": "2027-01-02T13:49:20Z"
+    },
+    "dora-rts-420": {
+      "status": "unveraendert",
+      "bestaetigt": "2027-01-02T13:49:20Z"
+    },
+    "dora-rts-532": {
+      "status": "unveraendert",
+      "bestaetigt": "2027-01-02T13:49:20Z"
+    },
+    "dsgvo": {
+      "status": "unveraendert",
+      "bestaetigt": "2027-01-02T13:49:20Z"
+    },
+    "hgb": {
+      "status": "Fehler",
+      "grund": "Abruf https://www.gesetze-im-internet.de/hgb/xml.zip: error sending request for url (https://www.gesetze-im-internet.de/hgb/xml.zip)"
+    },
+    "mago-kleine-vu": {
+      "status": "unveraendert",
+      "bestaetigt": "2027-01-02T13:49:20Z"
+    },
+    "mago-va": {
+      "status": "unveraendert",
+      "bestaetigt": "2027-01-02T13:49:20Z"
+    },
+    "nis2": {
+      "status": "unveraendert",
+      "bestaetigt": "2027-01-02T13:49:20Z"
+    },
+    "nist-800-53": {
+      "status": "unveraendert",
+      "bestaetigt": "2027-01-02T13:49:20Z"
+    },
+    "sii-dvo": {
+      "status": "unveraendert",
+      "bestaetigt": "2027-01-02T13:49:20Z"
+    },
+    "sii-dvo-2026-269": {
+      "status": "unveraendert",
+      "bestaetigt": "2027-01-02T13:49:20Z"
+    },
+    "sii-review-rl": {
+      "status": "unveraendert",
+      "bestaetigt": "2027-01-02T13:49:20Z"
+    },
+    "sii-rl": {
+      "status": "unveraendert",
+      "bestaetigt": "2027-01-02T13:49:20Z"
+    },
+    "vag": {
+      "status": "Fehler",
+      "grund": "Abruf https://www.gesetze-im-internet.de/vag_2016/xml.zip: error sending request for url (https://www.gesetze-im-internet.de/vag_2016/xml.zip)"
+    }
+  },
+  "laeufe": [
+    {
+      "start": "2027-01-02T13:49:20Z",
+      "ende": "2027-01-02T13:52:14Z",
+      "ausloeser": "workflow_dispatch",
+      "umfang": "alle",
+      "ergebnis": "Fehler",
+      "geprueft": 27,
+      "geaendert": 0,
+      "zu_pruefen": 0,
+      "fehler": 5,
+      "regelwerke": [
+        {
+          "regelwerk": "dora",
+          "status": "unveraendert"
+        },
+        {
+          "regelwerk": "dora-rts-1774",
+          "status": "unveraendert"
+        },
+        {
+          "regelwerk": "dora-rts-1772",
+          "status": "unveraendert"
+        },
+        {
+          "regelwerk": "dora-rts-1773",
+          "status": "unveraendert"
+        },
+        {
+          "regelwerk": "dora-its-2956",
+          "status": "unveraendert"
+        },
+        {
+          "regelwerk": "dora-rts-301",
+          "status": "unveraendert"
+        },
+        {
+          "regelwerk": "dora-its-302",
+          "status": "unveraendert"
+        },
+        {
+          "regelwerk": "dora-rts-1190",
+          "status": "unveraendert"
+        },
+        {
+          "regelwerk": "dora-rts-532",
+          "status": "unveraendert"
+        },
+        {
+          "regelwerk": "dora-dv-1502",
+          "status": "unveraendert"
+        },
+        {
+          "regelwerk": "dora-dv-1505",
+          "status": "unveraendert"
+        },
+        {
+          "regelwerk": "dora-rts-295",
+          "status": "unveraendert"
+        },
+        {
+          "regelwerk": "dora-rts-420",
+          "status": "unveraendert"
+        },
+        {
+          "regelwerk": "nis2",
+          "status": "unveraendert"
+        },
+        {
+          "regelwerk": "dsgvo",
+          "status": "unveraendert"
+        },
+        {
+          "regelwerk": "sii-rl",
+          "status": "unveraendert"
+        },
+        {
+          "regelwerk": "sii-dvo",
+          "status": "unveraendert"
+        },
+        {
+          "regelwerk": "ai-act",
+          "status": "unveraendert"
+        },
+        {
+          "regelwerk": "sii-dvo-2026-269",
+          "status": "unveraendert"
+        },
+        {
+          "regelwerk": "sii-review-rl",
+          "status": "unveraendert"
+        },
+        {
+          "regelwerk": "ai-omnibus",
+          "status": "unveraendert"
+        },
+        {
+          "regelwerk": "cra",
+          "status": "unveraendert"
+        },
+        {
+          "regelwerk": "data-act",
+          "status": "unveraendert"
+        },
+        {
+          "regelwerk": "vag",
+          "status": "Fehler",
+          "grund": "Abruf https://www.gesetze-im-internet.de/vag_2016/xml.zip: error sending request for url (https://www.gesetze-im-internet.de/vag_2016/xml.zip)"
+        },
+        {
+          "regelwerk": "bsig",
+          "status": "Fehler",
+          "grund": "Abruf https://www.gesetze-im-internet.de/bsig_2025/xml.zip: error sending request for url (https://www.gesetze-im-internet.de/bsig_2025/xml.zip)"
+        },
+        {
+          "regelwerk": "bdsg",
+          "status": "Fehler",
+          "grund": "Abruf https://www.gesetze-im-internet.de/bdsg_2018/xml.zip: error sending request for url (https://www.gesetze-im-internet.de/bdsg_2018/xml.zip)"
+        },
+        {
+          "regelwerk": "hgb",
+          "status": "Fehler",
+          "grund": "Abruf https://www.gesetze-im-internet.de/hgb/xml.zip: error sending request for url (https://www.gesetze-im-internet.de/hgb/xml.zip)"
+        },
+        {
+          "regelwerk": "ao",
+          "status": "Fehler",
+          "grund": "Abruf https://www.gesetze-im-internet.de/ao_1977/xml.zip: error sending request for url (https://www.gesetze-im-internet.de/ao_1977/xml.zip)"
+        },
+        {
+          "regelwerk": "mago-va",
+          "status": "unveraendert"
+        },
+        {
+          "regelwerk": "mago-kleine-vu",
+          "status": "unveraendert"
+        },
+        {
+          "regelwerk": "bafin-dora-faq",
+          "status": "unveraendert"
+        },
+        {
+          "regelwerk": "nist-800-53",
+          "status": "unveraendert"
+        }
+      ]
+    }
+  ]
 }
